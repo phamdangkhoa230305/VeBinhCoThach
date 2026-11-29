@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "samplesPerClassRequested": 10000,
+  "epochsRequested": 100,
+  "epochsCompleted": 28,
+  "batchSize": 64,
+  "learningRate": 0.001,
+  "checkpointSelection": "val_loss",
+  "testUsedForTuning": false,
+  "splitSizes": {
+    "train": 21000,
+    "validation": 4500,
+    "test": 4500
+  }
+}

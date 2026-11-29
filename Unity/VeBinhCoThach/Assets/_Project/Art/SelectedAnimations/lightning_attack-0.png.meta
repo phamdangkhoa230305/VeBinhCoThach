@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: f3bea37ada91f3140b8951a2efb07686
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1418711816284943558
+    second: lightning_attack-0_0
+  - first:
+      213: -1694309395916046174
+    second: lightning_attack-0_1
+  - first:
+      213: 3375472572885267836
+    second: lightning_attack-0_2
+  - first:
+      213: 9014016867879087153
+    second: lightning_attack-0_3
+  - first:
+      213: 5637532750368290984
+    second: lightning_attack-0_4
+  - first:
+      213: -8799830486521250690
+    second: lightning_attack-0_5
+  - first:
+      213: 4347529192405484172
+    second: lightning_attack-0_6
+  - first:
+      213: 4341755600863548162
+    second: lightning_attack-0_7
+  - first:
+      213: 4596271437675280079
+    second: lightning_attack-0_8
+  - first:
+      213: -4320812460472939355
+    second: lightning_attack-0_9
+  - first:
+      213: -376314195192944295
+    second: lightning_attack-0_10
+  - first:
+      213: -5151763710785914981
+    second: lightning_attack-0_11
+  - first:
+      213: 4578593446954191678
+    second: lightning_attack-0_12
+  - first:
+      213: -7476613942439427060
+    second: lightning_attack-0_13
+  - first:
+      213: -4505340212595058961
+    second: lightning_attack-0_14
+  - first:
+      213: 606551751278408799
+    second: lightning_attack-0_15
+  - first:
+      213: 1336406364923265972
+    second: lightning_attack-0_16
+  - first:
+      213: 8029523977281426251
+    second: lightning_attack-0_17
+  - first:
+      213: -6757589506024781337
+    second: lightning_attack-0_18
+  - first:
+      213: 7806309771087770896
+    second: lightning_attack-0_19
+  - first:
+      213: 213307380301089847
+    second: lightning_attack-0_20
+  - first:
+      213: -6096734715257865627
+    second: lightning_attack-0_21
+  - first:
+      213: -7310018361213344537
+    second: lightning_attack-0_22
+  - first:
+      213: -2892606898622552875
+    second: lightning_attack-0_23
+  - first:
+      213: 5327269298841760941
+    second: lightning_attack-0_24
+  - first:
+      213: -6275550145888955870
+    second: lightning_attack-0_25
+  - first:
+      213: -1032362767066433850
+    second: lightning_attack-0_26
+  - first:
+      213: 8122351640203896840
+    second: lightning_attack-0_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightning_attack-0_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1373
+        width: 210
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4305851e640b310800000000000000
+      internalID: 1418711816284943558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1373
+        width: 210
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a041dcc49a9c78e0800000000000000
+      internalID: -1694309395916046174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_2
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1373
+        width: 210
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7576e7cb6618de20800000000000000
+      internalID: 3375472572885267836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_3
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1373
+        width: 211
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cef414598381d70800000000000000
+      internalID: 9014016867879087153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_4
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1373
+        width: 211
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a83553ea2a8c3e40800000000000000
+      internalID: 5637532750368290984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_5
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1373
+        width: 211
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c7f37cbc8b0e580800000000000000
+      internalID: -8799830486521250690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 925
+        width: 213
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8248fb24c6855c30800000000000000
+      internalID: 4347529192405484172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 925
+        width: 226
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203d80327b3014c30800000000000000
+      internalID: 4341755600863548162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_8
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 925
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6b8ed358c39cf30800000000000000
+      internalID: 4596271437675280079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_9
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 925
+        width: 229
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5accd68b5f36904c0800000000000000
+      internalID: -4320812460472939355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 925
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9596697bb3017caf0800000000000000
+      internalID: -376314195192944295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_11
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 925
+        width: 231
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b977bd343324188b0800000000000000
+      internalID: -5151763710785914981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_12
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 925
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bc2a84b7e6a8f30800000000000000
+      internalID: 4578593446954191678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_13
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 925
+        width: 234
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c044a2e6b3bbd3890800000000000000
+      internalID: -7476613942439427060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_14
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 925
+        width: 235
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe61dfb62f0d971c0800000000000000
+      internalID: -4505340212595058961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 477
+        width: 235
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5437d8aa97ea6800800000000000000
+      internalID: 606551751278408799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_16
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 477
+        width: 234
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b382d0228edb8210800000000000000
+      internalID: 1336406364923265972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_17
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 477
+        width: 234
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43575dd3899e6f60800000000000000
+      internalID: 8029523977281426251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_18
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 477
+        width: 235
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e94c73c5283832a0800000000000000
+      internalID: -6757589506024781337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_19
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 477
+        width: 236
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015f8509065955c60800000000000000
+      internalID: 7806309771087770896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_20
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 477
+        width: 234
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cc0d6aee1d5f200800000000000000
+      internalID: 213307380301089847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 29
+        width: 235
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a334f041c046ba0800000000000000
+      internalID: -6096734715257865627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_22
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 252
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4ab46d7099d8a90800000000000000
+      internalID: -7310018361213344537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_23
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 29
+        width: 235
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d422c4f9556bd7d0800000000000000
+      internalID: -2892606898622552875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_24
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 29
+        width: 238
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4be44c3334ee940800000000000000
+      internalID: 5327269298841760941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_25
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 29
+        width: 239
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22253204464c8e8a0800000000000000
+      internalID: -6275550145888955870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_26
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 29
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c67aa5788f4ca1f0800000000000000
+      internalID: -1032362767066433850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_attack-0_27
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 29
+        width: 238
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8082a2f58c368b070800000000000000
+      internalID: 8122351640203896840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lightning_attack-0_0: 1418711816284943558
+      lightning_attack-0_1: -1694309395916046174
+      lightning_attack-0_10: -376314195192944295
+      lightning_attack-0_11: -5151763710785914981
+      lightning_attack-0_12: 4578593446954191678
+      lightning_attack-0_13: -7476613942439427060
+      lightning_attack-0_14: -4505340212595058961
+      lightning_attack-0_15: 606551751278408799
+      lightning_attack-0_16: 1336406364923265972
+      lightning_attack-0_17: 8029523977281426251
+      lightning_attack-0_18: -6757589506024781337
+      lightning_attack-0_19: 7806309771087770896
+      lightning_attack-0_2: 3375472572885267836
+      lightning_attack-0_20: 213307380301089847
+      lightning_attack-0_21: -6096734715257865627
+      lightning_attack-0_22: -7310018361213344537
+      lightning_attack-0_23: -2892606898622552875
+      lightning_attack-0_24: 5327269298841760941
+      lightning_attack-0_25: -6275550145888955870
+      lightning_attack-0_26: -1032362767066433850
+      lightning_attack-0_27: 8122351640203896840
+      lightning_attack-0_3: 9014016867879087153
+      lightning_attack-0_4: 5637532750368290984
+      lightning_attack-0_5: -8799830486521250690
+      lightning_attack-0_6: 4347529192405484172
+      lightning_attack-0_7: 4341755600863548162
+      lightning_attack-0_8: 4596271437675280079
+      lightning_attack-0_9: -4320812460472939355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

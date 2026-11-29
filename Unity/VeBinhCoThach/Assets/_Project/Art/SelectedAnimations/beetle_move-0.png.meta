@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 09bbfcd90f77b54449a5c41067252f64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1667494862391854249
+    second: beetle_move-0_0
+  - first:
+      213: -6504878651560722306
+    second: beetle_move-0_1
+  - first:
+      213: -7358705130830558702
+    second: beetle_move-0_2
+  - first:
+      213: 5821469326859670605
+    second: beetle_move-0_3
+  - first:
+      213: -4866803022856428082
+    second: beetle_move-0_4
+  - first:
+      213: 89438435728057254
+    second: beetle_move-0_5
+  - first:
+      213: -4249603647785340797
+    second: beetle_move-0_6
+  - first:
+      213: -3056866777728646806
+    second: beetle_move-0_7
+  - first:
+      213: -1607665711782159986
+    second: beetle_move-0_8
+  - first:
+      213: 1906596697994191280
+    second: beetle_move-0_9
+  - first:
+      213: -6497320822264107603
+    second: beetle_move-0_10
+  - first:
+      213: 9067271234051819100
+    second: beetle_move-0_11
+  - first:
+      213: -1082345174933424289
+    second: beetle_move-0_12
+  - first:
+      213: 5163825694202368971
+    second: beetle_move-0_13
+  - first:
+      213: 7288603691310330585
+    second: beetle_move-0_14
+  - first:
+      213: 9143953182045029243
+    second: beetle_move-0_15
+  - first:
+      213: -4101084565451517027
+    second: beetle_move-0_16
+  - first:
+      213: -5426183971493347823
+    second: beetle_move-0_17
+  - first:
+      213: 6163690952838380784
+    second: beetle_move-0_18
+  - first:
+      213: -5956948449908231024
+    second: beetle_move-0_19
+  - first:
+      213: 4598223323641862415
+    second: beetle_move-0_20
+  - first:
+      213: 4699833604854887178
+    second: beetle_move-0_21
+  - first:
+      213: -3986212730112878117
+    second: beetle_move-0_22
+  - first:
+      213: 8063844999418006266
+    second: beetle_move-0_23
+  - first:
+      213: 9220982655498168259
+    second: beetle_move-0_24
+  - first:
+      213: -9099190194100181996
+    second: beetle_move-0_25
+  - first:
+      213: 2798721636632317105
+    second: beetle_move-0_26
+  - first:
+      213: -5470578399388332370
+    second: beetle_move-0_27
+  - first:
+      213: 9081960808750465094
+    second: beetle_move-0_28
+  - first:
+      213: -4596092072828490324
+    second: beetle_move-0_29
+  - first:
+      213: -8819565110702726545
+    second: beetle_move-0_30
+  - first:
+      213: 1580991774820497337
+    second: beetle_move-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: beetle_move-0_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1638
+        width: 184
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b3856e14edbd8e0800000000000000
+      internalID: -1667494862391854249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_1
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1638
+        width: 181
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7083baa4570ab5a0800000000000000
+      internalID: -6504878651560722306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1639
+        width: 165
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a000eeba0a0e990800000000000000
+      internalID: -7358705130830558702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_3
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1639
+        width: 177
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d449d4262830ac050800000000000000
+      internalID: 5821469326859670605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_4
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1639
+        width: 181
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec568d6af64a57cb0800000000000000
+      internalID: -4866803022856428082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1634
+        width: 178
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a366de88cfbd3100800000000000000
+      internalID: 89438435728057254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1314
+        width: 168
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380fc896fff5605c0800000000000000
+      internalID: -4249603647785340797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_7
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1314
+        width: 180
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a618ac39cd3d395d0800000000000000
+      internalID: -3056866777728646806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_8
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1322
+        width: 183
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8916ab8d8c60b9e0800000000000000
+      internalID: -1607665711782159986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_9
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1317
+        width: 181
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b160e16897957a10800000000000000
+      internalID: 1906596697994191280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_10
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1316
+        width: 175
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dade23de221e4d5a0800000000000000
+      internalID: -6497320822264107603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_11
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 1315
+        width: 176
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56c6cb952b65dd70800000000000000
+      internalID: 9067271234051819100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_12
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 995
+        width: 177
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f573cb34cccbaf0f0800000000000000
+      internalID: -1082345174933424289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_13
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 996
+        width: 179
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc397f81c1899a740800000000000000
+      internalID: 5163825694202368971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_14
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 997
+        width: 178
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d23729c072562560800000000000000
+      internalID: 7288603691310330585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 998
+        width: 180
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c89ae8f8d5ee70800000000000000
+      internalID: 9143953182045029243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_16
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1003
+        width: 181
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93dc62f0550617c0800000000000000
+      internalID: -4101084565451517027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1001
+        width: 179
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e78355d6252b4b0800000000000000
+      internalID: -5426183971493347823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 681
+        width: 173
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc7835d344d98550800000000000000
+      internalID: 6163690952838380784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_19
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 680
+        width: 175
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094f7e132faa45da0800000000000000
+      internalID: -5956948449908231024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_20
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 679
+        width: 175
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09d69b10cb20df30800000000000000
+      internalID: 4598223323641862415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_21
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 679
+        width: 175
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03b1d843c9293140800000000000000
+      internalID: 4699833604854887178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_22
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 679
+        width: 169
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd95b7e44a02ea8c0800000000000000
+      internalID: -3986212730112878117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_23
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 679
+        width: 179
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aface1a8d4888ef60800000000000000
+      internalID: 8063844999418006266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 360
+        width: 181
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7a10dced287ff70800000000000000
+      internalID: 9220982655498168259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 358
+        width: 180
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414e0f06abe29b180800000000000000
+      internalID: -9099190194100181996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_26
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 357
+        width: 171
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc4ba0108e07d620800000000000000
+      internalID: 2798721636632317105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_27
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 358
+        width: 172
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae888c1ee99414b0800000000000000
+      internalID: -5470578399388332370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_28
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 358
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640479dbc3b990e70800000000000000
+      internalID: 9081960808750465094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_29
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 359
+        width: 176
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cada1146c966730c0800000000000000
+      internalID: -4596092072828490324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_30
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 39
+        width: 173
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62a227824c9a9580800000000000000
+      internalID: -8819565110702726545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_move-0_31
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 38
+        width: 181
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b77dfa84afc0f510800000000000000
+      internalID: 1580991774820497337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      beetle_move-0_0: -1667494862391854249
+      beetle_move-0_1: -6504878651560722306
+      beetle_move-0_10: -6497320822264107603
+      beetle_move-0_11: 9067271234051819100
+      beetle_move-0_12: -1082345174933424289
+      beetle_move-0_13: 5163825694202368971
+      beetle_move-0_14: 7288603691310330585
+      beetle_move-0_15: 9143953182045029243
+      beetle_move-0_16: -4101084565451517027
+      beetle_move-0_17: -5426183971493347823
+      beetle_move-0_18: 6163690952838380784
+      beetle_move-0_19: -5956948449908231024
+      beetle_move-0_2: -7358705130830558702
+      beetle_move-0_20: 4598223323641862415
+      beetle_move-0_21: 4699833604854887178
+      beetle_move-0_22: -3986212730112878117
+      beetle_move-0_23: 8063844999418006266
+      beetle_move-0_24: 9220982655498168259
+      beetle_move-0_25: -9099190194100181996
+      beetle_move-0_26: 2798721636632317105
+      beetle_move-0_27: -5470578399388332370
+      beetle_move-0_28: 9081960808750465094
+      beetle_move-0_29: -4596092072828490324
+      beetle_move-0_3: 5821469326859670605
+      beetle_move-0_30: -8819565110702726545
+      beetle_move-0_31: 1580991774820497337
+      beetle_move-0_4: -4866803022856428082
+      beetle_move-0_5: 89438435728057254
+      beetle_move-0_6: -4249603647785340797
+      beetle_move-0_7: -3056866777728646806
+      beetle_move-0_8: -1607665711782159986
+      beetle_move-0_9: 1906596697994191280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

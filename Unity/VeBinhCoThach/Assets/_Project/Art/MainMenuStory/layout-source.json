@@ -1,0 +1,354 @@
+{
+  "menu": {
+    "logo": {
+      "x": 535,
+      "y": 200,
+      "width": 530,
+      "height": 265
+    },
+    "start": {
+      "x": 625,
+      "y": 478,
+      "width": 350,
+      "height": 69
+    },
+    "story": {
+      "x": 625,
+      "y": 563,
+      "width": 168,
+      "height": 54
+    },
+    "guide": {
+      "x": 807,
+      "y": 563,
+      "width": 168,
+      "height": 54
+    },
+    "settings": {
+      "x": 625,
+      "y": 631,
+      "width": 168,
+      "height": 54
+    },
+    "exit": {
+      "x": 807,
+      "y": 631,
+      "width": 168,
+      "height": 54
+    }
+  },
+  "chapters": [
+    {
+      "kicker": "CHƯƠNG I · KẾT GIỚI RẠN VỠ",
+      "kickerBounds": {
+        "x": 263,
+        "y": 266.453125,
+        "width": 535.390625,
+        "height": 11
+      },
+      "title": "Lời thề trong rừng cổ",
+      "titleBounds": {
+        "x": 263,
+        "y": 293.453125,
+        "width": 535.390625,
+        "height": 47.875
+      },
+      "lead": "Suốt nhiều thế hệ, Thành Cổ Thạch che chở bốn miền đất bằng một kết giới cổ xưa. Nhưng vào đêm bầu trời hóa tím, sức mạnh bảo hộ bắt đầu lụi tắt.",
+      "leadBounds": {
+        "x": 263,
+        "y": 360.328125,
+        "width": 535.390625,
+        "height": 83.25
+      },
+      "body": "Từ những khe nứt trong rừng, bầy quái vật tràn về phía thành. Bạn được giao quyền chỉ huy tuyến phòng thủ cuối cùng. Bên cạnh Cung thủ Gió, hãy giữ vững lối rừng và tìm lại cổ vật đầu tiên — manh mối khôi phục kết giới.",
+      "bodyBounds": {
+        "x": 263,
+        "y": 457.578125,
+        "width": 535.390625,
+        "height": 70.171875
+      },
+      "quote": "“Khi rừng còn đứng vững, hy vọng vẫn chưa tắt.”",
+      "quoteBounds": {
+        "x": 263,
+        "y": 551.75,
+        "width": 535.390625,
+        "height": 24.796875
+      },
+      "region": "Rừng Cổ Thạch",
+      "regionBounds": {
+        "x": 875.390625,
+        "y": 545.703125,
+        "width": 481.59375,
+        "height": 34.796875
+      },
+      "note": "Nơi cuộc hành trình bắt đầu",
+      "noteBounds": {
+        "x": 875.390625,
+        "y": 524.703125,
+        "width": 171.96875,
+        "height": 11
+      },
+      "ally": "Cung thủ Gió giữ tuyến phòng thủ đầu tiên.",
+      "allyBounds": {
+        "x": 875.390625,
+        "y": 593.5,
+        "width": 239.890625,
+        "height": 13
+      }
+    },
+    {
+      "kicker": "CHƯƠNG II · ĐỒNG MINH THỨ HAI",
+      "kickerBounds": {
+        "x": 263,
+        "y": 266.453125,
+        "width": 535.390625,
+        "height": 11
+      },
+      "title": "Ngọn lửa giữa băng giá",
+      "titleBounds": {
+        "x": 263,
+        "y": 293.453125,
+        "width": 535.390625,
+        "height": 47.875
+      },
+      "lead": "Chiến thắng trong rừng đánh thức cổ vật đầu tiên. Hỏa Tinh gia nhập đội ngũ, mang theo ngọn lửa có thể phá tan lớp giáp của đạo quân bóng tối.",
+      "leadBounds": {
+        "x": 263,
+        "y": 360.328125,
+        "width": 535.390625,
+        "height": 83.25
+      },
+      "body": "Dấu vết năng lượng cổ dẫn bạn đến thung lũng phủ tuyết, nơi những đoàn quái đang tiến tới từ hai hướng. Giữa gió rét và những đợt vây hãm, bạn phải học cách kết hợp tầm bắn của Gió với sức công phá của Lửa để bảo vệ thành trì.",
+      "bodyBounds": {
+        "x": 263,
+        "y": 457.578125,
+        "width": 535.390625,
+        "height": 70.171875
+      },
+      "quote": "“Một tia lửa cũng đủ giữ ấm cả một lời thề.”",
+      "quoteBounds": {
+        "x": 263,
+        "y": 551.75,
+        "width": 535.390625,
+        "height": 24.796875
+      },
+      "region": "Thung Lũng Băng",
+      "regionBounds": {
+        "x": 875.390625,
+        "y": 545.703125,
+        "width": 481.59375,
+        "height": 34.796875
+      },
+      "note": "Hai hướng tiến quân giữa miền tuyết trắng",
+      "noteBounds": {
+        "x": 875.390625,
+        "y": 524.703125,
+        "width": 263.40625,
+        "height": 11
+      },
+      "ally": "Hỏa Tinh cùng Cung thủ Gió chống lại cuộc vây hãm.",
+      "allyBounds": {
+        "x": 875.390625,
+        "y": 593.5,
+        "width": 292.28125,
+        "height": 13
+      }
+    },
+    {
+      "kicker": "CHƯƠNG III · BÓNG TỐI LAN RỘNG",
+      "kickerBounds": {
+        "x": 263,
+        "y": 266.453125,
+        "width": 535.390625,
+        "height": 11
+      },
+      "title": "Tiếng gọi dưới màn sương",
+      "titleBounds": {
+        "x": 263,
+        "y": 293.453125,
+        "width": 535.390625,
+        "height": 47.875
+      },
+      "lead": "Sau trận chiến tại thung lũng, Băng Lam nhận ra dòng ma lực đang chảy về một đầm lầy cổ. Cô quyết định đồng hành cùng bạn để truy tìm nguồn ô nhiễm.",
+      "leadBounds": {
+        "x": 263,
+        "y": 360.328125,
+        "width": 535.390625,
+        "height": 83.25
+      },
+      "body": "Ba lối mòn ẩn hiện trong sương, kéo theo những bầy quái khó lường. Sức mạnh đóng băng của Băng Lam mở ra cơ hội giữ chân kẻ địch, để đồng đội tập trung hỏa lực. Nhưng sâu trong đầm lầy, dấu ấn của Xà Vương đã bắt đầu thức tỉnh.",
+      "bodyBounds": {
+        "x": 263,
+        "y": 457.578125,
+        "width": 535.390625,
+        "height": 70.171875
+      },
+      "quote": "“Hãy làm chậm bóng tối, trước khi nó nuốt chửng ánh sáng.”",
+      "quoteBounds": {
+        "x": 263,
+        "y": 551.75,
+        "width": 535.390625,
+        "height": 24.796875
+      },
+      "region": "Đầm Lầy U Ám",
+      "regionBounds": {
+        "x": 875.390625,
+        "y": 545.703125,
+        "width": 481.59375,
+        "height": 34.796875
+      },
+      "note": "Ba lối tiếp cận giữa đầm lầy cổ xưa",
+      "noteBounds": {
+        "x": 875.390625,
+        "y": 524.703125,
+        "width": 217.890625,
+        "height": 11
+      },
+      "ally": "Băng Lam mang đến sức mạnh khống chế bầy quái.",
+      "allyBounds": {
+        "x": 875.390625,
+        "y": 593.5,
+        "width": 286.875,
+        "height": 13
+      }
+    },
+    {
+      "kicker": "CHƯƠNG IV · TRẬN CHIẾN CUỐI CÙNG",
+      "kickerBounds": {
+        "x": 263,
+        "y": 254.046875,
+        "width": 535.390625,
+        "height": 11
+      },
+      "title": "Bình minh của Cổ Thạch",
+      "titleBounds": {
+        "x": 263,
+        "y": 281.046875,
+        "width": 535.390625,
+        "height": 47.875
+      },
+      "lead": "Lôi Vũ mang tin báo từ pháo đài: Xà Vương đang tập hợp đạo quân cuối cùng. Khi cổ vật cuối rơi vào tay bóng tối, kết giới của Thành Cổ Thạch sẽ tan vỡ hoàn toàn.",
+      "leadBounds": {
+        "x": 263,
+        "y": 347.921875,
+        "width": 535.390625,
+        "height": 83.25
+      },
+      "body": "Bốn vệ binh nay đứng chung một chiến tuyến. Gió mở đường, Lửa phá giáp, Băng níu chân và Sét giáng xuống đội quân xâm lược. Hãy vượt qua cuộc vây hãm, đánh bại Xà Vương và đưa những cổ vật trở về — để bình minh một lần nữa soi sáng bốn miền đất.",
+      "bodyBounds": {
+        "x": 263,
+        "y": 445.171875,
+        "width": 535.390625,
+        "height": 70.171875
+      },
+      "quote": "“Thành trì được dựng bằng đá. Điều giữ nó đứng vững là những người không lùi bước.”",
+      "quoteBounds": {
+        "x": 263,
+        "y": 539.34375,
+        "width": 535.390625,
+        "height": 49.59375
+      },
+      "region": "Pháo Đài Hắc Ám",
+      "regionBounds": {
+        "x": 875.390625,
+        "y": 545.703125,
+        "width": 481.59375,
+        "height": 34.796875
+      },
+      "note": "Nơi bốn vệ binh cùng giữ lời thề",
+      "noteBounds": {
+        "x": 875.390625,
+        "y": 524.703125,
+        "width": 197.78125,
+        "height": 11
+      },
+      "ally": "Lôi Vũ hội quân. Cả bốn vệ binh đối mặt Xà Vương.",
+      "allyBounds": {
+        "x": 875.390625,
+        "y": 593.5,
+        "width": 280.46875,
+        "height": 13
+      }
+    }
+  ],
+  "reader": {
+    "x": 220,
+    "y": 99.5,
+    "width": 1160,
+    "height": 701
+  },
+  "close": {
+    "x": 1259.296875,
+    "y": 125,
+    "width": 87.703125,
+    "height": 42
+  },
+  "next": {
+    "x": 1222.984375,
+    "y": 733.5,
+    "width": 127.015625,
+    "height": 44
+  },
+  "counter": {
+    "x": 250,
+    "y": 750,
+    "width": 117.875,
+    "height": 11
+  },
+  "land": {
+    "x": 840.390625,
+    "y": 192.5,
+    "width": 538.59375,
+    "height": 445
+  },
+  "tabs": [
+    {
+      "x": 246,
+      "y": 653.5,
+      "width": 271,
+      "height": 48
+    },
+    {
+      "x": 525,
+      "y": 653.5,
+      "width": 271,
+      "height": 48
+    },
+    {
+      "x": 804,
+      "y": 653.5,
+      "width": 271,
+      "height": 48
+    },
+    {
+      "x": 1083,
+      "y": 653.5,
+      "width": 271,
+      "height": 48
+    }
+  ],
+  "tabLabels": [
+    "Lời thề trong rừng",
+    "Lửa giữa băng giá",
+    "Tiếng gọi màn sương",
+    "Bình minh Cổ Thạch"
+  ],
+  "quit": {
+    "x": 585,
+    "y": 302,
+    "width": 430,
+    "height": 296
+  },
+  "quitCancel": {
+    "x": 616,
+    "y": 525,
+    "width": 177.5,
+    "height": 44
+  },
+  "quitConfirm": {
+    "x": 806.5,
+    "y": 525,
+    "width": 177.5,
+    "height": 44
+  }
+}

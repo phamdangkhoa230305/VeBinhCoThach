@@ -1,0 +1,370 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b976fc73065bfaf4eb5741d811b40d1d, type: 3}
+  m_Name: MenuStoryContent
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.MenuStoryContent
+  CastleAssets: {fileID: 11400000, guid: 9fa1b6d83777bd945891e48963010d07, type: 2}
+  Layout:
+    menu:
+      logo:
+        serializedVersion: 2
+        x: 535
+        y: 200
+        width: 530
+        height: 265
+      start:
+        serializedVersion: 2
+        x: 625
+        y: 478
+        width: 350
+        height: 69
+      story:
+        serializedVersion: 2
+        x: 625
+        y: 563
+        width: 168
+        height: 54
+      guide:
+        serializedVersion: 2
+        x: 807
+        y: 563
+        width: 168
+        height: 54
+      settings:
+        serializedVersion: 2
+        x: 625
+        y: 631
+        width: 168
+        height: 54
+      exit:
+        serializedVersion: 2
+        x: 807
+        y: 631
+        width: 168
+        height: 54
+    reader:
+      serializedVersion: 2
+      x: 220
+      y: 99.5
+      width: 1160
+      height: 701
+    close:
+      serializedVersion: 2
+      x: 1259.2969
+      y: 125
+      width: 87.703125
+      height: 42
+    next:
+      serializedVersion: 2
+      x: 1222.9844
+      y: 733.5
+      width: 127.015625
+      height: 44
+    counter:
+      serializedVersion: 2
+      x: 250
+      y: 750
+      width: 117.875
+      height: 11
+    land:
+      serializedVersion: 2
+      x: 840.3906
+      y: 192.5
+      width: 538.59375
+      height: 445
+    quit:
+      serializedVersion: 2
+      x: 585
+      y: 302
+      width: 430
+      height: 296
+    quitCancel:
+      serializedVersion: 2
+      x: 616
+      y: 525
+      width: 177.5
+      height: 44
+    quitConfirm:
+      serializedVersion: 2
+      x: 806.5
+      y: 525
+      width: 177.5
+      height: 44
+    tabs:
+    - serializedVersion: 2
+      x: 246
+      y: 653.5
+      width: 271
+      height: 48
+    - serializedVersion: 2
+      x: 525
+      y: 653.5
+      width: 271
+      height: 48
+    - serializedVersion: 2
+      x: 804
+      y: 653.5
+      width: 271
+      height: 48
+    - serializedVersion: 2
+      x: 1083
+      y: 653.5
+      width: 271
+      height: 48
+    tabLabels:
+    - "L\u1EDDi th\u1EC1 trong r\u1EEBng"
+    - "L\u1EEDa gi\u1EEFa b\u0103ng gi\xE1"
+    - "Ti\u1EBFng g\u1ECDi m\xE0n s\u01B0\u01A1ng"
+    - "B\xECnh minh C\u1ED5 Th\u1EA1ch"
+    chapters:
+    - kicker: "CH\u01AF\u01A0NG I \xB7 K\u1EBET GI\u1EDAI R\u1EA0N V\u1EE0"
+      title: "L\u1EDDi th\u1EC1 trong r\u1EEBng c\u1ED5"
+      lead: "Su\u1ED1t nhi\u1EC1u th\u1EBF h\u1EC7, Th\xE0nh C\u1ED5 Th\u1EA1ch che ch\u1EDF b\u1ED1n mi\u1EC1n \u0111\u1EA5t b\u1EB1ng m\u1ED9t k\u1EBFt gi\u1EDBi c\u1ED5 x\u01B0a. Nh\u01B0ng v\xE0o \u0111\xEAm b\u1EA7u tr\u1EDDi h\xF3a t\xEDm, s\u1EE9c m\u1EA1nh b\u1EA3o h\u1ED9 b\u1EAFt \u0111\u1EA7u l\u1EE5i t\u1EAFt."
+      body: "T\u1EEB nh\u1EEFng khe n\u1EE9t trong r\u1EEBng, b\u1EA7y qu\xE1i v\u1EADt tr\xE0n v\u1EC1 ph\xEDa th\xE0nh. B\u1EA1n \u0111\u01B0\u1EE3c giao quy\u1EC1n ch\u1EC9 huy tuy\u1EBFn ph\xF2ng th\u1EE7 cu\u1ED1i c\xF9ng. B\xEAn c\u1EA1nh Cung th\u1EE7 Gi\xF3, h\xE3y gi\u1EEF v\u1EEFng l\u1ED1i r\u1EEBng v\xE0 t\xECm l\u1EA1i c\u1ED5 v\u1EADt \u0111\u1EA7u ti\xEAn \u2014 manh m\u1ED1i kh\xF4i ph\u1EE5c k\u1EBFt gi\u1EDBi."
+      quote: "\u201CKhi r\u1EEBng c\xF2n \u0111\u1EE9ng v\u1EEFng, hy v\u1ECDng v\u1EABn ch\u01B0a t\u1EAFt.\u201D"
+      region: "R\u1EEBng C\u1ED5 Th\u1EA1ch"
+      note: "N\u01A1i cu\u1ED9c h\xE0nh tr\xECnh b\u1EAFt \u0111\u1EA7u"
+      ally: "Cung th\u1EE7 Gi\xF3 gi\u1EEF tuy\u1EBFn ph\xF2ng th\u1EE7 \u0111\u1EA7u ti\xEAn."
+      kickerBounds:
+        serializedVersion: 2
+        x: 263
+        y: 266.45312
+        width: 535.3906
+        height: 11
+      titleBounds:
+        serializedVersion: 2
+        x: 263
+        y: 293.45312
+        width: 535.3906
+        height: 47.875
+      leadBounds:
+        serializedVersion: 2
+        x: 263
+        y: 360.32812
+        width: 535.3906
+        height: 83.25
+      bodyBounds:
+        serializedVersion: 2
+        x: 263
+        y: 457.57812
+        width: 535.3906
+        height: 70.171875
+      quoteBounds:
+        serializedVersion: 2
+        x: 263
+        y: 551.75
+        width: 535.3906
+        height: 24.796875
+      regionBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 545.7031
+        width: 481.59375
+        height: 34.796875
+      noteBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 524.7031
+        width: 171.96875
+        height: 11
+      allyBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 593.5
+        width: 239.89062
+        height: 13
+      TitleArt: {fileID: 21300000, guid: be952aca09cae2e4284a3e763c4ba89b, type: 3}
+      RegionArt: {fileID: 21300000, guid: 4293fd4a79d3e7744a0c838e0fce972a, type: 3}
+    - kicker: "CH\u01AF\u01A0NG II \xB7 \u0110\u1ED2NG MINH TH\u1EE8 HAI"
+      title: "Ng\u1ECDn l\u1EEDa gi\u1EEFa b\u0103ng gi\xE1"
+      lead: "Chi\u1EBFn th\u1EAFng trong r\u1EEBng \u0111\xE1nh th\u1EE9c c\u1ED5 v\u1EADt \u0111\u1EA7u ti\xEAn. H\u1ECFa Tinh gia nh\u1EADp \u0111\u1ED9i ng\u0169, mang theo ng\u1ECDn l\u1EEDa c\xF3 th\u1EC3 ph\xE1 tan l\u1EDBp gi\xE1p c\u1EE7a \u0111\u1EA1o qu\xE2n b\xF3ng t\u1ED1i."
+      body: "D\u1EA5u v\u1EBFt n\u0103ng l\u01B0\u1EE3ng c\u1ED5 d\u1EABn b\u1EA1n \u0111\u1EBFn thung l\u0169ng ph\u1EE7 tuy\u1EBFt, n\u01A1i nh\u1EEFng \u0111o\xE0n qu\xE1i \u0111ang ti\u1EBFn t\u1EDBi t\u1EEB hai h\u01B0\u1EDBng. Gi\u1EEFa gi\xF3 r\xE9t v\xE0 nh\u1EEFng \u0111\u1EE3t v\xE2y h\xE3m, b\u1EA1n ph\u1EA3i h\u1ECDc c\xE1ch k\u1EBFt h\u1EE3p t\u1EA7m b\u1EAFn c\u1EE7a Gi\xF3 v\u1EDBi s\u1EE9c c\xF4ng ph\xE1 c\u1EE7a L\u1EEDa \u0111\u1EC3 b\u1EA3o v\u1EC7 th\xE0nh tr\xEC."
+      quote: "\u201CM\u1ED9t tia l\u1EEDa c\u0169ng \u0111\u1EE7 gi\u1EEF \u1EA5m c\u1EA3 m\u1ED9t l\u1EDDi th\u1EC1.\u201D"
+      region: "Thung L\u0169ng B\u0103ng"
+      note: "Hai h\u01B0\u1EDBng ti\u1EBFn qu\xE2n gi\u1EEFa mi\u1EC1n tuy\u1EBFt tr\u1EAFng"
+      ally: "H\u1ECFa Tinh c\xF9ng Cung th\u1EE7 Gi\xF3 ch\u1ED1ng l\u1EA1i cu\u1ED9c v\xE2y h\xE3m."
+      kickerBounds:
+        serializedVersion: 2
+        x: 263
+        y: 266.45312
+        width: 535.3906
+        height: 11
+      titleBounds:
+        serializedVersion: 2
+        x: 263
+        y: 293.45312
+        width: 535.3906
+        height: 47.875
+      leadBounds:
+        serializedVersion: 2
+        x: 263
+        y: 360.32812
+        width: 535.3906
+        height: 83.25
+      bodyBounds:
+        serializedVersion: 2
+        x: 263
+        y: 457.57812
+        width: 535.3906
+        height: 70.171875
+      quoteBounds:
+        serializedVersion: 2
+        x: 263
+        y: 551.75
+        width: 535.3906
+        height: 24.796875
+      regionBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 545.7031
+        width: 481.59375
+        height: 34.796875
+      noteBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 524.7031
+        width: 263.40625
+        height: 11
+      allyBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 593.5
+        width: 292.28125
+        height: 13
+      TitleArt: {fileID: 21300000, guid: 3325a0b4ae1d94447a04842b639134d7, type: 3}
+      RegionArt: {fileID: 21300000, guid: d99b8abec8b18e24881ac7c1056a117f, type: 3}
+    - kicker: "CH\u01AF\u01A0NG III \xB7 B\xD3NG T\u1ED0I LAN R\u1ED8NG"
+      title: "Ti\u1EBFng g\u1ECDi d\u01B0\u1EDBi m\xE0n s\u01B0\u01A1ng"
+      lead: "Sau tr\u1EADn chi\u1EBFn t\u1EA1i thung l\u0169ng, B\u0103ng Lam nh\u1EADn ra d\xF2ng ma l\u1EF1c \u0111ang ch\u1EA3y v\u1EC1 m\u1ED9t \u0111\u1EA7m l\u1EA7y c\u1ED5. C\xF4 quy\u1EBFt \u0111\u1ECBnh \u0111\u1ED3ng h\xE0nh c\xF9ng b\u1EA1n \u0111\u1EC3 truy t\xECm ngu\u1ED3n \xF4 nhi\u1EC5m."
+      body: "Ba l\u1ED1i m\xF2n \u1EA9n hi\u1EC7n trong s\u01B0\u01A1ng, k\xE9o theo nh\u1EEFng b\u1EA7y qu\xE1i kh\xF3 l\u01B0\u1EDDng. S\u1EE9c m\u1EA1nh \u0111\xF3ng b\u0103ng c\u1EE7a B\u0103ng Lam m\u1EDF ra c\u01A1 h\u1ED9i gi\u1EEF ch\xE2n k\u1EBB \u0111\u1ECBch, \u0111\u1EC3 \u0111\u1ED3ng \u0111\u1ED9i t\u1EADp trung h\u1ECFa l\u1EF1c. Nh\u01B0ng s\xE2u trong \u0111\u1EA7m l\u1EA7y, d\u1EA5u \u1EA5n c\u1EE7a X\xE0 V\u01B0\u01A1ng \u0111\xE3 b\u1EAFt \u0111\u1EA7u th\u1EE9c t\u1EC9nh."
+      quote: "\u201CH\xE3y l\xE0m ch\u1EADm b\xF3ng t\u1ED1i, tr\u01B0\u1EDBc khi n\xF3 nu\u1ED1t ch\u1EEDng \xE1nh s\xE1ng.\u201D"
+      region: "\u0110\u1EA7m L\u1EA7y U \xC1m"
+      note: "Ba l\u1ED1i ti\u1EBFp c\u1EADn gi\u1EEFa \u0111\u1EA7m l\u1EA7y c\u1ED5 x\u01B0a"
+      ally: "B\u0103ng Lam mang \u0111\u1EBFn s\u1EE9c m\u1EA1nh kh\u1ED1ng ch\u1EBF b\u1EA7y qu\xE1i."
+      kickerBounds:
+        serializedVersion: 2
+        x: 263
+        y: 266.45312
+        width: 535.3906
+        height: 11
+      titleBounds:
+        serializedVersion: 2
+        x: 263
+        y: 293.45312
+        width: 535.3906
+        height: 47.875
+      leadBounds:
+        serializedVersion: 2
+        x: 263
+        y: 360.32812
+        width: 535.3906
+        height: 83.25
+      bodyBounds:
+        serializedVersion: 2
+        x: 263
+        y: 457.57812
+        width: 535.3906
+        height: 70.171875
+      quoteBounds:
+        serializedVersion: 2
+        x: 263
+        y: 551.75
+        width: 535.3906
+        height: 24.796875
+      regionBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 545.7031
+        width: 481.59375
+        height: 34.796875
+      noteBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 524.7031
+        width: 217.89062
+        height: 11
+      allyBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 593.5
+        width: 286.875
+        height: 13
+      TitleArt: {fileID: 21300000, guid: 851e600a0f387c1449c88f6281128606, type: 3}
+      RegionArt: {fileID: 21300000, guid: 79ce28c29ea65e249b5e76cc399a00d2, type: 3}
+    - kicker: "CH\u01AF\u01A0NG IV \xB7 TR\u1EACN CHI\u1EBEN CU\u1ED0I C\xD9NG"
+      title: "B\xECnh minh c\u1EE7a C\u1ED5 Th\u1EA1ch"
+      lead: "L\xF4i V\u0169 mang tin b\xE1o t\u1EEB ph\xE1o \u0111\xE0i: X\xE0 V\u01B0\u01A1ng \u0111ang t\u1EADp h\u1EE3p \u0111\u1EA1o qu\xE2n cu\u1ED1i c\xF9ng. Khi c\u1ED5 v\u1EADt cu\u1ED1i r\u01A1i v\xE0o tay b\xF3ng t\u1ED1i, k\u1EBFt gi\u1EDBi c\u1EE7a Th\xE0nh C\u1ED5 Th\u1EA1ch s\u1EBD tan v\u1EE1 ho\xE0n to\xE0n."
+      body: "B\u1ED1n v\u1EC7 binh nay \u0111\u1EE9ng chung m\u1ED9t chi\u1EBFn tuy\u1EBFn. Gi\xF3 m\u1EDF \u0111\u01B0\u1EDDng, L\u1EEDa ph\xE1 gi\xE1p, B\u0103ng n\xEDu ch\xE2n v\xE0 S\xE9t gi\xE1ng xu\u1ED1ng \u0111\u1ED9i qu\xE2n x\xE2m l\u01B0\u1EE3c. H\xE3y v\u01B0\u1EE3t qua cu\u1ED9c v\xE2y h\xE3m, \u0111\xE1nh b\u1EA1i X\xE0 V\u01B0\u01A1ng v\xE0 \u0111\u01B0a nh\u1EEFng c\u1ED5 v\u1EADt tr\u1EDF v\u1EC1 \u2014 \u0111\u1EC3 b\xECnh minh m\u1ED9t l\u1EA7n n\u1EEFa soi s\xE1ng b\u1ED1n mi\u1EC1n \u0111\u1EA5t."
+      quote: "\u201CTh\xE0nh tr\xEC \u0111\u01B0\u1EE3c d\u1EF1ng b\u1EB1ng \u0111\xE1. \u0110i\u1EC1u gi\u1EEF n\xF3 \u0111\u1EE9ng v\u1EEFng l\xE0 nh\u1EEFng ng\u01B0\u1EDDi kh\xF4ng l\xF9i b\u01B0\u1EDBc.\u201D"
+      region: "Ph\xE1o \u0110\xE0i H\u1EAFc \xC1m"
+      note: "N\u01A1i b\u1ED1n v\u1EC7 binh c\xF9ng gi\u1EEF l\u1EDDi th\u1EC1"
+      ally: "L\xF4i V\u0169 h\u1ED9i qu\xE2n. C\u1EA3 b\u1ED1n v\u1EC7 binh \u0111\u1ED1i m\u1EB7t X\xE0 V\u01B0\u01A1ng."
+      kickerBounds:
+        serializedVersion: 2
+        x: 263
+        y: 254.04688
+        width: 535.3906
+        height: 11
+      titleBounds:
+        serializedVersion: 2
+        x: 263
+        y: 281.04688
+        width: 535.3906
+        height: 47.875
+      leadBounds:
+        serializedVersion: 2
+        x: 263
+        y: 347.92188
+        width: 535.3906
+        height: 83.25
+      bodyBounds:
+        serializedVersion: 2
+        x: 263
+        y: 445.17188
+        width: 535.3906
+        height: 70.171875
+      quoteBounds:
+        serializedVersion: 2
+        x: 263
+        y: 539.34375
+        width: 535.3906
+        height: 49.59375
+      regionBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 545.7031
+        width: 481.59375
+        height: 34.796875
+      noteBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 524.7031
+        width: 197.78125
+        height: 11
+      allyBounds:
+        serializedVersion: 2
+        x: 875.3906
+        y: 593.5
+        width: 280.46875
+        height: 13
+      TitleArt: {fileID: 21300000, guid: 582a669046179964f83089c598fed740, type: 3}
+      RegionArt: {fileID: 21300000, guid: 71ee03c3924299548a0ff7b13bd25bdf, type: 3}
+  Backdrop: {fileID: 21300000, guid: 524181fde660d084c8c9df45a9dbc085, type: 3}
+  ReaderFrame: {fileID: 21300000, guid: 93f225687ec3c2b4a99f115e9eaede10, type: 3}
+  ReaderClose: {fileID: 21300000, guid: eeb2a5c3fdf62d64a9133891afff84ac, type: 3}
+  LandShade: {fileID: 21300000, guid: b66f83ec774b82b438d6a7119af768cc, type: 3}
+  SelectedChapter: {fileID: 21300000, guid: 141ec49270679cd459178d89e2b34b97, type: 3}
+  NormalChapter: {fileID: 21300000, guid: 31f4f98b4f766514395b0c3f63801001, type: 3}
+  QuitFrame: {fileID: 21300000, guid: f58b3b9d40bec7348a096b77a564a3c8, type: 3}
+  QuitCancel: {fileID: 21300000, guid: f4d9f5113abb39944b6d5d157693fe7a, type: 3}
+  QuitConfirm: {fileID: 21300000, guid: 8469d88c7f202904183c0ff983632ce0, type: 3}
+  PowerIcon: {fileID: 21300000, guid: 2100ba2fe489d954b84e94824676f116, type: 3}

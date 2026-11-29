@@ -1,0 +1,1692 @@
+fileFormatVersion: 2
+guid: 7ecf1b6312e5c75419f3c600ffec4a80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1880529768491263338
+    second: spell_barrier-16_0
+  - first:
+      213: 5224203974118248993
+    second: spell_barrier-16_1
+  - first:
+      213: -2433065272665997789
+    second: spell_barrier-16_2
+  - first:
+      213: 8481458542782407452
+    second: spell_barrier-16_3
+  - first:
+      213: 3919665214132102566
+    second: spell_barrier-16_4
+  - first:
+      213: 379096805831194759
+    second: spell_barrier-16_5
+  - first:
+      213: 8170977513892333751
+    second: spell_barrier-16_6
+  - first:
+      213: 1366533696831971252
+    second: spell_barrier-16_7
+  - first:
+      213: 7183057944007752204
+    second: spell_barrier-16_8
+  - first:
+      213: 7530705068920386805
+    second: spell_barrier-16_9
+  - first:
+      213: -7093962493858439482
+    second: spell_barrier-16_10
+  - first:
+      213: -2707314849407496381
+    second: spell_barrier-16_11
+  - first:
+      213: -6999568691955941458
+    second: spell_barrier-16_12
+  - first:
+      213: -5759665986826472198
+    second: spell_barrier-16_13
+  - first:
+      213: 8793634829117396108
+    second: spell_barrier-16_14
+  - first:
+      213: -7211738844890019829
+    second: spell_barrier-16_15
+  - first:
+      213: -1516846290350636376
+    second: spell_barrier-16_16
+  - first:
+      213: 5231140187068194484
+    second: spell_barrier-16_17
+  - first:
+      213: -7319356915300570438
+    second: spell_barrier-16_18
+  - first:
+      213: 2183896236112329464
+    second: spell_barrier-16_19
+  - first:
+      213: 2067203685946397836
+    second: spell_barrier-16_20
+  - first:
+      213: -5879172000892928594
+    second: spell_barrier-16_21
+  - first:
+      213: 2981487798600635045
+    second: spell_barrier-16_22
+  - first:
+      213: 72524333040688562
+    second: spell_barrier-16_23
+  - first:
+      213: -3517116370135086862
+    second: spell_barrier-16_24
+  - first:
+      213: 191797180328416607
+    second: spell_barrier-16_25
+  - first:
+      213: -2967703980211752231
+    second: spell_barrier-16_26
+  - first:
+      213: 3193157494277747064
+    second: spell_barrier-16_27
+  - first:
+      213: -443270738935187959
+    second: spell_barrier-16_28
+  - first:
+      213: 8790605841730322254
+    second: spell_barrier-16_29
+  - first:
+      213: -2469797554278523612
+    second: spell_barrier-16_30
+  - first:
+      213: -1353902572237319698
+    second: spell_barrier-16_31
+  - first:
+      213: -7292107880898338334
+    second: spell_barrier-16_32
+  - first:
+      213: -6193201103925286371
+    second: spell_barrier-16_33
+  - first:
+      213: -2459134672692326785
+    second: spell_barrier-16_34
+  - first:
+      213: -579217346552357678
+    second: spell_barrier-16_35
+  - first:
+      213: -9204575816500326638
+    second: spell_barrier-16_36
+  - first:
+      213: 6496861312142616256
+    second: spell_barrier-16_37
+  - first:
+      213: 1599967302426715738
+    second: spell_barrier-16_38
+  - first:
+      213: 5559569953915835846
+    second: spell_barrier-16_39
+  - first:
+      213: 5961756078090544495
+    second: spell_barrier-16_40
+  - first:
+      213: 2453389361011821792
+    second: spell_barrier-16_41
+  - first:
+      213: -8106259740761112442
+    second: spell_barrier-16_42
+  - first:
+      213: -6261617450909986630
+    second: spell_barrier-16_43
+  - first:
+      213: 2850782452837253854
+    second: spell_barrier-16_44
+  - first:
+      213: -888124901654833348
+    second: spell_barrier-16_45
+  - first:
+      213: -2076729267095647211
+    second: spell_barrier-16_46
+  - first:
+      213: 2917517769714610183
+    second: spell_barrier-16_47
+  - first:
+      213: 4347420314699347097
+    second: spell_barrier-16_48
+  - first:
+      213: -6751085086786063601
+    second: spell_barrier-16_49
+  - first:
+      213: -5642558309169894577
+    second: spell_barrier-16_50
+  - first:
+      213: 2729166065924154558
+    second: spell_barrier-16_51
+  - first:
+      213: 2006167687732025768
+    second: spell_barrier-16_52
+  - first:
+      213: 2289908854831868509
+    second: spell_barrier-16_53
+  - first:
+      213: -296778104752401179
+    second: spell_barrier-16_54
+  - first:
+      213: 1683119277299697200
+    second: spell_barrier-16_55
+  - first:
+      213: 1557665114968275159
+    second: spell_barrier-16_56
+  - first:
+      213: 6895196424110293046
+    second: spell_barrier-16_57
+  - first:
+      213: -2801235198218561492
+    second: spell_barrier-16_58
+  - first:
+      213: -8702075989623263922
+    second: spell_barrier-16_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spell_barrier-16_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1662
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ad787932407e5e0800000000000000
+      internalID: -1880529768491263338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1696
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122908fd5d9108840800000000000000
+      internalID: 5224203974118248993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1681
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e776386040c3ed0800000000000000
+      internalID: -2433065272665997789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_3
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1662
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c136fb3ab9134b570800000000000000
+      internalID: 8481458542782407452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_4
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1696
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5acc6beb2756630800000000000000
+      internalID: 3919665214132102566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_5
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1681
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788bd0f4982d24500800000000000000
+      internalID: 379096805831194759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_6
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1662
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8c147d1c4256170800000000000000
+      internalID: 8170977513892333751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_7
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1696
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf55453827e6f210800000000000000
+      internalID: 1366533696831971252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_8
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 1681
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a31a184295fa360800000000000000
+      internalID: 7183057944007752204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_9
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1662
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4bb3d5c50728860800000000000000
+      internalID: 7530705068920386805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_10
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1696
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce9f9f72be2d8d90800000000000000
+      internalID: -7093962493858439482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_11
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1681
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f0de90d7fad6ad0800000000000000
+      internalID: -2707314849407496381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_12
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1313
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf35072c598cde90800000000000000
+      internalID: -6999568691955941458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_13
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4fe4e0d4e8110b0800000000000000
+      internalID: -5759665986826472198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1313
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c849b025944490a70800000000000000
+      internalID: 8793634829117396108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_15
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08c171eab1caeb90800000000000000
+      internalID: -7211738844890019829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_16
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1313
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a208c4e55413fae0800000000000000
+      internalID: -1516846290350636376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_17
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be587cc84eb89840800000000000000
+      internalID: 5231140187068194484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_18
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 1313
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abae5374aab6c6a90800000000000000
+      internalID: -7319356915300570438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_19
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fab9c35e02ce4e10800000000000000
+      internalID: 2183896236112329464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_20
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1022
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c849633ccce20bc10800000000000000
+      internalID: 2067203685946397836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_21
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1056
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadba51e63cf86ea0800000000000000
+      internalID: -5879172000892928594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_22
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1041
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a290c13b5f506920800000000000000
+      internalID: 2981487798600635045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_23
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1022
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd56742f78a10100800000000000000
+      internalID: 72524333040688562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_24
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1056
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8036cbb41b03fc0800000000000000
+      internalID: -3517116370135086862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_25
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1041
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f559562f48669a200800000000000000
+      internalID: 191797180328416607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_26
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1022
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d237fc14f890d6d0800000000000000
+      internalID: -2967703980211752231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_27
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1056
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8713d4ea2df505c20800000000000000
+      internalID: 3193157494277747064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_28
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 1041
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906717a8c9f29d9f0800000000000000
+      internalID: -443270738935187959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_29
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1022
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f3fcc30718ef970800000000000000
+      internalID: 8790605841730322254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_30
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1056
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d991eb53489bdd0800000000000000
+      internalID: -2469797554278523612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_31
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1041
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee19e49a8c8f53de0800000000000000
+      internalID: -1353902572237319698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_32
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 673
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e16a3f748a3dca90800000000000000
+      internalID: -7292107880898338334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_33
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1037
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ae9f1b8645d0aa0800000000000000
+      internalID: -6193201103925286371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_34
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 673
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ec3535b066fddd0800000000000000
+      internalID: -2459134672692326785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_35
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1037
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc900364e436f7f0800000000000000
+      internalID: -579217346552357678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_36
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 673
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fc8551017c24080800000000000000
+      internalID: -9204575816500326638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_37
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1037
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c62d3901fc792a50800000000000000
+      internalID: 6496861312142616256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_38
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 673
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a566269d8c9343610800000000000000
+      internalID: 1599967302426715738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_39
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1037
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5961fca6f872d40800000000000000
+      internalID: 5559569953915835846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_40
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 382
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65ec18f0996cb250800000000000000
+      internalID: 5961756078090544495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_41
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 416
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec05de00a03c0220800000000000000
+      internalID: 2453389361011821792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_42
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 401
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68042eee6b7c08f80800000000000000
+      internalID: -8106259740761112442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_43
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 382
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab09f179a144a19a0800000000000000
+      internalID: -6261617450909986630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_44
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 416
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed208496983009720800000000000000
+      internalID: 2850782452837253854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_45
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 401
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c375fa08b1fbca3f0800000000000000
+      internalID: -888124901654833348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_46
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 382
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c4b1c0cb9fd23e0800000000000000
+      internalID: -2076729267095647211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_47
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 416
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700bab134fa1d7820800000000000000
+      internalID: 2917517769714610183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_48
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 401
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b8fa1eb3255c30800000000000000
+      internalID: 4347420314699347097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_49
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 382
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03fda1e1e35f42a0800000000000000
+      internalID: -6751085086786063601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_50
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 416
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bef750d1b91b1b0800000000000000
+      internalID: -5642558309169894577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_51
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 401
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4a574c312ffd520800000000000000
+      internalID: 2729166065924154558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_52
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 33
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9522302e657db10800000000000000
+      internalID: 2006167687732025768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_53
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 397
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a664498f367cf10800000000000000
+      internalID: 2289908854831868509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_54
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 33
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e49e19d2e1a1ebf0800000000000000
+      internalID: -296778104752401179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_55
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 397
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0368f0ea014ab5710800000000000000
+      internalID: 1683119277299697200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_56
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 33
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8b3b05b20fd9510800000000000000
+      internalID: 1557665114968275159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_57
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 397
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63043ab8d98a0bf50800000000000000
+      internalID: 6895196424110293046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_58
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 33
+        width: 352
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c289cd5cd630029d0800000000000000
+      internalID: -2801235198218561492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_barrier-16_59
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 397
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dac063ef30c3780800000000000000
+      internalID: -8702075989623263922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spell_barrier-16_0: -1880529768491263338
+      spell_barrier-16_1: 5224203974118248993
+      spell_barrier-16_10: -7093962493858439482
+      spell_barrier-16_11: -2707314849407496381
+      spell_barrier-16_12: -6999568691955941458
+      spell_barrier-16_13: -5759665986826472198
+      spell_barrier-16_14: 8793634829117396108
+      spell_barrier-16_15: -7211738844890019829
+      spell_barrier-16_16: -1516846290350636376
+      spell_barrier-16_17: 5231140187068194484
+      spell_barrier-16_18: -7319356915300570438
+      spell_barrier-16_19: 2183896236112329464
+      spell_barrier-16_2: -2433065272665997789
+      spell_barrier-16_20: 2067203685946397836
+      spell_barrier-16_21: -5879172000892928594
+      spell_barrier-16_22: 2981487798600635045
+      spell_barrier-16_23: 72524333040688562
+      spell_barrier-16_24: -3517116370135086862
+      spell_barrier-16_25: 191797180328416607
+      spell_barrier-16_26: -2967703980211752231
+      spell_barrier-16_27: 3193157494277747064
+      spell_barrier-16_28: -443270738935187959
+      spell_barrier-16_29: 8790605841730322254
+      spell_barrier-16_3: 8481458542782407452
+      spell_barrier-16_30: -2469797554278523612
+      spell_barrier-16_31: -1353902572237319698
+      spell_barrier-16_32: -7292107880898338334
+      spell_barrier-16_33: -6193201103925286371
+      spell_barrier-16_34: -2459134672692326785
+      spell_barrier-16_35: -579217346552357678
+      spell_barrier-16_36: -9204575816500326638
+      spell_barrier-16_37: 6496861312142616256
+      spell_barrier-16_38: 1599967302426715738
+      spell_barrier-16_39: 5559569953915835846
+      spell_barrier-16_4: 3919665214132102566
+      spell_barrier-16_40: 5961756078090544495
+      spell_barrier-16_41: 2453389361011821792
+      spell_barrier-16_42: -8106259740761112442
+      spell_barrier-16_43: -6261617450909986630
+      spell_barrier-16_44: 2850782452837253854
+      spell_barrier-16_45: -888124901654833348
+      spell_barrier-16_46: -2076729267095647211
+      spell_barrier-16_47: 2917517769714610183
+      spell_barrier-16_48: 4347420314699347097
+      spell_barrier-16_49: -6751085086786063601
+      spell_barrier-16_5: 379096805831194759
+      spell_barrier-16_50: -5642558309169894577
+      spell_barrier-16_51: 2729166065924154558
+      spell_barrier-16_52: 2006167687732025768
+      spell_barrier-16_53: 2289908854831868509
+      spell_barrier-16_54: -296778104752401179
+      spell_barrier-16_55: 1683119277299697200
+      spell_barrier-16_56: 1557665114968275159
+      spell_barrier-16_57: 6895196424110293046
+      spell_barrier-16_58: -2801235198218561492
+      spell_barrier-16_59: -8702075989623263922
+      spell_barrier-16_6: 8170977513892333751
+      spell_barrier-16_7: 1366533696831971252
+      spell_barrier-16_8: 7183057944007752204
+      spell_barrier-16_9: 7530705068920386805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

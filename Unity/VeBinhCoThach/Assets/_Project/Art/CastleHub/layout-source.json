@@ -1,0 +1,146 @@
+{
+  "home-heroes": {
+    "rect": {
+      "x": 160,
+      "y": 308.15625,
+      "width": 350,
+      "height": 414
+    },
+    "padding": 22
+  },
+  "home-relics": {
+    "rect": {
+      "x": 1090,
+      "y": 308.15625,
+      "width": 350,
+      "height": 414
+    },
+    "padding": 22
+  },
+  "title-hall": {
+    "rect": {
+      "x": 0,
+      "y": 144.5,
+      "width": 1600,
+      "height": 64.65625
+    },
+    "padding": 0
+  },
+  "collection-list": {
+    "rect": {
+      "x": 140,
+      "y": 194.046875,
+      "width": 257,
+      "height": 455
+    },
+    "padding": 22
+  },
+  "hero-display": {
+    "rect": {
+      "x": 445,
+      "y": 194.046875,
+      "width": 668,
+      "height": 455
+    },
+    "padding": 22
+  },
+  "hero-info": {
+    "rect": {
+      "x": 1145,
+      "y": 263.453125,
+      "width": 315,
+      "height": 316.1875
+    },
+    "padding": 22
+  },
+  "title-heroes": {
+    "rect": {
+      "x": 0,
+      "y": 104,
+      "width": 1600,
+      "height": 54.046875
+    },
+    "padding": 0
+  },
+  "relic-info": {
+    "rect": {
+      "x": 1145,
+      "y": 306.546875,
+      "width": 315,
+      "height": 230
+    },
+    "padding": 22
+  },
+  "title-relics": {
+    "rect": {
+      "x": 0,
+      "y": 104,
+      "width": 1600,
+      "height": 54.046875
+    },
+    "padding": 0
+  },
+  "region-selected": {
+    "rect": {
+      "x": 188,
+      "y": 208,
+      "width": 328,
+      "height": 106
+    },
+    "padding": 8
+  },
+  "region-normal": {
+    "rect": {
+      "x": 188,
+      "y": 208,
+      "width": 328,
+      "height": 106
+    },
+    "padding": 8
+  },
+  "mission-panel": {
+    "rect": {
+      "x": 32,
+      "y": 736.640625,
+      "width": 1536,
+      "height": 141.765625
+    },
+    "padding": 8
+  },
+  "castle-label": {
+    "rect": {
+      "x": 697.7265625,
+      "y": 576,
+      "width": 204.546875,
+      "height": 63
+    },
+    "padding": 4
+  },
+  "menu-title": {
+    "rect": {
+      "x": 535,
+      "y": 234,
+      "width": 530,
+      "height": 265
+    },
+    "padding": 0
+  },
+  "menu-start": {
+    "x": 625,
+    "y": 512,
+    "width": 350,
+    "height": 69
+  },
+  "menu-guide": {
+    "x": 625,
+    "y": 597,
+    "width": 168,
+    "height": 54
+  },
+  "menu-settings": {
+    "x": 807,
+    "y": 597,
+    "width": 168,
+    "height": 54
+  }
+}

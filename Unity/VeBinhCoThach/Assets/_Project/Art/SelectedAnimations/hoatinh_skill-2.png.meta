@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 3e35ad6f6aac78d48b9cb8d7d4c746a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7553633187829951224
+    second: hoatinh_skill-2_0
+  - first:
+      213: 2059265795811159496
+    second: hoatinh_skill-2_1
+  - first:
+      213: -4152289911822499477
+    second: hoatinh_skill-2_2
+  - first:
+      213: 7995122394576307814
+    second: hoatinh_skill-2_3
+  - first:
+      213: 5913893810419315254
+    second: hoatinh_skill-2_4
+  - first:
+      213: 1384591865778071759
+    second: hoatinh_skill-2_5
+  - first:
+      213: 3252132903658117829
+    second: hoatinh_skill-2_6
+  - first:
+      213: -5194731040035525399
+    second: hoatinh_skill-2_7
+  - first:
+      213: -3772186179188152720
+    second: hoatinh_skill-2_8
+  - first:
+      213: -6502481002992492555
+    second: hoatinh_skill-2_9
+  - first:
+      213: 6581193774110254585
+    second: hoatinh_skill-2_10
+  - first:
+      213: 2359171369704179369
+    second: hoatinh_skill-2_11
+  - first:
+      213: 6530537642904918408
+    second: hoatinh_skill-2_12
+  - first:
+      213: -1695022720839705663
+    second: hoatinh_skill-2_13
+  - first:
+      213: -5300076017546932399
+    second: hoatinh_skill-2_14
+  - first:
+      213: 9173502275060173503
+    second: hoatinh_skill-2_15
+  - first:
+      213: 4653736916403741330
+    second: hoatinh_skill-2_16
+  - first:
+      213: 4938574210898140555
+    second: hoatinh_skill-2_17
+  - first:
+      213: 7850622589811099176
+    second: hoatinh_skill-2_18
+  - first:
+      213: -5548595820474442399
+    second: hoatinh_skill-2_19
+  - first:
+      213: 8754599462405678865
+    second: hoatinh_skill-2_20
+  - first:
+      213: 7497682103191303763
+    second: hoatinh_skill-2_21
+  - first:
+      213: -515014409839309488
+    second: hoatinh_skill-2_22
+  - first:
+      213: -2157726791969668352
+    second: hoatinh_skill-2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hoatinh_skill-2_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1373
+        width: 177
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8055bc3f2aa1c2790800000000000000
+      internalID: -7553633187829951224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_1
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1372
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdaf61b45bf39c10800000000000000
+      internalID: 2059265795811159496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_2
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1372
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61c161335a1066c0800000000000000
+      internalID: -4152289911822499477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_3
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1372
+        width: 175
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666cd78357164fe60800000000000000
+      internalID: 7995122394576307814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_4
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 1372
+        width: 175
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632bc61661f521250800000000000000
+      internalID: 5913893810419315254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_5
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 1372
+        width: 176
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8e89e47fe073310800000000000000
+      internalID: 1384591865778071759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_6
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 924
+        width: 176
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cad6e435a5e12d20800000000000000
+      internalID: 3252132903658117829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_7
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 924
+        width: 176
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecacf654ab98e7b0800000000000000
+      internalID: -5194731040035525399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_8
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 924
+        width: 186
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0762adae7a086abc0800000000000000
+      internalID: -3772186179188152720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_9
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 924
+        width: 186
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff18e9bafb82c5a0800000000000000
+      internalID: -6502481002992492555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_10
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5aadf6ed8155b50800000000000000
+      internalID: 6581193774110254585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_11
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a64d7f7cd57db020800000000000000
+      internalID: 2359171369704179369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8891aadc26121aa50800000000000000
+      internalID: 6530537642904918408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb1226e0d11a78e0800000000000000
+      internalID: -1695022720839705663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_14
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f4c8b61f85276b0800000000000000
+      internalID: -5300076017546932399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba033347b3de4f70800000000000000
+      internalID: 9173502275060173503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_16
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292ed54a115659040800000000000000
+      internalID: 4653736916403741330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_17
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d1d714417598440800000000000000
+      internalID: 4938574210898140555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826095ba6a303fc60800000000000000
+      internalID: 7850622589811099176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_19
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d576ebf7d6ff2b0800000000000000
+      internalID: -5548595820474442399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_20
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1172483c3d59e7970800000000000000
+      internalID: 8754599462405678865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_21
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356758ff52e1d0860800000000000000
+      internalID: 7497682103191303763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_22
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d02577f1d4ad8f0800000000000000
+      internalID: -515014409839309488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_skill-2_23
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0030e423ae63e02e0800000000000000
+      internalID: -2157726791969668352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hoatinh_skill-2_0: -7553633187829951224
+      hoatinh_skill-2_1: 2059265795811159496
+      hoatinh_skill-2_10: 6581193774110254585
+      hoatinh_skill-2_11: 2359171369704179369
+      hoatinh_skill-2_12: 6530537642904918408
+      hoatinh_skill-2_13: -1695022720839705663
+      hoatinh_skill-2_14: -5300076017546932399
+      hoatinh_skill-2_15: 9173502275060173503
+      hoatinh_skill-2_16: 4653736916403741330
+      hoatinh_skill-2_17: 4938574210898140555
+      hoatinh_skill-2_18: 7850622589811099176
+      hoatinh_skill-2_19: -5548595820474442399
+      hoatinh_skill-2_2: -4152289911822499477
+      hoatinh_skill-2_20: 8754599462405678865
+      hoatinh_skill-2_21: 7497682103191303763
+      hoatinh_skill-2_22: -515014409839309488
+      hoatinh_skill-2_23: -2157726791969668352
+      hoatinh_skill-2_3: 7995122394576307814
+      hoatinh_skill-2_4: 5913893810419315254
+      hoatinh_skill-2_5: 1384591865778071759
+      hoatinh_skill-2_6: 3252132903658117829
+      hoatinh_skill-2_7: -5194731040035525399
+      hoatinh_skill-2_8: -3772186179188152720
+      hoatinh_skill-2_9: -6502481002992492555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

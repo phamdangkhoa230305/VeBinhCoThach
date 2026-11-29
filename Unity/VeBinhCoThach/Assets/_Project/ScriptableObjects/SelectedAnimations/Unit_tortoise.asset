@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50aad53c0785d3841ab59952b407a11b, type: 3}
+  m_Name: Unit_tortoise
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.UnitDefinition
+  _id: tortoise
+  _displayName: "R\xF9a \u0110\xE1 Gi\xE1p"
+  _category: 1
+  _clips:
+  - {fileID: 11400000, guid: e952bdf278c5aa64783a0a847adf3088, type: 2}
+  - {fileID: 11400000, guid: 65f6bb50d07096046b3a426f166e5a08, type: 2}
+  - {fileID: 11400000, guid: 130898b2ca26d0f4084e3f3a0d74d3ba, type: 2}
+  - {fileID: 11400000, guid: 13ca794c8f598bb41b4961959c3e749e, type: 2}
+  _baseHealth: 100
+  _baseDamage: 10
+  _cost: 100
+  _range: 4

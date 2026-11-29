@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 9b8e46cf5b2a27147908ebba5bbea2c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2315399910230238014
+    second: serpent_move-0_0
+  - first:
+      213: -624398649678355577
+    second: serpent_move-0_1
+  - first:
+      213: -5564762640033758175
+    second: serpent_move-0_2
+  - first:
+      213: 1692125685191556322
+    second: serpent_move-0_3
+  - first:
+      213: -378975784508592803
+    second: serpent_move-0_4
+  - first:
+      213: -2126082083507179004
+    second: serpent_move-0_5
+  - first:
+      213: 1444388342150782417
+    second: serpent_move-0_6
+  - first:
+      213: 6050847521004623859
+    second: serpent_move-0_7
+  - first:
+      213: -4067259002805698246
+    second: serpent_move-0_8
+  - first:
+      213: -5864447556440984111
+    second: serpent_move-0_9
+  - first:
+      213: -5457408998620242699
+    second: serpent_move-0_10
+  - first:
+      213: 2721970311001068480
+    second: serpent_move-0_11
+  - first:
+      213: 5960367494063172529
+    second: serpent_move-0_12
+  - first:
+      213: -1016045904002025728
+    second: serpent_move-0_13
+  - first:
+      213: 1375029951612220602
+    second: serpent_move-0_14
+  - first:
+      213: 3553527360061296644
+    second: serpent_move-0_15
+  - first:
+      213: -4885000737031498780
+    second: serpent_move-0_16
+  - first:
+      213: 691195580491552860
+    second: serpent_move-0_17
+  - first:
+      213: 3296092072743163545
+    second: serpent_move-0_18
+  - first:
+      213: 2463268273385013846
+    second: serpent_move-0_19
+  - first:
+      213: -6305296810310899138
+    second: serpent_move-0_20
+  - first:
+      213: 2812456159190414703
+    second: serpent_move-0_21
+  - first:
+      213: 8260930785015409847
+    second: serpent_move-0_22
+  - first:
+      213: 3762006800103563536
+    second: serpent_move-0_23
+  - first:
+      213: -8775468340227341895
+    second: serpent_move-0_24
+  - first:
+      213: -1320636896170038675
+    second: serpent_move-0_25
+  - first:
+      213: -6919982431757918874
+    second: serpent_move-0_26
+  - first:
+      213: -5343325227399745645
+    second: serpent_move-0_27
+  - first:
+      213: 4518674790283335822
+    second: serpent_move-0_28
+  - first:
+      213: -4024479840449323734
+    second: serpent_move-0_29
+  - first:
+      213: 704568308021937086
+    second: serpent_move-0_30
+  - first:
+      213: 9056422096974131938
+    second: serpent_move-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: serpent_move-0_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1638
+        width: 176
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc51c59c0c0edfd0800000000000000
+      internalID: -2315399910230238014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1637
+        width: 176
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78320bf7cb0b557f0800000000000000
+      internalID: -624398649678355577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_2
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1636
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1244c6dbcddf5c2b0800000000000000
+      internalID: -5564762640033758175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_3
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1637
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec382d6853ab7710800000000000000
+      internalID: 1692125685191556322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_4
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1637
+        width: 171
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5de3e9288b9dbaf0800000000000000
+      internalID: -378975784508592803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1636
+        width: 174
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4027b390c93ae72e0800000000000000
+      internalID: -2126082083507179004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1315
+        width: 174
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dddc936b8f7b0410800000000000000
+      internalID: 1444388342150782417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_7
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1314
+        width: 174
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f79887f2cde8f350800000000000000
+      internalID: 6050847521004623859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1313
+        width: 174
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31c1487c713e87c0800000000000000
+      internalID: -4067259002805698246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_9
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1313
+        width: 176
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d57d62c40c4d9ea0800000000000000
+      internalID: -5864447556440984111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_10
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1314
+        width: 177
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc583b2e636344b0800000000000000
+      internalID: -5457408998620242699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_11
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1315
+        width: 175
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3d064839166c520800000000000000
+      internalID: 2721970311001068480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 996
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbab6e08aa77b250800000000000000
+      internalID: 5960367494063172529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_13
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 995
+        width: 175
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007f77032a746e1f0800000000000000
+      internalID: -1016045904002025728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_14
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 994
+        width: 177
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab47e5da476151310800000000000000
+      internalID: 1375029951612220602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 994
+        width: 176
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400d51c7e4aa05130800000000000000
+      internalID: 3553527360061296644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_16
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 994
+        width: 174
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e357b526bdf43cb0800000000000000
+      internalID: -4885000737031498780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 993
+        width: 175
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58d485e7be979900800000000000000
+      internalID: 691195580491552860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_18
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 673
+        width: 173
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99656d6d6421ebd20800000000000000
+      internalID: 3296092072743163545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 673
+        width: 173
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6528a9591794f2220800000000000000
+      internalID: 2463268273385013846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_20
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 675
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ae30a35f51f78a0800000000000000
+      internalID: -6305296810310899138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_21
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 674
+        width: 172
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6577eac9f9d70720800000000000000
+      internalID: 2812456159190414703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_22
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 673
+        width: 172
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bcaeead7c8b4a270800000000000000
+      internalID: 8260930785015409847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_23
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 674
+        width: 172
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011e6c2b045553430800000000000000
+      internalID: 3762006800103563536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_24
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 356
+        width: 172
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1001bf906473680800000000000000
+      internalID: -8775468340227341895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_25
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 356
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aa28e6db72cade0800000000000000
+      internalID: -1320636896170038675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_26
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 356
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d102754a847ff90800000000000000
+      internalID: -6919982431757918874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_27
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 356
+        width: 174
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f647d0402b8d5b0800000000000000
+      internalID: -5343325227399745645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_28
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 358
+        width: 173
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88d952e7ce85be30800000000000000
+      internalID: 4518674790283335822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_29
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 357
+        width: 173
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d1c4068ec2628c0800000000000000
+      internalID: -4024479840449323734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_30
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 36
+        width: 171
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb345a7a42127c900800000000000000
+      internalID: 704568308021937086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_move-0_31
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 37
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2342a0aefdead70800000000000000
+      internalID: 9056422096974131938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      serpent_move-0_0: -2315399910230238014
+      serpent_move-0_1: -624398649678355577
+      serpent_move-0_10: -5457408998620242699
+      serpent_move-0_11: 2721970311001068480
+      serpent_move-0_12: 5960367494063172529
+      serpent_move-0_13: -1016045904002025728
+      serpent_move-0_14: 1375029951612220602
+      serpent_move-0_15: 3553527360061296644
+      serpent_move-0_16: -4885000737031498780
+      serpent_move-0_17: 691195580491552860
+      serpent_move-0_18: 3296092072743163545
+      serpent_move-0_19: 2463268273385013846
+      serpent_move-0_2: -5564762640033758175
+      serpent_move-0_20: -6305296810310899138
+      serpent_move-0_21: 2812456159190414703
+      serpent_move-0_22: 8260930785015409847
+      serpent_move-0_23: 3762006800103563536
+      serpent_move-0_24: -8775468340227341895
+      serpent_move-0_25: -1320636896170038675
+      serpent_move-0_26: -6919982431757918874
+      serpent_move-0_27: -5343325227399745645
+      serpent_move-0_28: 4518674790283335822
+      serpent_move-0_29: -4024479840449323734
+      serpent_move-0_3: 1692125685191556322
+      serpent_move-0_30: 704568308021937086
+      serpent_move-0_31: 9056422096974131938
+      serpent_move-0_4: -378975784508592803
+      serpent_move-0_5: -2126082083507179004
+      serpent_move-0_6: 1444388342150782417
+      serpent_move-0_7: 6050847521004623859
+      serpent_move-0_8: -4067259002805698246
+      serpent_move-0_9: -5864447556440984111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90fa96478e57b7543a40d92b8eb47e14, type: 3}
+  m_Name: GameAudioCatalog
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Audio.GameAudioCatalog
+  MenuMusic: {fileID: 8300000, guid: 0e1ce26c2acf5824a96389b98cda36e8, type: 3}
+  BattleMusic: {fileID: 8300000, guid: 67933fd316b3f5040bfada50eaa5d633, type: 3}
+  _campaignMenuMusic: {fileID: 8300000, guid: a156cc5d0a5a2e2469eb962c7f3eac22, type: 3}
+  _campaignBattleMusic:
+  - {fileID: 8300000, guid: 2db0ba1b7e93ea442b16efdb86771620, type: 3}
+  - {fileID: 8300000, guid: 68a3e08a9dbbc8f4486d4cd2a9277af4, type: 3}
+  - {fileID: 8300000, guid: ee4984d52a4104640b452f38c45b5a93, type: 3}
+  - {fileID: 8300000, guid: 4a215b793058d024c92c0fa99ddb1c53, type: 3}
+  Effects:
+  - Cue: 0
+    Clip: {fileID: 8300000, guid: afa8ffd5b0994984bbfc0338dfbcff7b, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 1
+    Clip: {fileID: 8300000, guid: 3c6af7db2915bbf42b0ac02df9f9f94e, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 2
+    Clip: {fileID: 8300000, guid: 4c0f9b3447765034db0ff3fe5f296f75, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 3
+    Clip: {fileID: 8300000, guid: f85dae85b3061984c88c1e144c8ee4d1, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 4
+    Clip: {fileID: 8300000, guid: c5d9efb9b3fd183419e76bbd88460717, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 5
+    Clip: {fileID: 8300000, guid: 16de1bd44fecf894da080299c7c48091, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 5
+    Combat: 0
+  - Cue: 6
+    Clip: {fileID: 8300000, guid: 20e83f5b69e377b4da2a71eba2b1b4bd, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 7
+    Clip: {fileID: 8300000, guid: 28e5024b4368b1e43a2f2c6d023a1748, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 8
+    Clip: {fileID: 8300000, guid: f583a0cb5c86db04b99a77833a0d122e, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 3
+    Combat: 1
+  - Cue: 9
+    Clip: {fileID: 8300000, guid: 9c8071c9c1e1c3a41b96dc30d2c44fca, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 10
+    Clip: {fileID: 8300000, guid: 5f2df7f312da8e742ba0c3b48a2c4635, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 11
+    Clip: {fileID: 8300000, guid: c1f4f250eec5b5c4b85de1c482ae05ee, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 12
+    Clip: {fileID: 8300000, guid: a04cfd4657b95094d828423daa5c995e, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 13
+    Clip: {fileID: 8300000, guid: f0cdf7067766edb4eb3513b5309a8575, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 14
+    Clip: {fileID: 8300000, guid: 187233e0c92cf1b45942c1f14ce85f92, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 3
+    Combat: 1
+  - Cue: 15
+    Clip: {fileID: 8300000, guid: 1ae6ba349314aac428dde64540592041, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 16
+    Clip: {fileID: 8300000, guid: f7a2b058d41d3ac47a1243189f73322b, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 17
+    Clip: {fileID: 8300000, guid: 4a60afb0d40685b478a0599f4ef0492d, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 18
+    Clip: {fileID: 8300000, guid: f1a1ffd6580320943896c9758c2d2a01, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 19
+    Clip: {fileID: 8300000, guid: a52827731ee27f34fb5f8ff2c308687c, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.1
+    Priority: 1
+    Combat: 1
+  - Cue: 20
+    Clip: {fileID: 8300000, guid: 067de93b56b3d62429b399ca8a41ea51, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 4
+    Combat: 1
+  - Cue: 21
+    Clip: {fileID: 8300000, guid: f88989864563f0745ae0b7851fe5de05, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 4
+    Combat: 0
+  - Cue: 22
+    Clip: {fileID: 8300000, guid: 95e62cc7fad2e9442a8405eb9cbf8671, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 0
+  - Cue: 23
+    Clip: {fileID: 8300000, guid: c8f87f3a6b32c7c4c9152b0747cfb526, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 24
+    Clip: {fileID: 8300000, guid: aa5bc7d5926bfe4469afbfbdbabf1260, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 3
+    Combat: 1
+  - Cue: 25
+    Clip: {fileID: 8300000, guid: c52d38c0288b7b841864840dbdeafb51, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 26
+    Clip: {fileID: 8300000, guid: 92b76524501ea014b91722223baf4eb4, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 27
+    Clip: {fileID: 8300000, guid: eb60717ba9c76564087571e3b540a3b4, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 3
+    Combat: 1
+  - Cue: 28
+    Clip: {fileID: 8300000, guid: 613662e3a61e51f42af3dfe83faccad2, type: 3}
+    Gain: 0.65
+    MinimumInterval: 0.045
+    Priority: 1
+    Combat: 1
+  - Cue: 29
+    Clip: {fileID: 8300000, guid: b2d457f8c0f1219419c72103f75e5f15, type: 3}
+    Gain: 0.8
+    MinimumInterval: 0.5
+    Priority: 6
+    Combat: 0
+  - Cue: 30
+    Clip: {fileID: 8300000, guid: 3463e1aeb8e24034d8028e4ff1c96013, type: 3}
+    Gain: 0.8
+    MinimumInterval: 0.5
+    Priority: 6
+    Combat: 0
+  InterfaceFont: {fileID: 12800000, guid: 0d8515b61ad8fdb4980ad61508c67345, type: 3}

@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 3e6fbbc6742c1a047a62a2e8aedd91e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2667943945664366296
+    second: hoatinh_idle-1_0
+  - first:
+      213: -935547140409124912
+    second: hoatinh_idle-1_1
+  - first:
+      213: -8074784992284414213
+    second: hoatinh_idle-1_2
+  - first:
+      213: -1429351255448738588
+    second: hoatinh_idle-1_3
+  - first:
+      213: -2038514393969342749
+    second: hoatinh_idle-1_4
+  - first:
+      213: 425999209122734170
+    second: hoatinh_idle-1_5
+  - first:
+      213: 1975320397010531664
+    second: hoatinh_idle-1_6
+  - first:
+      213: 2568064265679427077
+    second: hoatinh_idle-1_7
+  - first:
+      213: 4119457155722060222
+    second: hoatinh_idle-1_8
+  - first:
+      213: 9091629009400660161
+    second: hoatinh_idle-1_9
+  - first:
+      213: 3950298281599545820
+    second: hoatinh_idle-1_10
+  - first:
+      213: 4074212310301775667
+    second: hoatinh_idle-1_11
+  - first:
+      213: 5052560582251735298
+    second: hoatinh_idle-1_12
+  - first:
+      213: 4595253970592168833
+    second: hoatinh_idle-1_13
+  - first:
+      213: -5349669181439657791
+    second: hoatinh_idle-1_14
+  - first:
+      213: 1244344644479028064
+    second: hoatinh_idle-1_15
+  - first:
+      213: -797939759258507916
+    second: hoatinh_idle-1_16
+  - first:
+      213: 193266241620862824
+    second: hoatinh_idle-1_17
+  - first:
+      213: 5916278131307898045
+    second: hoatinh_idle-1_18
+  - first:
+      213: -1554354511287268087
+    second: hoatinh_idle-1_19
+  - first:
+      213: 1891103226962987286
+    second: hoatinh_idle-1_20
+  - first:
+      213: 7105233554077834674
+    second: hoatinh_idle-1_21
+  - first:
+      213: 3463139065038028929
+    second: hoatinh_idle-1_22
+  - first:
+      213: 2146749498930366995
+    second: hoatinh_idle-1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hoatinh_idle-1_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d68af912e0760520800000000000000
+      internalID: 2667943945664366296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7184125d44403f0800000000000000
+      internalID: -935547140409124912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_2
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe6b31e4d990ff80800000000000000
+      internalID: -8074784992284414213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_3
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e428bf2b9ce92ce0800000000000000
+      internalID: -1429351255448738588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_4
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6cfed85fdb5b3e0800000000000000
+      internalID: -2038514393969342749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_5
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50ab5e060479e500800000000000000
+      internalID: 425999209122734170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05575657f6fb96b10800000000000000
+      internalID: 1975320397010531664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506523ce7d893a320800000000000000
+      internalID: 2568064265679427077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_8
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1214215704b2930800000000000000
+      internalID: 4119457155722060222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c086fe1a64fb2e70800000000000000
+      internalID: 9091629009400660161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_10
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1b3978b5742d630800000000000000
+      internalID: 3950298281599545820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_11
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 925
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3379f0792828a8830800000000000000
+      internalID: 4074212310301775667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096147741d4e1640800000000000000
+      internalID: 5052560582251735298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b79d9b32f95cf30800000000000000
+      internalID: 4595253970592168833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_14
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c83f66293822c5b0800000000000000
+      internalID: -5349669181439657791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b05508cdcc44110800000000000000
+      internalID: 1244344644479028064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_16
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4756c3144062de4f0800000000000000
+      internalID: -797939759258507916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_17
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 477
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867e2ee6f9e9ea200800000000000000
+      internalID: 193266241620862824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4e4095d97da1250800000000000000
+      internalID: 5916278131307898045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_19
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d42bbaec2dd6ae0800000000000000
+      internalID: -1554354511287268087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_20
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61949bc8d5c8e3a10800000000000000
+      internalID: 1891103226962987286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_21
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bddef4b54cda9260800000000000000
+      internalID: 7105233554077834674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_22
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180ce5391aa8f0030800000000000000
+      internalID: 3463139065038028929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_idle-1_23
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 29
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a0e799b49cacd10800000000000000
+      internalID: 2146749498930366995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hoatinh_idle-1_0: 2667943945664366296
+      hoatinh_idle-1_1: -935547140409124912
+      hoatinh_idle-1_10: 3950298281599545820
+      hoatinh_idle-1_11: 4074212310301775667
+      hoatinh_idle-1_12: 5052560582251735298
+      hoatinh_idle-1_13: 4595253970592168833
+      hoatinh_idle-1_14: -5349669181439657791
+      hoatinh_idle-1_15: 1244344644479028064
+      hoatinh_idle-1_16: -797939759258507916
+      hoatinh_idle-1_17: 193266241620862824
+      hoatinh_idle-1_18: 5916278131307898045
+      hoatinh_idle-1_19: -1554354511287268087
+      hoatinh_idle-1_2: -8074784992284414213
+      hoatinh_idle-1_20: 1891103226962987286
+      hoatinh_idle-1_21: 7105233554077834674
+      hoatinh_idle-1_22: 3463139065038028929
+      hoatinh_idle-1_23: 2146749498930366995
+      hoatinh_idle-1_3: -1429351255448738588
+      hoatinh_idle-1_4: -2038514393969342749
+      hoatinh_idle-1_5: 425999209122734170
+      hoatinh_idle-1_6: 1975320397010531664
+      hoatinh_idle-1_7: 2568064265679427077
+      hoatinh_idle-1_8: 4119457155722060222
+      hoatinh_idle-1_9: 9091629009400660161
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

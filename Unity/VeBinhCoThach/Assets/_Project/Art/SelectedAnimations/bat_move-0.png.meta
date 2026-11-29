@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 3b7011b7add1ddf47ba7d0eace3bb88b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4497849294811640089
+    second: bat_move-0_0
+  - first:
+      213: 3535461258007276452
+    second: bat_move-0_1
+  - first:
+      213: -7485842589964793037
+    second: bat_move-0_2
+  - first:
+      213: -7905232140473624684
+    second: bat_move-0_3
+  - first:
+      213: 4099225313674562451
+    second: bat_move-0_4
+  - first:
+      213: -7532011545577188885
+    second: bat_move-0_5
+  - first:
+      213: -285534408876758379
+    second: bat_move-0_6
+  - first:
+      213: -1466650745819677318
+    second: bat_move-0_7
+  - first:
+      213: 8116388502771036287
+    second: bat_move-0_8
+  - first:
+      213: -1213351611663495751
+    second: bat_move-0_9
+  - first:
+      213: 3933090282268182526
+    second: bat_move-0_10
+  - first:
+      213: 3281560879508334230
+    second: bat_move-0_11
+  - first:
+      213: 7029046250628027495
+    second: bat_move-0_12
+  - first:
+      213: 5337390579946071404
+    second: bat_move-0_13
+  - first:
+      213: 4247624306341547309
+    second: bat_move-0_14
+  - first:
+      213: 5144988651445629996
+    second: bat_move-0_15
+  - first:
+      213: -8244767613294733952
+    second: bat_move-0_16
+  - first:
+      213: -4425210528500625918
+    second: bat_move-0_17
+  - first:
+      213: -735920574232020418
+    second: bat_move-0_18
+  - first:
+      213: -97384248433305088
+    second: bat_move-0_19
+  - first:
+      213: -3042261486661804571
+    second: bat_move-0_20
+  - first:
+      213: 792863970491193237
+    second: bat_move-0_21
+  - first:
+      213: -8139650864520783201
+    second: bat_move-0_22
+  - first:
+      213: -1620986551868693479
+    second: bat_move-0_23
+  - first:
+      213: -8821461668672020630
+    second: bat_move-0_24
+  - first:
+      213: -8606683307362528402
+    second: bat_move-0_25
+  - first:
+      213: -5547021438223187913
+    second: bat_move-0_26
+  - first:
+      213: -8766882992505319204
+    second: bat_move-0_27
+  - first:
+      213: 296884449546521659
+    second: bat_move-0_28
+  - first:
+      213: 1083677764786176529
+    second: bat_move-0_29
+  - first:
+      213: -2031144023389101187
+    second: bat_move-0_30
+  - first:
+      213: 8604071063140463190
+    second: bat_move-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bat_move-0_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1638
+        width: 170
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9113d7e5a129b6e30800000000000000
+      internalID: 4497849294811640089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1636
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abeda0584b701130800000000000000
+      internalID: 3535461258007276452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1635
+        width: 176
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b88ac73d1fc1890800000000000000
+      internalID: -7485842589964793037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_3
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1636
+        width: 178
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49791108049fa4290800000000000000
+      internalID: -7905232140473624684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_4
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1637
+        width: 179
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b8cd344bf53e830800000000000000
+      internalID: 4099225313674562451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_5
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1635
+        width: 179
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be11bb5d76be87790800000000000000
+      internalID: -7532011545577188885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_6
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1315
+        width: 180
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aefbbc7f3990cf0800000000000000
+      internalID: -285534408876758379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_7
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1313
+        width: 223
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d3bd5dae865abe0800000000000000
+      internalID: -1466650745819677318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1313
+        width: 224
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f707bbe375433a070800000000000000
+      internalID: 8116388502771036287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_9
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1313
+        width: 238
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd4627432f492fe0800000000000000
+      internalID: -1213351611663495751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_10
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 1314
+        width: 241
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7c228f5c4259630800000000000000
+      internalID: 3933090282268182526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_11
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1313
+        width: 243
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696a9e3cb327a8d20800000000000000
+      internalID: 3281560879508334230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_12
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 993
+        width: 237
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764997ec2503c8160800000000000000
+      internalID: 7029046250628027495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_13
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 994
+        width: 233
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65a3392478321a40800000000000000
+      internalID: 5337390579946071404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_14
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 997
+        width: 216
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d8dce3dc792fa30800000000000000
+      internalID: 4247624306341547309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_15
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 996
+        width: 233
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2435de4beba66740800000000000000
+      internalID: 5144988651445629996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_16
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 995
+        width: 240
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0851ce1d983b49d80800000000000000
+      internalID: -8244767613294733952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_17
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 996
+        width: 236
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ec668587e7692c0800000000000000
+      internalID: -4425210528500625918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_18
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 676
+        width: 209
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3abff5032c79c5f0800000000000000
+      internalID: -735920574232020418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_19
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 677
+        width: 209
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a1a61ca8506aef0800000000000000
+      internalID: -97384248433305088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_20
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 678
+        width: 205
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eddba5eb47b7c5d0800000000000000
+      internalID: -3042261486661804571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_21
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 677
+        width: 209
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59755549491d00b00800000000000000
+      internalID: 792863970491193237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_22
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 677
+        width: 207
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a99881aa62a0f80800000000000000
+      internalID: -8139650864520783201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_23
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 677
+        width: 216
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9146e26c1591189e0800000000000000
+      internalID: -1620986551868693479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_24
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 358
+        width: 214
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f5417b95fd39580800000000000000
+      internalID: -8821461668672020630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_25
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 358
+        width: 211
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e635f52d12bee8880800000000000000
+      internalID: -8606683307362528402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_26
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 358
+        width: 188
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7300b3d24650503b0800000000000000
+      internalID: -5547021438223187913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_27
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 358
+        width: 185
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd09e440e56c55680800000000000000
+      internalID: -8766882992505319204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_28
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 358
+        width: 166
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cce8a75debe1400800000000000000
+      internalID: 296884449546521659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_29
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 357
+        width: 175
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112c11d7f2ff90f00800000000000000
+      internalID: 1083677764786176529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_30
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 37
+        width: 178
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d732c3ea54defc3e0800000000000000
+      internalID: -2031144023389101187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_move-0_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 37
+        width: 175
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65274bcab0dc76770800000000000000
+      internalID: 8604071063140463190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bat_move-0_0: 4497849294811640089
+      bat_move-0_1: 3535461258007276452
+      bat_move-0_10: 3933090282268182526
+      bat_move-0_11: 3281560879508334230
+      bat_move-0_12: 7029046250628027495
+      bat_move-0_13: 5337390579946071404
+      bat_move-0_14: 4247624306341547309
+      bat_move-0_15: 5144988651445629996
+      bat_move-0_16: -8244767613294733952
+      bat_move-0_17: -4425210528500625918
+      bat_move-0_18: -735920574232020418
+      bat_move-0_19: -97384248433305088
+      bat_move-0_2: -7485842589964793037
+      bat_move-0_20: -3042261486661804571
+      bat_move-0_21: 792863970491193237
+      bat_move-0_22: -8139650864520783201
+      bat_move-0_23: -1620986551868693479
+      bat_move-0_24: -8821461668672020630
+      bat_move-0_25: -8606683307362528402
+      bat_move-0_26: -5547021438223187913
+      bat_move-0_27: -8766882992505319204
+      bat_move-0_28: 296884449546521659
+      bat_move-0_29: 1083677764786176529
+      bat_move-0_3: -7905232140473624684
+      bat_move-0_30: -2031144023389101187
+      bat_move-0_31: 8604071063140463190
+      bat_move-0_4: 4099225313674562451
+      bat_move-0_5: -7532011545577188885
+      bat_move-0_6: -285534408876758379
+      bat_move-0_7: -1466650745819677318
+      bat_move-0_8: 8116388502771036287
+      bat_move-0_9: -1213351611663495751
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

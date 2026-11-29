@@ -1,0 +1,12 @@
+{
+  "name": "VeBinhCoThach.Runtime",
+  "rootNamespace": "VeBinhCoThach",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.InputSystem",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.CoreUtils"
+  ],
+  "autoReferenced": true
+}

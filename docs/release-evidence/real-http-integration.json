@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "requestIdsMatchedAcrossUnityAndBackend": [
+    {
+      "requestId": "ccc8d8ea-3baa-4be4-a029-ac0c54c50f8d",
+      "label": "meteor",
+      "backendLog": "INFO:     predict request_id=ccc8d8ea-3baa-4be4-a029-ac0c54c50f8d accepted=True label=meteor"
+    },
+    {
+      "requestId": "96e223d7-170a-47e8-aa5a-dd74068ad49c",
+      "label": "wind",
+      "backendLog": "INFO:     predict request_id=96e223d7-170a-47e8-aa5a-dd74068ad49c accepted=True label=wind"
+    },
+    {
+      "requestId": "4a58afe7-6a5b-45ec-b60e-3870c29420fe",
+      "label": "barrier",
+      "backendLog": "INFO:     predict request_id=4a58afe7-6a5b-45ec-b60e-3870c29420fe accepted=True label=barrier"
+    }
+  ],
+  "transport": "HTTP loopback",
+  "model": "actual user-trained CNN",
+  "androidTested": false,
+  "cloudDeployed": false
+}

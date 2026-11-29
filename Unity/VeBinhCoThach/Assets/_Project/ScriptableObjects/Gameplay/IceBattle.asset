@@ -1,0 +1,263 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9636cff1039100d49a1f47b49a129840, type: 3}
+  m_Name: IceBattle
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.BattleSettings
+  Level: {fileID: 11400000, guid: 3edcda9f5bd7d564e984cc3ce5958691, type: 2}
+  CampaignLevel: 2
+  Catalog: {fileID: 11400000, guid: 811fc9942cccf9d4bb3be4339d2b8aa9, type: 2}
+  SelectedAnimations: {fileID: 11400000, guid: 8bc38a11ff20c30428d481b349980877, type: 2}
+  SelectedDefenderPrefabs:
+  - {fileID: 4579215480386049225, guid: c7aaf4170392c5d499522bac6dea31e7, type: 3}
+  - {fileID: 3036875530966739894, guid: b271fb15570105b4aa513a11c33c5e86, type: 3}
+  - {fileID: 6733651320877102712, guid: c4b6797c4da083c49adf337284c626e0, type: 3}
+  - {fileID: 3326921801990792739, guid: cb4e9e7de6c2ced4fb0831679472a7ab, type: 3}
+  FrostTiers:
+  - Damage: 15
+    Range: 4.6
+    AttackPeriod: 1.3
+    UpgradeCost: 110
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 26
+    Range: 5.3
+    AttackPeriod: 1.3
+    UpgradeCost: 160
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 43
+    Range: 6.1
+    AttackPeriod: 1.3
+    UpgradeCost: 0
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  LightningTiers:
+  - Damage: 22
+    Range: 4.9
+    AttackPeriod: 1.6
+    UpgradeCost: 110
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 33
+    Range: 5.6000004
+    AttackPeriod: 1.6
+    UpgradeCost: 160
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 50
+    Range: 6.4
+    AttackPeriod: 1.6
+    UpgradeCost: 0
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  ArcherPrefab: {fileID: 4579215480386049225, guid: c7aaf4170392c5d499522bac6dea31e7, type: 3}
+  ArrowPrefab: {fileID: 3971245911679289894, guid: eddd67ebdd9943e4fb1e2b6868b026db, type: 3}
+  CannonPrefab: {fileID: 0}
+  CannonballPrefab: {fileID: 0}
+  CannonTiers:
+  - Damage: 40
+    Range: 5.5
+    AttackPeriod: 2.2
+    UpgradeCost: 140
+    BlastRadius: 1.35
+    ArmorPenetration: 0.55
+  - Damage: 64
+    Range: 6
+    AttackPeriod: 2
+    UpgradeCost: 200
+    BlastRadius: 1.55
+    ArmorPenetration: 0.65
+  - Damage: 96
+    Range: 6.6
+    AttackPeriod: 1.8
+    UpgradeCost: 0
+    BlastRadius: 1.8
+    ArmorPenetration: 0.75
+  CannonSkill:
+    Animation: {fileID: 0}
+    Vfx: {fileID: 0}
+    InitialCooldown: 5
+    Cooldown: 14
+    ReleaseTime: 1.2
+    DamageMultiplier: 2.2
+    RadiusMultiplier: 1.4
+    NormalMuzzle: {x: 0.74, y: 0.62}
+    SkillMuzzle: {x: 0.68, y: 0.52}
+  CannonPrice: 150
+  SpriteMaterial: {fileID: 2100000, guid: 2af20cda06ecba84a81c7d2a1de400c2, type: 2}
+  Enemies:
+  - Id: slime
+    ArmorReduction: 0
+    IsFlying: 0
+    Prefab: {fileID: 8936910038986903536, guid: eecd1394b79bdf74ba6ab7ad5c9defc9, type: 3}
+    Health: 60
+    Speed: 1.5
+    Bounty: 14
+    CastleDamage: 1
+  - Id: wolf
+    ArmorReduction: 0
+    IsFlying: 0
+    Prefab: {fileID: 204833206093718926, guid: 83a5a433dc195a34b9ca07837a8aa265, type: 3}
+    Health: 75
+    Speed: 2.6
+    Bounty: 18
+    CastleDamage: 1
+  - Id: tortoise
+    ArmorReduction: 0.6
+    IsFlying: 0
+    Prefab: {fileID: 8872375328120846140, guid: deeb4263bb98cc24e9339d85580d805e, type: 3}
+    Health: 140
+    Speed: 1.05
+    Bounty: 28
+    CastleDamage: 2
+  Waves:
+  - Title: "\u0110\u1EE3t 1 \u2022 Hai c\u1ED5ng \u0111ang m\u1EDF"
+    Groups:
+    - EnemyIndex: 0
+      RouteIndex: -1
+      Count: 6
+      Interval: 1
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 4
+      Interval: 1
+    HealthMultiplier: 1
+    ClearBonus: 40
+  - Title: "\u0110\u1EE3t 2 \u2022 R\xF9a \u0110\xE1 Gi\xE1p \u2014 d\xF9ng Ph\xE1o th\u1EE7"
+    Groups:
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 4
+      Interval: 1.2
+    - EnemyIndex: 0
+      RouteIndex: -1
+      Count: 6
+      Interval: 0.8
+    HealthMultiplier: 1.1
+    ClearBonus: 45
+  - Title: "\u0110\u1EE3t 3 \u2022 B\u1EA7y s\xF3i \u1EDF hai tuy\u1EBFn"
+    Groups:
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 8
+      Interval: 0.85
+    - EnemyIndex: 0
+      RouteIndex: -1
+      Count: 4
+      Interval: 0.75
+    HealthMultiplier: 1.25
+    ClearBonus: 50
+  - Title: "\u0110\u1EE3t 4 \u2022 Gi\xE1p \u0111\xE1 v\xE0 nanh vu\u1ED1t"
+    Groups:
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 6
+      Interval: 1
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 6
+      Interval: 0.8
+    HealthMultiplier: 1.4
+    ClearBonus: 55
+  - Title: "\u0110\u1EE3t 5 \u2022 Ph\xF2ng th\u1EE7 \u0111i\u1EC3m giao nhau"
+    Groups:
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 8
+      Interval: 0.9
+    - EnemyIndex: 0
+      RouteIndex: -1
+      Count: 6
+      Interval: 0.65
+    HealthMultiplier: 1.6
+    ClearBonus: 60
+  - Title: "\u0110\u1EE3t 6 \u2022 \xC1p l\u1EF1c t\u1EEB hai h\u01B0\u1EDBng"
+    Groups:
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 10
+      Interval: 0.7
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 6
+      Interval: 0.85
+    HealthMultiplier: 1.85
+    ClearBonus: 65
+  - Title: "\u0110\u1EE3t 7 \u2022 \u0110o\xE0n qu\xE2n thi\u1EBFt gi\xE1p"
+    Groups:
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 8
+      Interval: 0.8
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 8
+      Interval: 0.65
+    HealthMultiplier: 2.1
+    ClearBonus: 70
+  - Title: "\u0110\u1EE3t cu\u1ED1i \u2022 Gi\u1EEF Thung L\u0169ng B\u0103ng"
+    Groups:
+    - EnemyIndex: 2
+      RouteIndex: -1
+      Count: 10
+      Interval: 0.75
+    - EnemyIndex: 1
+      RouteIndex: -1
+      Count: 10
+      Interval: 0.6
+    - EnemyIndex: 0
+      RouteIndex: -1
+      Count: 8
+      Interval: 0.6
+    HealthMultiplier: 2.4
+    ClearBonus: 80
+  ArcherTiers:
+  - Damage: 18
+    Range: 4.6
+    AttackPeriod: 1.3
+    UpgradeCost: 110
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 29
+    Range: 5.3
+    AttackPeriod: 1.14
+    UpgradeCost: 160
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  - Damage: 46
+    Range: 6.1
+    AttackPeriod: 0.98
+    UpgradeCost: 0
+    BlastRadius: 1.15
+    ArmorPenetration: 0
+  ArcherSkill:
+    Animation: {fileID: 11400000, guid: 05a30dc72ac458f4bbb0135186e093ba, type: 2}
+    ArrowVfx: {fileID: 11400000, guid: aa5c4035bd3cbda4187492c22736e5ff, type: 2}
+    InitialCooldown: 4
+    Cooldown: 12
+    DamageMultiplier: 1
+    ReleaseTimes:
+    - 0.52
+    - 0.7
+    - 0.88
+    - 1.06
+    - 1.24
+    MuzzleOffsets:
+    - {x: 0.822, y: 1.5832857}
+    - {x: 0.81791216, y: 1.5832857}
+    - {x: 0.8219004, y: 1.5832857}
+    - {x: 0.8207452, y: 1.5832857}
+    - {x: 0.8163357, y: 1.5832857}
+  StartingGold: 480
+  CastleHealth: 24
+  ArcherPrice: 90
+  SellFraction: 0.7

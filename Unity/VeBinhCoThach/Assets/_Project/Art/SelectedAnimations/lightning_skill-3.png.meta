@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 2913c7b39b1bbb14698685bbdfc97222
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -146952761425841214
+    second: lightning_skill-3_0
+  - first:
+      213: -5677837507905403046
+    second: lightning_skill-3_1
+  - first:
+      213: -7738263573233120961
+    second: lightning_skill-3_2
+  - first:
+      213: -2274471925937941077
+    second: lightning_skill-3_3
+  - first:
+      213: -5034036657077649477
+    second: lightning_skill-3_4
+  - first:
+      213: 7398597516458792136
+    second: lightning_skill-3_5
+  - first:
+      213: -8305050159314705272
+    second: lightning_skill-3_6
+  - first:
+      213: -6252784400526508266
+    second: lightning_skill-3_7
+  - first:
+      213: 3251559176344976684
+    second: lightning_skill-3_8
+  - first:
+      213: 3093802676358425841
+    second: lightning_skill-3_9
+  - first:
+      213: -3583070292432311953
+    second: lightning_skill-3_10
+  - first:
+      213: -4836938056472235540
+    second: lightning_skill-3_11
+  - first:
+      213: -2507572781271234791
+    second: lightning_skill-3_12
+  - first:
+      213: 4550681587280948549
+    second: lightning_skill-3_13
+  - first:
+      213: -5943181577176616623
+    second: lightning_skill-3_14
+  - first:
+      213: -500535986200474668
+    second: lightning_skill-3_15
+  - first:
+      213: 4885910288235147475
+    second: lightning_skill-3_16
+  - first:
+      213: -3327752418808717333
+    second: lightning_skill-3_17
+  - first:
+      213: 1328098533359640924
+    second: lightning_skill-3_18
+  - first:
+      213: -6095865363787810460
+    second: lightning_skill-3_19
+  - first:
+      213: 3444950179584286574
+    second: lightning_skill-3_20
+  - first:
+      213: -4800338379579455695
+    second: lightning_skill-3_21
+  - first:
+      213: 8545538748731408819
+    second: lightning_skill-3_22
+  - first:
+      213: 6774053091818809003
+    second: lightning_skill-3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightning_skill-3_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1370
+        width: 205
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c33378fd3be5fdf0800000000000000
+      internalID: -146952761425841214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_1
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1370
+        width: 204
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57c8e87ed44431b0800000000000000
+      internalID: -5677837507905403046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_2
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1370
+        width: 204
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39481b774a2c9490800000000000000
+      internalID: -7738263573233120961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_3
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1370
+        width: 204
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5ded285d37f60e0800000000000000
+      internalID: -2274471925937941077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_4
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1370
+        width: 204
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf7794f452832ab0800000000000000
+      internalID: -5034036657077649477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_5
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 1370
+        width: 204
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c41d94ed391da660800000000000000
+      internalID: 7398597516458792136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 922
+        width: 204
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884ee34d1e88ebc80800000000000000
+      internalID: -8305050159314705272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_7
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 922
+        width: 204
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f738567b5a939a0800000000000000
+      internalID: -6252784400526508266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_8
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 922
+        width: 204
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d3438e7dbdf1d20800000000000000
+      internalID: 3251559176344976684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_9
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 922
+        width: 204
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc2f7974256fea20800000000000000
+      internalID: 3093802676358425841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_10
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 922
+        width: 204
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69215e8d80664ec0800000000000000
+      internalID: -3583070292432311953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_11
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 922
+        width: 203
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1776ff67ebfdcb0800000000000000
+      internalID: -4836938056472235540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_12
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 474
+        width: 203
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917c3e357df433dd0800000000000000
+      internalID: -2507572781271234791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_13
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 474
+        width: 203
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54daac70bc4472f30800000000000000
+      internalID: 4550681587280948549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_14
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 474
+        width: 203
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151fdb808d3958da0800000000000000
+      internalID: -5943181577176616623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_15
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 474
+        width: 203
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db88392c2dbd09f0800000000000000
+      internalID: -500535986200474668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_16
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 474
+        width: 203
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0beae358d3ec340800000000000000
+      internalID: 4885910288235147475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_17
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 474
+        width: 205
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef95786ec271d1d0800000000000000
+      internalID: -3327752418808717333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 26
+        width: 206
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c516e9b549a5e6210800000000000000
+      internalID: 1328098533359640924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_19
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 26
+        width: 206
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469f1d8bfb2276ba0800000000000000
+      internalID: -6095865363787810460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_20
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 26
+        width: 207
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f1a0bafebeecf20800000000000000
+      internalID: 3444950179584286574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_21
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 26
+        width: 209
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1370e735da5c16db0800000000000000
+      internalID: -4800338379579455695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_22
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 26
+        width: 211
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1c87c373ad79670800000000000000
+      internalID: 8545538748731408819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_skill-3_23
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 26
+        width: 212
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba62f738565420e50800000000000000
+      internalID: 6774053091818809003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lightning_skill-3_0: -146952761425841214
+      lightning_skill-3_1: -5677837507905403046
+      lightning_skill-3_10: -3583070292432311953
+      lightning_skill-3_11: -4836938056472235540
+      lightning_skill-3_12: -2507572781271234791
+      lightning_skill-3_13: 4550681587280948549
+      lightning_skill-3_14: -5943181577176616623
+      lightning_skill-3_15: -500535986200474668
+      lightning_skill-3_16: 4885910288235147475
+      lightning_skill-3_17: -3327752418808717333
+      lightning_skill-3_18: 1328098533359640924
+      lightning_skill-3_19: -6095865363787810460
+      lightning_skill-3_2: -7738263573233120961
+      lightning_skill-3_20: 3444950179584286574
+      lightning_skill-3_21: -4800338379579455695
+      lightning_skill-3_22: 8545538748731408819
+      lightning_skill-3_23: 6774053091818809003
+      lightning_skill-3_3: -2274471925937941077
+      lightning_skill-3_4: -5034036657077649477
+      lightning_skill-3_5: 7398597516458792136
+      lightning_skill-3_6: -8305050159314705272
+      lightning_skill-3_7: -6252784400526508266
+      lightning_skill-3_8: 3251559176344976684
+      lightning_skill-3_9: 3093802676358425841
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

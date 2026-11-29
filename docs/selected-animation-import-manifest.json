@@ -1,0 +1,597 @@
+{
+  "revision": "consolidated-26-10-6.4",
+  "sourceSnapshot": "Assets/_Project/SourceData/selected-animations.json",
+  "sourceSnapshotSha256": "60bdeeee5692c4137689597a28a8f2895584afb75f86ff69a25f0e41d78fe8e5",
+  "sourceClipCount": 52,
+  "files": [
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_attack-0.png",
+      "sha256": "6881398ec40547b9bf443b3cc7f7e79c52bacf2dbde737208ad7d071f5d72ea1"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_attack-1.png",
+      "sha256": "6a470c4d9188929fe68271160da05e56db403b43185c8e8034642100b06fead8"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_idle-0.png",
+      "sha256": "a302833b66495277ca04ffe5246aed661e03e40536a75049d486483c7b4226a0"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_idle-1.png",
+      "sha256": "4d46ac4fd6e6969b6c7242a1e4445f9804373dafcb4f2379e4775bac80194267"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_idle-2.png",
+      "sha256": "c86707ad4041c7122ac7befb2089023a5f0076218b473f25c8dbc01145f629ba"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_skill-0.png",
+      "sha256": "944922e86fec208960a29dde015a5ff564f13af673669ed7b81acbcd2937948e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_skill-1.png",
+      "sha256": "9876dd02fe62e294666befb3b34bd4eaca79c61609a77c935d9b09c0347c2e4c"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/archer_skill-2.png",
+      "sha256": "b9e2ebb55edac2b94dea4e541d2588fd2c4e6c29743d2f92beb47d98ef46d331"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/bat_death-0.png",
+      "sha256": "1b91e9ffcd55a9fa6a88e103475af99abe0c85b73785fc35efa75bdf903eeda0"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/bat_frozen-0.png",
+      "sha256": "e57a72affb4a67f282f52403cdda509d18a39bddb2d6a84d8a383e4cf5d473e5"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/bat_hit-0.png",
+      "sha256": "4c260a64a38df91fa83a669248fa1d4047814936a063a2ec91f7e97db78bf039"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/bat_move-0.png",
+      "sha256": "fd39589baa973fb13a9c1336376e711e29dfee24311f37c17e0743269b17db4a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/beetle_death-0.png",
+      "sha256": "2e0b6a333eddd0ca6caf6270d2016614579fb8cbee626e2494d8a64c6cfb4341"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/beetle_frozen-0.png",
+      "sha256": "95d2f0bdb3a923120e0b6b5e8f02c4774609ec3913f6f30fc597010548d92348"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/beetle_hit-0.png",
+      "sha256": "e45290dc36847c684cc658bc63d0db3b8e09456a058fb75ce5e23ec3ef64f19d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/beetle_move-0.png",
+      "sha256": "10976bff28b6f2ccdecf3934e46cafb1a5add07143b9b54b6ea861720d9c8f5d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_attack-0.png",
+      "sha256": "f8ef8e4b7b6704b4a84160e3cebc20be9269f5ff4eb16e0c96f6d4a1e5a013b9"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_attack-1.png",
+      "sha256": "742957e1b1b07987677b18a2cf57658eec932d3290bafbcc246c5dd5c2b53155"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_idle-0.png",
+      "sha256": "c718694a151c0abe5d9d1367d5a8fce8c1f42c72a82f094d26ba99c2734dec6b"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_idle-1.png",
+      "sha256": "1adcc6ef525c9517681a97f873ebeacb935928168fe65e86be5b4908327511fb"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_idle-2.png",
+      "sha256": "31d0da6fa985c2e8f70a6effba66a5225f9ea0ebb208bb8faf7359c37cc4a527"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill-0.png",
+      "sha256": "d35cfc9b6e4b6d1e1e469738b85719ed494664ba8208175c4dde86618699fb71"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill-1.png",
+      "sha256": "537509bceeed5593381c6eb7b881984ac81e61db5191d3f73d3c40266d66ef79"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill-2.png",
+      "sha256": "11b0571d44427aacc31428b31fe6879482d2e9e83bf50a8764aa4ffc6c69c9b4"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill-3.png",
+      "sha256": "c94ce154f6f1a9699c0339113dd464dd6d25f1199e9d990d275000a330fe8bb0"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill-4.png",
+      "sha256": "774e1685ac74200523e36df74ae1177bf768fb493892c6695d759b20109a8d7e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-0.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-1.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-10.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-11.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-12.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-13.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-14.png",
+      "sha256": "d0b73501c7ca4ccb097e5221cacead8ea42a434e61ac1af32450c23719bda572"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-2.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-3.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-4.png",
+      "sha256": "e10aa641a797c6590e8a17f84a86a769908252b30e735dea7a48162af098cb4a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-5.png",
+      "sha256": "a5b2fd7c9546629d1d5c5fb0c24ebd7da1fd20e11bbfa0d272e9e43b6874d4df"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-6.png",
+      "sha256": "97a4b5751ee1e58cd922a4ca107b1d2a6d1790768c203860aada357558610c1e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-7.png",
+      "sha256": "a3d36029d6449f4bfb3010246582b88d17866d0cc6eb15f7dc40c45a1a84c2fb"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-8.png",
+      "sha256": "9ec8c3dbeb0fb9f24f0c4b3d62b9eadb76712de002797f724e2f44fe6639dab1"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/frost_skill_effect-9.png",
+      "sha256": "ff3cd437bce4b2b15fd025658ca3ff314e9d3935b26f7fe766fc256163c34cce"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_attack-0.png",
+      "sha256": "69b5fabefc52a800dac2469dd02f16dec8525eced1b432ce79f74206bbe6f94a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_attack-1.png",
+      "sha256": "200c046468cc17927510c5ef867a2a1f967730fad943cc9548054f5ffdb88224"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_idle-0.png",
+      "sha256": "9c3e58f3f453133a6ae11c47793c60910019097c1f5d950f22ca031890dbb488"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_idle-1.png",
+      "sha256": "f180ce7925a78ffee19cce4e5230c895c0f204982a1eb856d96452a88780c84f"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_idle-2.png",
+      "sha256": "72e486117f7d2a3755676ad78d86bf5f0dba72b63ee98427a31ef3a169bd65eb"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_skill-0.png",
+      "sha256": "9de9cba2948ed150e366ed5e383408991f5409c4d0ee5b2b703a5a2c682f1a3a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_skill-1.png",
+      "sha256": "86efa86e95001623517319f0201dd7ff8f6888cc8f740bb8b9bdb05c52076c4e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_skill-2.png",
+      "sha256": "2edf147cba8ff601d92c3f55afd6c42338f84f4c2abdc1b91f513bb9e3f63b27"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/hoatinh_skill-3.png",
+      "sha256": "bff9cffa0f3ac7047294761df8c1413547b6168f0560d2bf3ce8c761a301e5e2"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_attack-0.png",
+      "sha256": "865d3d82c883fe5bb9d7b91e0f308ce27700bebbeb8574ceddd30e601c0a9bab"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_attack-1.png",
+      "sha256": "5744b9571b46c0244098c481e3c08b33bdcdba29873909c338e87a23ecda79a2"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_bolt-0.png",
+      "sha256": "1a52b04a5f0711c00959cd5a7cb6b38174cec76291c2d54449b58d396b249d52"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_cloud-0.png",
+      "sha256": "36ac419066d79bd94cb0c2b6050e9fa586b1500c5692d761f18ff9feded349fd"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_cloud-1.png",
+      "sha256": "b7ca7ef2bbc2768cc878624492110d5257b5ca6141d9db1eada8b0a8b70f19f5"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_cloud-2.png",
+      "sha256": "00028bca736ddcd4867364ffda39937c416fe557a85fcbcd7919f4680ebd800b"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_cloud-3.png",
+      "sha256": "8325241a28b1f904ffdfd58d92f953e2cbd5ddb08e42bfbbadfcad75be31bac9"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_cloud-4.png",
+      "sha256": "97f89c7ad020c1e7081e5f6e86f184dd494c80746dd7912502d35c6a6af6ad3c"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_idle-0.png",
+      "sha256": "ffecb2e27493dee0436c879f015314f726157d1fc08556352f3bf15f749c2a87"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_idle-1.png",
+      "sha256": "1562e5e9eb411e32dd35e8e0a3187f31266cc18e4bd5cce9e2081dc108f3d08d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_idle-2.png",
+      "sha256": "6b9a3ec95e3336be735cf5e7cc0a7e95bd53a2dd4b0a8072254c74e4362e371a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill-0.png",
+      "sha256": "75e8569d3de6433cc336e8995a4bfae1628abf17dd719d23a87bbd5f2a1a9fe6"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill-1.png",
+      "sha256": "4b6410726cd26830e07e89c5291484444605dd887c6363d994ccc2d1eeac49b2"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill-2.png",
+      "sha256": "fec2b40c8f2924b9c376d44cb9ad8545b4537865aa4b4621f2aa82d6b092873a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill-3.png",
+      "sha256": "04a7fafa0c3b3494312093b1a25b372fd80e2fcef2d214ea3024091d65a341a6"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill-4.png",
+      "sha256": "bb95882948010ab10cbfd862502cbc57c9135b1dd4a7f1f9b941b33ad8b69bb9"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-0.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-1.png",
+      "sha256": "1a3ec7426d02793dcb9688e1ffd8e88411fb85e37a3cec806eb11a6f92d87a32"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-10.png",
+      "sha256": "cab9bc2111de089b17398e79126521439488839cb165a6bfb34571d4449ceee6"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-11.png",
+      "sha256": "0217eaa1ce09d356d79d2dbf4150fb2e5539e91da0efbd4dc5f6d0eb196c52d3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-12.png",
+      "sha256": "fc9565d8edca7c7f937a15b9a5d8f460caac033dd9edad00c56710cf1adee74a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-2.png",
+      "sha256": "b75ed8d3ed95655e2fdc4b0379d2b072a105146f50f963bc2540a4adcf1fd80f"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-3.png",
+      "sha256": "3710d61b1c34fc75cc63666f4f8e956937b44d36ab0f4d235e6d9828f7eefe8e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-4.png",
+      "sha256": "e0160ac2f51e85c9d3a077085a193572af6176f59a02c26ca6c08a1cc3c8110d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-5.png",
+      "sha256": "0ba815ad140773ae2ed3d80dcd43638246b5813b8c28420728f283e48dd9c8ed"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-6.png",
+      "sha256": "382370cd9b9ff5d5ecca8ce83acb150ddcc4756c9fa0f033b4a52ec805d28660"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-7.png",
+      "sha256": "514c315b1a6074437a0dbe4cf7eca4d1236571e54dd804eebfd18442cfd8a437"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-8.png",
+      "sha256": "49b31eff8674764072561aa5c0d568d53660eed7b0d3f1272cc93b2a8c7b383e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/lightning_skill_effect-9.png",
+      "sha256": "32ad05087391f56ae753116205a8867e50d9228bbe40258fad6a889f8934f381"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_forest-wind-seal-0.png",
+      "sha256": "68848db60c53daec69a32c6f0f7ec9cc34f0d6a6fe455044c7ec891d4da88b89"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_forest-wind-seal-1.png",
+      "sha256": "c59bf21ffb73c93ede4a812800fcf97f2a5d5f2544ec0377125269d72564d3a1"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_forest-wind-seal-2.png",
+      "sha256": "7803b541016e9491e47fa838f6fe67cd60212717864676ea8bf6eee07eba6102"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_frost-blossom-0.png",
+      "sha256": "583090b9eb2a99b39cf4169353ccca6d6fbc3309872be6cea4aebf4ff97504f2"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_frost-blossom-1.png",
+      "sha256": "9e76028ee8f2f2ff051e47c646044d648769768ce80be5aefe04e68d0862c464"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_frost-blossom-2.png",
+      "sha256": "8d74f121d9c7425ca597e48cc47cdaf1124507272f0eb93ca62fb271f7e28bd7"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_siege-ember-core-0.png",
+      "sha256": "356fad15c633d60034cf104efd2b8c61b2bbcfafa3d29ba00f4c7fbae5b4e678"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_siege-ember-core-1.png",
+      "sha256": "0af4f90fc0c27470d043c88fdff68d16dc501e21ea4d0716e78f82c9c105b350"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_siege-ember-core-2.png",
+      "sha256": "64aae5a12f5863a75ab4ced35f0df12a58e48aff7f964f642f97740761eaa018"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_thunder-citadel-heart-0.png",
+      "sha256": "ad71c6f1c3a69a947c0f13b7947d490d6a72db72dd15b5fdccabb9afbc660bd4"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_thunder-citadel-heart-1.png",
+      "sha256": "3da8ae0690705ec839705e02a426fbdef4bbd389b08e9739e627ab629ce5a344"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/relic_thunder-citadel-heart-2.png",
+      "sha256": "f71c47d19ba825c57cff3bb11794510dcc8220d15810fe9f86c80b231df922c3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/serpent_death-0.png",
+      "sha256": "aa28ec98871c698ee0d0d1e751b4577e86a9c5b83e217732b7ad2b60b2d0cbf2"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/serpent_frozen-0.png",
+      "sha256": "a026b752b183fc9b5d512dd84f06431cb5b7a41b084a3dd4bd83e4f6dfe85fc1"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/serpent_hit-0.png",
+      "sha256": "342db2dcf1987e292892d820c389b4b49e3259cd23cdf4a62d43cd3a2dc551a6"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/serpent_move-0.png",
+      "sha256": "23669c2c6eaa36a7cbaceb459030630e4ed618e0849f49087f9fe69451e44dbe"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/slime_death-0.png",
+      "sha256": "6f35e5634f32bd7f27a72797da0aa032bf22e28e2dbc7ed22e15f192b7fd293d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/slime_frozen-0.png",
+      "sha256": "5a29a9d772a487a7f3748090fb265b66e356dfc16ce6f8a90ca3c0e5c93de136"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/slime_hit-0.png",
+      "sha256": "eb20c6ebc7e2d3255aee4ecd64f3d11eb64c22087627a175efd37538c53948be"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/slime_move-0.png",
+      "sha256": "bb015195b8e1b970273dacadafbd04bc0de38ca10e5f019369e224fca13d1d30"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-0.png",
+      "sha256": "c9beb006c4ad7e2ea947e23f05699e1f47762978ded6a34d836a4ea55fe1bc74"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-1.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-10.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-11.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-12.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-13.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-14.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-15.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-16.png",
+      "sha256": "542c4d395ab2cb19ee10622ffb7c6febc957ac7fb3d5e77df42f349b0eb43c3b"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-17.png",
+      "sha256": "caa816c22ba6c30b16abdaf55a60e26d556da0501fadac0201241e6d1a950469"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-2.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-3.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-4.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-5.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-6.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-7.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-8.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_barrier-9.png",
+      "sha256": "ebc4d226349f06fb0244187570160af1e0b86e4bb1b719c84db4cb89eb45ad16"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-0.png",
+      "sha256": "d2247d87f3a65321d158f897260bb737d8d7179f69444d2312c27a2a6842cb9a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-1.png",
+      "sha256": "d2247d87f3a65321d158f897260bb737d8d7179f69444d2312c27a2a6842cb9a"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-10.png",
+      "sha256": "d21d19a22de57566bbb7455675c7d9d9a55991b03d8cdf73f278dd2754853b51"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-11.png",
+      "sha256": "67b803d6421da3560774f8be70d5a64590bcb5524d939e3c067a304062ea2a53"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-2.png",
+      "sha256": "249c3afc0de7bbde17e9968174b74ab6277f224d0cafc09079f3780204879d25"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-3.png",
+      "sha256": "9e187f20fae9832465080e08f47e75c222b025bf731953fccad6de0b3f9323c3"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-4.png",
+      "sha256": "a68e33d37384e601db30d63080825d876b74ef195583a3e38ee81a878e7fc59e"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-5.png",
+      "sha256": "a99c74c178c2c4080426e6c35adea152eaf4415a0d18d46afd6c2646cec9fce5"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-6.png",
+      "sha256": "b88491ae036cbc161264056d21f60e9ef51be5c8a9fd4470305f12ae7034f3ac"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-7.png",
+      "sha256": "691c3bd14b60d2002a0d27592baa1b09195c1583d207e8d373445be80f106f2f"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-8.png",
+      "sha256": "4cb9cb7672c876489484ed616446119089e9d5873b4ac3ba7868228602d40f72"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_meteor-9.png",
+      "sha256": "fbf0ca9e5a27a9e056156a814d2a7b71222ad204bf36f7e2a3da37228d1ed79b"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_wind-0.png",
+      "sha256": "72c3c6bb24fdd61512efe7f30c6a294ffd8fbce31d80ac7e7178d711b8067b73"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_wind-1.png",
+      "sha256": "1ae1f8f6aa002d431baa4be520bf2e1152486018b63081a82b43e146bdd51d60"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_wind-2.png",
+      "sha256": "1ae1f8f6aa002d431baa4be520bf2e1152486018b63081a82b43e146bdd51d60"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_wind-3.png",
+      "sha256": "1d4c8e0b97dfd8a1d5b919b501a4a4cc4c6f816d469f6d248b0b73d6e099ae94"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/spell_wind-4.png",
+      "sha256": "31b76e150a603188d5e6900d8210c0ccba0ef893a9f474b6c7dd47dc4d20ee17"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/tortoise_death-0.png",
+      "sha256": "c930ee4c125aae1dd1d96d64718272d4c72ae356c47024557cc2544c1ef742f9"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/tortoise_frozen-0.png",
+      "sha256": "2afb0dbdc0ef0a300497d9d6b2621b4a65c9838fe09ab5b0eb18e28ed79a910d"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/tortoise_hit-0.png",
+      "sha256": "9ff54a11f47a9a2499fa1e10b39056536ebedad6dbfee04f480d768f768f4ee0"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/tortoise_move-0.png",
+      "sha256": "1525d6f6aa11d82473755fc8bb6181df5d1252bbc06e43f0a01c518fa2538ce4"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/vfx_archer-0.png",
+      "sha256": "e1a8c32b1c33d8a7fa389001e2a69042f1f9702e06c1a0fb051cf843350b2567"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/vfx_fire-impact-0.png",
+      "sha256": "9dbe30bfdf5a5b934cacd1fb24c39afcb5cb02a0b8e7df2d7d050da37ebfcc90"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/vfx_fireball-0.png",
+      "sha256": "eebf7a005275fc232b0b2a9310f581646ebc84f1aa04aade682d4cfdf797b77c"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/vfx_frost-0.png",
+      "sha256": "ff41388601ebff5beb847372f1977295f48c252dfba54ed6c1aec62ad6788343"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/vfx_lightning-0.png",
+      "sha256": "bf91b0d769153377d138cfddadbc36aca5ff5de79f6f620307e05fd34b85f5d0"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/wolf_death-0.png",
+      "sha256": "5fd31c467d4fc462e8048ce1b00f45cd567684535ee7473fda9118cf67d854ba"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/wolf_frozen-0.png",
+      "sha256": "4034276ed19cbe99ac15b10307ec5959122c0139d64ab1073c5617822376d36f"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/wolf_hit-0.png",
+      "sha256": "793039f6f9f3f19efe5788961800aeb049fe73b7e1afea9c0992f74213d80941"
+    },
+    {
+      "asset": "Assets/_Project/Art/SelectedAnimations/wolf_move-0.png",
+      "sha256": "7b9a9d4ab94cfbf19ebc077bad94c77ffe272950cba593b96466571960db44b0"
+    }
+  ],
+  "note": "Materialized selected animation atlases. Runtime clip aliases and portrait crops share these textures; retired source imports are stored outside Assets."
+}

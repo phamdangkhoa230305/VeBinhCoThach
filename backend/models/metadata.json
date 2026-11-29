@@ -1,0 +1,45 @@
+{
+  "version": "gesture-quickdraw-zigzag-3class-v1",
+  "labels": [
+    "meteor",
+    "wind",
+    "barrier"
+  ],
+  "inputShape": [
+    64,
+    64,
+    1
+  ],
+  "confidenceThreshold": 0.55,
+  "thresholdStatus": "Tuned on validation only; no guarantee for unseen drawing types/devices",
+  "dataset": "quickdraw-bitmap-three-categories",
+  "symbolMapping": {
+    "meteor": "triangle",
+    "wind": "zigzag",
+    "barrier": "circle"
+  },
+  "preprocessing": "dark strokes; white/transparent background; crop/pad; grayscale ink 0..1",
+  "androidSamples": false,
+  "writerIndependentTest": false,
+  "runId": "gesture-quickdraw-zigzag-3class-v1-20261129-170821-018971",
+  "finalTestExecuted": true,
+  "rejectionPolicy": {
+    "lowConfidence": "Ký hiệu không hợp lệ. Vui lòng vẽ lại.",
+    "keepDrawingOpen": true,
+    "consumeCooldownOnRejection": false,
+    "readinessCheckedByGame": true,
+    "requiresSuccessfulCastBeforeCooldown": true
+  },
+  "preprocessingSha256": "2bf672773064d206b0e1f17975fb31e10f5223aa3eac386f468b8bc586e77f24",
+  "modelSha256": "4db7ab083e11862de20d1b66766d37814563064eaa37a271c21b8187e7d0c9f9",
+  "sourceModelSha256": "d4541c8f3250b7ace4d1171a7b4ea53f8f79ab1fc41dbd687460ad4bd9843445",
+  "inferenceCompatibility": {
+    "removedDefaultFields": [
+      "InputLayer.optional=False",
+      "Dense.quantization_config=None",
+      "Dense.quantization_config=None"
+    ],
+    "weightsUnchanged": true,
+    "retrained": false
+  }
+}

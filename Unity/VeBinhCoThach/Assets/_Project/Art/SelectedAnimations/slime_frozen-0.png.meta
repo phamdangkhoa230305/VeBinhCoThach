@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 75acebea17bf2494ba103b4822b1b2d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1048842587577620113
+    second: slime_frozen-0_0
+  - first:
+      213: 8848972429009604295
+    second: slime_frozen-0_1
+  - first:
+      213: 6103553267084988429
+    second: slime_frozen-0_2
+  - first:
+      213: 1506370812442889554
+    second: slime_frozen-0_3
+  - first:
+      213: 5580874323638942219
+    second: slime_frozen-0_4
+  - first:
+      213: 2441953566519358184
+    second: slime_frozen-0_5
+  - first:
+      213: -7804857214391822762
+    second: slime_frozen-0_6
+  - first:
+      213: -3379001634490521521
+    second: slime_frozen-0_7
+  - first:
+      213: -4416474083094248520
+    second: slime_frozen-0_8
+  - first:
+      213: -4773065257554214319
+    second: slime_frozen-0_9
+  - first:
+      213: -89186912961608823
+    second: slime_frozen-0_10
+  - first:
+      213: 8110743595285980056
+    second: slime_frozen-0_11
+  - first:
+      213: 1276149070336221355
+    second: slime_frozen-0_12
+  - first:
+      213: -3925078037126195638
+    second: slime_frozen-0_13
+  - first:
+      213: -3692914661323526530
+    second: slime_frozen-0_14
+  - first:
+      213: 4715025649322453469
+    second: slime_frozen-0_15
+  - first:
+      213: 4497693121468138403
+    second: slime_frozen-0_16
+  - first:
+      213: 3307089806973464309
+    second: slime_frozen-0_17
+  - first:
+      213: -2399240413223296741
+    second: slime_frozen-0_18
+  - first:
+      213: -5986582694371997311
+    second: slime_frozen-0_19
+  - first:
+      213: -6991180477663826951
+    second: slime_frozen-0_20
+  - first:
+      213: 8704949205606768407
+    second: slime_frozen-0_21
+  - first:
+      213: -8219343691890571545
+    second: slime_frozen-0_22
+  - first:
+      213: 7982604957044153526
+    second: slime_frozen-0_23
+  - first:
+      213: -4294075425011293808
+    second: slime_frozen-0_24
+  - first:
+      213: 7684830829097954035
+    second: slime_frozen-0_25
+  - first:
+      213: 178237956846589166
+    second: slime_frozen-0_26
+  - first:
+      213: 5545741520521918733
+    second: slime_frozen-0_27
+  - first:
+      213: 7675154424189240949
+    second: slime_frozen-0_28
+  - first:
+      213: 7486420219320353187
+    second: slime_frozen-0_29
+  - first:
+      213: -482844426542707490
+    second: slime_frozen-0_30
+  - first:
+      213: -727537826307519080
+    second: slime_frozen-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slime_frozen-0_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1638
+        width: 174
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69622e3933c171f0800000000000000
+      internalID: -1048842587577620113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_1
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1638
+        width: 173
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cec7525a8dddca70800000000000000
+      internalID: 8848972429009604295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1638
+        width: 168
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d009640cb5d24b450800000000000000
+      internalID: 6103553267084988429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_3
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1636
+        width: 178
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dcca7d544b7e410800000000000000
+      internalID: 1506370812442889554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_4
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 1638
+        width: 182
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0af89ce0af337d40800000000000000
+      internalID: 5580874323638942219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_5
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1637
+        width: 185
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2726aa4df83e120800000000000000
+      internalID: 2441953566519358184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1318
+        width: 186
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656d78527b39fa390800000000000000
+      internalID: -7804857214391822762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_7
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1314
+        width: 183
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f486ab88aef5b11d0800000000000000
+      internalID: -3379001634490521521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_8
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1318
+        width: 178
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3c27d883885b2c0800000000000000
+      internalID: -4416474083094248520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_9
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1318
+        width: 171
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15209b1ef6aa2cdb0800000000000000
+      internalID: -4773065257554214319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_10
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1318
+        width: 151
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9834f46a9f423cef0800000000000000
+      internalID: -89186912961608823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_11
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1320
+        width: 150
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893ab4dc3562f8070800000000000000
+      internalID: 8110743595285980056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1004
+        width: 136
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0e5d171dac5b110800000000000000
+      internalID: 1276149070336221355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_13
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1007
+        width: 157
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46d76932525789c0800000000000000
+      internalID: -3925078037126195638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_14
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1014
+        width: 162
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eaaf17ea120ccc0800000000000000
+      internalID: -3692914661323526530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_15
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1017
+        width: 164
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd968b6c8d22f6140800000000000000
+      internalID: 4715025649322453469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_16
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1022
+        width: 162
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a383dd60140b6e30800000000000000
+      internalID: 4497693121468138403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_17
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1020
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fee7f068a425ed20800000000000000
+      internalID: 3307089806973464309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 699
+        width: 160
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11601f4e8f24bed0800000000000000
+      internalID: -2399240413223296741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_19
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 694
+        width: 154
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189c47bf1c26beca0800000000000000
+      internalID: -5986582694371997311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_20
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 692
+        width: 138
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fba33c75665afe90800000000000000
+      internalID: -6991180477663826951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_21
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 687
+        width: 180
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f92048e213ec870800000000000000
+      internalID: 8704949205606768407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_22
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 683
+        width: 182
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c30ec5760fed80800000000000000
+      internalID: -8219343691890571545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_23
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 679
+        width: 187
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc93ee2ae8e7ce60800000000000000
+      internalID: 7982604957044153526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_24
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 358
+        width: 186
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091a775e6216864c0800000000000000
+      internalID: -4294075425011293808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_25
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 358
+        width: 204
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faaa5f4ce006aa60800000000000000
+      internalID: 7684830829097954035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_26
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 358
+        width: 206
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee415573a7a397200800000000000000
+      internalID: 178237956846589166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_27
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 358
+        width: 202
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09f7d2c78e66fc40800000000000000
+      internalID: 5545741520521918733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_28
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 358
+        width: 176
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576411ab840a38a60800000000000000
+      internalID: 7675154424189240949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_29
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 358
+        width: 174
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a144e3568b15e760800000000000000
+      internalID: 7486420219320353187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_30
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 38
+        width: 170
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc05226d879c49f0800000000000000
+      internalID: -482844426542707490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_frozen-0_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 38
+        width: 174
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dc74e933447e5f0800000000000000
+      internalID: -727537826307519080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slime_frozen-0_0: -1048842587577620113
+      slime_frozen-0_1: 8848972429009604295
+      slime_frozen-0_10: -89186912961608823
+      slime_frozen-0_11: 8110743595285980056
+      slime_frozen-0_12: 1276149070336221355
+      slime_frozen-0_13: -3925078037126195638
+      slime_frozen-0_14: -3692914661323526530
+      slime_frozen-0_15: 4715025649322453469
+      slime_frozen-0_16: 4497693121468138403
+      slime_frozen-0_17: 3307089806973464309
+      slime_frozen-0_18: -2399240413223296741
+      slime_frozen-0_19: -5986582694371997311
+      slime_frozen-0_2: 6103553267084988429
+      slime_frozen-0_20: -6991180477663826951
+      slime_frozen-0_21: 8704949205606768407
+      slime_frozen-0_22: -8219343691890571545
+      slime_frozen-0_23: 7982604957044153526
+      slime_frozen-0_24: -4294075425011293808
+      slime_frozen-0_25: 7684830829097954035
+      slime_frozen-0_26: 178237956846589166
+      slime_frozen-0_27: 5545741520521918733
+      slime_frozen-0_28: 7675154424189240949
+      slime_frozen-0_29: 7486420219320353187
+      slime_frozen-0_3: 1506370812442889554
+      slime_frozen-0_30: -482844426542707490
+      slime_frozen-0_31: -727537826307519080
+      slime_frozen-0_4: 5580874323638942219
+      slime_frozen-0_5: 2441953566519358184
+      slime_frozen-0_6: -7804857214391822762
+      slime_frozen-0_7: -3379001634490521521
+      slime_frozen-0_8: -4416474083094248520
+      slime_frozen-0_9: -4773065257554214319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

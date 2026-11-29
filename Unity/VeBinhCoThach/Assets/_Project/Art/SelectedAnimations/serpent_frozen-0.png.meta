@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 501ec834d6e57614c838194b5bae6256
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2704463353313446720
+    second: serpent_frozen-0_0
+  - first:
+      213: -1880245603706334048
+    second: serpent_frozen-0_1
+  - first:
+      213: 2797568294766835034
+    second: serpent_frozen-0_2
+  - first:
+      213: -8861117126938755494
+    second: serpent_frozen-0_3
+  - first:
+      213: 1954307083385768893
+    second: serpent_frozen-0_4
+  - first:
+      213: 2544285034172867593
+    second: serpent_frozen-0_5
+  - first:
+      213: -1440842930313748070
+    second: serpent_frozen-0_6
+  - first:
+      213: -9084565125283398797
+    second: serpent_frozen-0_7
+  - first:
+      213: -2998467506055675772
+    second: serpent_frozen-0_8
+  - first:
+      213: 2924605359310720867
+    second: serpent_frozen-0_9
+  - first:
+      213: 8787786623460074024
+    second: serpent_frozen-0_10
+  - first:
+      213: -4556046428777472301
+    second: serpent_frozen-0_11
+  - first:
+      213: 2871164430700291862
+    second: serpent_frozen-0_12
+  - first:
+      213: 5637873883919177571
+    second: serpent_frozen-0_13
+  - first:
+      213: -5410029574319513880
+    second: serpent_frozen-0_14
+  - first:
+      213: -5631722826257979073
+    second: serpent_frozen-0_15
+  - first:
+      213: -8909827398399103725
+    second: serpent_frozen-0_16
+  - first:
+      213: -1152265297583634235
+    second: serpent_frozen-0_17
+  - first:
+      213: 119302811281852274
+    second: serpent_frozen-0_18
+  - first:
+      213: 5597175554153323101
+    second: serpent_frozen-0_19
+  - first:
+      213: 370368330614091462
+    second: serpent_frozen-0_20
+  - first:
+      213: -572417632257350361
+    second: serpent_frozen-0_21
+  - first:
+      213: 3115688011219179229
+    second: serpent_frozen-0_22
+  - first:
+      213: 289188032389571371
+    second: serpent_frozen-0_23
+  - first:
+      213: 1769105892176705872
+    second: serpent_frozen-0_24
+  - first:
+      213: -5861725308855200819
+    second: serpent_frozen-0_25
+  - first:
+      213: -140421947381737646
+    second: serpent_frozen-0_26
+  - first:
+      213: 6267214081269895869
+    second: serpent_frozen-0_27
+  - first:
+      213: -7879141223022699432
+    second: serpent_frozen-0_28
+  - first:
+      213: -2380721900551411517
+    second: serpent_frozen-0_29
+  - first:
+      213: 1020606679870800253
+    second: serpent_frozen-0_30
+  - first:
+      213: -6424011210414098205
+    second: serpent_frozen-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: serpent_frozen-0_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1638
+        width: 176
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4b0b5b8e0d77ad0800000000000000
+      internalID: -2704463353313446720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1637
+        width: 176
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4189cd59608e5e0800000000000000
+      internalID: -1880245603706334048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_2
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1636
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55f87cba85f2d620800000000000000
+      internalID: 2797568294766835034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_3
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1637
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e7fa7dbecf60580800000000000000
+      internalID: -8861117126938755494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_4
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1637
+        width: 171
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb0d3f10f71f1b10800000000000000
+      internalID: 1954307083385768893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1636
+        width: 174
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904673522cd1f4320800000000000000
+      internalID: 2544285034172867593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1315
+        width: 174
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9124812df8110ce0800000000000000
+      internalID: -1440842930313748070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_7
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1314
+        width: 174
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bb49096242de180800000000000000
+      internalID: -9084565125283398797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1313
+        width: 174
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480000790bd4366d0800000000000000
+      internalID: -2998467506055675772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_9
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1313
+        width: 176
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f4bed3419469820800000000000000
+      internalID: 2924605359310720867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_10
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1314
+        width: 177
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8226445df5d74f970800000000000000
+      internalID: 8787786623460074024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_11
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1315
+        width: 175
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de188879eba5c0c0800000000000000
+      internalID: -4556046428777472301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 996
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617a0af66dc68d720800000000000000
+      internalID: 2871164430700291862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_13
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 995
+        width: 175
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367547b3d60cd3e40800000000000000
+      internalID: 5637873883919177571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_14
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 994
+        width: 177
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eed35604c6bbe4b0800000000000000
+      internalID: -5410029574319513880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 994
+        width: 176
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f392f6b7de918d1b0800000000000000
+      internalID: -5631722826257979073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_16
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 994
+        width: 174
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31de06cff2fe95480800000000000000
+      internalID: -8909827398399103725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 993
+        width: 175
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8848a11d45200f0800000000000000
+      internalID: -1152265297583634235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_18
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 673
+        width: 173
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27709275649d7a100800000000000000
+      internalID: 119302811281852274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 673
+        width: 173
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a1fcae2892dad40800000000000000
+      internalID: 5597175554153323101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_20
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 675
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceae4ec800d32500800000000000000
+      internalID: 370368330614091462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_21
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 674
+        width: 172
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725612e323d5e08f0800000000000000
+      internalID: -572417632257350361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_22
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 673
+        width: 172
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd699a31db52d3b20800000000000000
+      internalID: 3115688011219179229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_23
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 674
+        width: 172
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23efd7bbf6630400800000000000000
+      internalID: 289188032389571371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_24
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 356
+        width: 172
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0593e319f602d8810800000000000000
+      internalID: 1769105892176705872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_25
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 356
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3d4ca63e7f6aea0800000000000000
+      internalID: -5861725308855200819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_26
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 356
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25794ab9bfe1d0ef0800000000000000
+      internalID: -140421947381737646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_27
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 356
+        width: 174
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db21b65700e99f650800000000000000
+      internalID: 6267214081269895869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_28
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 358
+        width: 173
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c589a9dcaa7a290800000000000000
+      internalID: -7879141223022699432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_29
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 357
+        width: 173
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8e3a88b0af5fed0800000000000000
+      internalID: -2380721900551411517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_30
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 36
+        width: 171
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7107113e5ce92e00800000000000000
+      internalID: 1020606679870800253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: serpent_frozen-0_31
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 37
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8f32a07d359d6a0800000000000000
+      internalID: -6424011210414098205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      serpent_frozen-0_0: -2704463353313446720
+      serpent_frozen-0_1: -1880245603706334048
+      serpent_frozen-0_10: 8787786623460074024
+      serpent_frozen-0_11: -4556046428777472301
+      serpent_frozen-0_12: 2871164430700291862
+      serpent_frozen-0_13: 5637873883919177571
+      serpent_frozen-0_14: -5410029574319513880
+      serpent_frozen-0_15: -5631722826257979073
+      serpent_frozen-0_16: -8909827398399103725
+      serpent_frozen-0_17: -1152265297583634235
+      serpent_frozen-0_18: 119302811281852274
+      serpent_frozen-0_19: 5597175554153323101
+      serpent_frozen-0_2: 2797568294766835034
+      serpent_frozen-0_20: 370368330614091462
+      serpent_frozen-0_21: -572417632257350361
+      serpent_frozen-0_22: 3115688011219179229
+      serpent_frozen-0_23: 289188032389571371
+      serpent_frozen-0_24: 1769105892176705872
+      serpent_frozen-0_25: -5861725308855200819
+      serpent_frozen-0_26: -140421947381737646
+      serpent_frozen-0_27: 6267214081269895869
+      serpent_frozen-0_28: -7879141223022699432
+      serpent_frozen-0_29: -2380721900551411517
+      serpent_frozen-0_3: -8861117126938755494
+      serpent_frozen-0_30: 1020606679870800253
+      serpent_frozen-0_31: -6424011210414098205
+      serpent_frozen-0_4: 1954307083385768893
+      serpent_frozen-0_5: 2544285034172867593
+      serpent_frozen-0_6: -1440842930313748070
+      serpent_frozen-0_7: -9084565125283398797
+      serpent_frozen-0_8: -2998467506055675772
+      serpent_frozen-0_9: 2924605359310720867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

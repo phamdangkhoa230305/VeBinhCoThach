@@ -1,0 +1,2836 @@
+fileFormatVersion: 2
+guid: dd44f828cd40c494f824d2a41be49b13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3270001615299410579
+    second: spell_meteor-7_0
+  - first:
+      213: -8261654888765606993
+    second: spell_meteor-7_1
+  - first:
+      213: -8353268807531982309
+    second: spell_meteor-7_2
+  - first:
+      213: 6512681307779382053
+    second: spell_meteor-7_3
+  - first:
+      213: 5582839380569014847
+    second: spell_meteor-7_4
+  - first:
+      213: -3598021543171581486
+    second: spell_meteor-7_5
+  - first:
+      213: 2940382809737547133
+    second: spell_meteor-7_6
+  - first:
+      213: 6371442315290607203
+    second: spell_meteor-7_7
+  - first:
+      213: -7806078154057837989
+    second: spell_meteor-7_8
+  - first:
+      213: -5629845274670952196
+    second: spell_meteor-7_9
+  - first:
+      213: -8672227765302331221
+    second: spell_meteor-7_10
+  - first:
+      213: 4893816100364745839
+    second: spell_meteor-7_11
+  - first:
+      213: 8583124059488705010
+    second: spell_meteor-7_12
+  - first:
+      213: 6062160110146800605
+    second: spell_meteor-7_13
+  - first:
+      213: -5160988285792779075
+    second: spell_meteor-7_14
+  - first:
+      213: -4157873962789459764
+    second: spell_meteor-7_15
+  - first:
+      213: 7241761337219680201
+    second: spell_meteor-7_16
+  - first:
+      213: -3496701330229786521
+    second: spell_meteor-7_17
+  - first:
+      213: -4479302285977872230
+    second: spell_meteor-7_18
+  - first:
+      213: -2886740449654846859
+    second: spell_meteor-7_19
+  - first:
+      213: -1067713972076276791
+    second: spell_meteor-7_20
+  - first:
+      213: 1792315856214144191
+    second: spell_meteor-7_21
+  - first:
+      213: 861804343798947069
+    second: spell_meteor-7_22
+  - first:
+      213: -7400112768035085035
+    second: spell_meteor-7_23
+  - first:
+      213: -4817162681613211876
+    second: spell_meteor-7_24
+  - first:
+      213: 8487427394887879632
+    second: spell_meteor-7_25
+  - first:
+      213: -1394486136537020505
+    second: spell_meteor-7_26
+  - first:
+      213: -154771842212216518
+    second: spell_meteor-7_27
+  - first:
+      213: 7859478497945933032
+    second: spell_meteor-7_28
+  - first:
+      213: -1597141954045014259
+    second: spell_meteor-7_29
+  - first:
+      213: 6864379164301033442
+    second: spell_meteor-7_30
+  - first:
+      213: -9115013785308472849
+    second: spell_meteor-7_31
+  - first:
+      213: 6798441795513832573
+    second: spell_meteor-7_32
+  - first:
+      213: -3568663366321221162
+    second: spell_meteor-7_33
+  - first:
+      213: -6514685550531920149
+    second: spell_meteor-7_34
+  - first:
+      213: -3564337940529388201
+    second: spell_meteor-7_35
+  - first:
+      213: -3359778965705539157
+    second: spell_meteor-7_36
+  - first:
+      213: -200028245879990313
+    second: spell_meteor-7_37
+  - first:
+      213: -6630241843052619418
+    second: spell_meteor-7_38
+  - first:
+      213: 2997841720323670216
+    second: spell_meteor-7_39
+  - first:
+      213: -4360541367126125931
+    second: spell_meteor-7_40
+  - first:
+      213: 7251685596738447069
+    second: spell_meteor-7_41
+  - first:
+      213: -6612791440109436771
+    second: spell_meteor-7_42
+  - first:
+      213: 4770281767515802005
+    second: spell_meteor-7_43
+  - first:
+      213: -624552389307583735
+    second: spell_meteor-7_44
+  - first:
+      213: -4484256296208073097
+    second: spell_meteor-7_45
+  - first:
+      213: -3687008938595497678
+    second: spell_meteor-7_46
+  - first:
+      213: 119886601005216477
+    second: spell_meteor-7_47
+  - first:
+      213: 6171839497213986777
+    second: spell_meteor-7_48
+  - first:
+      213: -8919011150573891882
+    second: spell_meteor-7_49
+  - first:
+      213: 668340579747138454
+    second: spell_meteor-7_50
+  - first:
+      213: -5062369276391705339
+    second: spell_meteor-7_51
+  - first:
+      213: -4237382837690895498
+    second: spell_meteor-7_52
+  - first:
+      213: 349519320776385617
+    second: spell_meteor-7_53
+  - first:
+      213: -1996502146087283875
+    second: spell_meteor-7_54
+  - first:
+      213: 93516033964841953
+    second: spell_meteor-7_55
+  - first:
+      213: 4223635740532533862
+    second: spell_meteor-7_56
+  - first:
+      213: 3058709964866800675
+    second: spell_meteor-7_57
+  - first:
+      213: 9085678430832041199
+    second: spell_meteor-7_58
+  - first:
+      213: 232939120305118133
+    second: spell_meteor-7_59
+  - first:
+      213: 4017596706503471897
+    second: spell_meteor-7_60
+  - first:
+      213: 8049317180651249123
+    second: spell_meteor-7_61
+  - first:
+      213: -7694246074309647591
+    second: spell_meteor-7_62
+  - first:
+      213: 8856722737728602919
+    second: spell_meteor-7_63
+  - first:
+      213: 8957014728009996966
+    second: spell_meteor-7_64
+  - first:
+      213: 5268443662645813803
+    second: spell_meteor-7_65
+  - first:
+      213: -7137159271150320860
+    second: spell_meteor-7_66
+  - first:
+      213: 2939199334264801119
+    second: spell_meteor-7_67
+  - first:
+      213: -1553555963655755089
+    second: spell_meteor-7_68
+  - first:
+      213: -4404907057565399449
+    second: spell_meteor-7_69
+  - first:
+      213: 4189755444290877021
+    second: spell_meteor-7_70
+  - first:
+      213: 6357100543984874002
+    second: spell_meteor-7_71
+  - first:
+      213: 3295150835321896946
+    second: spell_meteor-7_72
+  - first:
+      213: 7041416847582985781
+    second: spell_meteor-7_73
+  - first:
+      213: 4671029678915130594
+    second: spell_meteor-7_74
+  - first:
+      213: -1605420347103933078
+    second: spell_meteor-7_75
+  - first:
+      213: 1496504935014035224
+    second: spell_meteor-7_76
+  - first:
+      213: -28654216732619785
+    second: spell_meteor-7_77
+  - first:
+      213: -4230270220541609234
+    second: spell_meteor-7_78
+  - first:
+      213: 3202294065486699993
+    second: spell_meteor-7_79
+  - first:
+      213: 3399034488855691326
+    second: spell_meteor-7_80
+  - first:
+      213: 645347959016093396
+    second: spell_meteor-7_81
+  - first:
+      213: -1583985656816668709
+    second: spell_meteor-7_82
+  - first:
+      213: -6728030873793142592
+    second: spell_meteor-7_83
+  - first:
+      213: -2686187142528865927
+    second: spell_meteor-7_84
+  - first:
+      213: -4367616919621547758
+    second: spell_meteor-7_85
+  - first:
+      213: -1178503041940249238
+    second: spell_meteor-7_86
+  - first:
+      213: 8301666304192770379
+    second: spell_meteor-7_87
+  - first:
+      213: 6358266550809114616
+    second: spell_meteor-7_88
+  - first:
+      213: -4394443789453589395
+    second: spell_meteor-7_89
+  - first:
+      213: 1219907552919756991
+    second: spell_meteor-7_90
+  - first:
+      213: 4986631030752584285
+    second: spell_meteor-7_91
+  - first:
+      213: -5179530519769164210
+    second: spell_meteor-7_92
+  - first:
+      213: 930216176706500017
+    second: spell_meteor-7_93
+  - first:
+      213: 246697103725243414
+    second: spell_meteor-7_94
+  - first:
+      213: 4236059359005301112
+    second: spell_meteor-7_95
+  - first:
+      213: -5323593279297587743
+    second: spell_meteor-7_96
+  - first:
+      213: -5775204394446041617
+    second: spell_meteor-7_97
+  - first:
+      213: -8520759544410858212
+    second: spell_meteor-7_98
+  - first:
+      213: 2749432882984448046
+    second: spell_meteor-7_99
+  - first:
+      213: -2591999180465760015
+    second: spell_meteor-7_100
+  - first:
+      213: 9199156701767532508
+    second: spell_meteor-7_101
+  - first:
+      213: 5029071991134643822
+    second: spell_meteor-7_102
+  - first:
+      213: -2938010715048073340
+    second: spell_meteor-7_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spell_meteor-7_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1007
+        width: 106
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6500292bde9e92d0800000000000000
+      internalID: -3270001615299410579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1062
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3b14a96a4b85d80800000000000000
+      internalID: -8261654888765606993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1065
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1294bde64a331c80800000000000000
+      internalID: -8353268807531982309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_3
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1039
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b348dc421b16a50800000000000000
+      internalID: 6512681307779382053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_4
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1031
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32c0e466da3a7d40800000000000000
+      internalID: 5582839380569014847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1007
+        width: 106
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d91e093872411ec0800000000000000
+      internalID: -3598021543171581486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_6
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1062
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d421e26965ec820800000000000000
+      internalID: 2940382809737547133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_7
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1065
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ef9c54709eb6850800000000000000
+      internalID: 6371442315290607203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_8
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1039
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52127af64d3ba390800000000000000
+      internalID: -7806078154057837989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_9
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1031
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf093d60d85ced1b0800000000000000
+      internalID: -5629845274670952196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_10
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1007
+        width: 106
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8ffdd7bce06a780800000000000000
+      internalID: -8672227765302331221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_11
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1062
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cf35290d35ae340800000000000000
+      internalID: 4893816100364745839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_12
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 1065
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9dee45bd16d1770800000000000000
+      internalID: 8583124059488705010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_13
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1039
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbc7d0608e112450800000000000000
+      internalID: 6062160110146800605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_14
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1031
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db48e578f7c7068b0800000000000000
+      internalID: -5160988285792779075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_15
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1015
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8a61309a34c46c0800000000000000
+      internalID: -4157873962789459764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_16
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1031
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c703255197ef7460800000000000000
+      internalID: 7241761337219680201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_17
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1052
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768840e9aa8397fc0800000000000000
+      internalID: -3496701330229786521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_18
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1015
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9891b2ad4256d1c0800000000000000
+      internalID: -4479302285977872230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_19
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1031
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a429b0bdc30f7d0800000000000000
+      internalID: -2886740449654846859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_20
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1052
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c31ca4acc7be21f0800000000000000
+      internalID: -1067713972076276791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_21
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 1015
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4b1fe66c59fd810800000000000000
+      internalID: 1792315856214144191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_22
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 1031
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc56021c7eb5fb00800000000000000
+      internalID: 861804343798947069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_23
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 1052
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515af6b15a48d4990800000000000000
+      internalID: -7400112768035085035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1032
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c172d214010062db0800000000000000
+      internalID: -4817162681613211876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_25
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 1028
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db06315f3669c570800000000000000
+      internalID: 8487427394887879632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_26
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1020
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a701834f3ac5ace0800000000000000
+      internalID: -1394486136537020505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_27
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1031
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3145bb54d32addf0800000000000000
+      internalID: -154771842212216518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_28
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1032
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e453e57d0a721d60800000000000000
+      internalID: 7859478497945933032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_29
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1032
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f0645dadfc5d9e0800000000000000
+      internalID: -1597141954045014259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_30
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1028
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef71cb1b7c234f50800000000000000
+      internalID: 6864379164301033442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_31
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1020
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe956e37147f08180800000000000000
+      internalID: -9115013785308472849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_32
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1031
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7455c71bcae85e50800000000000000
+      internalID: 6798441795513832573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_33
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1032
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1597f639f897ec0800000000000000
+      internalID: -3568663366321221162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_34
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1032
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beebc2112003795a0800000000000000
+      internalID: -6514685550531920149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_35
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1028
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7556c4b178de88ec0800000000000000
+      internalID: -3564337940529388201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_36
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1020
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1ca41e4daaf51d0800000000000000
+      internalID: -3359778965705539157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_37
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 1031
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d75743ce5b593df0800000000000000
+      internalID: -200028245879990313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_38
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 1032
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669dae91c26acf3a0800000000000000
+      internalID: -6630241843052619418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 836
+        width: 241
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c00db059297a9920800000000000000
+      internalID: 2997841720323670216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_40
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1007
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921d00dabe3c73c0800000000000000
+      internalID: -4360541367126125931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_41
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 984
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6696011a923a460800000000000000
+      internalID: 7251685596738447069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_42
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 836
+        width: 241
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d908886a835aa34a0800000000000000
+      internalID: -6612791440109436771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_43
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1007
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5994d475ef1733240800000000000000
+      internalID: 4770281767515802005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_44
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 984
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90333b339e42557f0800000000000000
+      internalID: -624552389307583735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_45
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 836
+        width: 241
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e75be38a8b4c1c0800000000000000
+      internalID: -4484256296208073097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_46
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 1007
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239435ba7ec15dcc0800000000000000
+      internalID: -3687008938595497678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_47
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 984
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2be3a7a3ce9a100800000000000000
+      internalID: 119886601005216477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_48
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 239
+        width: 106
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d74a2aa257c6a550800000000000000
+      internalID: 6171839497213986777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_49
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 294
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de8b4e0d9e493480800000000000000
+      internalID: -8919011150573891882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_50
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 297
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b8ecc573c664900800000000000000
+      internalID: 668340579747138454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_51
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 263
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50532d6f6f9deb9b0800000000000000
+      internalID: -5062369276391705339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_52
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 291
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673f81e72cac135c0800000000000000
+      internalID: -4237382837690895498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_53
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 286
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154230d68fdb9d400800000000000000
+      internalID: 349519320776385617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_54
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 300
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53992540effa44e0800000000000000
+      internalID: -1996502146087283875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_55
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 287
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb1741665c3c4100800000000000000
+      internalID: 93516033964841953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_56
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 308
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ae517045e5d9a30800000000000000
+      internalID: 4223635740532533862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_57
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 286
+        width: 82
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c45ded188b27a20800000000000000
+      internalID: 3058709964866800675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_58
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 303
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec1c251560d61e70800000000000000
+      internalID: 9085678430832041199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_59
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 279
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb141055e09b3300800000000000000
+      internalID: 232939120305118133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_60
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 279
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9133bed1bee51c730800000000000000
+      internalID: 4017596706503471897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_61
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 291
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9a25245be4bf60800000000000000
+      internalID: 8049317180651249123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_62
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 286
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913645616fb883590800000000000000
+      internalID: -7694246074309647591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_63
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 300
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7234070b76669ea70800000000000000
+      internalID: 8856722737728602919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_64
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 287
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa5af65075bd4c70800000000000000
+      internalID: 8957014728009996966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_65
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 308
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22692709954d1940800000000000000
+      internalID: 5268443662645813803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_66
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 286
+        width: 82
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42303b90577b3fc90800000000000000
+      internalID: -7137159271150320860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_67
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 303
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f570be2d8322ac820800000000000000
+      internalID: 2939199334264801119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_68
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 279
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaeb970519a07ae0800000000000000
+      internalID: -1553555963655755089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_69
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 279
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766043d8e50aed2c0800000000000000
+      internalID: -4404907057565399449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_70
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 247
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5677b8d060052a30800000000000000
+      internalID: 4189755444290877021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_71
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 263
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21239ad6345f83850800000000000000
+      internalID: 6357100543984874002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_72
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 284
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff71bce93ababd20800000000000000
+      internalID: 3295150835321896946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_73
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 271
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e72abd05328b160800000000000000
+      internalID: 7041416847582985781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_74
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 276
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e41b0baeb4d2d040800000000000000
+      internalID: 4671029678915130594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_75
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 265
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d8faf33b668b9e0800000000000000
+      internalID: -1605420347103933078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_76
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 276
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f61204f47a4c410800000000000000
+      internalID: 1496504935014035224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_77
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 279
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbc55644233a9ff0800000000000000
+      internalID: -28654216732619785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_78
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 271
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea34b8b5af0b45c0800000000000000
+      internalID: -4230270220541609234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_79
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 276
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd1daf6c75d07c20800000000000000
+      internalID: 3202294065486699993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_80
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 265
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e308b87dbdbcb2f20800000000000000
+      internalID: 3399034488855691326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_81
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 276
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d67dadac8cb4f800800000000000000
+      internalID: 645347959016093396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_82
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 279
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfe02cff6d840ae0800000000000000
+      internalID: -1583985656816668709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_83
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 271
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0e2b1219b31a2a0800000000000000
+      internalID: -6728030873793142592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_84
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 263
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9796851a60fb8bad0800000000000000
+      internalID: -2686187142528865927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_85
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219c8fe5d8b1363c0800000000000000
+      internalID: -4367616919621547758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_86
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 68
+        width: 248
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a652f623abd15afe0800000000000000
+      internalID: -1178503041940249238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_87
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 277
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b417d310581753370800000000000000
+      internalID: 8301666304192770379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_88
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 267
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7b93c8db91d3850800000000000000
+      internalID: 6358266550809114616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_89
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 262
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64823008acc303c0800000000000000
+      internalID: -4394443789453589395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_90
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 266
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0299eb47bfde010800000000000000
+      internalID: 1219907552919756991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_91
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 68
+        width: 248
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52a2fd8082143540800000000000000
+      internalID: 4986631030752584285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_92
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 277
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e465dd14f6c9e18b0800000000000000
+      internalID: -5179530519769164210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_93
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 267
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5b9e82faac8ec00800000000000000
+      internalID: 930216176706500017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_94
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 262
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c29a275b17c6300800000000000000
+      internalID: 246697103725243414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_95
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 266
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879dafc1b8189ca30800000000000000
+      internalID: 4236059359005301112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_96
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 264
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e57fca3e1cce16b0800000000000000
+      internalID: -5323593279297587743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_97
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 260
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedc4cb933a5adfa0800000000000000
+      internalID: -5775204394446041617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_98
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 252
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d1fdad65e20c980800000000000000
+      internalID: -8520759544410858212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_99
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 68
+        width: 241
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20f014d3a2f72620800000000000000
+      internalID: 2749432882984448046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_100
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 239
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f81c367a7e570cd0800000000000000
+      internalID: -2591999180465760015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_101
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 216
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdff102f748f9af70800000000000000
+      internalID: 9199156701767532508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_102
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 86
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66627da45adac540800000000000000
+      internalID: 5029071991134643822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_meteor-7_103
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 86
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487a44722d61a37d0800000000000000
+      internalID: -2938010715048073340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spell_meteor-7_0: -3270001615299410579
+      spell_meteor-7_1: -8261654888765606993
+      spell_meteor-7_10: -8672227765302331221
+      spell_meteor-7_100: -2591999180465760015
+      spell_meteor-7_101: 9199156701767532508
+      spell_meteor-7_102: 5029071991134643822
+      spell_meteor-7_103: -2938010715048073340
+      spell_meteor-7_11: 4893816100364745839
+      spell_meteor-7_12: 8583124059488705010
+      spell_meteor-7_13: 6062160110146800605
+      spell_meteor-7_14: -5160988285792779075
+      spell_meteor-7_15: -4157873962789459764
+      spell_meteor-7_16: 7241761337219680201
+      spell_meteor-7_17: -3496701330229786521
+      spell_meteor-7_18: -4479302285977872230
+      spell_meteor-7_19: -2886740449654846859
+      spell_meteor-7_2: -8353268807531982309
+      spell_meteor-7_20: -1067713972076276791
+      spell_meteor-7_21: 1792315856214144191
+      spell_meteor-7_22: 861804343798947069
+      spell_meteor-7_23: -7400112768035085035
+      spell_meteor-7_24: -4817162681613211876
+      spell_meteor-7_25: 8487427394887879632
+      spell_meteor-7_26: -1394486136537020505
+      spell_meteor-7_27: -154771842212216518
+      spell_meteor-7_28: 7859478497945933032
+      spell_meteor-7_29: -1597141954045014259
+      spell_meteor-7_3: 6512681307779382053
+      spell_meteor-7_30: 6864379164301033442
+      spell_meteor-7_31: -9115013785308472849
+      spell_meteor-7_32: 6798441795513832573
+      spell_meteor-7_33: -3568663366321221162
+      spell_meteor-7_34: -6514685550531920149
+      spell_meteor-7_35: -3564337940529388201
+      spell_meteor-7_36: -3359778965705539157
+      spell_meteor-7_37: -200028245879990313
+      spell_meteor-7_38: -6630241843052619418
+      spell_meteor-7_39: 2997841720323670216
+      spell_meteor-7_4: 5582839380569014847
+      spell_meteor-7_40: -4360541367126125931
+      spell_meteor-7_41: 7251685596738447069
+      spell_meteor-7_42: -6612791440109436771
+      spell_meteor-7_43: 4770281767515802005
+      spell_meteor-7_44: -624552389307583735
+      spell_meteor-7_45: -4484256296208073097
+      spell_meteor-7_46: -3687008938595497678
+      spell_meteor-7_47: 119886601005216477
+      spell_meteor-7_48: 6171839497213986777
+      spell_meteor-7_49: -8919011150573891882
+      spell_meteor-7_5: -3598021543171581486
+      spell_meteor-7_50: 668340579747138454
+      spell_meteor-7_51: -5062369276391705339
+      spell_meteor-7_52: -4237382837690895498
+      spell_meteor-7_53: 349519320776385617
+      spell_meteor-7_54: -1996502146087283875
+      spell_meteor-7_55: 93516033964841953
+      spell_meteor-7_56: 4223635740532533862
+      spell_meteor-7_57: 3058709964866800675
+      spell_meteor-7_58: 9085678430832041199
+      spell_meteor-7_59: 232939120305118133
+      spell_meteor-7_6: 2940382809737547133
+      spell_meteor-7_60: 4017596706503471897
+      spell_meteor-7_61: 8049317180651249123
+      spell_meteor-7_62: -7694246074309647591
+      spell_meteor-7_63: 8856722737728602919
+      spell_meteor-7_64: 8957014728009996966
+      spell_meteor-7_65: 5268443662645813803
+      spell_meteor-7_66: -7137159271150320860
+      spell_meteor-7_67: 2939199334264801119
+      spell_meteor-7_68: -1553555963655755089
+      spell_meteor-7_69: -4404907057565399449
+      spell_meteor-7_7: 6371442315290607203
+      spell_meteor-7_70: 4189755444290877021
+      spell_meteor-7_71: 6357100543984874002
+      spell_meteor-7_72: 3295150835321896946
+      spell_meteor-7_73: 7041416847582985781
+      spell_meteor-7_74: 4671029678915130594
+      spell_meteor-7_75: -1605420347103933078
+      spell_meteor-7_76: 1496504935014035224
+      spell_meteor-7_77: -28654216732619785
+      spell_meteor-7_78: -4230270220541609234
+      spell_meteor-7_79: 3202294065486699993
+      spell_meteor-7_8: -7806078154057837989
+      spell_meteor-7_80: 3399034488855691326
+      spell_meteor-7_81: 645347959016093396
+      spell_meteor-7_82: -1583985656816668709
+      spell_meteor-7_83: -6728030873793142592
+      spell_meteor-7_84: -2686187142528865927
+      spell_meteor-7_85: -4367616919621547758
+      spell_meteor-7_86: -1178503041940249238
+      spell_meteor-7_87: 8301666304192770379
+      spell_meteor-7_88: 6358266550809114616
+      spell_meteor-7_89: -4394443789453589395
+      spell_meteor-7_9: -5629845274670952196
+      spell_meteor-7_90: 1219907552919756991
+      spell_meteor-7_91: 4986631030752584285
+      spell_meteor-7_92: -5179530519769164210
+      spell_meteor-7_93: 930216176706500017
+      spell_meteor-7_94: 246697103725243414
+      spell_meteor-7_95: 4236059359005301112
+      spell_meteor-7_96: -5323593279297587743
+      spell_meteor-7_97: -5775204394446041617
+      spell_meteor-7_98: -8520759544410858212
+      spell_meteor-7_99: 2749432882984448046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

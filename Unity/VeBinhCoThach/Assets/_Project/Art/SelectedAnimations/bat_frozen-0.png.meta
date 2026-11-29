@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 27795821059267b4696ce352d4fb43d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2946062176650635276
+    second: bat_frozen-0_0
+  - first:
+      213: 8317045717494003440
+    second: bat_frozen-0_1
+  - first:
+      213: 4353345305309496612
+    second: bat_frozen-0_2
+  - first:
+      213: 5855182506068402333
+    second: bat_frozen-0_3
+  - first:
+      213: 4905816144563282402
+    second: bat_frozen-0_4
+  - first:
+      213: -4831954368790415947
+    second: bat_frozen-0_5
+  - first:
+      213: -8619530192215022048
+    second: bat_frozen-0_6
+  - first:
+      213: 2185414254573582219
+    second: bat_frozen-0_7
+  - first:
+      213: -4867980253765703775
+    second: bat_frozen-0_8
+  - first:
+      213: 6213777063733103071
+    second: bat_frozen-0_9
+  - first:
+      213: 776752549328433945
+    second: bat_frozen-0_10
+  - first:
+      213: -6308904576568932824
+    second: bat_frozen-0_11
+  - first:
+      213: -4181594566201702558
+    second: bat_frozen-0_12
+  - first:
+      213: -8965852361113064185
+    second: bat_frozen-0_13
+  - first:
+      213: -9201852279018792942
+    second: bat_frozen-0_14
+  - first:
+      213: -6967973099158994839
+    second: bat_frozen-0_15
+  - first:
+      213: 1452706175004811917
+    second: bat_frozen-0_16
+  - first:
+      213: 3301118522690102818
+    second: bat_frozen-0_17
+  - first:
+      213: -2559307020213411209
+    second: bat_frozen-0_18
+  - first:
+      213: 2359973733083712202
+    second: bat_frozen-0_19
+  - first:
+      213: -1153856322907097644
+    second: bat_frozen-0_20
+  - first:
+      213: 6392945019975118882
+    second: bat_frozen-0_21
+  - first:
+      213: -3790551379722558367
+    second: bat_frozen-0_22
+  - first:
+      213: 2399856460910106801
+    second: bat_frozen-0_23
+  - first:
+      213: -5740372633177405669
+    second: bat_frozen-0_24
+  - first:
+      213: -1066808116042235260
+    second: bat_frozen-0_25
+  - first:
+      213: -8507542395980770178
+    second: bat_frozen-0_26
+  - first:
+      213: -1753469473401823933
+    second: bat_frozen-0_27
+  - first:
+      213: -6060935548798483238
+    second: bat_frozen-0_28
+  - first:
+      213: -3887998067616944642
+    second: bat_frozen-0_29
+  - first:
+      213: -5660071235917712904
+    second: bat_frozen-0_30
+  - first:
+      213: 1859662304949244244
+    second: bat_frozen-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bat_frozen-0_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1638
+        width: 170
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7568a2f0c7d17d0800000000000000
+      internalID: -2946062176650635276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1636
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6f9e3b3051c6370800000000000000
+      internalID: 8317045717494003440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1635
+        width: 176
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425469b7d703a6c30800000000000000
+      internalID: 4353345305309496612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_3
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1636
+        width: 178
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90e9499779c14150800000000000000
+      internalID: 5855182506068402333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_4
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1637
+        width: 179
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e122169ac5f41440800000000000000
+      internalID: 4905816144563282402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_5
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1635
+        width: 179
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5b9553a1371fcb0800000000000000
+      internalID: -4831954368790415947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_6
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1315
+        width: 180
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026e44a55f6416880800000000000000
+      internalID: -8619530192215022048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_7
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1313
+        width: 223
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87feea8fa6245e10800000000000000
+      internalID: 2185414254573582219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1313
+        width: 224
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7eda830c5717cb0800000000000000
+      internalID: -4867980253765703775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_9
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1313
+        width: 238
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd908454155cb3650800000000000000
+      internalID: 6213777063733103071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_10
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 1314
+        width: 241
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913b915045497ca00800000000000000
+      internalID: 776752549328433945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_11
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1313
+        width: 243
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826c5cfa6b44278a0800000000000000
+      internalID: -6308904576568932824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_12
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 993
+        width: 237
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26708d6a5edf7f5c0800000000000000
+      internalID: -4181594566201702558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_13
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 994
+        width: 233
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d224bd7c4e29380800000000000000
+      internalID: -8965852361113064185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_14
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 997
+        width: 216
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21857711b147c4080800000000000000
+      internalID: -9201852279018792942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_15
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 996
+        width: 233
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960862c5269cc4f90800000000000000
+      internalID: -6967973099158994839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_16
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 995
+        width: 240
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82ad24c19c092410800000000000000
+      internalID: 1452706175004811917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_17
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 996
+        width: 236
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226e76a6ecdefcd20800000000000000
+      internalID: 3301118522690102818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_18
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 676
+        width: 209
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772240d23d38b7cd0800000000000000
+      internalID: -2559307020213411209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_19
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 677
+        width: 209
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca05b74b9f40c020800000000000000
+      internalID: 2359973733083712202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_20
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 678
+        width: 205
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5b847a9cdacffe0800000000000000
+      internalID: -1153856322907097644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_21
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 677
+        width: 209
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2203838df9d48b850800000000000000
+      internalID: 6392945019975118882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_22
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 677
+        width: 207
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16425c47a91456bc0800000000000000
+      internalID: -3790551379722558367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_23
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 677
+        width: 216
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b819787cb00e4120800000000000000
+      internalID: 2399856460910106801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_24
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 358
+        width: 214
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17461101891650b0800000000000000
+      internalID: -5740372633177405669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_25
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 358
+        width: 211
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4828ccfabafe131f0800000000000000
+      internalID: -1066808116042235260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_26
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 358
+        width: 188
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e749df704432fe980800000000000000
+      internalID: -8507542395980770178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_27
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 358
+        width: 185
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d9461edcc6aa7e0800000000000000
+      internalID: -1753469473401823933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_28
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 358
+        width: 166
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad444570b3b33eba0800000000000000
+      internalID: -6060935548798483238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_29
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 357
+        width: 175
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd69446b5e0b0ac0800000000000000
+      internalID: -3887998067616944642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_30
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 37
+        width: 178
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1f7b303336371b0800000000000000
+      internalID: -5660071235917712904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_frozen-0_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 37
+        width: 175
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4511fa07309dec910800000000000000
+      internalID: 1859662304949244244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bat_frozen-0_0: -2946062176650635276
+      bat_frozen-0_1: 8317045717494003440
+      bat_frozen-0_10: 776752549328433945
+      bat_frozen-0_11: -6308904576568932824
+      bat_frozen-0_12: -4181594566201702558
+      bat_frozen-0_13: -8965852361113064185
+      bat_frozen-0_14: -9201852279018792942
+      bat_frozen-0_15: -6967973099158994839
+      bat_frozen-0_16: 1452706175004811917
+      bat_frozen-0_17: 3301118522690102818
+      bat_frozen-0_18: -2559307020213411209
+      bat_frozen-0_19: 2359973733083712202
+      bat_frozen-0_2: 4353345305309496612
+      bat_frozen-0_20: -1153856322907097644
+      bat_frozen-0_21: 6392945019975118882
+      bat_frozen-0_22: -3790551379722558367
+      bat_frozen-0_23: 2399856460910106801
+      bat_frozen-0_24: -5740372633177405669
+      bat_frozen-0_25: -1066808116042235260
+      bat_frozen-0_26: -8507542395980770178
+      bat_frozen-0_27: -1753469473401823933
+      bat_frozen-0_28: -6060935548798483238
+      bat_frozen-0_29: -3887998067616944642
+      bat_frozen-0_3: 5855182506068402333
+      bat_frozen-0_30: -5660071235917712904
+      bat_frozen-0_31: 1859662304949244244
+      bat_frozen-0_4: 4905816144563282402
+      bat_frozen-0_5: -4831954368790415947
+      bat_frozen-0_6: -8619530192215022048
+      bat_frozen-0_7: 2185414254573582219
+      bat_frozen-0_8: -4867980253765703775
+      bat_frozen-0_9: 6213777063733103071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

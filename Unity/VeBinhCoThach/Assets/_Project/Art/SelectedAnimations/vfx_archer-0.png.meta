@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 0526dd6bc26eb0846ad58c88765c4218
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3615628061250743150
+    second: vfx_archer-0_0
+  - first:
+      213: -1286832269353446610
+    second: vfx_archer-0_1
+  - first:
+      213: 1024073671275177990
+    second: vfx_archer-0_2
+  - first:
+      213: 5452401997018999203
+    second: vfx_archer-0_3
+  - first:
+      213: -7786146167574604902
+    second: vfx_archer-0_4
+  - first:
+      213: 6645914982230830591
+    second: vfx_archer-0_5
+  - first:
+      213: 3284393424321069847
+    second: vfx_archer-0_6
+  - first:
+      213: -2734262766084315883
+    second: vfx_archer-0_7
+  - first:
+      213: 1632793025151783183
+    second: vfx_archer-0_8
+  - first:
+      213: -7287843984653213798
+    second: vfx_archer-0_9
+  - first:
+      213: 2748986783511564031
+    second: vfx_archer-0_10
+  - first:
+      213: 7816601261139976033
+    second: vfx_archer-0_11
+  - first:
+      213: -3824170165317164774
+    second: vfx_archer-0_12
+  - first:
+      213: -4298003995054482138
+    second: vfx_archer-0_13
+  - first:
+      213: -1227621652085245257
+    second: vfx_archer-0_14
+  - first:
+      213: -440848879865933239
+    second: vfx_archer-0_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_archer-0_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 343
+        width: 244
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6be8c6b09a4d2230800000000000000
+      internalID: 3615628061250743150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 343
+        width: 244
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e239da37ed0442ee0800000000000000
+      internalID: -1286832269353446610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 316
+        width: 244
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608ef28049d363e00800000000000000
+      internalID: 1024073671275177990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 316
+        width: 244
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9a2fc6ab2daab40800000000000000
+      internalID: 5452401997018999203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_4
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 311
+        width: 244
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a935278305d02f390800000000000000
+      internalID: -7786146167574604902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_5
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 311
+        width: 244
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffda05bf6780b3c50800000000000000
+      internalID: 6645914982230830591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_6
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 331
+        width: 244
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713494ffa62849d20800000000000000
+      internalID: 3284393424321069847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_7
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 331
+        width: 244
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a7f04082fd0ad0800000000000000
+      internalID: -2734262766084315883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 6
+        width: 236
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0158effa98d8a610800000000000000
+      internalID: 1632793025151783183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_9
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 6
+        width: 236
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f174432806cda90800000000000000
+      internalID: -7287843984653213798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_10
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 22
+        width: 244
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe43733aec562620800000000000000
+      internalID: 2748986783511564031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_11
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 22
+        width: 244
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f5e11de652a7c60800000000000000
+      internalID: 7816601261139976033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_12
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 23
+        width: 244
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11af97fe71ddeac0800000000000000
+      internalID: -3824170165317164774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_13
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 23
+        width: 244
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d5197632c6a54c0800000000000000
+      internalID: -4298003995054482138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_14
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 14
+        width: 244
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba71e49c9c96fee0800000000000000
+      internalID: -1227621652085245257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_archer-0_15
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 14
+        width: 244
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94256fb874ac1e9f0800000000000000
+      internalID: -440848879865933239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_archer-0_0: 3615628061250743150
+      vfx_archer-0_1: -1286832269353446610
+      vfx_archer-0_10: 2748986783511564031
+      vfx_archer-0_11: 7816601261139976033
+      vfx_archer-0_12: -3824170165317164774
+      vfx_archer-0_13: -4298003995054482138
+      vfx_archer-0_14: -1227621652085245257
+      vfx_archer-0_15: -440848879865933239
+      vfx_archer-0_2: 1024073671275177990
+      vfx_archer-0_3: 5452401997018999203
+      vfx_archer-0_4: -7786146167574604902
+      vfx_archer-0_5: 6645914982230830591
+      vfx_archer-0_6: 3284393424321069847
+      vfx_archer-0_7: -2734262766084315883
+      vfx_archer-0_8: 1632793025151783183
+      vfx_archer-0_9: -7287843984653213798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+NOTEBOOK HIỆN HÀNH — BA LỚP, BA FILE NPY — 28/11/2026
+
+1. Giải nén Numpy_bitmap_files.rar. Tạo Kaggle Dataset từ triangle, zigzag, circle. Nếu có cả square/star, notebook sẽ bỏ qua.
+2. Tạo Notebook, Import 03-train-quickdraw-zigzag.ipynb.
+3. Add Input Dataset ở bước 1. Chỉ thêm một bản của 3 file cần dùng.
+4. Có thể bật GPU trong Accelerator nếu có sẵn; không cần bật Internet.
+5. Chạy từ trên xuống. Notebook tự tìm tên có/không có full_numpy_bitmap_.
+6. Mặc định khoảng 30.000 mẫu, cân bằng 3 nhãn; không cần xuất hàng trăm nghìn PNG.
+7. RUN_FINAL_TEST=False khi đang thử nghiệm. Sau khi chốt trên validation, đặt True rồi chạy lại toàn bộ để xuất test-metrics/confusion matrix.
+8. Save Version / Save & Run All. Sau khi xong, Output có ZIP kết quả. Tải ZIP và notebook .ipynb về.
+9. ZIP gồm gesture.keras, metadata.json, environment.json, preprocessing.py, split-manifest.json, lịch sử, hình curves và báo cáo validation/test nếu bật.
+10. Kiểm tra model trên môi trường backend trước khi tích hợp game. Không thay model hiện hành tự động.
+11. ZIP có gesture_policy.py: confidence thấp → báo “Ký hiệu không hợp lệ. Vui lòng vẽ lại.”, giữ vùng vẽ mở, không tiêu hao hồi chiêu. Nhận đúng nhưng kỹ năng chưa sẵn sàng và lỗi dịch vụ có thông báo riêng.
+12. Có cell thử PNG tự vẽ bằng model thật. Không mô phỏng dự đoán khi thiếu model; chưa cập nhật Unity.
+
+Quy ước: triangle=meteor, zigzag=wind, circle=barrier. Không có lớp invalid.
+Nguồn: Quick, Draw! Dataset, Google, Inc.; CC BY 4.0.
+https://github.com/googlecreativelab/quickdraw-dataset
+Bitmap không có ID người vẽ; không khẳng định test độc lập người. Không có lớp invalid nên không đo khả năng từ chối nét lạ; cần thử nét vẽ Android sau này. Backend bốn lớp hiện tại phải sửa trước khi cài model mới.
+
+Hai notebook 01/02 trước đây dành cho bộ 622 PNG xoắn ốc. Không cần chạy chúng cho bộ NPY này.
+Notebook mới không có sẵn model hoặc chỉ số cũ; bạn tự chạy huấn luyện.

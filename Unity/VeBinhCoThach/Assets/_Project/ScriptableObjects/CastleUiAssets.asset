@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17b1f46fb7e1d30419e3ebe57ddf0dbd, type: 3}
+  m_Name: CastleUiAssets
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.CastleUiAssets
+  InterfaceFont: {fileID: 12800000, guid: 0d8515b61ad8fdb4980ad61508c67345, type: 3}
+  Maps:
+  - {fileID: 11400000, guid: 25ed789f777e59d4199734ea4b553321, type: 2}
+  - {fileID: 11400000, guid: e2623120cb82f7246927d67ac28dec23, type: 2}
+  - {fileID: 11400000, guid: b369e6ea1a33f904b9ed65d4d2c8fc2b, type: 2}
+  - {fileID: 11400000, guid: d7f73577ecf377e4f8c7fac785d3430e, type: 2}
+  HallBackground: {fileID: 21300000, guid: ba4baf487e7f47c44921363eeb30d0ed, type: 3}
+  CollectionBackground: {fileID: 21300000, guid: 80d2d402c59f76e4aac4a390a24b812b, type: 3}
+  HallTitle: {fileID: 21300000, guid: ffb14cd5fa97d8146a1c43ce2ee0e1ff, type: 3}
+  HeroesTitle: {fileID: 21300000, guid: 063d0c8366b6de74cbdd82a9880baf1b, type: 3}
+  RelicsTitle: {fileID: 21300000, guid: a5c19bc00986ae54793ebca34e478960, type: 3}
+  HomeHeroes: {fileID: 21300000, guid: de030162ed5c43d458bb4b19fc4bfa07, type: 3}
+  HomeRelics: {fileID: 21300000, guid: cc4c1060244b8b64883032907d06e07b, type: 3}
+  CollectionList: {fileID: 21300000, guid: ee731457371856741b55b3e7d13583a4, type: 3}
+  HeroDisplay: {fileID: 21300000, guid: 6063d4157fb14fc40a3d2e242da2c416, type: 3}
+  HeroInfo: {fileID: 21300000, guid: bbb59062be8221e44acb9497105e6729, type: 3}
+  RelicInfo: {fileID: 21300000, guid: 08a4371914991b54193c55fb2d0a94de, type: 3}
+  World: {fileID: 21300000, guid: 4ac418aa22e74984b807e3de66ead43e, type: 3}
+  RegionNormal: {fileID: 21300000, guid: a378af018bde41f40926f79bde7c88d8, type: 3}
+  RegionSelected: {fileID: 21300000, guid: ae0bef7e553f1064cb7a8e5567fe9437, type: 3}
+  MissionPanel: {fileID: 21300000, guid: ecebe8f3c182b0b488ed8f99b988465d, type: 3}
+  CastleLabel: {fileID: 21300000, guid: 2f68a8c073b830f449ca66bc7fb97a64, type: 3}
+  PrimaryButton: {fileID: 21300000, guid: 819eaff2044e56d4491b81f4983312db, type: 3}

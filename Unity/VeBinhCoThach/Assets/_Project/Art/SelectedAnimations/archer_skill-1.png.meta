@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 905dd4335456eea4382dda8e513fa9f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -277617501495365007
+    second: archer_skill-1_0
+  - first:
+      213: 3218932531314306176
+    second: archer_skill-1_1
+  - first:
+      213: 5939973851323600369
+    second: archer_skill-1_2
+  - first:
+      213: -6301232533528151384
+    second: archer_skill-1_3
+  - first:
+      213: 1044084944430491299
+    second: archer_skill-1_4
+  - first:
+      213: -8305139436758145628
+    second: archer_skill-1_5
+  - first:
+      213: -1080720435081120691
+    second: archer_skill-1_6
+  - first:
+      213: -5389326909828003022
+    second: archer_skill-1_7
+  - first:
+      213: 3392245880040090197
+    second: archer_skill-1_8
+  - first:
+      213: 6966969627441880323
+    second: archer_skill-1_9
+  - first:
+      213: 435747806924401335
+    second: archer_skill-1_10
+  - first:
+      213: -4669546551754423371
+    second: archer_skill-1_11
+  - first:
+      213: -3391156412283953916
+    second: archer_skill-1_12
+  - first:
+      213: 4086542266691257138
+    second: archer_skill-1_13
+  - first:
+      213: -2066788944780699714
+    second: archer_skill-1_14
+  - first:
+      213: -4437334523770916555
+    second: archer_skill-1_15
+  - first:
+      213: 3859333516472106430
+    second: archer_skill-1_16
+  - first:
+      213: -4666038541401805978
+    second: archer_skill-1_17
+  - first:
+      213: -6862002049760085445
+    second: archer_skill-1_18
+  - first:
+      213: -4793037616623863642
+    second: archer_skill-1_19
+  - first:
+      213: -8069428797957665110
+    second: archer_skill-1_20
+  - first:
+      213: 8373747921395826533
+    second: archer_skill-1_21
+  - first:
+      213: -3558871196329728108
+    second: archer_skill-1_22
+  - first:
+      213: -4345790230440625875
+    second: archer_skill-1_23
+  - first:
+      213: -3367018115738493167
+    second: archer_skill-1_24
+  - first:
+      213: -6379010040672442768
+    second: archer_skill-1_25
+  - first:
+      213: -2591639463193323479
+    second: archer_skill-1_26
+  - first:
+      213: 6210999674713960176
+    second: archer_skill-1_27
+  - first:
+      213: -5491986932285338569
+    second: archer_skill-1_28
+  - first:
+      213: 8281724456590016320
+    second: archer_skill-1_29
+  - first:
+      213: -7149570830538630436
+    second: archer_skill-1_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: archer_skill-1_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1452
+        width: 270
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172ffef6a54b52cf0800000000000000
+      internalID: -277617501495365007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1675
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c20f42512fbac20800000000000000
+      internalID: 3218932531314306176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_2
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1452
+        width: 270
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd80471fb60f6250800000000000000
+      internalID: 5939973851323600369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_3
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1675
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa7be765668d88a0800000000000000
+      internalID: -6301232533528151384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_4
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1451
+        width: 245
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6ec14a9b55d7e00800000000000000
+      internalID: 1044084944430491299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_5
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1451
+        width: 245
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a561fd4fa73ebc80800000000000000
+      internalID: -8305139436758145628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_6
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1452
+        width: 270
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44fb7d7d728001f0800000000000000
+      internalID: -1080720435081120691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_7
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1675
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b8f39bab34535b0800000000000000
+      internalID: -5389326909828003022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_8
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1452
+        width: 270
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a629ea7ada31f20800000000000000
+      internalID: 3392245880040090197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_9
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1675
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ddb9ca6f5afa060800000000000000
+      internalID: 6966969627441880323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1004
+        width: 269
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba626b52561c0600800000000000000
+      internalID: 435747806924401335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_11
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1227
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b30788c620723fb0800000000000000
+      internalID: -4669546551754423371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_12
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 1003
+        width: 245
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dd60cc53130f0d0800000000000000
+      internalID: -3391156412283953916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_13
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1003
+        width: 245
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23380c54a8056b830800000000000000
+      internalID: 4086542266691257138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_14
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1225
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb754a0b76a4153e0800000000000000
+      internalID: -2066788944780699714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_15
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 999
+        width: 265
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531be09b2cb6b62c0800000000000000
+      internalID: -4437334523770916555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_16
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1221
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd3417b26b1f8530800000000000000
+      internalID: 3859333516472106430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_17
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 994
+        width: 253
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ba6771ba6ee3fb0800000000000000
+      internalID: -4666038541401805978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_18
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1005
+        width: 197
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a3c000e7545c0a0800000000000000
+      internalID: -6862002049760085445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 553
+        width: 191
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8bc0aaea5bb7db0800000000000000
+      internalID: -4793037616623863642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_20
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 552
+        width: 191
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae0d6d0341a30090800000000000000
+      internalID: -8069428797957665110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_21
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 552
+        width: 191
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fb6755e57853470800000000000000
+      internalID: 8373747921395826533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_22
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 549
+        width: 191
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497a56da0895c9ec0800000000000000
+      internalID: -3558871196329728108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_23
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 543
+        width: 191
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2939367fc6a0b3c0800000000000000
+      internalID: -4345790230440625875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_24
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 534
+        width: 191
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f1a1becd2f541d0800000000000000
+      internalID: -3367018115738493167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_25
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 75
+        width: 191
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076a11b5a243977a0800000000000000
+      internalID: -6379010040672442768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_26
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 63
+        width: 191
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9285a7aa3a5a80cd0800000000000000
+      internalID: -2591639463193323479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_27
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 51
+        width: 190
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe646ffb47e13650800000000000000
+      internalID: 6210999674713960176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_28
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 41
+        width: 190
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c8b0e9bfa88c3b0800000000000000
+      internalID: -5491986932285338569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_29
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 34
+        width: 190
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f76bac3889ee270800000000000000
+      internalID: 8281724456590016320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer_skill-1_30
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 30
+        width: 191
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda104da53f97cc90800000000000000
+      internalID: -7149570830538630436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      archer_skill-1_0: -277617501495365007
+      archer_skill-1_1: 3218932531314306176
+      archer_skill-1_10: 435747806924401335
+      archer_skill-1_11: -4669546551754423371
+      archer_skill-1_12: -3391156412283953916
+      archer_skill-1_13: 4086542266691257138
+      archer_skill-1_14: -2066788944780699714
+      archer_skill-1_15: -4437334523770916555
+      archer_skill-1_16: 3859333516472106430
+      archer_skill-1_17: -4666038541401805978
+      archer_skill-1_18: -6862002049760085445
+      archer_skill-1_19: -4793037616623863642
+      archer_skill-1_2: 5939973851323600369
+      archer_skill-1_20: -8069428797957665110
+      archer_skill-1_21: 8373747921395826533
+      archer_skill-1_22: -3558871196329728108
+      archer_skill-1_23: -4345790230440625875
+      archer_skill-1_24: -3367018115738493167
+      archer_skill-1_25: -6379010040672442768
+      archer_skill-1_26: -2591639463193323479
+      archer_skill-1_27: 6210999674713960176
+      archer_skill-1_28: -5491986932285338569
+      archer_skill-1_29: 8281724456590016320
+      archer_skill-1_3: -6301232533528151384
+      archer_skill-1_30: -7149570830538630436
+      archer_skill-1_4: 1044084944430491299
+      archer_skill-1_5: -8305139436758145628
+      archer_skill-1_6: -1080720435081120691
+      archer_skill-1_7: -5389326909828003022
+      archer_skill-1_8: 3392245880040090197
+      archer_skill-1_9: 6966969627441880323
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

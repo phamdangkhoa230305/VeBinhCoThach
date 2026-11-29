@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccfafc1cfd59f994fb7a3d498c4112aa, type: 3}
+  m_Name: ice
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.LevelDefinition
+  _id: ice
+  _displayName: "Thung L\u0169ng B\u0103ng"
+  _background: {fileID: 21300000, guid: ba5063e0f2784ad41b3ab2b43ec4c338, type: 3}
+  _mapSpriteMaterial: {fileID: 2100000, guid: 4b27c50c598e4cc448d875de0025f746, type: 2}
+  _mapUiMaterial: {fileID: 2100000, guid: d79d4fd1fb709ef42892b3822b7831ae, type: 2}
+  _pads:
+  - {x: 0.34329, y: 0.25366}
+  - {x: 0.36415, y: 0.38444}
+  - {x: 0.5389, y: 0.33822}
+  - {x: 0.51015, y: 0.54228}
+  - {x: 0.67418, y: 0.47576}
+  - {x: 0.19504, y: 0.67644}
+  - {x: 0.28129, y: 0.7982}
+  - {x: 0.4814, y: 0.72041}
+  - {x: 0.76268, y: 0.61669}
+  - {x: 0.83371, y: 0.44983}
+  _routes:
+  - points:
+    - {x: 0.37, y: 0.155}
+    - {x: 0.37204, y: 0.18038}
+    - {x: 0.45096, y: 0.29312}
+    - {x: 0.50733, y: 0.41714}
+    - {x: 0.57497, y: 0.55242}
+  - points:
+    - {x: 0.125, y: 0.758}
+    - {x: 0.16911, y: 0.76663}
+    - {x: 0.31003, y: 0.72153}
+    - {x: 0.43968, y: 0.67644}
+    - {x: 0.57497, y: 0.55242}
+  - points:
+    - {x: 0.57497, y: 0.55242}
+    - {x: 0.70462, y: 0.5637}
+    - {x: 0.81172, y: 0.54115}
+    - {x: 0.90755, y: 0.57497}
+    - {x: 0.91601, y: 0.54115}
+  _gateCount: 2

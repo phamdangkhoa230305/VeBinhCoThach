@@ -1,0 +1,24 @@
+{
+  "archive": "dependencies/docker/ve-binh-api-cpu.tar.gz",
+  "bytes": 397223703,
+  "sha256": "cf229d5aabab0bc041279a6095fdf9f67e07f8c6d610b5cba5aa70d68598968d",
+  "images": [
+    {
+      "tags": [
+        "ve-binh-co-thach-cnm-api:latest"
+      ],
+      "id": "sha256:f3f9b0f9b549fb301085f6b4ee85259d3ec6cec4bde6d1badd0047ccca93d917",
+      "architecture": "amd64",
+      "os": "linux"
+    },
+    {
+      "tags": [
+        "python:3.10-slim"
+      ],
+      "id": "sha256:6ff506466f8b1e981719b468cc0023b8ef000b983cdec0eafe119d01f379e31d",
+      "architecture": "amd64",
+      "os": "linux"
+    }
+  ],
+  "includesTrainedModel": false
+}

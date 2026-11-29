@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 6446fdcc6a208fc46b90e84c54ca7cf6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3498870879010874012
+    second: frost_skill-3_0
+  - first:
+      213: -2608409222539990265
+    second: frost_skill-3_1
+  - first:
+      213: -3753971134777903196
+    second: frost_skill-3_2
+  - first:
+      213: -967012951573770888
+    second: frost_skill-3_3
+  - first:
+      213: -3956228574740644680
+    second: frost_skill-3_4
+  - first:
+      213: 6828674081703648888
+    second: frost_skill-3_5
+  - first:
+      213: -7172930937798923504
+    second: frost_skill-3_6
+  - first:
+      213: 3734140219700125905
+    second: frost_skill-3_7
+  - first:
+      213: -4260072168992766296
+    second: frost_skill-3_8
+  - first:
+      213: -5158625138932271862
+    second: frost_skill-3_9
+  - first:
+      213: 1715894343510967234
+    second: frost_skill-3_10
+  - first:
+      213: -1603405880653125373
+    second: frost_skill-3_11
+  - first:
+      213: 4968834525486702918
+    second: frost_skill-3_12
+  - first:
+      213: 4266763503155170050
+    second: frost_skill-3_13
+  - first:
+      213: -3012948236477308051
+    second: frost_skill-3_14
+  - first:
+      213: -3068794786399030231
+    second: frost_skill-3_15
+  - first:
+      213: 1850234298893671833
+    second: frost_skill-3_16
+  - first:
+      213: 1733472063878616165
+    second: frost_skill-3_17
+  - first:
+      213: -7413722793119952471
+    second: frost_skill-3_18
+  - first:
+      213: -4648196460242884955
+    second: frost_skill-3_19
+  - first:
+      213: -9072173456821378
+    second: frost_skill-3_20
+  - first:
+      213: 7684689630818127076
+    second: frost_skill-3_21
+  - first:
+      213: -8093754523841975109
+    second: frost_skill-3_22
+  - first:
+      213: -877150926101321792
+    second: frost_skill-3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost_skill-3_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d199d2973817fc0800000000000000
+      internalID: -3498870879010874012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_1
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ba6adc1a11dcbd0800000000000000
+      internalID: -2608409222539990265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a73e7e642737ebc0800000000000000
+      internalID: -3753971134777903196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_3
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d4e3018da7492f0800000000000000
+      internalID: -967012951573770888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_4
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc75508217a819c0800000000000000
+      internalID: -3956228574740644680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_5
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 1371
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87edcdeb5e254ce50800000000000000
+      internalID: 6828674081703648888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 923
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01be51ed051a47c90800000000000000
+      internalID: -7172930937798923504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_7
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 923
+        width: 209
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0a9b8deb452d330800000000000000
+      internalID: 3734140219700125905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_8
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 923
+        width: 209
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a688a1eeee21e4c0800000000000000
+      internalID: -4260072168992766296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_9
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 923
+        width: 210
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05ba8884c1e868b0800000000000000
+      internalID: -5158625138932271862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 923
+        width: 209
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3c21170d410d710800000000000000
+      internalID: 1715894343510967234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_11
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 923
+        width: 209
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309e5e4c8de8fb9e0800000000000000
+      internalID: -1603405880653125373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_12
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 475
+        width: 209
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641e457cca8d4f440800000000000000
+      internalID: 4968834525486702918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_13
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 475
+        width: 209
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b4a22ccc6963b30800000000000000
+      internalID: 4266763503155170050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_14
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 475
+        width: 208
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63612eca8bdf26d0800000000000000
+      internalID: -3012948236477308051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_15
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 475
+        width: 185
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9247d14a6637965d0800000000000000
+      internalID: -3068794786399030231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_16
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 475
+        width: 184
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d1dc8ba4a5da910800000000000000
+      internalID: 1850234298893671833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_17
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 475
+        width: 184
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5645c8368a78e0810800000000000000
+      internalID: 1733472063878616165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 27
+        width: 185
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a15ed4366a2d1990800000000000000
+      internalID: -7413722793119952471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_19
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 27
+        width: 185
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6aef452f94e7fb0800000000000000
+      internalID: -4648196460242884955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_20
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 27
+        width: 186
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73f3c308e4cfdff0800000000000000
+      internalID: -9072173456821378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_21
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 27
+        width: 187
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecca06018085aa60800000000000000
+      internalID: 7684689630818127076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_22
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 27
+        width: 186
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc2033a4253daf80800000000000000
+      internalID: -8093754523841975109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_skill-3_23
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 27
+        width: 185
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7635b41ebb3d3f0800000000000000
+      internalID: -877150926101321792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost_skill-3_0: -3498870879010874012
+      frost_skill-3_1: -2608409222539990265
+      frost_skill-3_10: 1715894343510967234
+      frost_skill-3_11: -1603405880653125373
+      frost_skill-3_12: 4968834525486702918
+      frost_skill-3_13: 4266763503155170050
+      frost_skill-3_14: -3012948236477308051
+      frost_skill-3_15: -3068794786399030231
+      frost_skill-3_16: 1850234298893671833
+      frost_skill-3_17: 1733472063878616165
+      frost_skill-3_18: -7413722793119952471
+      frost_skill-3_19: -4648196460242884955
+      frost_skill-3_2: -3753971134777903196
+      frost_skill-3_20: -9072173456821378
+      frost_skill-3_21: 7684689630818127076
+      frost_skill-3_22: -8093754523841975109
+      frost_skill-3_23: -877150926101321792
+      frost_skill-3_3: -967012951573770888
+      frost_skill-3_4: -3956228574740644680
+      frost_skill-3_5: 6828674081703648888
+      frost_skill-3_6: -7172930937798923504
+      frost_skill-3_7: 3734140219700125905
+      frost_skill-3_8: -4260072168992766296
+      frost_skill-3_9: -5158625138932271862
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

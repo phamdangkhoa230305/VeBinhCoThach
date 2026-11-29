@@ -1,0 +1,7 @@
+{
+  "name": "VeBinhCoThach.Editor",
+  "rootNamespace": "VeBinhCoThach.Editor",
+  "references": ["VeBinhCoThach.Runtime", "UnityEngine.UI", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.XR.ARFoundation", "Unity.XR.ARSubsystems", "Unity.XR.CoreUtils", "Unity.XR.Management", "Unity.XR.Management.Editor", "Unity.XR.ARSubsystems.Editor", "Unity.XR.ARCore.Editor"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

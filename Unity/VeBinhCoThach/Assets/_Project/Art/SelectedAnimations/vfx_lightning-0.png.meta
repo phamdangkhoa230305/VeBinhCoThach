@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 79b257f6d0dc80a4d95527b934eaa0f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6072378894079161956
+    second: vfx_lightning-0_0
+  - first:
+      213: -1458266827556431922
+    second: vfx_lightning-0_1
+  - first:
+      213: -4215861826408881185
+    second: vfx_lightning-0_2
+  - first:
+      213: 5914527454483989780
+    second: vfx_lightning-0_3
+  - first:
+      213: -6459126770742306862
+    second: vfx_lightning-0_4
+  - first:
+      213: 5359256222342526898
+    second: vfx_lightning-0_5
+  - first:
+      213: 7235193476337451969
+    second: vfx_lightning-0_6
+  - first:
+      213: -2606616446729590116
+    second: vfx_lightning-0_7
+  - first:
+      213: 505355289705873252
+    second: vfx_lightning-0_8
+  - first:
+      213: 26292342632970550
+    second: vfx_lightning-0_9
+  - first:
+      213: -4650440185086057512
+    second: vfx_lightning-0_10
+  - first:
+      213: -182570097027953836
+    second: vfx_lightning-0_11
+  - first:
+      213: -214358283777783251
+    second: vfx_lightning-0_12
+  - first:
+      213: 4871976718019706748
+    second: vfx_lightning-0_13
+  - first:
+      213: 5222003417830431993
+    second: vfx_lightning-0_14
+  - first:
+      213: 2576824608966316194
+    second: vfx_lightning-0_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_lightning-0_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 309
+        width: 244
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9905d491939abba0800000000000000
+      internalID: -6072378894079161956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 309
+        width: 244
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec753cbeb0233cbe0800000000000000
+      internalID: -1458266827556431922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 309
+        width: 244
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3e4c661004e75c0800000000000000
+      internalID: -4215861826408881185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 309
+        width: 244
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41540d2226f941250800000000000000
+      internalID: 5914527454483989780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_4
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 312
+        width: 244
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d750b68c629c56a0800000000000000
+      internalID: -6459126770742306862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_5
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 312
+        width: 244
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b73701c327ef5a40800000000000000
+      internalID: 5359256222342526898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_6
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 314
+        width: 244
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3415e0222986460800000000000000
+      internalID: 7235193476337451969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_7
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 314
+        width: 244
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aedf2f62073dbd0800000000000000
+      internalID: -2606616446729590116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 9
+        width: 244
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f784065f1630700800000000000000
+      internalID: 505355289705873252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_9
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 9
+        width: 244
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63973fe0fb86d5000800000000000000
+      internalID: 26292342632970550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_10
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 16
+        width: 244
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d36ebe6a41567fb0800000000000000
+      internalID: -4650440185086057512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_11
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 16
+        width: 244
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b4a0cc671677df0800000000000000
+      internalID: -182570097027953836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_12
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 18
+        width: 244
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a43c0d642760df0800000000000000
+      internalID: -214358283777783251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_13
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 18
+        width: 244
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fb98f130dbc9340800000000000000
+      internalID: 4871976718019706748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_14
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 6
+        width: 242
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc98afe078487840800000000000000
+      internalID: 5222003417830431993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_lightning-0_15
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 6
+        width: 242
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a01ce94458b2c320800000000000000
+      internalID: 2576824608966316194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_lightning-0_0: -6072378894079161956
+      vfx_lightning-0_1: -1458266827556431922
+      vfx_lightning-0_10: -4650440185086057512
+      vfx_lightning-0_11: -182570097027953836
+      vfx_lightning-0_12: -214358283777783251
+      vfx_lightning-0_13: 4871976718019706748
+      vfx_lightning-0_14: 5222003417830431993
+      vfx_lightning-0_15: 2576824608966316194
+      vfx_lightning-0_2: -4215861826408881185
+      vfx_lightning-0_3: 5914527454483989780
+      vfx_lightning-0_4: -6459126770742306862
+      vfx_lightning-0_5: 5359256222342526898
+      vfx_lightning-0_6: 7235193476337451969
+      vfx_lightning-0_7: -2606616446729590116
+      vfx_lightning-0_8: 505355289705873252
+      vfx_lightning-0_9: 26292342632970550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,7 @@
+Quick, Draw! Dataset, Google, Inc. CC BY 4.0.
+https://github.com/googlecreativelab/quickdraw-dataset
+https://creativecommons.org/licenses/by/4.0/
+Source: full/numpy_bitmap/{triangle,zigzag,circle}.npy
+Transformations: sample/balance, exact deduplication, stratified image split, crop/pad/resize 64x64 and normalize.
+No writer IDs in bitmaps; no Android evaluation. Three classes only. No invalid class or unknown-drawing rejection measurement.
+New symbol for wind is zigzag, replacing the earlier spiral dataset. This notebook does not update Unity.

@@ -1,0 +1,44 @@
+{
+  "sourceRevision": "approved-maps-and-ui",
+  "source": "outputs/ban-do-va-giao-dien",
+  "files": [
+    {
+      "source": "ban-do/maps/01-rung-1-cong-8-be.png",
+      "asset": "Assets/_Project/Art/ban-do/maps/01-rung-1-cong-8-be.png",
+      "sha256": "a61ce1669daf2343611f1b0e5c9348671eb0b860f0c0fad83172b0bff30ccced"
+    },
+    {
+      "source": "ban-do/maps/02-bang-2-cong-10-be.png",
+      "asset": "Assets/_Project/Art/ban-do/maps/02-bang-2-cong-10-be.png",
+      "sha256": "83a8f46bc1789f07dcc5aafab985f1211d58b37746c1a549d66acb8dae2975b7"
+    },
+    {
+      "source": "ban-do/maps/03-dam-lay-3-cong-12-be.png",
+      "asset": "Assets/_Project/Art/ban-do/maps/03-dam-lay-3-cong-12-be.png",
+      "sha256": "8cf0d80236a46d1f3d863f130629fc5987702ed8bf8b3bde0698c5286aec4968"
+    },
+    {
+      "source": "ban-do/maps/04-phao-dai-3-cong-14-be.png",
+      "asset": "Assets/_Project/Art/ban-do/maps/04-phao-dai-3-cong-14-be.png",
+      "sha256": "736152885905352fb0de7d2566dd4aa963881f950a77cc99ebce07a18d3a60ab"
+    },
+    {
+      "source": "giao-dien/assets/lau-dai-trang-chu.png",
+      "asset": "Assets/_Project/Art/giao-dien/assets/lau-dai-trang-chu.png",
+      "sha256": "c2f6e8ea197cb8bf676ff2d516ef8a0b55223b222eb1b2a4ffa9af9c29e3d5a6"
+    },
+    {
+      "source": "giao-dien/assets/logo-ve-binh-co-thach-v1.png",
+      "asset": "Assets/_Project/Art/giao-dien/assets/logo-ve-binh-co-thach-v1.png",
+      "sha256": "a03a3580a27b880c7555fc54865500eb5d98e1b9435d33c6250f7bf70fb6537d"
+    },
+    {
+      "source": "giao-dien/chon-ai/assets/the-gioi-bon-vung.png",
+      "asset": "Assets/_Project/Art/giao-dien/chon-ai/assets/the-gioi-bon-vung.png",
+      "sha256": "08de36682f3b35baa0c42e1c431828f01df596ff60824c3fec9fb9ffc7399caf"
+    }
+  ],
+  "animationManifest": "docs/selected-animation-import-manifest.json",
+  "animationViewer": "outputs/tong-hop-animation-da-chot-31-10",
+  "legacyAnimationSourcesRemoved": true
+}

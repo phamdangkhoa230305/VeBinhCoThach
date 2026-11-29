@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50aad53c0785d3841ab59952b407a11b, type: 3}
+  m_Name: Unit_archer
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.UnitDefinition
+  _id: archer
+  _displayName: "Cung th\u1EE7 Gi\xF3"
+  _category: 0
+  _clips:
+  - {fileID: 11400000, guid: 9fd7226ef2eee8f498e28feebb9b5a3d, type: 2}
+  - {fileID: 11400000, guid: af8221f8fd0a19d46bf2ef9516659172, type: 2}
+  - {fileID: 11400000, guid: 05a30dc72ac458f4bbb0135186e093ba, type: 2}
+  - {fileID: 11400000, guid: aa5c4035bd3cbda4187492c22736e5ff, type: 2}
+  _baseHealth: 100
+  _baseDamage: 10
+  _cost: 100
+  _range: 4

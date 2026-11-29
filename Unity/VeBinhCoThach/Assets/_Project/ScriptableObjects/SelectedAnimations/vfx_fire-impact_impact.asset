@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ea76833ee8d1ef4ab0f3e8e6ca8f479, type: 3}
+  m_Name: vfx_fire-impact_impact
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.SpriteClipDefinition
+  _id: vfx_fire-impact_impact
+  _frames:
+  - {fileID: -4271818330377246253, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: 5425131096446930810, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: 8156389553306828722, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: 4596854445692550797, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: 5742255484651187420, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: 5442750666808956081, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: -8739781483661945187, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  - {fileID: -664503540071170080, guid: 38bfff0cc2d81b9468d25adae307d303, type: 2}
+  _durations:
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  _loop: 0
+  _sourceReference: 140
+  _eventTimes: []
+  _emitters: []

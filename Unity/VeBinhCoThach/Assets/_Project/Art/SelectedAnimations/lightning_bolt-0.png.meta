@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: f587d9ae41caa244a806a09c0b504380
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3304412651958415089
+    second: lightning_bolt-0_0
+  - first:
+      213: -8648851128231351100
+    second: lightning_bolt-0_1
+  - first:
+      213: 5640053088121631990
+    second: lightning_bolt-0_2
+  - first:
+      213: 5809715104081950173
+    second: lightning_bolt-0_3
+  - first:
+      213: -1037402138709433949
+    second: lightning_bolt-0_4
+  - first:
+      213: 812534964212499100
+    second: lightning_bolt-0_5
+  - first:
+      213: 8182356778570138811
+    second: lightning_bolt-0_6
+  - first:
+      213: 7836119683667737778
+    second: lightning_bolt-0_7
+  - first:
+      213: 7196397904336833280
+    second: lightning_bolt-0_8
+  - first:
+      213: -7732890405071882500
+    second: lightning_bolt-0_9
+  - first:
+      213: -4280758629704871877
+    second: lightning_bolt-0_10
+  - first:
+      213: -3061153974589791852
+    second: lightning_bolt-0_11
+  - first:
+      213: -192138590680770598
+    second: lightning_bolt-0_12
+  - first:
+      213: -97839358035938774
+    second: lightning_bolt-0_13
+  - first:
+      213: -5812552906507600752
+    second: lightning_bolt-0_14
+  - first:
+      213: -340272201101963046
+    second: lightning_bolt-0_15
+  - first:
+      213: 2320172697323570663
+    second: lightning_bolt-0_16
+  - first:
+      213: -1339339903174650136
+    second: lightning_bolt-0_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightning_bolt-0_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 843
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fea947acc1abdd20800000000000000
+      internalID: 3304412651958415089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 639
+        width: 114
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cca882f8bb19f780800000000000000
+      internalID: -8648851128231351100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_2
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 639
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4b5dfb66e754e40800000000000000
+      internalID: 5640053088121631990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_3
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 639
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5b6012b1140a050800000000000000
+      internalID: 5809715104081950173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_4
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 639
+        width: 119
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a16ef050486a91f0800000000000000
+      internalID: -1037402138709433949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_5
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 639
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c928875be34b64b00800000000000000
+      internalID: 812534964212499100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_6
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 639
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4ce2c53229d8170800000000000000
+      internalID: 8182356778570138811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_7
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 639
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc3672b55d7fbc60800000000000000
+      internalID: 7836119683667737778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_8
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 639
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bcc5e04cdbed360800000000000000
+      internalID: 7196397904336833280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 319
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6f9aea5214fa490800000000000000
+      internalID: -7732890405071882500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_10
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 319
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30d04be4b0b794c0800000000000000
+      internalID: -4280758629704871877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_11
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 319
+        width: 122
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491ecc5cda89485d0800000000000000
+      internalID: -3061153974589791852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_12
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 319
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad714d248f2655df0800000000000000
+      internalID: -192138590680770598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_13
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 319
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22373b4f9764aef0800000000000000
+      internalID: -97839358035938774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_14
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 319
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c33718de9a55fa0800000000000000
+      internalID: -5812552906507600752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_15
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 319
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad090666c3c174bf0800000000000000
+      internalID: -340272201101963046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_16
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 319
+        width: 116
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5088186c8e23020800000000000000
+      internalID: 2320172697323570663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_bolt-0_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 116
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d4c54475b96de0800000000000000
+      internalID: -1339339903174650136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lightning_bolt-0_0: 3304412651958415089
+      lightning_bolt-0_1: -8648851128231351100
+      lightning_bolt-0_10: -4280758629704871877
+      lightning_bolt-0_11: -3061153974589791852
+      lightning_bolt-0_12: -192138590680770598
+      lightning_bolt-0_13: -97839358035938774
+      lightning_bolt-0_14: -5812552906507600752
+      lightning_bolt-0_15: -340272201101963046
+      lightning_bolt-0_16: 2320172697323570663
+      lightning_bolt-0_17: -1339339903174650136
+      lightning_bolt-0_2: 5640053088121631990
+      lightning_bolt-0_3: 5809715104081950173
+      lightning_bolt-0_4: -1037402138709433949
+      lightning_bolt-0_5: 812534964212499100
+      lightning_bolt-0_6: 8182356778570138811
+      lightning_bolt-0_7: 7836119683667737778
+      lightning_bolt-0_8: 7196397904336833280
+      lightning_bolt-0_9: -7732890405071882500
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

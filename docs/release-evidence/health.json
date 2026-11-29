@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "serviceVersion": "0.2.0-gesture-three-class",
+  "modelReady": true,
+  "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+  "labels": [
+    "meteor",
+    "wind",
+    "barrier"
+  ],
+  "confidenceThreshold": 0.55
+}

@@ -1,0 +1,990 @@
+{
+  "scope": "Project dependency archives; installed applications and trained weights are not included",
+  "totalFiles": 193,
+  "totalBytes": 1670144013,
+  "groups": {
+    "dependencies/docker": {
+      "files": 1,
+      "bytes": 397223703
+    },
+    "dependencies/python/linux-cp310": {
+      "files": 60,
+      "bytes": 340151055
+    },
+    "dependencies/python/windows-cp310": {
+      "files": 62,
+      "bytes": 452370857
+    },
+    "dependencies/unity": {
+      "files": 70,
+      "bytes": 480398398
+    }
+  },
+  "files": [
+    {
+      "path": "dependencies/docker/ve-binh-api-cpu.tar.gz",
+      "bytes": 397223703,
+      "sha256": "cf229d5aabab0bc041279a6095fdf9f67e07f8c6d610b5cba5aa70d68598968d"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/absl_py-2.5.1-py3-none-any.whl",
+      "bytes": 137673,
+      "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/annotated_doc-0.0.5-py3-none-any.whl",
+      "bytes": 5302,
+      "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/annotated_types-0.8.0-py3-none-any.whl",
+      "bytes": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/anyio-4.15.1-py3-none-any.whl",
+      "bytes": 132079,
+      "sha256": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/astunparse-1.6.3-py2.py3-none-any.whl",
+      "bytes": 12732,
+      "sha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/certifi-2026.10.19-py3-none-any.whl",
+      "bytes": 136464,
+      "sha256": "42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 271105,
+      "sha256": "8a893cc101149f80a653f82062ebc95b34525a2614382e1da5458fe7c6997249"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/click-8.5.0-py3-none-any.whl",
+      "bytes": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/colorama-0.4.6-py2.py3-none-any.whl",
+      "bytes": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/exceptiongroup-1.3.1-py3-none-any.whl",
+      "bytes": 16740,
+      "sha256": "a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/fastapi-0.161.0-py3-none-any.whl",
+      "bytes": 149008,
+      "sha256": "843d71746b18a3349e2c0b56993631788e6d89381c1973d7d8f4aa098f623ecb"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "bytes": 26661,
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/gast-0.7.0-py3-none-any.whl",
+      "bytes": 22966,
+      "sha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/google_pasta-0.2.0-py3-none-any.whl",
+      "bytes": 57471,
+      "sha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/grpcio-1.84.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 7151717,
+      "sha256": "4aaf596ea35c7d022a3bfe0402cdee30d86c6ccea2b6fbbe03d1e4826cc7179c"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+      "bytes": 5065352,
+      "sha256": "8975273c2c5921c25700193b408e28d6bdd0111c37468b2d4e25dcec4cd1d84d"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/httpcore-1.0.9-py3-none-any.whl",
+      "bytes": 78784,
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/httpx-0.28.1-py3-none-any.whl",
+      "bytes": 73517,
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/idna-3.20-py3-none-any.whl",
+      "bytes": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/iniconfig-2.3.1-py3-none-any.whl",
+      "bytes": 7552,
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/keras-3.12.4-py3-none-any.whl",
+      "bytes": 2054296,
+      "sha256": "5570a3136a202ce1ea3956a697f3b085d2ab22e1102742cb22a3c6039c8db38e"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl",
+      "bytes": 24515943,
+      "sha256": "c533091d8a3bbf7460a00cb6c1a71da93bffe148f172c7d03b1c31fbf8aa2a0b"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/markdown-3.10.3-py3-none-any.whl",
+      "bytes": 110757,
+      "sha256": "fa6c92a00a4a3c98b22728c64a935ae1928250ae65058a6ded814d2cc29a4cea"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/markdown_it_py-4.2.0-py3-none-any.whl",
+      "bytes": 91687,
+      "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 20712,
+      "sha256": "d1aca03ede943eb80ab3d63bb082c84b7aab85ea83bd0fd0c200260945fb49d9"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/mdurl-0.1.2-py3-none-any.whl",
+      "bytes": 9979,
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/ml_dtypes-0.6.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 412036,
+      "sha256": "6ec0d244a5bba12239025389ad88bbfb45f9f10e25ab4f678e9a4768ebd47532"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/namex-0.1.0-py3-none-any.whl",
+      "bytes": 5905,
+      "sha256": "e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/numpy-2.1.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 16328151,
+      "sha256": "78574ac2d1a4a02421f25da9559850d59457bac82f2b8d7a44fe83a64f770098"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/opentelemetry_api-1.45.1-py3-none-any.whl",
+      "bytes": 60256,
+      "sha256": "b31553efa588ae44bc306f863c785c5333a9ecc091248c6ee68b4b6c87fdedfb"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/opt_einsum-3.4.0-py3-none-any.whl",
+      "bytes": 71932,
+      "sha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/optree-0.20.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 452465,
+      "sha256": "4fcebed2ae8ff91dafc958e554bfde0e0ce3974d869eeb75da14b984854b6ce2"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/packaging-26.3-py3-none-any.whl",
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pillow-11.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 6631840,
+      "sha256": "4445fa62e15936a028672fd48c4c11a66d641d2c05726c7ec1f8ba6a572036ae"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pluggy-1.7.0-py3-none-any.whl",
+      "bytes": 27082,
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl",
+      "bytes": 320478,
+      "sha256": "e3387f44798ac1106af0233c04fb8abf543772ff241169946f698b3a9a3d3ab9"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pydantic-2.14.1-py3-none-any.whl",
+      "bytes": 488106,
+      "sha256": "9195d967ec791692a04438115466764fb8b9a27b31f14a760437694f40d6b454"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pydantic_core-2.50.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 2160719,
+      "sha256": "f77ac30b19221cd9bd3fcfa3d4614eff93140d0572ab730cded17b64adca05f3"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/pytest-9.1.1-py3-none-any.whl",
+      "bytes": 386536,
+      "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/python_multipart-0.0.32-py3-none-any.whl",
+      "bytes": 30042,
+      "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/requests-2.34.2-py3-none-any.whl",
+      "bytes": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/rich-15.0.0-py3-none-any.whl",
+      "bytes": 310654,
+      "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/six-1.17.0-py2.py3-none-any.whl",
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/starlette-1.7.0-py3-none-any.whl",
+      "bytes": 78980,
+      "sha256": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/tensorboard-2.19.0-py3-none-any.whl",
+      "bytes": 5503412,
+      "sha256": "5e71b98663a641a7ce8a6e70b0be8e1a4c0c45d48760b076383ac4755c35b9a0"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl",
+      "bytes": 6590363,
+      "sha256": "ef687163c24185ae9754ed5650eb5bc4d84ff257aabdc33f0cc6f74d8ba54530"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/tensorflow_cpu-2.19.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 251646933,
+      "sha256": "cee5a939ea29a3cef229baf696e58fcb03537063a217764feaaa409addf1f251"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/tensorflow_io_gcs_filesystem-0.37.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 5085736,
+      "sha256": "9679b36e3a80921876f31685ab6f7270f3411a4cc51bc2847e80d0e4b5291e27"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/termcolor-3.3.0-py3-none-any.whl",
+      "bytes": 7734,
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/tomli-2.5.0-py3-none-any.whl",
+      "bytes": 14765,
+      "sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/typing_inspection-0.4.4-py3-none-any.whl",
+      "bytes": 14750,
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/urllib3-2.8.0-py3-none-any.whl",
+      "bytes": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/uvicorn-0.54.0-py3-none-any.whl",
+      "bytes": 87427,
+      "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/werkzeug-3.1.9-py3-none-any.whl",
+      "bytes": 228700,
+      "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/wheel-0.48.0-py3-none-any.whl",
+      "bytes": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+    },
+    {
+      "path": "dependencies/python/linux-cp310/wrapt-2.5.1-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 231346,
+      "sha256": "016602dd8827d190280a707c5e67f9a80038f54bac1782cc8ff68a2a16c618bc"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/absl_py-2.5.1-py3-none-any.whl",
+      "bytes": 137673,
+      "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/annotated_doc-0.0.5-py3-none-any.whl",
+      "bytes": 5302,
+      "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/annotated_types-0.8.0-py3-none-any.whl",
+      "bytes": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/anyio-4.15.1-py3-none-any.whl",
+      "bytes": 132079,
+      "sha256": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/astunparse-1.6.3-py2.py3-none-any.whl",
+      "bytes": 12732,
+      "sha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/certifi-2026.10.19-py3-none-any.whl",
+      "bytes": 136464,
+      "sha256": "42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/charset_normalizer-3.5.2-cp310-cp310-win_amd64.whl",
+      "bytes": 215446,
+      "sha256": "1461ac396c4fdb983a675f20aa555624f0ee18ac83d832b9244ffff3d8055275"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/click-8.5.0-py3-none-any.whl",
+      "bytes": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/colorama-0.4.6-py2.py3-none-any.whl",
+      "bytes": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/exceptiongroup-1.3.1-py3-none-any.whl",
+      "bytes": 16740,
+      "sha256": "a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/fastapi-0.161.0-py3-none-any.whl",
+      "bytes": 149008,
+      "sha256": "843d71746b18a3349e2c0b56993631788e6d89381c1973d7d8f4aa098f623ecb"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "bytes": 26661,
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/gast-0.7.0-py3-none-any.whl",
+      "bytes": 22966,
+      "sha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/google_pasta-0.2.0-py3-none-any.whl",
+      "bytes": 57471,
+      "sha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/grpcio-1.84.1-cp310-cp310-win_amd64.whl",
+      "bytes": 5223494,
+      "sha256": "d82bfc0cc4e9120a52f7657caa6af1727a79093612bd7e91a8444a29e4df21de"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/h5py-3.16.0-cp310-cp310-win_amd64.whl",
+      "bytes": 3183639,
+      "sha256": "bdef06507725b455fccba9c16529121a5e1fbf56aa375f7d9713d9e8ff42454d"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/httpcore-1.0.9-py3-none-any.whl",
+      "bytes": 78784,
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/httpx-0.28.1-py3-none-any.whl",
+      "bytes": 73517,
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/idna-3.20-py3-none-any.whl",
+      "bytes": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/iniconfig-2.3.1-py3-none-any.whl",
+      "bytes": 7552,
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/keras-3.12.4-py3-none-any.whl",
+      "bytes": 2054296,
+      "sha256": "5570a3136a202ce1ea3956a697f3b085d2ab22e1102742cb22a3c6039c8db38e"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/libclang-18.1.1-py2.py3-none-win_amd64.whl",
+      "bytes": 26415083,
+      "sha256": "4dd2d3b82fab35e2bf9ca717d7b63ac990a3519c7e312f19fa8e86dcc712f7fb"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/markdown-3.10.3-py3-none-any.whl",
+      "bytes": 110757,
+      "sha256": "fa6c92a00a4a3c98b22728c64a935ae1928250ae65058a6ded814d2cc29a4cea"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/markdown_it_py-4.2.0-py3-none-any.whl",
+      "bytes": 91687,
+      "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/markupsafe-3.0.4-cp310-cp310-win_amd64.whl",
+      "bytes": 14329,
+      "sha256": "5c22873ad1f0532ba40fa1727f3c0fc1bbbaab6d373d4cbe3f0dc74b2e2521c7"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/mdurl-0.1.2-py3-none-any.whl",
+      "bytes": 9979,
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/ml_dtypes-0.6.0-cp310-cp310-win_amd64.whl",
+      "bytes": 433668,
+      "sha256": "03ce583adfce34ad33aa9e1fc7a8344dcf90ea776cc4ef0e5a48d4eae84e5d20"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/namex-0.1.0-py3-none-any.whl",
+      "bytes": 5905,
+      "sha256": "e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/numpy-2.1.3-cp310-cp310-win_amd64.whl",
+      "bytes": 12864165,
+      "sha256": "ecc76a9ba2911d8d37ac01de72834d8849e55473457558e12995f4cd53e778e0"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/opentelemetry_api-1.45.1-py3-none-any.whl",
+      "bytes": 60256,
+      "sha256": "b31553efa588ae44bc306f863c785c5333a9ecc091248c6ee68b4b6c87fdedfb"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/opt_einsum-3.4.0-py3-none-any.whl",
+      "bytes": 71932,
+      "sha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/optree-0.20.0-cp310-cp310-win_amd64.whl",
+      "bytes": 548037,
+      "sha256": "009e77bc761100903b45ace3124e073b4936594f5ada106578a4dcc73176a0e0"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/packaging-26.3-py3-none-any.whl",
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pillow-11.3.0-cp310-cp310-win_amd64.whl",
+      "bytes": 6985988,
+      "sha256": "19d2ff547c75b8e3ff46f4d9ef969a06c30ab2d4263a9e287733aa8b2429ce8f"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pip-23.0.1-py3-none-any.whl",
+      "bytes": 2055563,
+      "sha256": "236bcb61156d76c4b8a05821b988c7b8c35bf0da28a4b614e8d6ab5212c25c6f"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pluggy-1.7.0-py3-none-any.whl",
+      "bytes": 27082,
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/protobuf-5.29.6-cp310-abi3-win_amd64.whl",
+      "bytes": 435175,
+      "sha256": "7e6ad413275be172f67fdee0f43484b6de5a904cc1c3ea9804cb6fe2ff366eda"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pydantic-2.14.1-py3-none-any.whl",
+      "bytes": 488106,
+      "sha256": "9195d967ec791692a04438115466764fb8b9a27b31f14a760437694f40d6b454"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pydantic_core-2.50.1-cp310-cp310-win_amd64.whl",
+      "bytes": 2179366,
+      "sha256": "2eedf82ee4753cdab8e50044c6bd569577eebc3859b11fecf4eb9223761ff966"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/pytest-9.1.1-py3-none-any.whl",
+      "bytes": 386536,
+      "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/python_multipart-0.0.32-py3-none-any.whl",
+      "bytes": 30042,
+      "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/requests-2.34.2-py3-none-any.whl",
+      "bytes": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/rich-15.0.0-py3-none-any.whl",
+      "bytes": 310654,
+      "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/setuptools-65.5.0-py3-none-any.whl",
+      "bytes": 1232695,
+      "sha256": "f62ea9da9ed6289bfe868cd6845968a2c854d1427f8548d52cae02a42b4f0356"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/six-1.17.0-py2.py3-none-any.whl",
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/starlette-1.7.0-py3-none-any.whl",
+      "bytes": 78980,
+      "sha256": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/tensorboard-2.19.0-py3-none-any.whl",
+      "bytes": 5503412,
+      "sha256": "5e71b98663a641a7ce8a6e70b0be8e1a4c0c45d48760b076383ac4755c35b9a0"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/tensorboard_data_server-0.7.2-py3-none-any.whl",
+      "bytes": 2356,
+      "sha256": "7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/tensorflow-2.19.0-cp310-cp310-win_amd64.whl",
+      "bytes": 375723719,
+      "sha256": "d3f47452246bd08902f0c865d3839fa715f1738d801d256934b943aa21c5a1d2"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/tensorflow_io_gcs_filesystem-0.31.0-cp310-cp310-win_amd64.whl",
+      "bytes": 1486315,
+      "sha256": "961353b38c76471fa296bb7d883322c66b91415e7d47087236a6706db3ab2758"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/termcolor-3.3.0-py3-none-any.whl",
+      "bytes": 7734,
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/tomli-2.5.0-py3-none-any.whl",
+      "bytes": 14765,
+      "sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/typing_inspection-0.4.4-py3-none-any.whl",
+      "bytes": 14750,
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/urllib3-2.8.0-py3-none-any.whl",
+      "bytes": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/uvicorn-0.54.0-py3-none-any.whl",
+      "bytes": 87427,
+      "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/werkzeug-3.1.9-py3-none-any.whl",
+      "bytes": 228700,
+      "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/wheel-0.48.0-py3-none-any.whl",
+      "bytes": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+    },
+    {
+      "path": "dependencies/python/windows-cp310/wrapt-2.5.1-cp310-cp310-win_amd64.whl",
+      "bytes": 105660,
+      "sha256": "fc0eb73b450b53950b7879ac7642889c82918d17bd2d877fd7270348dfd5550c"
+    },
+    {
+      "path": "dependencies/unity/com.coplaydev.unity-mcp-10.3.0.tgz",
+      "bytes": 753024,
+      "sha256": "27d5aa40266c271a0b5de14905f418618fcb6b884235b54c715d37742d0ad8bb"
+    },
+    {
+      "path": "dependencies/unity/com.unity.2d.animation-16.0.1.tgz",
+      "bytes": 29152955,
+      "sha256": "c5b793eb5e45b8cfa6b41de39168296412748f12f399d375a2040e5b95225fa3"
+    },
+    {
+      "path": "dependencies/unity/com.unity.2d.common-15.0.0.tgz",
+      "bytes": 2157980,
+      "sha256": "0950257f6d66fa5ab8af86aef87e3c9800c0b138235af07df28da9e390198f91"
+    },
+    {
+      "path": "dependencies/unity/com.unity.2d.sprite-1.0.0.tgz",
+      "bytes": 224174,
+      "sha256": "0beb0647c894d95520625bc403c208ccc2f8996b046f9ed342f038343f8cd7de"
+    },
+    {
+      "path": "dependencies/unity/com.unity.2d.tilemap-1.0.0.tgz",
+      "bytes": 258404,
+      "sha256": "1940019807f09e04ce78807ca6389523fa64543fe11976a86ed8be066a44d07c"
+    },
+    {
+      "path": "dependencies/unity/com.unity.2d.tilemap.extras-9.0.1.tgz",
+      "bytes": 6352910,
+      "sha256": "0432b429d8e36448cf818d7902299a744e07feb5c6e20fc29ae3ab7263c0ea89"
+    },
+    {
+      "path": "dependencies/unity/com.unity.burst-2.0.0.tgz",
+      "bytes": 1315,
+      "sha256": "2fae07d4f9067ae46660d86431f3e03165b76364dcc0b4400c93cf5744bb1ede"
+    },
+    {
+      "path": "dependencies/unity/com.unity.collections-6.6.0.tgz",
+      "bytes": 875645,
+      "sha256": "8ee05459728adbc047f4edbf27d38dc32a7dfc3687a7aa0f9793d14a3ddf6e73"
+    },
+    {
+      "path": "dependencies/unity/com.unity.editorcoroutines-6.6.0.tgz",
+      "bytes": 9020,
+      "sha256": "3300d71ae3cf08720a40de8f64a546876a184e1b93245d66974e38666f19d2fd"
+    },
+    {
+      "path": "dependencies/unity/com.unity.ext.nunit-2.1.0.tgz",
+      "bytes": 136607,
+      "sha256": "22a09fccef524205d2f977b0ce6b70091e14c41eb7173cf7c10ec9c24d63f6da"
+    },
+    {
+      "path": "dependencies/unity/com.unity.graph-authoring-1.0.0.tgz",
+      "bytes": 27010,
+      "sha256": "05e8c285996f8f8f5b00d79039efa59a144aae6cec28393aa9c515f9258e6c5d"
+    },
+    {
+      "path": "dependencies/unity/com.unity.ide.rider-3.0.38.tgz",
+      "bytes": 164986,
+      "sha256": "3bf299329fda12b0129eb1d20af608a73482346e38265cea3511ea3f2226e972"
+    },
+    {
+      "path": "dependencies/unity/com.unity.ide.visualstudio-2.0.26.tgz",
+      "bytes": 888158,
+      "sha256": "9b125b31cecb9e28e190763926776255e8c0d480a2f74076334d7571e19af576"
+    },
+    {
+      "path": "dependencies/unity/com.unity.inputsystem-1.20.0.tgz",
+      "bytes": 15036147,
+      "sha256": "7f1050d80b8771ad2d3405972b1e222d4fa4fb409521521020d1eae341bd95e5"
+    },
+    {
+      "path": "dependencies/unity/com.unity.mathematics-1.4.0.tgz",
+      "bytes": 8669,
+      "sha256": "8e80c20b01c6f14087c5e530e97f198c957f951ea2a667051583d77088446b55"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.accessibility-1.0.0.tgz",
+      "bytes": 744,
+      "sha256": "5d2610ffb20381df69d649e05d8613bdb7f2ae3dbf02a4f46f8e21255dde1b0e"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.adaptiveperformance-1.0.0.tgz",
+      "bytes": 769,
+      "sha256": "056a4c3e668ac53767d56f8ba3a1ba4a235b34904dbf35fb8957965674ea552d"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.ai-1.0.0.tgz",
+      "bytes": 698,
+      "sha256": "2a630916ecc012196d4d1635f5be27732c1fd6905f9f43ab96bf593f7a687749"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.androidjni-1.0.0.tgz",
+      "bytes": 729,
+      "sha256": "2fb3019ca1c7e2567e9cd60413a746b2ba8277e5f4c9c5fa7bf22bf856c5cd03"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.animation-1.0.0.tgz",
+      "bytes": 711,
+      "sha256": "92b84de1716534b0f9f018b8e75da804fde256829caae89dc24fe65be0cac2ff"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.assetbundle-1.0.0.tgz",
+      "bytes": 731,
+      "sha256": "62bdb536fa511bbefce1a827074ae3c4ff3ff7e80c209412f30644f1d6539950"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.audio-1.0.0.tgz",
+      "bytes": 702,
+      "sha256": "4fc305a800657e4947e7052942b91a584e229ba4cc35ed2610a65102e52c5383"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.cloth-1.0.0.tgz",
+      "bytes": 724,
+      "sha256": "3e985aeffdd3d39ba5ccc604a7cad1ec1ead8b92f49f0bd47f0581b30eedeec2"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.director-1.0.0.tgz",
+      "bytes": 722,
+      "sha256": "d7dfbe89461eee484a37ecbc196870b966545f350836de17a6c485e29239e7f8"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.hierarchycore-1.0.0.tgz",
+      "bytes": 724,
+      "sha256": "5d98f04079ac2c397b861fc0d63ad4558448c5c9a34320a93aeab9487d844c5c"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.imageconversion-1.0.0.tgz",
+      "bytes": 751,
+      "sha256": "d5baff0ba4d8174d1cf559027d88ad4d3ada13c388a32805e49c14829474d56d"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.imgui-1.0.0.tgz",
+      "bytes": 746,
+      "sha256": "a6ada61347d028c11e9997c5f53e6a1c28a7de4bd5747d24b015adc48f7772c0"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.jsonserialize-1.0.0.tgz",
+      "bytes": 751,
+      "sha256": "09c2a90b04cfb86642a42b362147e5a4824ad1cb38b0665e21abc09823949737"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.particlesystem-1.0.0.tgz",
+      "bytes": 719,
+      "sha256": "4de427f51096f7bcdf74a35faf3d52c9b469a3ca532ac5d56c78c406b5a61aba"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.physics-1.0.0.tgz",
+      "bytes": 701,
+      "sha256": "d178826bfa85478dd07f01195022830b96a7518f8d4c59f580ec7a74ebbb3563"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.physics2d-1.0.0.tgz",
+      "bytes": 721,
+      "sha256": "2f4364b99cf6bcee7a5481cbeef1da6a223c299012e629d3367fa7d74547e341"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.physicscore2d-1.0.0.tgz",
+      "bytes": 729,
+      "sha256": "00b04fa1d230b24c8c95c25b482c4a9b30e2576585068277a6fd91e2c0f6b9b6"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.screencapture-1.0.0.tgz",
+      "bytes": 749,
+      "sha256": "b9b2df51614812c4a2898b8a626a77d089a9f4857884401d872fec21aa166a58"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.subsystems-1.0.0.tgz",
+      "bytes": 749,
+      "sha256": "4fa8d5a7c3e4db4586a48be86595710b6b1a4ed40313b7c20b163301ea8a7331"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.terrain-1.0.0.tgz",
+      "bytes": 732,
+      "sha256": "3470923d90e3a7e29aae71ebc2607f2f0eda44d5d207d6ead3e4373810a270f7"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.terrainphysics-1.0.0.tgz",
+      "bytes": 754,
+      "sha256": "9665e5ce052980d4647db424d8a7ff2972c3aa9baab41fc250a84b49d7fcd6d3"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.tetgen-1.0.0.tgz",
+      "bytes": 737,
+      "sha256": "3a9b39406e7df6d83d945e4799deefa5d67d439bdc786858975fa6d29c59c061"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.tilemap-1.0.0.tgz",
+      "bytes": 711,
+      "sha256": "81cc9d95bef0db7c6b9837eef9dcd96b4f83ae14534943eccabdf3ab1e85ced2"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.timelinefoundation-1.0.0.tgz",
+      "bytes": 657,
+      "sha256": "7a89cc817b8cd758904eb75c04e552dce21f6f261e2ce5913d880b7b3a5b1144"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.ui-1.0.0.tgz",
+      "bytes": 715,
+      "sha256": "de055dc75a057bc8b3edc101bf44e77d27d8836cd9847b4b03a40abb27fcbdd1"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.uielements-1.0.0.tgz",
+      "bytes": 801,
+      "sha256": "0cb1aebfd5554ea569532a0520b2a60767da2db8e6943b2416a36ba0fabac2b5"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.umbra-1.0.0.tgz",
+      "bytes": 712,
+      "sha256": "f90f64b571aad959bf129570ba3d2b93d1e5dc37847f4fa9a058e7f5b2dcb399"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unityanalytics-1.0.0.tgz",
+      "bytes": 664,
+      "sha256": "f4b76442729533fe396413b23b3a25e84d4214248fc7926eb4d5f4dda2f79a3d"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unitywebrequest-1.0.0.tgz",
+      "bytes": 735,
+      "sha256": "51b3e407088581196c9fa426e30dd1add9123abf05cfc5c5937ef8e3d65c5daf"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unitywebrequestassetbundle-1.0.0.tgz",
+      "bytes": 827,
+      "sha256": "c8fc5911bf0565c4377093bb7e122c0c376f55d0ef6f64cb25526289a4394488"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unitywebrequestaudio-1.0.0.tgz",
+      "bytes": 777,
+      "sha256": "409bc9606bedf7739f42db6e0a2a7e44f05dd570d73acbb4b6971f2843404b26"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unitywebrequesttexture-1.0.0.tgz",
+      "bytes": 818,
+      "sha256": "6a729d3b174627a3de0761bfa5899115d96a92bc706e3df6f964a5a493c0db92"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.unitywebrequestwww-1.0.0.tgz",
+      "bytes": 832,
+      "sha256": "b1ab626e83dc35724af93f04046c075e634d8e4bf8bfe87755cbb533044796e1"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.vectorgraphics-1.0.0.tgz",
+      "bytes": 668,
+      "sha256": "3d95e39dabcd211bf42d16555a5977a87f82217664fdd21f9d29994fcb47680d"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.vehicles-1.0.0.tgz",
+      "bytes": 739,
+      "sha256": "e03638408044fe135397a6a90df1dde004d7516f538d5161d32da18066fca497"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.video-1.0.0.tgz",
+      "bytes": 736,
+      "sha256": "dd6fd770295943904b2a9f346760371a38e915a0713756c60e750bf4d5a30a01"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.wind-1.0.0.tgz",
+      "bytes": 734,
+      "sha256": "d49cae739b5faf766df0fbed39f760d6bbc549939209eef6078cc78178e71458"
+    },
+    {
+      "path": "dependencies/unity/com.unity.modules.xr-1.0.0.tgz",
+      "bytes": 751,
+      "sha256": "84efedd36629b5d1ca6d76df8f3be1a0a650d3e8c6318ac753235fb90691eaa6"
+    },
+    {
+      "path": "dependencies/unity/com.unity.nuget.mono-cecil-1.11.6.tgz",
+      "bytes": 263220,
+      "sha256": "42a0d6a5b17948d960fdb07552995c35f974d33c960d1c0bd8689e751da7cd60"
+    },
+    {
+      "path": "dependencies/unity/com.unity.nuget.newtonsoft-json-3.2.2.tgz",
+      "bytes": 1815304,
+      "sha256": "5db19a6ec4478ab974922d155aa32b952bc34abadaa78afc7973cf049b62db41"
+    },
+    {
+      "path": "dependencies/unity/com.unity.profiling.core-1.0.3.tgz",
+      "bytes": 461286,
+      "sha256": "8cfdeb53057b01723c7e39529cdb2682ed2672e8b6482f194b1dda24a04bae10"
+    },
+    {
+      "path": "dependencies/unity/com.unity.render-pipelines.core-17.6.0.tgz",
+      "bytes": 21402273,
+      "sha256": "1798dd4a1c94c5fe656729c507f43b4da06846e696941f59925e5a681036f6f7"
+    },
+    {
+      "path": "dependencies/unity/com.unity.render-pipelines.universal-17.6.0.tgz",
+      "bytes": 36476850,
+      "sha256": "7a265d8050ee49ebdd943d1944262457f2b01333d92edcbbd55dc49a327588c3"
+    },
+    {
+      "path": "dependencies/unity/com.unity.render-pipelines.universal-config-17.6.0.tgz",
+      "bytes": 4010,
+      "sha256": "65e546ee1a4b2eba6cd45de10bb112c08b07f7b6bd2adaca322594f69c705042"
+    },
+    {
+      "path": "dependencies/unity/com.unity.searcher-4.9.5.tgz",
+      "bytes": 1136525,
+      "sha256": "8f46f2a1094539a64eaae7716af574693398571929bf2f39c1b6cb901c376e08"
+    },
+    {
+      "path": "dependencies/unity/com.unity.shadergraph-17.6.0.tgz",
+      "bytes": 241866955,
+      "sha256": "3d1287e95a5b753941fd87abd2ce998d363f7cd8084847f1b58bada717422f23"
+    },
+    {
+      "path": "dependencies/unity/com.unity.test-framework-1.8.0.tgz",
+      "bytes": 272864,
+      "sha256": "67e060f9ccab73739771384e822cfe7c60fc4385ed2e83f6ecb4cdd061fa1b41"
+    },
+    {
+      "path": "dependencies/unity/com.unity.test-framework.performance-6.6.0.tgz",
+      "bytes": 455832,
+      "sha256": "135eceac4463544980aeaba96d1dd2dc0eeab7d67e7dd24b95a654ad067598f9"
+    },
+    {
+      "path": "dependencies/unity/com.unity.timeline-6.6.0.tgz",
+      "bytes": 22657663,
+      "sha256": "63211d2973753a92a62f7024c13784d8cce7b895b9460c1c3b3ca6c4845e2c05"
+    },
+    {
+      "path": "dependencies/unity/com.unity.ugui-2.6.0.tgz",
+      "bytes": 18524233,
+      "sha256": "96602181910858de06811c00a37de33469ec911daa4d18d18f7e3ed959782376"
+    },
+    {
+      "path": "dependencies/unity/com.unity.xr.arcore-6.6.2.tgz",
+      "bytes": 12471488,
+      "sha256": "d184e9544866cb7a6719b9e231914050b65d14d476e55df5730a3380579f195c"
+    },
+    {
+      "path": "dependencies/unity/com.unity.xr.arfoundation-6.6.2.tgz",
+      "bytes": 63959278,
+      "sha256": "fc54cb1d76b290b8417dc2955529356f4dcf59c4f898b18dc2d32dc3074d7de2"
+    },
+    {
+      "path": "dependencies/unity/com.unity.xr.core-utils-2.6.0.tgz",
+      "bytes": 1691328,
+      "sha256": "ec1fd6b2d762e83ac6ff652a5e0211e563ed2b0f51644b966ecd138af52805d5"
+    },
+    {
+      "path": "dependencies/unity/com.unity.xr.legacyinputhelpers-3.0.1.tgz",
+      "bytes": 486095,
+      "sha256": "4101e65c03a7c5f079b231859637ab48cb8d0a2ef17eeaccd49fb4418e56b811"
+    },
+    {
+      "path": "dependencies/unity/com.unity.xr.management-4.7.0.tgz",
+      "bytes": 378220,
+      "sha256": "39f47a0e094667c24f70634ac462764a87e9b2571d16fa1babea5d28b12ede83"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50aad53c0785d3841ab59952b407a11b, type: 3}
+  m_Name: Unit_bat
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.UnitDefinition
+  _id: bat
+  _displayName: "D\u01A1i b\xF3ng \u0111\xEAm"
+  _category: 1
+  _clips:
+  - {fileID: 11400000, guid: 1b1b3e9163bbc554c89a1dfcab28b6a6, type: 2}
+  - {fileID: 11400000, guid: ff249d6fca725d44bbf09e292c843e6a, type: 2}
+  - {fileID: 11400000, guid: abe2743be23c21948ad2c3793d88ffe0, type: 2}
+  - {fileID: 11400000, guid: 7d60ddc37fa356648af6ad9e0f76abd3, type: 2}
+  _baseHealth: 100
+  _baseDamage: 10
+  _cost: 100
+  _range: 4

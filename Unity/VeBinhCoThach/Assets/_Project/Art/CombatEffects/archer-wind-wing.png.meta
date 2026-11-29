@@ -1,0 +1,2342 @@
+fileFormatVersion: 2
+guid: 50f0acdca59a6a741a8f235509559c16
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9133524811544034911
+    second: archer-wind-wing_0
+  - first:
+      213: 7458119026314446164
+    second: archer-wind-wing_1
+  - first:
+      213: -6191164651375070588
+    second: archer-wind-wing_2
+  - first:
+      213: 7386412675479202598
+    second: archer-wind-wing_3
+  - first:
+      213: 6063567659162857959
+    second: archer-wind-wing_4
+  - first:
+      213: 3846484178372070370
+    second: archer-wind-wing_5
+  - first:
+      213: -5793489965518894528
+    second: archer-wind-wing_6
+  - first:
+      213: -7331065420736715621
+    second: archer-wind-wing_7
+  - first:
+      213: -9196720454313313919
+    second: archer-wind-wing_8
+  - first:
+      213: -8770304202143294658
+    second: archer-wind-wing_9
+  - first:
+      213: 7062011014168995448
+    second: archer-wind-wing_10
+  - first:
+      213: 3691638306205285700
+    second: archer-wind-wing_11
+  - first:
+      213: 7435330484886790373
+    second: archer-wind-wing_12
+  - first:
+      213: -1448781499823134955
+    second: archer-wind-wing_13
+  - first:
+      213: -8554149563522773382
+    second: archer-wind-wing_14
+  - first:
+      213: 4368877446590067953
+    second: archer-wind-wing_15
+  - first:
+      213: -3936348070649715488
+    second: archer-wind-wing_16
+  - first:
+      213: -4219005260542223929
+    second: archer-wind-wing_17
+  - first:
+      213: 2322978845168831089
+    second: archer-wind-wing_18
+  - first:
+      213: 1894946007063299155
+    second: archer-wind-wing_19
+  - first:
+      213: 1457408318952232609
+    second: archer-wind-wing_20
+  - first:
+      213: -2186732882641260740
+    second: archer-wind-wing_21
+  - first:
+      213: -7589463838046788016
+    second: archer-wind-wing_22
+  - first:
+      213: 2851426134161758522
+    second: archer-wind-wing_23
+  - first:
+      213: 990922035342828803
+    second: archer-wind-wing_24
+  - first:
+      213: 8835907901543285634
+    second: archer-wind-wing_25
+  - first:
+      213: -5042233752856654782
+    second: archer-wind-wing_26
+  - first:
+      213: 168479272109059384
+    second: archer-wind-wing_27
+  - first:
+      213: -3699528814916827087
+    second: archer-wind-wing_28
+  - first:
+      213: -1084988995793829910
+    second: archer-wind-wing_29
+  - first:
+      213: 1176885889385661427
+    second: archer-wind-wing_30
+  - first:
+      213: -8618701314385110960
+    second: archer-wind-wing_31
+  - first:
+      213: 7255224940480020347
+    second: archer-wind-wing_32
+  - first:
+      213: 7943459367810166127
+    second: archer-wind-wing_33
+  - first:
+      213: 2410264247057026761
+    second: archer-wind-wing_34
+  - first:
+      213: 4743716771093421762
+    second: archer-wind-wing_35
+  - first:
+      213: 9187297586215385616
+    second: archer-wind-wing_36
+  - first:
+      213: -2529598555458919374
+    second: archer-wind-wing_37
+  - first:
+      213: -7074698421325245401
+    second: archer-wind-wing_38
+  - first:
+      213: -8853267790438261729
+    second: archer-wind-wing_39
+  - first:
+      213: -817150630703771141
+    second: archer-wind-wing_40
+  - first:
+      213: -3654992983253118801
+    second: archer-wind-wing_41
+  - first:
+      213: 6493286178067390500
+    second: archer-wind-wing_42
+  - first:
+      213: -2015595059168794235
+    second: archer-wind-wing_43
+  - first:
+      213: -7319951336166418354
+    second: archer-wind-wing_44
+  - first:
+      213: 5682688268033349809
+    second: archer-wind-wing_45
+  - first:
+      213: 7227366679155393839
+    second: archer-wind-wing_46
+  - first:
+      213: 4062921106170649501
+    second: archer-wind-wing_47
+  - first:
+      213: 7601196974373869349
+    second: archer-wind-wing_48
+  - first:
+      213: 7374576315333414873
+    second: archer-wind-wing_49
+  - first:
+      213: 8952541611538009639
+    second: archer-wind-wing_50
+  - first:
+      213: -9046570911407696878
+    second: archer-wind-wing_51
+  - first:
+      213: 3353651453923741436
+    second: archer-wind-wing_52
+  - first:
+      213: -3072792261316359759
+    second: archer-wind-wing_53
+  - first:
+      213: 1424296104989179991
+    second: archer-wind-wing_54
+  - first:
+      213: -6885710293133571111
+    second: archer-wind-wing_55
+  - first:
+      213: -5526162649778856702
+    second: archer-wind-wing_56
+  - first:
+      213: -88322659415829852
+    second: archer-wind-wing_57
+  - first:
+      213: -9188146176025733848
+    second: archer-wind-wing_58
+  - first:
+      213: -6116276032876911068
+    second: archer-wind-wing_59
+  - first:
+      213: 487550282869440359
+    second: archer-wind-wing_60
+  - first:
+      213: -3284753515686784585
+    second: archer-wind-wing_61
+  - first:
+      213: -1366130895741119792
+    second: archer-wind-wing_62
+  - first:
+      213: -2286624016968639099
+    second: archer-wind-wing_63
+  - first:
+      213: -8297954881165270622
+    second: archer-wind-wing_64
+  - first:
+      213: -7299146587305468369
+    second: archer-wind-wing_65
+  - first:
+      213: 9036765091914308605
+    second: archer-wind-wing_66
+  - first:
+      213: -2229391144210752680
+    second: archer-wind-wing_67
+  - first:
+      213: 5091875771088899553
+    second: archer-wind-wing_68
+  - first:
+      213: 5572552469758553497
+    second: archer-wind-wing_69
+  - first:
+      213: -5723237001068105225
+    second: archer-wind-wing_70
+  - first:
+      213: 677466282173976034
+    second: archer-wind-wing_71
+  - first:
+      213: 3836275632316233474
+    second: archer-wind-wing_72
+  - first:
+      213: -2990131506017995308
+    second: archer-wind-wing_73
+  - first:
+      213: 8155469404240067342
+    second: archer-wind-wing_74
+  - first:
+      213: 5380965226729084904
+    second: archer-wind-wing_75
+  - first:
+      213: 4547216952819616080
+    second: archer-wind-wing_76
+  - first:
+      213: -8222409023590350887
+    second: archer-wind-wing_77
+  - first:
+      213: -232042297517276297
+    second: archer-wind-wing_78
+  - first:
+      213: 8413358097327828371
+    second: archer-wind-wing_79
+  - first:
+      213: -1912201912775983637
+    second: archer-wind-wing_80
+  - first:
+      213: -8979584747330996700
+    second: archer-wind-wing_81
+  - first:
+      213: 3016196375197313304
+    second: archer-wind-wing_82
+  - first:
+      213: -1534781828351059377
+    second: archer-wind-wing_83
+  - first:
+      213: -8462523713110138264
+    second: archer-wind-wing_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.834375, y: 0.2125}
+  spritePixelsToUnits: 914.375
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: archer-wind-wing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e7c43bc6cc0ce70800000000000000
+      internalID: 9133524811544034911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1239
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4550e085dbf808760800000000000000
+      internalID: 7458119026314446164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_2
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1229
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48275d04d80941aa0800000000000000
+      internalID: -6191164651375070588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_3
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1211
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b6166813fc18660800000000000000
+      internalID: 7386412675479202598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1188
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1f2fbe8ae162450800000000000000
+      internalID: 6063567659162857959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1164
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb070e0bf4716530800000000000000
+      internalID: 3846484178372070370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_6
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1221
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ac4735293699fa0800000000000000
+      internalID: -5793489965518894528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_7
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1137
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94a6db67d2d24a90800000000000000
+      internalID: -7331065420736715621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_8
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1175
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189f51e197fae5080800000000000000
+      internalID: -9196720454313313919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1183
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b12239bce994680800000000000000
+      internalID: -8770304202143294658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_10
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1202
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876607be99d410260800000000000000
+      internalID: 7062011014168995448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_11
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1203
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d3798fa755b3330800000000000000
+      internalID: 3691638306205285700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_12
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1173
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e06f439ea99f2760800000000000000
+      internalID: 7435330484886790373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_13
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1164
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51762e1e6e4e4ebe0800000000000000
+      internalID: -1448781499823134955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_14
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1158
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e89a63b4e894980800000000000000
+      internalID: -8554149563522773382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_15
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1173
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4773fe3ee51ac30800000000000000
+      internalID: 4368877446590067953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_16
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1165
+        width: 110
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e421a019484f59c0800000000000000
+      internalID: -3936348070649715488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1018
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c950eb91151375c0800000000000000
+      internalID: -4219005260542223929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_18
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 988
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a0907b3f0ec3020800000000000000
+      internalID: 2322978845168831089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_19
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 985
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3548d838a533c4a10800000000000000
+      internalID: 1894946007063299155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 733
+        width: 5
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6d8d7f421c93410800000000000000
+      internalID: 1457408318952232609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_21
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 704
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f608f670a27a1e0800000000000000
+      internalID: -2186732882641260740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_22
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 706
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0566c8999decca690800000000000000
+      internalID: -7589463838046788016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_23
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 678
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a391af526fc429720800000000000000
+      internalID: 2851426134161758522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_24
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 648
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30567bc475670cd00800000000000000
+      internalID: 990922035342828803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_25
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 657
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2830e8bfb637f9a70800000000000000
+      internalID: 8835907901543285634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_26
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 650
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c8e7edd13660ab0800000000000000
+      internalID: -5042233752856654782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_27
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 626
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83da31e510f865200800000000000000
+      internalID: 168479272109059384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_28
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 610
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1388f8ec422a8acc0800000000000000
+      internalID: -3699528814916827087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_29
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 525
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef3080c14851f0f0800000000000000
+      internalID: -1084988995793829910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_30
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 606
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f380022b73255010800000000000000
+      internalID: 1176885889385661427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_31
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 562
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05812e281d8346880800000000000000
+      internalID: -8618701314385110960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_32
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 561
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fbddeb4acbfa460800000000000000
+      internalID: 7255224940480020347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_33
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 556
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6de2127536dc3e60800000000000000
+      internalID: 7943459367810166127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_34
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 552
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce88a4009af27120800000000000000
+      internalID: 2410264247057026761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_35
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce1610254115d140800000000000000
+      internalID: 4743716771093421762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_36
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 527
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01afb207a76df7f70800000000000000
+      internalID: 9187297586215385616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_37
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 527
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234a785248f05ecd0800000000000000
+      internalID: -2529598555458919374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_38
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 507
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72454e7e44f91dd90800000000000000
+      internalID: -7074698421325245401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_39
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 512
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c1589e9dfd22580800000000000000
+      internalID: -8853267790438261729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_40
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 481
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf15ae0b4d5e8a4f0800000000000000
+      internalID: -817150630703771141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_41
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 511
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa017a82f3bd64dc0800000000000000
+      internalID: -3654992983253118801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_42
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 507
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42029a44069cc1a50800000000000000
+      internalID: 6493286178067390500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_43
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 491
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589263709fa2704e0800000000000000
+      internalID: -2015595059168794235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_44
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 463
+        width: 24
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4897a2ea0f4a6a90800000000000000
+      internalID: -7319951336166418354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_45
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 497
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b858612fd6fcde40800000000000000
+      internalID: 5682688268033349809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_46
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 459
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f254d84d3b3cc4460800000000000000
+      internalID: 7227366679155393839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_47
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 423
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b1db34835626830800000000000000
+      internalID: 4062921106170649501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_48
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 387
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52714551060ec7960800000000000000
+      internalID: 7601196974373869349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_49
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 353
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df057c2612c75660800000000000000
+      internalID: 7374576315333414873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_50
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 355
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e40a0c921dd3c70800000000000000
+      internalID: 8952541611538009639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_51
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 324
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2149926dfaf147280800000000000000
+      internalID: -9046570911407696878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_52
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 328
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfec89b9a309a8e20800000000000000
+      internalID: 3353651453923741436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_53
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 298
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b94babf7bf3b55d0800000000000000
+      internalID: -3072792261316359759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_54
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 296
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7504ad0e2cd14c310800000000000000
+      internalID: 1424296104989179991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_55
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbc58f68fa0170a0800000000000000
+      internalID: -6885710293133571111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_56
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 230
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d56e059502f43b0800000000000000
+      internalID: -5526162649778856702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_57
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 218
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2d6eb520736cef0800000000000000
+      internalID: -88322659415829852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_58
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 216
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8255f99dbb52d7080800000000000000
+      internalID: -9188146176025733848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_59
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 204
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426e2208a5f9e1ba0800000000000000
+      internalID: -6116276032876911068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_60
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 200
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ff29c266024c600800000000000000
+      internalID: 487550282869440359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_61
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 184
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b116c2b4163a62d0800000000000000
+      internalID: -3284753515686784585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_62
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d21aaa30378a0de0800000000000000
+      internalID: -1366130895741119792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_63
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 192
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d15b552974440e0800000000000000
+      internalID: -2286624016968639099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_64
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 188
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1ece1000eb7dc80800000000000000
+      internalID: -8297954881165270622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_65
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 196
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e1724f9d834ba90800000000000000
+      internalID: -7299146587305468369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_66
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 184
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbd336e8f9096d70800000000000000
+      internalID: 9036765091914308605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_67
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 186
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b9aefe09c9f01e0800000000000000
+      internalID: -2229391144210752680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_68
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 184
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed0c20390af9a640800000000000000
+      internalID: 5091875771088899553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_69
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 178
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2f2452fea55d40800000000000000
+      internalID: 5572552469758553497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_70
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 176
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1b6f1454af290b0800000000000000
+      internalID: -5723237001068105225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_71
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 168
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edc8488ef7d66900800000000000000
+      internalID: 677466282173976034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_72
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 178
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20732b4bc503d3530800000000000000
+      internalID: 3836275632316233474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_73
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 158
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5f718dc3be086d0800000000000000
+      internalID: -2990131506017995308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_74
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 160
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bbb40b63c0e2170800000000000000
+      internalID: 8155469404240067342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_75
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 152
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e79ae73d570daa40800000000000000
+      internalID: 5380965226729084904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_76
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 159
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0598275f9b5fa1f30800000000000000
+      internalID: 4547216952819616080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_77
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 142
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df3ee6ae8224ed80800000000000000
+      internalID: -8222409023590350887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_78
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 132
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7730e9382ce97ccf0800000000000000
+      internalID: -232042297517276297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_79
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39da1671d9042c470800000000000000
+      internalID: 8413358097327828371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_80
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 126
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed3a2add7e7675e0800000000000000
+      internalID: -1912201912775983637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_81
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 114
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426f1d88f3b126380800000000000000
+      internalID: -8979584747330996700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_82
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 97
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819e47c6f9eabd920800000000000000
+      internalID: 3016196375197313304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_83
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a19690f0c53bae0800000000000000
+      internalID: -1534781828351059377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: archer-wind-wing_84
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 27
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86220c0f4831f8a80800000000000000
+      internalID: -8462523713110138264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      archer-wind-wing_0: 9133524811544034911
+      archer-wind-wing_1: 7458119026314446164
+      archer-wind-wing_10: 7062011014168995448
+      archer-wind-wing_11: 3691638306205285700
+      archer-wind-wing_12: 7435330484886790373
+      archer-wind-wing_13: -1448781499823134955
+      archer-wind-wing_14: -8554149563522773382
+      archer-wind-wing_15: 4368877446590067953
+      archer-wind-wing_16: -3936348070649715488
+      archer-wind-wing_17: -4219005260542223929
+      archer-wind-wing_18: 2322978845168831089
+      archer-wind-wing_19: 1894946007063299155
+      archer-wind-wing_2: -6191164651375070588
+      archer-wind-wing_20: 1457408318952232609
+      archer-wind-wing_21: -2186732882641260740
+      archer-wind-wing_22: -7589463838046788016
+      archer-wind-wing_23: 2851426134161758522
+      archer-wind-wing_24: 990922035342828803
+      archer-wind-wing_25: 8835907901543285634
+      archer-wind-wing_26: -5042233752856654782
+      archer-wind-wing_27: 168479272109059384
+      archer-wind-wing_28: -3699528814916827087
+      archer-wind-wing_29: -1084988995793829910
+      archer-wind-wing_3: 7386412675479202598
+      archer-wind-wing_30: 1176885889385661427
+      archer-wind-wing_31: -8618701314385110960
+      archer-wind-wing_32: 7255224940480020347
+      archer-wind-wing_33: 7943459367810166127
+      archer-wind-wing_34: 2410264247057026761
+      archer-wind-wing_35: 4743716771093421762
+      archer-wind-wing_36: 9187297586215385616
+      archer-wind-wing_37: -2529598555458919374
+      archer-wind-wing_38: -7074698421325245401
+      archer-wind-wing_39: -8853267790438261729
+      archer-wind-wing_4: 6063567659162857959
+      archer-wind-wing_40: -817150630703771141
+      archer-wind-wing_41: -3654992983253118801
+      archer-wind-wing_42: 6493286178067390500
+      archer-wind-wing_43: -2015595059168794235
+      archer-wind-wing_44: -7319951336166418354
+      archer-wind-wing_45: 5682688268033349809
+      archer-wind-wing_46: 7227366679155393839
+      archer-wind-wing_47: 4062921106170649501
+      archer-wind-wing_48: 7601196974373869349
+      archer-wind-wing_49: 7374576315333414873
+      archer-wind-wing_5: 3846484178372070370
+      archer-wind-wing_50: 8952541611538009639
+      archer-wind-wing_51: -9046570911407696878
+      archer-wind-wing_52: 3353651453923741436
+      archer-wind-wing_53: -3072792261316359759
+      archer-wind-wing_54: 1424296104989179991
+      archer-wind-wing_55: -6885710293133571111
+      archer-wind-wing_56: -5526162649778856702
+      archer-wind-wing_57: -88322659415829852
+      archer-wind-wing_58: -9188146176025733848
+      archer-wind-wing_59: -6116276032876911068
+      archer-wind-wing_6: -5793489965518894528
+      archer-wind-wing_60: 487550282869440359
+      archer-wind-wing_61: -3284753515686784585
+      archer-wind-wing_62: -1366130895741119792
+      archer-wind-wing_63: -2286624016968639099
+      archer-wind-wing_64: -8297954881165270622
+      archer-wind-wing_65: -7299146587305468369
+      archer-wind-wing_66: 9036765091914308605
+      archer-wind-wing_67: -2229391144210752680
+      archer-wind-wing_68: 5091875771088899553
+      archer-wind-wing_69: 5572552469758553497
+      archer-wind-wing_7: -7331065420736715621
+      archer-wind-wing_70: -5723237001068105225
+      archer-wind-wing_71: 677466282173976034
+      archer-wind-wing_72: 3836275632316233474
+      archer-wind-wing_73: -2990131506017995308
+      archer-wind-wing_74: 8155469404240067342
+      archer-wind-wing_75: 5380965226729084904
+      archer-wind-wing_76: 4547216952819616080
+      archer-wind-wing_77: -8222409023590350887
+      archer-wind-wing_78: -232042297517276297
+      archer-wind-wing_79: 8413358097327828371
+      archer-wind-wing_8: -9196720454313313919
+      archer-wind-wing_80: -1912201912775983637
+      archer-wind-wing_81: -8979584747330996700
+      archer-wind-wing_82: 3016196375197313304
+      archer-wind-wing_83: -1534781828351059377
+      archer-wind-wing_84: -8462523713110138264
+      archer-wind-wing_9: -8770304202143294658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

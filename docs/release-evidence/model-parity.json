@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "samples": 4500,
+  "runtimeAccuracy": 0.9806666666666667,
+  "allPredictedLabelsMatchKaggle": true,
+  "allAcceptanceDecisionsMatchKaggle": true,
+  "maxConfidenceDifference": 2.384185791015625e-07,
+  "weightsByteIdentical": true,
+  "retrained": false,
+  "thresholdRetuned": false,
+  "tensorflow": "2.19.0",
+  "keras": "3.12.4",
+  "elapsedSeconds": 4.094514000000345,
+  "sourceModelSha256": "d4541c8f3250b7ace4d1171a7b4ea53f8f79ab1fc41dbd687460ad4bd9843445",
+  "runtimeModelSha256": "4db7ab083e11862de20d1b66766d37814563064eaa37a271c21b8187e7d0c9f9"
+}

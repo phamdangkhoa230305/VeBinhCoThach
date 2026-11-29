@@ -1,0 +1,60 @@
+{
+  "samples": 4500,
+  "labels": [
+    "meteor",
+    "wind",
+    "barrier"
+  ],
+  "accuracy": 0.9826666666666667,
+  "macroF1": 0.9826643906434155,
+  "confusionMatrix": [
+    [
+      1464,
+      25,
+      11
+    ],
+    [
+      10,
+      1477,
+      13
+    ],
+    [
+      10,
+      9,
+      1481
+    ]
+  ],
+  "perClass": [
+    {
+      "label": "meteor",
+      "precision": 0.9865229110512129,
+      "recall": 0.976,
+      "f1": 0.9812332439678283,
+      "support": 1500
+    },
+    {
+      "label": "wind",
+      "precision": 0.9774983454665784,
+      "recall": 0.9846666666666667,
+      "f1": 0.98106941215543,
+      "support": 1500
+    },
+    {
+      "label": "barrier",
+      "precision": 0.9840531561461794,
+      "recall": 0.9873333333333333,
+      "f1": 0.9856905158069883,
+      "support": 1500
+    }
+  ],
+  "confidenceThreshold": 0.55,
+  "acceptedSamples": 4443,
+  "correctlyAccepted": 4400,
+  "wronglyAccepted": 43,
+  "rejectedSamples": 57,
+  "acceptedAccuracy": 0.9903218546027459,
+  "wrongAcceptanceRate": 0.009678145397254107,
+  "rejectionRate": 0.012666666666666666,
+  "unknownRejectionEvaluated": false,
+  "thresholdStatus": "Tuned on validation only; no guarantee for unseen drawing types/devices"
+}

@@ -1,0 +1,6996 @@
+fileFormatVersion: 2
+guid: 63ad1f2c053e2044d9e8f76967ef2657
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8259457692831090102
+    second: spell_wind-1_0
+  - first:
+      213: 7040362280329242876
+    second: spell_wind-1_1
+  - first:
+      213: -8133075269760286960
+    second: spell_wind-1_2
+  - first:
+      213: 1817453410266485906
+    second: spell_wind-1_3
+  - first:
+      213: 1135880826964786840
+    second: spell_wind-1_4
+  - first:
+      213: 1728029907827187450
+    second: spell_wind-1_5
+  - first:
+      213: 2569811490427442413
+    second: spell_wind-1_6
+  - first:
+      213: 7542387581446760311
+    second: spell_wind-1_7
+  - first:
+      213: 6299606173157309013
+    second: spell_wind-1_8
+  - first:
+      213: -8515517946515568064
+    second: spell_wind-1_9
+  - first:
+      213: 3355272133929153878
+    second: spell_wind-1_10
+  - first:
+      213: 698612704323035662
+    second: spell_wind-1_11
+  - first:
+      213: 6976989252199868341
+    second: spell_wind-1_12
+  - first:
+      213: 5527186500521688207
+    second: spell_wind-1_13
+  - first:
+      213: 9193976704189015117
+    second: spell_wind-1_14
+  - first:
+      213: 4940729953645613441
+    second: spell_wind-1_15
+  - first:
+      213: -2014264786391134036
+    second: spell_wind-1_16
+  - first:
+      213: -2272755903961618984
+    second: spell_wind-1_17
+  - first:
+      213: -2982196249255128443
+    second: spell_wind-1_18
+  - first:
+      213: -1798200039251490851
+    second: spell_wind-1_19
+  - first:
+      213: -3911757582620045564
+    second: spell_wind-1_20
+  - first:
+      213: 7677383857929221551
+    second: spell_wind-1_21
+  - first:
+      213: 3387261037133326445
+    second: spell_wind-1_22
+  - first:
+      213: 842856564122893731
+    second: spell_wind-1_23
+  - first:
+      213: -2509636572091233233
+    second: spell_wind-1_24
+  - first:
+      213: 883086088287571089
+    second: spell_wind-1_25
+  - first:
+      213: -6363985403150007988
+    second: spell_wind-1_26
+  - first:
+      213: 8513386597264933356
+    second: spell_wind-1_27
+  - first:
+      213: 2382641156357421755
+    second: spell_wind-1_28
+  - first:
+      213: 2376947176542458449
+    second: spell_wind-1_29
+  - first:
+      213: -6041500260144387032
+    second: spell_wind-1_30
+  - first:
+      213: -2357432825277498076
+    second: spell_wind-1_31
+  - first:
+      213: -9211278136419006397
+    second: spell_wind-1_32
+  - first:
+      213: -7786777959140581175
+    second: spell_wind-1_33
+  - first:
+      213: 6404596448421231925
+    second: spell_wind-1_34
+  - first:
+      213: 3364877420055467412
+    second: spell_wind-1_35
+  - first:
+      213: 8578039777097523628
+    second: spell_wind-1_36
+  - first:
+      213: 3180982726336713347
+    second: spell_wind-1_37
+  - first:
+      213: 7030196655025201674
+    second: spell_wind-1_38
+  - first:
+      213: -7686090552201958594
+    second: spell_wind-1_39
+  - first:
+      213: 6261408261805219792
+    second: spell_wind-1_40
+  - first:
+      213: 5945384613661462750
+    second: spell_wind-1_41
+  - first:
+      213: -1726084431589008938
+    second: spell_wind-1_42
+  - first:
+      213: 8490253407528145454
+    second: spell_wind-1_43
+  - first:
+      213: -4593516623490333283
+    second: spell_wind-1_44
+  - first:
+      213: 7835561379068493247
+    second: spell_wind-1_45
+  - first:
+      213: -6442782446033716761
+    second: spell_wind-1_46
+  - first:
+      213: 6307480421820487706
+    second: spell_wind-1_47
+  - first:
+      213: -2779844303460328315
+    second: spell_wind-1_48
+  - first:
+      213: -5398059331049893984
+    second: spell_wind-1_49
+  - first:
+      213: -7154621972093419527
+    second: spell_wind-1_50
+  - first:
+      213: 3252809117965008940
+    second: spell_wind-1_51
+  - first:
+      213: -6515490894068436774
+    second: spell_wind-1_52
+  - first:
+      213: -6975858727839303030
+    second: spell_wind-1_53
+  - first:
+      213: -2579625785451068284
+    second: spell_wind-1_54
+  - first:
+      213: -1450565318762105998
+    second: spell_wind-1_55
+  - first:
+      213: 5590195810840935531
+    second: spell_wind-1_56
+  - first:
+      213: 6825277879950688578
+    second: spell_wind-1_57
+  - first:
+      213: 4542910577233903006
+    second: spell_wind-1_58
+  - first:
+      213: -8924035180855001319
+    second: spell_wind-1_59
+  - first:
+      213: -5626989864675059013
+    second: spell_wind-1_60
+  - first:
+      213: -6880087168421226791
+    second: spell_wind-1_61
+  - first:
+      213: -8275011678982637922
+    second: spell_wind-1_62
+  - first:
+      213: -496693949063488561
+    second: spell_wind-1_63
+  - first:
+      213: -3495015563809176648
+    second: spell_wind-1_64
+  - first:
+      213: 5002033243032944368
+    second: spell_wind-1_65
+  - first:
+      213: -1229751829490695479
+    second: spell_wind-1_66
+  - first:
+      213: -4688766072969568493
+    second: spell_wind-1_67
+  - first:
+      213: -8540544465372470525
+    second: spell_wind-1_68
+  - first:
+      213: -5648792119314626486
+    second: spell_wind-1_69
+  - first:
+      213: 2635023413490704965
+    second: spell_wind-1_70
+  - first:
+      213: 8869049140556049923
+    second: spell_wind-1_71
+  - first:
+      213: -592508548334773815
+    second: spell_wind-1_72
+  - first:
+      213: 7284494572572077549
+    second: spell_wind-1_73
+  - first:
+      213: 3112632736942922045
+    second: spell_wind-1_74
+  - first:
+      213: -4789916161915727024
+    second: spell_wind-1_75
+  - first:
+      213: 818336810884926189
+    second: spell_wind-1_76
+  - first:
+      213: 2301556698053663878
+    second: spell_wind-1_77
+  - first:
+      213: -7934440758206233913
+    second: spell_wind-1_78
+  - first:
+      213: -3484586201723986042
+    second: spell_wind-1_79
+  - first:
+      213: -217537648271422886
+    second: spell_wind-1_80
+  - first:
+      213: 3809742695823563884
+    second: spell_wind-1_81
+  - first:
+      213: 7272382481095386633
+    second: spell_wind-1_82
+  - first:
+      213: -5715249949847006174
+    second: spell_wind-1_83
+  - first:
+      213: 5019495326688171527
+    second: spell_wind-1_84
+  - first:
+      213: 2932480663490742588
+    second: spell_wind-1_85
+  - first:
+      213: 2027910644820927420
+    second: spell_wind-1_86
+  - first:
+      213: -6930646568498494702
+    second: spell_wind-1_87
+  - first:
+      213: -5467562978961120286
+    second: spell_wind-1_88
+  - first:
+      213: -6950068005080925245
+    second: spell_wind-1_89
+  - first:
+      213: -5793528310928964477
+    second: spell_wind-1_90
+  - first:
+      213: 3742808360968798712
+    second: spell_wind-1_91
+  - first:
+      213: -3527778232077222595
+    second: spell_wind-1_92
+  - first:
+      213: -6732618457081850970
+    second: spell_wind-1_93
+  - first:
+      213: -3975283645843000820
+    second: spell_wind-1_94
+  - first:
+      213: -2403257044654222271
+    second: spell_wind-1_95
+  - first:
+      213: 3170534982931783102
+    second: spell_wind-1_96
+  - first:
+      213: -2729784312196999189
+    second: spell_wind-1_97
+  - first:
+      213: 700817918691997811
+    second: spell_wind-1_98
+  - first:
+      213: -376848847575209165
+    second: spell_wind-1_99
+  - first:
+      213: -4543311346862254704
+    second: spell_wind-1_100
+  - first:
+      213: 7757511614624541653
+    second: spell_wind-1_101
+  - first:
+      213: -7357864746506403464
+    second: spell_wind-1_102
+  - first:
+      213: 2225060212430770853
+    second: spell_wind-1_103
+  - first:
+      213: -7042806804910874254
+    second: spell_wind-1_104
+  - first:
+      213: 1700825193478898893
+    second: spell_wind-1_105
+  - first:
+      213: -8356440826497520209
+    second: spell_wind-1_106
+  - first:
+      213: 811772725247405689
+    second: spell_wind-1_107
+  - first:
+      213: 7167254834749896132
+    second: spell_wind-1_108
+  - first:
+      213: 5163526447865465951
+    second: spell_wind-1_109
+  - first:
+      213: 4056107955940578144
+    second: spell_wind-1_110
+  - first:
+      213: 6158517008081203238
+    second: spell_wind-1_111
+  - first:
+      213: 1498404337798627424
+    second: spell_wind-1_112
+  - first:
+      213: 4705387221852767673
+    second: spell_wind-1_113
+  - first:
+      213: 2285255333617291746
+    second: spell_wind-1_114
+  - first:
+      213: 2224164179920806094
+    second: spell_wind-1_115
+  - first:
+      213: -6231197508928289038
+    second: spell_wind-1_116
+  - first:
+      213: -944761779413018720
+    second: spell_wind-1_117
+  - first:
+      213: 2325598059870716133
+    second: spell_wind-1_118
+  - first:
+      213: 8530763586521543868
+    second: spell_wind-1_119
+  - first:
+      213: -2362938688171198111
+    second: spell_wind-1_120
+  - first:
+      213: 6504258477764601978
+    second: spell_wind-1_121
+  - first:
+      213: -8958214184129565107
+    second: spell_wind-1_122
+  - first:
+      213: 8393964835383252056
+    second: spell_wind-1_123
+  - first:
+      213: 485330785921246497
+    second: spell_wind-1_124
+  - first:
+      213: 119572087160534290
+    second: spell_wind-1_125
+  - first:
+      213: -4315037890502069429
+    second: spell_wind-1_126
+  - first:
+      213: -306725497877750263
+    second: spell_wind-1_127
+  - first:
+      213: -5697510126911663959
+    second: spell_wind-1_128
+  - first:
+      213: -1778373758994108387
+    second: spell_wind-1_129
+  - first:
+      213: -2693735508555094058
+    second: spell_wind-1_130
+  - first:
+      213: -5465520323931645507
+    second: spell_wind-1_131
+  - first:
+      213: 3489338834225266582
+    second: spell_wind-1_132
+  - first:
+      213: -5255130061529586012
+    second: spell_wind-1_133
+  - first:
+      213: -1430524095439511033
+    second: spell_wind-1_134
+  - first:
+      213: 519229936153759478
+    second: spell_wind-1_135
+  - first:
+      213: 4403253921598765026
+    second: spell_wind-1_136
+  - first:
+      213: 3684824140735097375
+    second: spell_wind-1_137
+  - first:
+      213: 6912198780338634582
+    second: spell_wind-1_138
+  - first:
+      213: -9026388485052032567
+    second: spell_wind-1_139
+  - first:
+      213: 7724560719495611868
+    second: spell_wind-1_140
+  - first:
+      213: -7220115537701182417
+    second: spell_wind-1_141
+  - first:
+      213: -5227879766670360142
+    second: spell_wind-1_142
+  - first:
+      213: -4939850369255695435
+    second: spell_wind-1_143
+  - first:
+      213: -7967017169932914012
+    second: spell_wind-1_144
+  - first:
+      213: 1246567761175225466
+    second: spell_wind-1_145
+  - first:
+      213: -8360441337462155856
+    second: spell_wind-1_146
+  - first:
+      213: -4390889629136464871
+    second: spell_wind-1_147
+  - first:
+      213: -8992107036303880155
+    second: spell_wind-1_148
+  - first:
+      213: 404180726404129924
+    second: spell_wind-1_149
+  - first:
+      213: 5336829926394363636
+    second: spell_wind-1_150
+  - first:
+      213: 7109011540281184571
+    second: spell_wind-1_151
+  - first:
+      213: 7630011696638488845
+    second: spell_wind-1_152
+  - first:
+      213: 5793892692473707685
+    second: spell_wind-1_153
+  - first:
+      213: -6017286150594201848
+    second: spell_wind-1_154
+  - first:
+      213: 1032158665411225508
+    second: spell_wind-1_155
+  - first:
+      213: 2686366355801819245
+    second: spell_wind-1_156
+  - first:
+      213: -1097143135072314452
+    second: spell_wind-1_157
+  - first:
+      213: -524711255753431065
+    second: spell_wind-1_158
+  - first:
+      213: 6069079152868670379
+    second: spell_wind-1_159
+  - first:
+      213: -5666593646262513152
+    second: spell_wind-1_160
+  - first:
+      213: -8047585639202288905
+    second: spell_wind-1_161
+  - first:
+      213: -2968631476783832511
+    second: spell_wind-1_162
+  - first:
+      213: -411138653604641790
+    second: spell_wind-1_163
+  - first:
+      213: -5421220689444807110
+    second: spell_wind-1_164
+  - first:
+      213: 9048923778625766697
+    second: spell_wind-1_165
+  - first:
+      213: 4638093098802789819
+    second: spell_wind-1_166
+  - first:
+      213: 1218105963414128132
+    second: spell_wind-1_167
+  - first:
+      213: -5973061474605413228
+    second: spell_wind-1_168
+  - first:
+      213: 2015745621317035728
+    second: spell_wind-1_169
+  - first:
+      213: -7890717413726473582
+    second: spell_wind-1_170
+  - first:
+      213: 1106580194268628644
+    second: spell_wind-1_171
+  - first:
+      213: 1488614817870458543
+    second: spell_wind-1_172
+  - first:
+      213: 6865408726136552412
+    second: spell_wind-1_173
+  - first:
+      213: 8987519796718567407
+    second: spell_wind-1_174
+  - first:
+      213: -3491478927918118121
+    second: spell_wind-1_175
+  - first:
+      213: -1859084392983131125
+    second: spell_wind-1_176
+  - first:
+      213: 7615069545990138953
+    second: spell_wind-1_177
+  - first:
+      213: 8556403867271746614
+    second: spell_wind-1_178
+  - first:
+      213: -1668155131423705050
+    second: spell_wind-1_179
+  - first:
+      213: -8978595859229528534
+    second: spell_wind-1_180
+  - first:
+      213: -800493019812849718
+    second: spell_wind-1_181
+  - first:
+      213: -5149778550121928357
+    second: spell_wind-1_182
+  - first:
+      213: -2271499158981217980
+    second: spell_wind-1_183
+  - first:
+      213: -8226741492642153734
+    second: spell_wind-1_184
+  - first:
+      213: -5870823171434571490
+    second: spell_wind-1_185
+  - first:
+      213: -8980691069171203309
+    second: spell_wind-1_186
+  - first:
+      213: 854624997190357939
+    second: spell_wind-1_187
+  - first:
+      213: -6389069231455804703
+    second: spell_wind-1_188
+  - first:
+      213: 7374458782917669368
+    second: spell_wind-1_189
+  - first:
+      213: -1500486568870465404
+    second: spell_wind-1_190
+  - first:
+      213: 8469520797023137078
+    second: spell_wind-1_191
+  - first:
+      213: 1021284164837452833
+    second: spell_wind-1_192
+  - first:
+      213: -1945543837729381734
+    second: spell_wind-1_193
+  - first:
+      213: -8634214040043991076
+    second: spell_wind-1_194
+  - first:
+      213: -5309170609427837780
+    second: spell_wind-1_195
+  - first:
+      213: -6647777714911546544
+    second: spell_wind-1_196
+  - first:
+      213: 3333276803477634121
+    second: spell_wind-1_197
+  - first:
+      213: -8209975808963214335
+    second: spell_wind-1_198
+  - first:
+      213: 1237794977096519192
+    second: spell_wind-1_199
+  - first:
+      213: 2643007611528956421
+    second: spell_wind-1_200
+  - first:
+      213: -3346896578372712625
+    second: spell_wind-1_201
+  - first:
+      213: 4353935993470478857
+    second: spell_wind-1_202
+  - first:
+      213: 4382259142672958705
+    second: spell_wind-1_203
+  - first:
+      213: 8354678816738880458
+    second: spell_wind-1_204
+  - first:
+      213: -4784870067872612204
+    second: spell_wind-1_205
+  - first:
+      213: -1735002523754234586
+    second: spell_wind-1_206
+  - first:
+      213: 2598223968864144097
+    second: spell_wind-1_207
+  - first:
+      213: 3496686446256791495
+    second: spell_wind-1_208
+  - first:
+      213: -7431010453028682080
+    second: spell_wind-1_209
+  - first:
+      213: -7143457108394019850
+    second: spell_wind-1_210
+  - first:
+      213: 4212377867153798799
+    second: spell_wind-1_211
+  - first:
+      213: 2065994875564590269
+    second: spell_wind-1_212
+  - first:
+      213: -8442905019183780839
+    second: spell_wind-1_213
+  - first:
+      213: 2190518110615913004
+    second: spell_wind-1_214
+  - first:
+      213: 8481403404226126598
+    second: spell_wind-1_215
+  - first:
+      213: 8161273438526070143
+    second: spell_wind-1_216
+  - first:
+      213: -1882024270063453333
+    second: spell_wind-1_217
+  - first:
+      213: 3881188215398776114
+    second: spell_wind-1_218
+  - first:
+      213: 570632107123447111
+    second: spell_wind-1_219
+  - first:
+      213: 5365551974784200668
+    second: spell_wind-1_220
+  - first:
+      213: -4701343719564771422
+    second: spell_wind-1_221
+  - first:
+      213: -4839039665724633729
+    second: spell_wind-1_222
+  - first:
+      213: -8321082446947100757
+    second: spell_wind-1_223
+  - first:
+      213: -2555433692303878638
+    second: spell_wind-1_224
+  - first:
+      213: -8395719837123766645
+    second: spell_wind-1_225
+  - first:
+      213: -6601935531443701437
+    second: spell_wind-1_226
+  - first:
+      213: -657295396857962279
+    second: spell_wind-1_227
+  - first:
+      213: -5644630668834751115
+    second: spell_wind-1_228
+  - first:
+      213: -9028707983016487497
+    second: spell_wind-1_229
+  - first:
+      213: 8043477012554893602
+    second: spell_wind-1_230
+  - first:
+      213: 7816095726511047420
+    second: spell_wind-1_231
+  - first:
+      213: 5077968075515959058
+    second: spell_wind-1_232
+  - first:
+      213: 5591496219211046624
+    second: spell_wind-1_233
+  - first:
+      213: 4458055459326185176
+    second: spell_wind-1_234
+  - first:
+      213: -2232253160739124255
+    second: spell_wind-1_235
+  - first:
+      213: 574207398857002878
+    second: spell_wind-1_236
+  - first:
+      213: -5049948829555454110
+    second: spell_wind-1_237
+  - first:
+      213: 9179494218685376171
+    second: spell_wind-1_238
+  - first:
+      213: 1022995125176278257
+    second: spell_wind-1_239
+  - first:
+      213: 8647883894428303808
+    second: spell_wind-1_240
+  - first:
+      213: -6649801285297022216
+    second: spell_wind-1_241
+  - first:
+      213: 9054696641637971972
+    second: spell_wind-1_242
+  - first:
+      213: -2473088972575494180
+    second: spell_wind-1_243
+  - first:
+      213: 8724091335908503595
+    second: spell_wind-1_244
+  - first:
+      213: 6257582601671421917
+    second: spell_wind-1_245
+  - first:
+      213: 1905893574406224213
+    second: spell_wind-1_246
+  - first:
+      213: -5568612361579147178
+    second: spell_wind-1_247
+  - first:
+      213: 5689313862978049501
+    second: spell_wind-1_248
+  - first:
+      213: -5730508909370204948
+    second: spell_wind-1_249
+  - first:
+      213: 4120877289280714317
+    second: spell_wind-1_250
+  - first:
+      213: -1149415771493468135
+    second: spell_wind-1_251
+  - first:
+      213: -4474131802077942537
+    second: spell_wind-1_252
+  - first:
+      213: 2595272910724071966
+    second: spell_wind-1_253
+  - first:
+      213: -6182543840929953222
+    second: spell_wind-1_254
+  - first:
+      213: -54263959838178165
+    second: spell_wind-1_255
+  - first:
+      213: 6536638814107269104
+    second: spell_wind-1_256
+  - first:
+      213: 2978281860008016004
+    second: spell_wind-1_257
+  - first:
+      213: -6063522890972074286
+    second: spell_wind-1_258
+  - first:
+      213: 6652657454229370950
+    second: spell_wind-1_259
+  - first:
+      213: -6916934230495346461
+    second: spell_wind-1_260
+  - first:
+      213: 8013455901960589521
+    second: spell_wind-1_261
+  - first:
+      213: 1004180652971482394
+    second: spell_wind-1_262
+  - first:
+      213: -5857975510465707575
+    second: spell_wind-1_263
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spell_wind-1_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1545
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5809ad20d7f9270800000000000000
+      internalID: 8259457692831090102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1750
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf86519413464b160800000000000000
+      internalID: 7040362280329242876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1750
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f7c6e0223812f80800000000000000
+      internalID: -8133075269760286960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_3
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1747
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29491c25f34e83910800000000000000
+      internalID: 1817453410266485906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_4
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89eb96e089573cf00800000000000000
+      internalID: 1135880826964786840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1749
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe5a41bb023bf710800000000000000
+      internalID: 1728029907827187450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1545
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de415a26fedc9a320800000000000000
+      internalID: 2569811490427442413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_7
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1750
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777a3764b81fba860800000000000000
+      internalID: 7542387581446760311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_8
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1750
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a36ef0072bc6750800000000000000
+      internalID: 6299606173157309013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_9
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1747
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ac9777b8dc2d980800000000000000
+      internalID: -8515517946515568064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_10
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553d939a32509e20800000000000000
+      internalID: 3355272133929153878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_11
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1749
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02efbc9d88f1b900800000000000000
+      internalID: 698612704323035662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_12
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1545
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7671b52ce33d060800000000000000
+      internalID: 6976989252199868341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1743
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cfde286d284bc40800000000000000
+      internalID: 5527186500521688207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_14
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d442766c911979f70800000000000000
+      internalID: 9193976704189015117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_15
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1749
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181dd2a37bff09440800000000000000
+      internalID: 4940729953645613441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_16
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1749
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0149b49d4eb04e0800000000000000
+      internalID: -2014264786391134036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_17
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1545
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d522330c8c8570e0800000000000000
+      internalID: -2272755903961618984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_18
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1743
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58255a8cf4c1d96d0800000000000000
+      internalID: -2982196249255128443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_19
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 1751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7425177928b07e0800000000000000
+      internalID: -1798200039251490851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_20
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1749
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fcd783435a6b9c0800000000000000
+      internalID: -3911757582620045564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_21
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1749
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5703831fb8b8a60800000000000000
+      internalID: 7677383857929221551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_22
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1545
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d686adf77f7f10f20800000000000000
+      internalID: 3387261037133326445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_23
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1743
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adb625549d62bb00800000000000000
+      internalID: 842856564122893731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_24
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c4c2595dafb2dd0800000000000000
+      internalID: -2509636572091233233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_25
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 1749
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c48765e1a514c00800000000000000
+      internalID: 883086088287571089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_26
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 1749
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4109716ef49ea7a0800000000000000
+      internalID: -6363985403150007988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_27
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1750
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce14c8d1100a52670800000000000000
+      internalID: 8513386597264933356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_28
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 1743
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaf8e70287d01120800000000000000
+      internalID: 2382641156357421755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_29
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 1743
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1525eab0ddc9cf020800000000000000
+      internalID: 2376947176542458449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_30
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1741
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ce9abc587482ca0800000000000000
+      internalID: -6041500260144387032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_31
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1749
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d3d7be557b84fd0800000000000000
+      internalID: -2357432825277498076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_32
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 1743
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3484c6f9657fa2080800000000000000
+      internalID: -9211278136419006397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1740
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0a598c3becfe390800000000000000
+      internalID: -7786777959140581175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1741
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d30ed6982b1e850800000000000000
+      internalID: 6404596448421231925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_35
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1740
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49593278f2272be20800000000000000
+      internalID: 3364877420055467412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_36
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1741
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1a1179ab15b0770800000000000000
+      internalID: 8578039777097523628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_37
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1741
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38214ff9fee152c20800000000000000
+      internalID: 3180982726336713347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_38
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1743
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02aae33c96409160800000000000000
+      internalID: 7030196655025201674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_39
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1741
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b248c8d55855590800000000000000
+      internalID: -7686090552201958594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_40
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1743
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df9896c3adf4e650800000000000000
+      internalID: 6261408261805219792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_41
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1741
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed05d5e5ecf328250800000000000000
+      internalID: 5945384613661462750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_42
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1743
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d91ecaca57bb08e0800000000000000
+      internalID: -1726084431589008938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_43
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1545
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22d3c8ad7073d570800000000000000
+      internalID: 8490253407528145454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_44
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95c10be7fc8040c0800000000000000
+      internalID: -4593516623490333283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_45
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdb5274f818dbc60800000000000000
+      internalID: 7835561379068493247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_46
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1647
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b90b2083a696a0800000000000000
+      internalID: -6442782446033716761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_47
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a185752760ca88750800000000000000
+      internalID: 6307480421820487706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_48
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1647
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c9a5195520c69d0800000000000000
+      internalID: -2779844303460328315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_49
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afc94873ad3615b0800000000000000
+      internalID: -5398059331049893984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_50
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1647
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffba23293da5bc90800000000000000
+      internalID: -7154621972093419527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_51
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 1653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20c47e98ac442d20800000000000000
+      internalID: 3252809117965008940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_52
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1619
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad032c96d835495a0800000000000000
+      internalID: -6515490894068436774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_53
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1624
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a74db5275c03f90800000000000000
+      internalID: -6975858727839303030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_54
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1619
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48440ccf304533cd0800000000000000
+      internalID: -2579625785451068284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_55
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1624
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273feab278e8edbe0800000000000000
+      internalID: -1450565318762105998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_56
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1625
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cfc0ac87d549d40800000000000000
+      internalID: 5590195810840935531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_57
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1625
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241cac7e11248be50800000000000000
+      internalID: 6825277879950688578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_58
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1625
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d3462c919ab0f30800000000000000
+      internalID: 4542910577233903006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_59
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1559
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f7c0ad845772480800000000000000
+      internalID: -8924035180855001319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_60
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1560
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbad159f78ae8e1b0800000000000000
+      internalID: -5626989864675059013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_61
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1559
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6978e2c250580a0800000000000000
+      internalID: -6880087168421226791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_62
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1560
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96f70a88b0492d80800000000000000
+      internalID: -8275011678982637922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_63
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1366
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb1cf32c736b19f0800000000000000
+      internalID: -496693949063488561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_64
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1161
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b341b2bcd53f7fc0800000000000000
+      internalID: -3495015563809176648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_65
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1359
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe7cad8bbaca6540800000000000000
+      internalID: 5002033243032944368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_66
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1359
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c202510a3b0feee0800000000000000
+      internalID: -1229751829490695479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_67
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1357
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fdeb949182eeeb0800000000000000
+      internalID: -4688766072969568493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_68
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1365
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303ab09fe04e97980800000000000000
+      internalID: -8540544465372470525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_69
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1359
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48c93efe757b91b0800000000000000
+      internalID: -5648792119314626486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_70
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1366
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54263f765db719420800000000000000
+      internalID: 2635023413490704965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_71
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1161
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ea35ef331351b70800000000000000
+      internalID: 8869049140556049923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_72
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1359
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c99f125d9cf6c7f0800000000000000
+      internalID: -592508548334773815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_73
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1359
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded6b660839b71560800000000000000
+      internalID: 7284494572572077549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_74
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1357
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d391cb99bfa423b20800000000000000
+      internalID: 3112632736942922045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_75
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1365
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0535c19f0acc68db0800000000000000
+      internalID: -4789916161915727024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_76
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1359
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea0c676ef05b5b00800000000000000
+      internalID: 818336810884926189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_77
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1366
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cd8e96f95c0ff10800000000000000
+      internalID: 2301556698053663878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_78
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1359
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c28cbb3b2433e190800000000000000
+      internalID: -7934440758206233913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_79
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1356
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f9309cf4344afc0800000000000000
+      internalID: -3484586201723986042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_80
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1366
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a028559a62bfcf0800000000000000
+      internalID: -217537648271422886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_81
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1359
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cd3360ccceed430800000000000000
+      internalID: 3809742695823563884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_82
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1356
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906e678f551bce460800000000000000
+      internalID: 7272382481095386633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_83
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1366
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224dcc8837a5fa0b0800000000000000
+      internalID: -5715249949847006174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_84
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 1359
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7065bfab764d8a540800000000000000
+      internalID: 5019495326688171527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_85
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1356
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39411260a342b820800000000000000
+      internalID: 2932480663490742588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_86
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1161
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3e8c4bcf5942c10800000000000000
+      internalID: 2027910644820927420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_87
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1366
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2130ed48aa561df90800000000000000
+      internalID: -6930646568498494702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_88
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1366
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e322f360705f14b0800000000000000
+      internalID: -5467562978961120286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_89
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 1363
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbf750f8f56c8f90800000000000000
+      internalID: -6950068005080925245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_90
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1161
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38409e652b0499fa0800000000000000
+      internalID: -5793528310928964477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_91
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1352
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f148e1cf5021f330800000000000000
+      internalID: 3742808360968798712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_92
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1161
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d7eae8360da0fc0800000000000000
+      internalID: -3527778232077222595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_93
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1352
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3d5692f2fe092a0800000000000000
+      internalID: -6732618457081850970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_94
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1161
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02bb180694f4d8c0800000000000000
+      internalID: -3975283645843000820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_95
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1352
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1441e6d637ae5aed0800000000000000
+      internalID: -2403257044654222271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_96
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1343
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd199dc4c0000c20800000000000000
+      internalID: 3170534982931783102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_97
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1257
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7501e81abdd1ad0800000000000000
+      internalID: -2729784312196999189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_98
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1257
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3787dd71f2ec9b900800000000000000
+      internalID: 700817918691997811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_99
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 1257
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ba34248f925caf0800000000000000
+      internalID: -376848847575209165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_100
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1222
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095164ac66ae2f0c0800000000000000
+      internalID: -4543311346862254704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_101
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1175
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dba9a266b738ab60800000000000000
+      internalID: 7757511614624541653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_102
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1176
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871cd172ffc93e990800000000000000
+      internalID: -7357864746506403464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_103
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a29acd697001ee10800000000000000
+      internalID: 2225060212430770853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_104
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271659b768ce24e90800000000000000
+      internalID: -7042806804910874254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_105
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 982
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4485a808b8a9710800000000000000
+      internalID: 1700825193478898893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_106
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 979
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad2b06b755f70c80800000000000000
+      internalID: -8356440826497520209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_107
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee8be1efef34b00800000000000000
+      internalID: 811772725247405689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_108
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5f7f76c44377360800000000000000
+      internalID: 7167254834749896132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_109
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 982
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c0b5162f788a740800000000000000
+      internalID: 5163526447865465951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_110
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 979
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063597c12b03a4830800000000000000
+      internalID: 4056107955940578144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_111
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620b1e1f692777550800000000000000
+      internalID: 6158517008081203238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_112
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 982
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060446c6ec66bc410800000000000000
+      internalID: 1498404337798627424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_113
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 982
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b542318fb4ec4140800000000000000
+      internalID: 4705387221852767673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_114
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 979
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1535d3e9bd6bf10800000000000000
+      internalID: 2285255333617291746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_115
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0e35a9981ddde10800000000000000
+      internalID: 2224164179920806094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_116
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 981
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6c70341e65689a0800000000000000
+      internalID: -6231197508928289038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_117
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a798bcca2883e2f0800000000000000
+      internalID: -944761779413018720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_118
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 982
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e08ee82d1f264020800000000000000
+      internalID: 2325598059870716133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_119
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 982
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb43475b84c536670800000000000000
+      internalID: 8530763586521543868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_120
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 979
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169378158c7253fd0800000000000000
+      internalID: -2362938688171198111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_121
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a786b7edf94c34a50800000000000000
+      internalID: 6504258477764601978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_122
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 981
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e671589a70ea380800000000000000
+      internalID: -8958214184129565107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_123
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854932e6b8a5d7470800000000000000
+      internalID: 8393964835383252056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_124
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 982
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125a56547cd3cb600800000000000000
+      internalID: 485330785921246497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_125
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 982
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21571440e2ec8a100800000000000000
+      internalID: 119572087160534290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_126
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 979
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43f54096e7ed14c0800000000000000
+      internalID: -4315037890502069429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_127
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e1177e8ca4ebbf0800000000000000
+      internalID: -306725497877750263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_128
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 981
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a05d3de9b06ee0b0800000000000000
+      internalID: -5697510126911663959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_129
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 777
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10b7490d72f157e0800000000000000
+      internalID: -1778373758994108387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_130
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 975
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7a7b5b3dded9ad0800000000000000
+      internalID: -2693735508555094058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_131
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9506319329624b0800000000000000
+      internalID: -5465520323931645507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_132
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 981
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ff8f2be2f9c6030800000000000000
+      internalID: 3489338834225266582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_133
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 981
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a66d0a4d070217b0800000000000000
+      internalID: -5255130061529586012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_134
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702e0b81ae1c52ce0800000000000000
+      internalID: -1430524095439511033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_135
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 973
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe813d30eca43700800000000000000
+      internalID: 519229936153759478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_136
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e77dbcbc108b1d30800000000000000
+      internalID: 4403253921598765026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_137
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 973
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aac407800232330800000000000000
+      internalID: 3684824140735097375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_138
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ff8f61b201def50800000000000000
+      internalID: 6912198780338634582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_139
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 973
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c91cc72f73dbb280800000000000000
+      internalID: -9026388485052032567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_140
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 973
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5c8734c07233b60800000000000000
+      internalID: 7724560719495611868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_141
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 975
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24ea0a1c2ffccb90800000000000000
+      internalID: -7220115537701182417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_142
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 959
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1492bfc07d277b0800000000000000
+      internalID: -5227879766670360142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_143
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 959
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9ee8f240227bb0800000000000000
+      internalID: -4939850369255695435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_144
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 885
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2f5b258187f6190800000000000000
+      internalID: -7967017169932914012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_145
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 885
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74ad4136c2bc4110800000000000000
+      internalID: 1246567761175225466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_146
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 885
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5931b26eeb9fb80800000000000000
+      internalID: -8360441337462155856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_147
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 879
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914df5f652d6013c0800000000000000
+      internalID: -4390889629136464871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_148
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 885
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52011deea4e953380800000000000000
+      internalID: -8992107036303880155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_149
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 851
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a06eaa30fb9500800000000000000
+      internalID: 404180726404129924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_150
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 856
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fef865da8a301a40800000000000000
+      internalID: 5336829926394363636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_151
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 851
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31dc9aa45848a260800000000000000
+      internalID: 7109011540281184571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_152
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 856
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01763a663f33e960800000000000000
+      internalID: 7630011696638488845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_153
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 851
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac70a9d4ba086050800000000000000
+      internalID: 5793892692473707685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_154
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 856
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80774f1802e4e7ca0800000000000000
+      internalID: -6017286150594201848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_155
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 857
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a76dab66d6f25e00800000000000000
+      internalID: 1032158665411225508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_156
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 838
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68c026b7f3e74520800000000000000
+      internalID: 2686366355801819245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_157
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 838
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab914ea12a26c0f0800000000000000
+      internalID: -1097143135072314452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_158
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 791
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7ea2794e9d7b8f0800000000000000
+      internalID: -524711255753431065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_159
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 792
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab377c8553b93450800000000000000
+      internalID: 6069079152868670379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_160
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 791
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00299040a173c51b0800000000000000
+      internalID: -5666593646262513152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_161
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 792
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa00d3cf7b315090800000000000000
+      internalID: -8047585639202288905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_162
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 791
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142a14d766d4dc6d0800000000000000
+      internalID: -2968631476783832511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_163
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 792
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2048676a2975b4af0800000000000000
+      internalID: -411138653604641790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_164
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 791
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ed4ac7184f3c4b0800000000000000
+      internalID: -5421220689444807110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_165
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 792
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9250390cb3c349d70800000000000000
+      internalID: 9048923778625766697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_166
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 791
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdb4558911dd5040800000000000000
+      internalID: 4638093098802789819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_167
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 792
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40685108be497e010800000000000000
+      internalID: 1218105963414128132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_168
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 393
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cc2984c3c6b1da0800000000000000
+      internalID: -5973061474605413228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_169
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 591
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6a62476fd59fb10800000000000000
+      internalID: 2015745621317035728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_170
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 599
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29238dba15a8e7290800000000000000
+      internalID: -7890717413726473582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_171
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 597
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a64dd2e2dc5b5f00800000000000000
+      internalID: 1106580194268628644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_172
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 597
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae2d823a4f98a410800000000000000
+      internalID: 1488614817870458543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_173
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 393
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb7c37acd4d64f50800000000000000
+      internalID: 6865408726136552412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_174
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 591
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef733f13a51abc70800000000000000
+      internalID: 8987519796718567407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_175
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 599
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bcda8e966cb8fc0800000000000000
+      internalID: -3491478927918118121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_176
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 597
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c84cc28943336e0800000000000000
+      internalID: -1859084392983131125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_177
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 597
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c23acd7692ea960800000000000000
+      internalID: 7615069545990138953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_178
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 598
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634d287cbf37eb670800000000000000
+      internalID: 8556403867271746614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_179
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 591
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628be390fb589d8e0800000000000000
+      internalID: -1668155131423705050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_180
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 591
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ea4dcf2ae956380800000000000000
+      internalID: -8978595859229528534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_181
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 589
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac710e4f6d314e4f0800000000000000
+      internalID: -800493019812849718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_182
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 597
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b596e0081bf4888b0800000000000000
+      internalID: -5149778550121928357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_183
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 591
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4417351cc830a70e0800000000000000
+      internalID: -2271499158981217980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_184
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 598
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf818133eb4dd80800000000000000
+      internalID: -8226741492642153734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_185
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 591
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1992873e65a68ea0800000000000000
+      internalID: -5870823171434571490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_186
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 591
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3130788ed0d2e5380800000000000000
+      internalID: -8980691069171203309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_187
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 589
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b353bd28ec3cdb00800000000000000
+      internalID: 854624997190357939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_188
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 597
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2e2bd72677557a0800000000000000
+      internalID: -6389069231455804703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_189
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 591
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f131960137575660800000000000000
+      internalID: 7374458782917669368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_190
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 598
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4803b306a633d2be0800000000000000
+      internalID: -1500486568870465404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_191
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 591
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63de85c9a48c98570800000000000000
+      internalID: 8469520797023137078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_192
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 591
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c2ed379845c2e00800000000000000
+      internalID: 1021284164837452833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_193
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 589
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92a031003a0005e0800000000000000
+      internalID: -1945543837729381734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_194
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 597
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfcc7c931c1d2880800000000000000
+      internalID: -8634214040043991076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_195
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 591
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac0c1db5790256b0800000000000000
+      internalID: -5309170609427837780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_196
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 598
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05370f4c3695eb3a0800000000000000
+      internalID: -6647777714911546544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_197
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 591
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c7551a79d224e20800000000000000
+      internalID: 3333276803477634121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_198
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 588
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1048234008e401e80800000000000000
+      internalID: -8209975808963214335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_199
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 589
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ec99a39f78d2110800000000000000
+      internalID: 1237794977096519192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_200
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 591
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a46df5b69dda420800000000000000
+      internalID: 2643007611528956421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_201
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 589
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47cf1a6b4f6d81d0800000000000000
+      internalID: -3346896578372712625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_202
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 591
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a6899c7b94c6c30800000000000000
+      internalID: 4353935993470478857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_203
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 393
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4cab8d879e0dc30800000000000000
+      internalID: 4382259142672958705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_204
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 393
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acba33c6e18c1f370800000000000000
+      internalID: 8354678816738880458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_205
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 393
+        width: 188
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490cd0c460ab89db0800000000000000
+      internalID: -4784870067872612204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_206
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 584
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62df837a5680ce7e0800000000000000
+      internalID: -1735002523754234586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_207
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 495
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea8d070feebe0420800000000000000
+      internalID: 2598223968864144097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_208
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 501
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf1f00fbc9b68030800000000000000
+      internalID: 3496686446256791495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_209
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 495
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6c2093d5fbfd890800000000000000
+      internalID: -7431010453028682080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_210
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 501
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f37fe98b975ddc90800000000000000
+      internalID: -7143457108394019850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_211
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 393
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f867b6f1a5f557a30800000000000000
+      internalID: 4212377867153798799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_212
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 489
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db40ec9a463ebac10800000000000000
+      internalID: 2065994875564590269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_213
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 473
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c20331e96c4da80800000000000000
+      internalID: -8442905019183780839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_214
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 473
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c224251ad98466e10800000000000000
+      internalID: 2190518110615913004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_215
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 214
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603efa1b57ff3b570800000000000000
+      internalID: 8481403404226126598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_216
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 207
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d5d2ab3faa24170800000000000000
+      internalID: 8161273438526070143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_217
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 204
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b3434d5e4b1e5e0800000000000000
+      internalID: -1882024270063453333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_218
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 214
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23db6455e10ccd530800000000000000
+      internalID: 3881188215398776114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_219
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 207
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745968ac0ea4be700800000000000000
+      internalID: 570632107123447111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_220
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 204
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf68e8d715467a40800000000000000
+      internalID: 5365551974784200668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_221
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 9
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aff35cbbc871ceb0800000000000000
+      internalID: -4701343719564771422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_222
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 214
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d4576ff0748dcb0800000000000000
+      internalID: -4839039665724633729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_223
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 214
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7dafaf993958c80800000000000000
+      internalID: -8321082446947100757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_224
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 211
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216992b9896498cd0800000000000000
+      internalID: -2555433692303878638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_225
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 9
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8699826a496c7b80800000000000000
+      internalID: -8395719837123766645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_226
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 214
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349b44adc963164a0800000000000000
+      internalID: -6601935531443701437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_227
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 214
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d028cda151d0e6f0800000000000000
+      internalID: -657295396857962279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_228
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 211
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d34df205e3aa1b0800000000000000
+      internalID: -5644630668834751115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_229
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 9
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b59193fce593b280800000000000000
+      internalID: -9028707983016487497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_230
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 214
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229ca5c0abb20af60800000000000000
+      internalID: 8043477012554893602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_231
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 214
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2c32dd6a9587c60800000000000000
+      internalID: 7816095726511047420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_232
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 211
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21717e97f01987640800000000000000
+      internalID: 5077968075515959058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_233
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 9
+        width: 188
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee9305bf2cf89d40800000000000000
+      internalID: 5591496219211046624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_234
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 214
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dec02a02d13edd30800000000000000
+      internalID: 4458055459326185176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_235
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 214
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebc669c3917501e0800000000000000
+      internalID: -2232253160739124255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_236
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 211
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fc544469ef7f700800000000000000
+      internalID: 574207398857002878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_237
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 215
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f82789b4afae9b0800000000000000
+      internalID: -5049948829555454110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_238
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 213
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba66e7a5b5d146f70800000000000000
+      internalID: 9179494218685376171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_239
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 9
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc961375a8623e00800000000000000
+      internalID: 1022995125176278257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_240
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 200
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c188326594730870800000000000000
+      internalID: 8647883894428303808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_241
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 9
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa5fe296f827b3a0800000000000000
+      internalID: -6649801285297022216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_242
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 200
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408f0c92f9eb8ad70800000000000000
+      internalID: 9054696641637971972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_243
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfa3b3bea2ddadd0800000000000000
+      internalID: -2473088972575494180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_244
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 205
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20b3e809d2321970800000000000000
+      internalID: 8724091335908503595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_245
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 191
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf2a4dd83667d650800000000000000
+      internalID: 6257582601671421917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_246
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 191
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559be2aab18137a10800000000000000
+      internalID: 1905893574406224213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_247
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 191
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650d9389f8058b2b0800000000000000
+      internalID: -5568612361579147178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_248
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 105
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5138aa0d084fe40800000000000000
+      internalID: 5689313862978049501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_249
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 105
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec17ca22842970b0800000000000000
+      internalID: -5730508909370204948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_250
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d463d8eaf0c403930800000000000000
+      internalID: 4120877289280714317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_251
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 83
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91876e812747c00f0800000000000000
+      internalID: -1149415771493468135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_252
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 88
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcaddab4d0b8e1c0800000000000000
+      internalID: -4474131802077942537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_253
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1207e246f2440420800000000000000
+      internalID: 2595272910724071966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_254
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a47191221333aa0800000000000000
+      internalID: -6182543840929953222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_255
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b844dbd47373f3ff0800000000000000
+      internalID: -54263959838178165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_256
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 23
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7f4eb6e5ec6ba50800000000000000
+      internalID: 6536638814107269104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_257
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48874c2729bf45920800000000000000
+      internalID: 2978281860008016004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_258
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 23
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dee82c7e0a0adba0800000000000000
+      internalID: -6063522890972074286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_259
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64832b315bcf25c50800000000000000
+      internalID: 6652657454229370950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_260
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 23
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0c59007fc1200a0800000000000000
+      internalID: -6916934230495346461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_261
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d05e9b8fa3853f60800000000000000
+      internalID: 8013455901960589521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_262
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 23
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d5fa6cbf09fed00800000000000000
+      internalID: 1004180652971482394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spell_wind-1_263
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c101c36f4a44bea0800000000000000
+      internalID: -5857975510465707575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spell_wind-1_0: 8259457692831090102
+      spell_wind-1_1: 7040362280329242876
+      spell_wind-1_10: 3355272133929153878
+      spell_wind-1_100: -4543311346862254704
+      spell_wind-1_101: 7757511614624541653
+      spell_wind-1_102: -7357864746506403464
+      spell_wind-1_103: 2225060212430770853
+      spell_wind-1_104: -7042806804910874254
+      spell_wind-1_105: 1700825193478898893
+      spell_wind-1_106: -8356440826497520209
+      spell_wind-1_107: 811772725247405689
+      spell_wind-1_108: 7167254834749896132
+      spell_wind-1_109: 5163526447865465951
+      spell_wind-1_11: 698612704323035662
+      spell_wind-1_110: 4056107955940578144
+      spell_wind-1_111: 6158517008081203238
+      spell_wind-1_112: 1498404337798627424
+      spell_wind-1_113: 4705387221852767673
+      spell_wind-1_114: 2285255333617291746
+      spell_wind-1_115: 2224164179920806094
+      spell_wind-1_116: -6231197508928289038
+      spell_wind-1_117: -944761779413018720
+      spell_wind-1_118: 2325598059870716133
+      spell_wind-1_119: 8530763586521543868
+      spell_wind-1_12: 6976989252199868341
+      spell_wind-1_120: -2362938688171198111
+      spell_wind-1_121: 6504258477764601978
+      spell_wind-1_122: -8958214184129565107
+      spell_wind-1_123: 8393964835383252056
+      spell_wind-1_124: 485330785921246497
+      spell_wind-1_125: 119572087160534290
+      spell_wind-1_126: -4315037890502069429
+      spell_wind-1_127: -306725497877750263
+      spell_wind-1_128: -5697510126911663959
+      spell_wind-1_129: -1778373758994108387
+      spell_wind-1_13: 5527186500521688207
+      spell_wind-1_130: -2693735508555094058
+      spell_wind-1_131: -5465520323931645507
+      spell_wind-1_132: 3489338834225266582
+      spell_wind-1_133: -5255130061529586012
+      spell_wind-1_134: -1430524095439511033
+      spell_wind-1_135: 519229936153759478
+      spell_wind-1_136: 4403253921598765026
+      spell_wind-1_137: 3684824140735097375
+      spell_wind-1_138: 6912198780338634582
+      spell_wind-1_139: -9026388485052032567
+      spell_wind-1_14: 9193976704189015117
+      spell_wind-1_140: 7724560719495611868
+      spell_wind-1_141: -7220115537701182417
+      spell_wind-1_142: -5227879766670360142
+      spell_wind-1_143: -4939850369255695435
+      spell_wind-1_144: -7967017169932914012
+      spell_wind-1_145: 1246567761175225466
+      spell_wind-1_146: -8360441337462155856
+      spell_wind-1_147: -4390889629136464871
+      spell_wind-1_148: -8992107036303880155
+      spell_wind-1_149: 404180726404129924
+      spell_wind-1_15: 4940729953645613441
+      spell_wind-1_150: 5336829926394363636
+      spell_wind-1_151: 7109011540281184571
+      spell_wind-1_152: 7630011696638488845
+      spell_wind-1_153: 5793892692473707685
+      spell_wind-1_154: -6017286150594201848
+      spell_wind-1_155: 1032158665411225508
+      spell_wind-1_156: 2686366355801819245
+      spell_wind-1_157: -1097143135072314452
+      spell_wind-1_158: -524711255753431065
+      spell_wind-1_159: 6069079152868670379
+      spell_wind-1_16: -2014264786391134036
+      spell_wind-1_160: -5666593646262513152
+      spell_wind-1_161: -8047585639202288905
+      spell_wind-1_162: -2968631476783832511
+      spell_wind-1_163: -411138653604641790
+      spell_wind-1_164: -5421220689444807110
+      spell_wind-1_165: 9048923778625766697
+      spell_wind-1_166: 4638093098802789819
+      spell_wind-1_167: 1218105963414128132
+      spell_wind-1_168: -5973061474605413228
+      spell_wind-1_169: 2015745621317035728
+      spell_wind-1_17: -2272755903961618984
+      spell_wind-1_170: -7890717413726473582
+      spell_wind-1_171: 1106580194268628644
+      spell_wind-1_172: 1488614817870458543
+      spell_wind-1_173: 6865408726136552412
+      spell_wind-1_174: 8987519796718567407
+      spell_wind-1_175: -3491478927918118121
+      spell_wind-1_176: -1859084392983131125
+      spell_wind-1_177: 7615069545990138953
+      spell_wind-1_178: 8556403867271746614
+      spell_wind-1_179: -1668155131423705050
+      spell_wind-1_18: -2982196249255128443
+      spell_wind-1_180: -8978595859229528534
+      spell_wind-1_181: -800493019812849718
+      spell_wind-1_182: -5149778550121928357
+      spell_wind-1_183: -2271499158981217980
+      spell_wind-1_184: -8226741492642153734
+      spell_wind-1_185: -5870823171434571490
+      spell_wind-1_186: -8980691069171203309
+      spell_wind-1_187: 854624997190357939
+      spell_wind-1_188: -6389069231455804703
+      spell_wind-1_189: 7374458782917669368
+      spell_wind-1_19: -1798200039251490851
+      spell_wind-1_190: -1500486568870465404
+      spell_wind-1_191: 8469520797023137078
+      spell_wind-1_192: 1021284164837452833
+      spell_wind-1_193: -1945543837729381734
+      spell_wind-1_194: -8634214040043991076
+      spell_wind-1_195: -5309170609427837780
+      spell_wind-1_196: -6647777714911546544
+      spell_wind-1_197: 3333276803477634121
+      spell_wind-1_198: -8209975808963214335
+      spell_wind-1_199: 1237794977096519192
+      spell_wind-1_2: -8133075269760286960
+      spell_wind-1_20: -3911757582620045564
+      spell_wind-1_200: 2643007611528956421
+      spell_wind-1_201: -3346896578372712625
+      spell_wind-1_202: 4353935993470478857
+      spell_wind-1_203: 4382259142672958705
+      spell_wind-1_204: 8354678816738880458
+      spell_wind-1_205: -4784870067872612204
+      spell_wind-1_206: -1735002523754234586
+      spell_wind-1_207: 2598223968864144097
+      spell_wind-1_208: 3496686446256791495
+      spell_wind-1_209: -7431010453028682080
+      spell_wind-1_21: 7677383857929221551
+      spell_wind-1_210: -7143457108394019850
+      spell_wind-1_211: 4212377867153798799
+      spell_wind-1_212: 2065994875564590269
+      spell_wind-1_213: -8442905019183780839
+      spell_wind-1_214: 2190518110615913004
+      spell_wind-1_215: 8481403404226126598
+      spell_wind-1_216: 8161273438526070143
+      spell_wind-1_217: -1882024270063453333
+      spell_wind-1_218: 3881188215398776114
+      spell_wind-1_219: 570632107123447111
+      spell_wind-1_22: 3387261037133326445
+      spell_wind-1_220: 5365551974784200668
+      spell_wind-1_221: -4701343719564771422
+      spell_wind-1_222: -4839039665724633729
+      spell_wind-1_223: -8321082446947100757
+      spell_wind-1_224: -2555433692303878638
+      spell_wind-1_225: -8395719837123766645
+      spell_wind-1_226: -6601935531443701437
+      spell_wind-1_227: -657295396857962279
+      spell_wind-1_228: -5644630668834751115
+      spell_wind-1_229: -9028707983016487497
+      spell_wind-1_23: 842856564122893731
+      spell_wind-1_230: 8043477012554893602
+      spell_wind-1_231: 7816095726511047420
+      spell_wind-1_232: 5077968075515959058
+      spell_wind-1_233: 5591496219211046624
+      spell_wind-1_234: 4458055459326185176
+      spell_wind-1_235: -2232253160739124255
+      spell_wind-1_236: 574207398857002878
+      spell_wind-1_237: -5049948829555454110
+      spell_wind-1_238: 9179494218685376171
+      spell_wind-1_239: 1022995125176278257
+      spell_wind-1_24: -2509636572091233233
+      spell_wind-1_240: 8647883894428303808
+      spell_wind-1_241: -6649801285297022216
+      spell_wind-1_242: 9054696641637971972
+      spell_wind-1_243: -2473088972575494180
+      spell_wind-1_244: 8724091335908503595
+      spell_wind-1_245: 6257582601671421917
+      spell_wind-1_246: 1905893574406224213
+      spell_wind-1_247: -5568612361579147178
+      spell_wind-1_248: 5689313862978049501
+      spell_wind-1_249: -5730508909370204948
+      spell_wind-1_25: 883086088287571089
+      spell_wind-1_250: 4120877289280714317
+      spell_wind-1_251: -1149415771493468135
+      spell_wind-1_252: -4474131802077942537
+      spell_wind-1_253: 2595272910724071966
+      spell_wind-1_254: -6182543840929953222
+      spell_wind-1_255: -54263959838178165
+      spell_wind-1_256: 6536638814107269104
+      spell_wind-1_257: 2978281860008016004
+      spell_wind-1_258: -6063522890972074286
+      spell_wind-1_259: 6652657454229370950
+      spell_wind-1_26: -6363985403150007988
+      spell_wind-1_260: -6916934230495346461
+      spell_wind-1_261: 8013455901960589521
+      spell_wind-1_262: 1004180652971482394
+      spell_wind-1_263: -5857975510465707575
+      spell_wind-1_27: 8513386597264933356
+      spell_wind-1_28: 2382641156357421755
+      spell_wind-1_29: 2376947176542458449
+      spell_wind-1_3: 1817453410266485906
+      spell_wind-1_30: -6041500260144387032
+      spell_wind-1_31: -2357432825277498076
+      spell_wind-1_32: -9211278136419006397
+      spell_wind-1_33: -7786777959140581175
+      spell_wind-1_34: 6404596448421231925
+      spell_wind-1_35: 3364877420055467412
+      spell_wind-1_36: 8578039777097523628
+      spell_wind-1_37: 3180982726336713347
+      spell_wind-1_38: 7030196655025201674
+      spell_wind-1_39: -7686090552201958594
+      spell_wind-1_4: 1135880826964786840
+      spell_wind-1_40: 6261408261805219792
+      spell_wind-1_41: 5945384613661462750
+      spell_wind-1_42: -1726084431589008938
+      spell_wind-1_43: 8490253407528145454
+      spell_wind-1_44: -4593516623490333283
+      spell_wind-1_45: 7835561379068493247
+      spell_wind-1_46: -6442782446033716761
+      spell_wind-1_47: 6307480421820487706
+      spell_wind-1_48: -2779844303460328315
+      spell_wind-1_49: -5398059331049893984
+      spell_wind-1_5: 1728029907827187450
+      spell_wind-1_50: -7154621972093419527
+      spell_wind-1_51: 3252809117965008940
+      spell_wind-1_52: -6515490894068436774
+      spell_wind-1_53: -6975858727839303030
+      spell_wind-1_54: -2579625785451068284
+      spell_wind-1_55: -1450565318762105998
+      spell_wind-1_56: 5590195810840935531
+      spell_wind-1_57: 6825277879950688578
+      spell_wind-1_58: 4542910577233903006
+      spell_wind-1_59: -8924035180855001319
+      spell_wind-1_6: 2569811490427442413
+      spell_wind-1_60: -5626989864675059013
+      spell_wind-1_61: -6880087168421226791
+      spell_wind-1_62: -8275011678982637922
+      spell_wind-1_63: -496693949063488561
+      spell_wind-1_64: -3495015563809176648
+      spell_wind-1_65: 5002033243032944368
+      spell_wind-1_66: -1229751829490695479
+      spell_wind-1_67: -4688766072969568493
+      spell_wind-1_68: -8540544465372470525
+      spell_wind-1_69: -5648792119314626486
+      spell_wind-1_7: 7542387581446760311
+      spell_wind-1_70: 2635023413490704965
+      spell_wind-1_71: 8869049140556049923
+      spell_wind-1_72: -592508548334773815
+      spell_wind-1_73: 7284494572572077549
+      spell_wind-1_74: 3112632736942922045
+      spell_wind-1_75: -4789916161915727024
+      spell_wind-1_76: 818336810884926189
+      spell_wind-1_77: 2301556698053663878
+      spell_wind-1_78: -7934440758206233913
+      spell_wind-1_79: -3484586201723986042
+      spell_wind-1_8: 6299606173157309013
+      spell_wind-1_80: -217537648271422886
+      spell_wind-1_81: 3809742695823563884
+      spell_wind-1_82: 7272382481095386633
+      spell_wind-1_83: -5715249949847006174
+      spell_wind-1_84: 5019495326688171527
+      spell_wind-1_85: 2932480663490742588
+      spell_wind-1_86: 2027910644820927420
+      spell_wind-1_87: -6930646568498494702
+      spell_wind-1_88: -5467562978961120286
+      spell_wind-1_89: -6950068005080925245
+      spell_wind-1_9: -8515517946515568064
+      spell_wind-1_90: -5793528310928964477
+      spell_wind-1_91: 3742808360968798712
+      spell_wind-1_92: -3527778232077222595
+      spell_wind-1_93: -6732618457081850970
+      spell_wind-1_94: -3975283645843000820
+      spell_wind-1_95: -2403257044654222271
+      spell_wind-1_96: 3170534982931783102
+      spell_wind-1_97: -2729784312196999189
+      spell_wind-1_98: 700817918691997811
+      spell_wind-1_99: -376848847575209165
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

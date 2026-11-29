@@ -1,0 +1,6 @@
+{
+  "name": "VeBinhCoThach.EditMode",
+  "references": ["VeBinhCoThach.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50aad53c0785d3841ab59952b407a11b, type: 3}
+  m_Name: Unit_wolf
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.UnitDefinition
+  _id: wolf
+  _displayName: "S\xF3i hoang"
+  _category: 1
+  _clips:
+  - {fileID: 11400000, guid: 608869d218d8abc4ca268ea516569eb1, type: 2}
+  - {fileID: 11400000, guid: 9f8d7b639a832d24e98e7903bd25cc85, type: 2}
+  - {fileID: 11400000, guid: 1959e74581a203f459ed1cca5ea790e8, type: 2}
+  - {fileID: 11400000, guid: a3a7812403bee9b448dd6a2943f5ab87, type: 2}
+  _baseHealth: 100
+  _baseDamage: 10
+  _cost: 100
+  _range: 4

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ea76833ee8d1ef4ab0f3e8e6ca8f479, type: 3}
+  m_Name: vfx_frost_flight
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Data.SpriteClipDefinition
+  _id: vfx_frost_flight
+  _frames:
+  - {fileID: 5644095263182058561, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: -7688407093181191691, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: -7070065156757552043, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: -4438295080087852206, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: 940225273056141539, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: -2670502916055713194, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: 7008068636586294321, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  - {fileID: 8596349376060040637, guid: 42a8eed7cf525d343a925ccd0ac8e206, type: 2}
+  _durations:
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  - 0.041666668
+  _loop: 1
+  _sourceReference: 140
+  _eventTimes: []
+  _emitters: []

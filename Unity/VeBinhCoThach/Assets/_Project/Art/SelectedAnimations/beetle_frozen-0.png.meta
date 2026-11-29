@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 0d3a5ccced8e3474a81c399dc1add750
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1154299190165288314
+    second: beetle_frozen-0_0
+  - first:
+      213: -1881800581055523872
+    second: beetle_frozen-0_1
+  - first:
+      213: -1803453136184257921
+    second: beetle_frozen-0_2
+  - first:
+      213: -3890369448699775343
+    second: beetle_frozen-0_3
+  - first:
+      213: 4603420782732368106
+    second: beetle_frozen-0_4
+  - first:
+      213: 417953277341476173
+    second: beetle_frozen-0_5
+  - first:
+      213: 3829403601974841670
+    second: beetle_frozen-0_6
+  - first:
+      213: -7719226238320872025
+    second: beetle_frozen-0_7
+  - first:
+      213: 818994578111798518
+    second: beetle_frozen-0_8
+  - first:
+      213: -1965384141987462477
+    second: beetle_frozen-0_9
+  - first:
+      213: 4692115644263335215
+    second: beetle_frozen-0_10
+  - first:
+      213: -1734644924163645927
+    second: beetle_frozen-0_11
+  - first:
+      213: -6741984205310216513
+    second: beetle_frozen-0_12
+  - first:
+      213: -6217220620716725929
+    second: beetle_frozen-0_13
+  - first:
+      213: -3227037477415256139
+    second: beetle_frozen-0_14
+  - first:
+      213: 3006888453149808214
+    second: beetle_frozen-0_15
+  - first:
+      213: -4637229638112481995
+    second: beetle_frozen-0_16
+  - first:
+      213: -8886547403806892724
+    second: beetle_frozen-0_17
+  - first:
+      213: 7328211303770579284
+    second: beetle_frozen-0_18
+  - first:
+      213: 746747797257609062
+    second: beetle_frozen-0_19
+  - first:
+      213: 9011946153070217993
+    second: beetle_frozen-0_20
+  - first:
+      213: 8851382555383561130
+    second: beetle_frozen-0_21
+  - first:
+      213: -2797477913617400196
+    second: beetle_frozen-0_22
+  - first:
+      213: 3907727146812751493
+    second: beetle_frozen-0_23
+  - first:
+      213: 6026706308267648205
+    second: beetle_frozen-0_24
+  - first:
+      213: -7244152303364014514
+    second: beetle_frozen-0_25
+  - first:
+      213: -5642862820306511262
+    second: beetle_frozen-0_26
+  - first:
+      213: -2826789851458009697
+    second: beetle_frozen-0_27
+  - first:
+      213: 6865468331455029212
+    second: beetle_frozen-0_28
+  - first:
+      213: -8332810054878895824
+    second: beetle_frozen-0_29
+  - first:
+      213: 7848464340094899315
+    second: beetle_frozen-0_30
+  - first:
+      213: 7503031616936298041
+    second: beetle_frozen-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: beetle_frozen-0_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1638
+        width: 184
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75b25a6ff4e40010800000000000000
+      internalID: 1154299190165288314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_1
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1638
+        width: 181
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3df0c775082e5e0800000000000000
+      internalID: -1881800581055523872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1639
+        width: 165
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f725ca08de8d8f6e0800000000000000
+      internalID: -1803453136184257921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_3
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1639
+        width: 177
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196b7353991a20ac0800000000000000
+      internalID: -3890369448699775343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_4
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1639
+        width: 181
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8d96adfc2a2ef30800000000000000
+      internalID: 4603420782732368106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1634
+        width: 178
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4526a49a4edcc500800000000000000
+      internalID: 417953277341476173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1314
+        width: 168
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641df457946c42530800000000000000
+      internalID: 3829403601974841670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_7
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1314
+        width: 180
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5720c62accfd490800000000000000
+      internalID: -7719226238320872025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_8
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1322
+        width: 183
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc1355ca37ad5b00800000000000000
+      internalID: 818994578111798518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_9
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1317
+        width: 181
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2c6a1398d89b4e0800000000000000
+      internalID: -1965384141987462477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_10
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1316
+        width: 175
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f258e5d815ebd1140800000000000000
+      internalID: 4692115644263335215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_11
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 1315
+        width: 176
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e9acbc1ad4de7e0800000000000000
+      internalID: -1734644924163645927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_12
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 995
+        width: 177
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6b039f519af62a0800000000000000
+      internalID: -6741984205310216513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_13
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 996
+        width: 179
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75922f329cef7b9a0800000000000000
+      internalID: -6217220620716725929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_14
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 997
+        width: 178
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf7ac903824733d0800000000000000
+      internalID: -3227037477415256139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 998
+        width: 180
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656d731fd1d9ab920800000000000000
+      internalID: 3006888453149808214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_16
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1003
+        width: 181
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d6466963045afb0800000000000000
+      internalID: -4637229638112481995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1001
+        width: 179
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d9b6c1834aca480800000000000000
+      internalID: -8886547403806892724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 681
+        width: 173
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4516f30ba5903b560800000000000000
+      internalID: 7328211303770579284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_19
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 680
+        width: 175
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f58584a2bfc5a00800000000000000
+      internalID: 746747797257609062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_20
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 679
+        width: 175
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bc2b4674dd01d70800000000000000
+      internalID: 9011946153070217993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_21
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 679
+        width: 175
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabf9b8998d66da70800000000000000
+      internalID: 8851382555383561130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_22
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 679
+        width: 169
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e75d3c8ac5d29d0800000000000000
+      internalID: -2797477913617400196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_23
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 679
+        width: 179
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ebce0d2290b3630800000000000000
+      internalID: 3907727146812751493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 360
+        width: 181
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc426edd47923a350800000000000000
+      internalID: 6026706308267648205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 358
+        width: 180
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ef82b7cd9977b90800000000000000
+      internalID: -7244152303364014514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_26
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 357
+        width: 171
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a1f5f792680b1b0800000000000000
+      internalID: -5642862820306511262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_27
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 358
+        width: 172
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f958a296b9935c8d0800000000000000
+      internalID: -2826789851458009697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_28
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 358
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf1219921b074f50800000000000000
+      internalID: 6865468331455029212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_29
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 359
+        width: 176
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031e32a7769eb5c80800000000000000
+      internalID: -8332810054878895824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_30
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 39
+        width: 173
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3745daffbb85bec60800000000000000
+      internalID: 7848464340094899315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beetle_frozen-0_31
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 38
+        width: 181
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936430ab08f102860800000000000000
+      internalID: 7503031616936298041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      beetle_frozen-0_0: 1154299190165288314
+      beetle_frozen-0_1: -1881800581055523872
+      beetle_frozen-0_10: 4692115644263335215
+      beetle_frozen-0_11: -1734644924163645927
+      beetle_frozen-0_12: -6741984205310216513
+      beetle_frozen-0_13: -6217220620716725929
+      beetle_frozen-0_14: -3227037477415256139
+      beetle_frozen-0_15: 3006888453149808214
+      beetle_frozen-0_16: -4637229638112481995
+      beetle_frozen-0_17: -8886547403806892724
+      beetle_frozen-0_18: 7328211303770579284
+      beetle_frozen-0_19: 746747797257609062
+      beetle_frozen-0_2: -1803453136184257921
+      beetle_frozen-0_20: 9011946153070217993
+      beetle_frozen-0_21: 8851382555383561130
+      beetle_frozen-0_22: -2797477913617400196
+      beetle_frozen-0_23: 3907727146812751493
+      beetle_frozen-0_24: 6026706308267648205
+      beetle_frozen-0_25: -7244152303364014514
+      beetle_frozen-0_26: -5642862820306511262
+      beetle_frozen-0_27: -2826789851458009697
+      beetle_frozen-0_28: 6865468331455029212
+      beetle_frozen-0_29: -8332810054878895824
+      beetle_frozen-0_3: -3890369448699775343
+      beetle_frozen-0_30: 7848464340094899315
+      beetle_frozen-0_31: 7503031616936298041
+      beetle_frozen-0_4: 4603420782732368106
+      beetle_frozen-0_5: 417953277341476173
+      beetle_frozen-0_6: 3829403601974841670
+      beetle_frozen-0_7: -7719226238320872025
+      beetle_frozen-0_8: 818994578111798518
+      beetle_frozen-0_9: -1965384141987462477
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

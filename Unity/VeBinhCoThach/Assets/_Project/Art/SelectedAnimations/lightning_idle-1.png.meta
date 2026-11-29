@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 6170ea5f3cd02504884d25657ce0bc90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1229228441544499509
+    second: lightning_idle-1_0
+  - first:
+      213: 5072384807447290332
+    second: lightning_idle-1_1
+  - first:
+      213: 6986729667541662212
+    second: lightning_idle-1_2
+  - first:
+      213: -6089290280720288926
+    second: lightning_idle-1_3
+  - first:
+      213: -7282334286867660281
+    second: lightning_idle-1_4
+  - first:
+      213: 1425502709169153873
+    second: lightning_idle-1_5
+  - first:
+      213: -83880127558693296
+    second: lightning_idle-1_6
+  - first:
+      213: -4594181902834616341
+    second: lightning_idle-1_7
+  - first:
+      213: -7667021773211090997
+    second: lightning_idle-1_8
+  - first:
+      213: 8777433631139966443
+    second: lightning_idle-1_9
+  - first:
+      213: -231658817529465588
+    second: lightning_idle-1_10
+  - first:
+      213: -3249532677713958630
+    second: lightning_idle-1_11
+  - first:
+      213: 1505634078301785734
+    second: lightning_idle-1_12
+  - first:
+      213: -5755810416878837437
+    second: lightning_idle-1_13
+  - first:
+      213: -4934892408700828412
+    second: lightning_idle-1_14
+  - first:
+      213: -4579913777601503400
+    second: lightning_idle-1_15
+  - first:
+      213: -5486268177045636138
+    second: lightning_idle-1_16
+  - first:
+      213: 3661469008240020593
+    second: lightning_idle-1_17
+  - first:
+      213: -7371070535650753705
+    second: lightning_idle-1_18
+  - first:
+      213: 3023817089791373671
+    second: lightning_idle-1_19
+  - first:
+      213: -4751044103138703515
+    second: lightning_idle-1_20
+  - first:
+      213: 573454978971060938
+    second: lightning_idle-1_21
+  - first:
+      213: -5733489609238717102
+    second: lightning_idle-1_22
+  - first:
+      213: 8438616478066941439
+    second: lightning_idle-1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightning_idle-1_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1372
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531211e31c81f0110800000000000000
+      internalID: 1229228441544499509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1372
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1ebf39b1bb46640800000000000000
+      internalID: 5072384807447290332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_2
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1372
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40af0878d99d5f060800000000000000
+      internalID: 6986729667541662212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_3
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1372
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263bd6b80ce7e7ba0800000000000000
+      internalID: -6089290280720288926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_4
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1372
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7020b9fac83ffea90800000000000000
+      internalID: -7282334286867660281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_5
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1372
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157626e492768c310800000000000000
+      internalID: 1425502709169153873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 924
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e4629e77ff5def0800000000000000
+      internalID: -83880127558693296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_7
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 924
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7b30086ef2e30c0800000000000000
+      internalID: -4594181902834616341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_8
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 924
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf3192a154499590800000000000000
+      internalID: -7667021773211090997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_9
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 924
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed2aa7f165bfc970800000000000000
+      internalID: 8777433631139966443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_10
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 924
+        width: 200
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05b118688bf8ccf0800000000000000
+      internalID: -231658817529465588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_11
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 924
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19e5d21f3757e2d0800000000000000
+      internalID: -3249532677713958630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_12
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 476
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e86ee873615e410800000000000000
+      internalID: 1505634078301785734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_13
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 476
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341a173ebe04f10b0800000000000000
+      internalID: -5755810416878837437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_14
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 476
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4058d9e108db38bb0800000000000000
+      internalID: -4934892408700828412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_15
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 476
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f15284fa0e070c0800000000000000
+      internalID: -4579913777601503400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_16
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 476
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db3aa4192cdcd3b0800000000000000
+      internalID: -5486268177045636138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_17
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 476
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c8f38e9a620d230800000000000000
+      internalID: 3661469008240020593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_18
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 28
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7534034c662b4b990800000000000000
+      internalID: -7371070535650753705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_19
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 28
+        width: 201
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76135ce4f91c6f920800000000000000
+      internalID: 3023817089791373671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_20
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 28
+        width: 201
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56704307f86e01eb0800000000000000
+      internalID: -4751044103138703515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_21
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 28
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acacf3cd34255f700800000000000000
+      internalID: 573454978971060938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_22
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 28
+        width: 200
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ddee5e39d8e60b0800000000000000
+      internalID: -5733489609238717102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning_idle-1_23
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 28
+        width: 201
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd10f22afcfb1570800000000000000
+      internalID: 8438616478066941439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lightning_idle-1_0: 1229228441544499509
+      lightning_idle-1_1: 5072384807447290332
+      lightning_idle-1_10: -231658817529465588
+      lightning_idle-1_11: -3249532677713958630
+      lightning_idle-1_12: 1505634078301785734
+      lightning_idle-1_13: -5755810416878837437
+      lightning_idle-1_14: -4934892408700828412
+      lightning_idle-1_15: -4579913777601503400
+      lightning_idle-1_16: -5486268177045636138
+      lightning_idle-1_17: 3661469008240020593
+      lightning_idle-1_18: -7371070535650753705
+      lightning_idle-1_19: 3023817089791373671
+      lightning_idle-1_2: 6986729667541662212
+      lightning_idle-1_20: -4751044103138703515
+      lightning_idle-1_21: 573454978971060938
+      lightning_idle-1_22: -5733489609238717102
+      lightning_idle-1_23: 8438616478066941439
+      lightning_idle-1_3: -6089290280720288926
+      lightning_idle-1_4: -7282334286867660281
+      lightning_idle-1_5: 1425502709169153873
+      lightning_idle-1_6: -83880127558693296
+      lightning_idle-1_7: -4594181902834616341
+      lightning_idle-1_8: -7667021773211090997
+      lightning_idle-1_9: 8777433631139966443
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

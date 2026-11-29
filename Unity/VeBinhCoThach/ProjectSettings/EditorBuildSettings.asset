@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/Bootstrap.unity
+    guid: 69ac08dcc13b04644883d88a64e62319
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: d0576ea6d45ba1d41be15dcd5a7dbd03
+  - enabled: 1
+    path: Assets/_Project/Scenes/LevelSelect.unity
+    guid: c452de6a6de44ef47aab20be14f30ee9
+  - enabled: 1
+    path: Assets/_Project/Scenes/CastleHub.unity
+    guid: 9bdaf3177a5590f4291d9bacaeb65a55
+  - enabled: 1
+    path: Assets/_Project/Scenes/HeroSelect.unity
+    guid: fa00c93c066eadc4a94df42ff0202715
+  - enabled: 1
+    path: Assets/_Project/Scenes/ForestBattle.unity
+    guid: b00a20172865e4646a575c57a1aa43ee
+  - enabled: 1
+    path: Assets/_Project/Scenes/IceBattle.unity
+    guid: 484aa75b84a9e8249b9df1aec31d371d
+  - enabled: 1
+    path: Assets/_Project/Scenes/SwampBattle.unity
+    guid: 91aa078b5429dc0409cfb0b180b016a8
+  - enabled: 1
+    path: Assets/_Project/Scenes/FortressBattle.unity
+    guid: 89ad483c668497a4a9ef9a2b541910ea
+  - enabled: 1
+    path: Assets/_Project/Scenes/RelicAR.unity
+    guid: ef328605602187f41a345d86792249d9
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 24469f6e802e6bd49aa936dd97677316, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 29c7c53f85ad03446a764f66348248df, type: 2}

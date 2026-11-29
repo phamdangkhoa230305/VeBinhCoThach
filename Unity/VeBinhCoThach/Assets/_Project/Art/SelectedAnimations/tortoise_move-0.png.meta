@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 81cf45d2ae0aabb41abb24961b823a5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3410938889617587431
+    second: tortoise_move-0_0
+  - first:
+      213: 7703460229325905639
+    second: tortoise_move-0_1
+  - first:
+      213: 3268023671240395881
+    second: tortoise_move-0_2
+  - first:
+      213: -8378572693972715092
+    second: tortoise_move-0_3
+  - first:
+      213: -8818254812138118338
+    second: tortoise_move-0_4
+  - first:
+      213: 4967067419106358257
+    second: tortoise_move-0_5
+  - first:
+      213: 68203307446518173
+    second: tortoise_move-0_6
+  - first:
+      213: 7810306411974171758
+    second: tortoise_move-0_7
+  - first:
+      213: -2704365424399518191
+    second: tortoise_move-0_8
+  - first:
+      213: -3579465022314427314
+    second: tortoise_move-0_9
+  - first:
+      213: -5665277153735684920
+    second: tortoise_move-0_10
+  - first:
+      213: -2048320774299971601
+    second: tortoise_move-0_11
+  - first:
+      213: -1446818536906202511
+    second: tortoise_move-0_12
+  - first:
+      213: -799716967886830544
+    second: tortoise_move-0_13
+  - first:
+      213: 1523992575935085347
+    second: tortoise_move-0_14
+  - first:
+      213: -3753431750788271982
+    second: tortoise_move-0_15
+  - first:
+      213: -5302331917527175477
+    second: tortoise_move-0_16
+  - first:
+      213: 3993410886301223156
+    second: tortoise_move-0_17
+  - first:
+      213: -2537175851409644768
+    second: tortoise_move-0_18
+  - first:
+      213: -1194134757586918222
+    second: tortoise_move-0_19
+  - first:
+      213: -7331902721469973828
+    second: tortoise_move-0_20
+  - first:
+      213: 2115824372138368413
+    second: tortoise_move-0_21
+  - first:
+      213: -6112499599852495154
+    second: tortoise_move-0_22
+  - first:
+      213: -911429502918621885
+    second: tortoise_move-0_23
+  - first:
+      213: -2677997429548503167
+    second: tortoise_move-0_24
+  - first:
+      213: -918839858552726810
+    second: tortoise_move-0_25
+  - first:
+      213: -4607743697946522920
+    second: tortoise_move-0_26
+  - first:
+      213: 8918610569681591876
+    second: tortoise_move-0_27
+  - first:
+      213: -4644155745542295537
+    second: tortoise_move-0_28
+  - first:
+      213: -2189194986875859845
+    second: tortoise_move-0_29
+  - first:
+      213: -6274687093128327342
+    second: tortoise_move-0_30
+  - first:
+      213: -8513118961679696754
+    second: tortoise_move-0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tortoise_move-0_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1638
+        width: 178
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecb83229d6165f20800000000000000
+      internalID: 3410938889617587431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1639
+        width: 177
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed15e834038ea60800000000000000
+      internalID: 7703460229325905639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_2
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1641
+        width: 176
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c0ad9d63a5a5d20800000000000000
+      internalID: 3268023671240395881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_3
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1639
+        width: 175
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9f7f2c68459bb80800000000000000
+      internalID: -8378572693972715092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_4
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1638
+        width: 173
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33e0af28f34f9580800000000000000
+      internalID: -8818254812138118338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_5
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1639
+        width: 172
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3304340819ee440800000000000000
+      internalID: 4967067419106358257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_6
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1319
+        width: 170
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d914bd8fb8e42f000800000000000000
+      internalID: 68203307446518173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1319
+        width: 171
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c1da80d48c36c60800000000000000
+      internalID: 7810306411974171758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1320
+        width: 172
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11671df89f9287ad0800000000000000
+      internalID: -2704365424399518191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_9
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1319
+        width: 171
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c430be68f235ec0800000000000000
+      internalID: -3579465022314427314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_10
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1321
+        width: 169
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccc271d174e061b0800000000000000
+      internalID: -5665277153735684920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_11
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 1321
+        width: 170
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef0cc5bb17e293e0800000000000000
+      internalID: -2048320774299971601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_12
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1001
+        width: 171
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172614dc43edbebe0800000000000000
+      internalID: -1446818536906202511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_13
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 998
+        width: 172
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034c040a7a5d6e4f0800000000000000
+      internalID: -799716967886830544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_14
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 997
+        width: 171
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b71f06c2f462510800000000000000
+      internalID: 1523992575935085347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_15
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 998
+        width: 171
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290b79d85b129ebc0800000000000000
+      internalID: -3753431750788271982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_16
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1000
+        width: 171
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcea396c6355a66b0800000000000000
+      internalID: -5302331917527175477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_17
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 999
+        width: 173
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f889280b027b6730800000000000000
+      internalID: 3993410886301223156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_18
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 678
+        width: 173
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023670471042accd0800000000000000
+      internalID: -2537175851409644768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 679
+        width: 172
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4a518c3c49d6fe0800000000000000
+      internalID: -1194134757586918222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_20
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 681
+        width: 170
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaff072259df3a90800000000000000
+      internalID: -7331902721469973828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_21
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 679
+        width: 170
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ddb6c6e0bec5d10800000000000000
+      internalID: 2115824372138368413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_22
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 678
+        width: 168
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece1315dff90c2ba0800000000000000
+      internalID: -6112499599852495154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_23
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 679
+        width: 169
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34589b032b3f953f0800000000000000
+      internalID: -911429502918621885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_24
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 363
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f2a56c687d5dad0800000000000000
+      internalID: -2677997429548503167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_25
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 362
+        width: 168
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea9e715400af33f0800000000000000
+      internalID: -918839858552726810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_26
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 362
+        width: 168
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4ad305810e00c0800000000000000
+      internalID: -4607743697946522920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_27
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 363
+        width: 168
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e5aef6f0545cb70800000000000000
+      internalID: 8918610569681591876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_28
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 366
+        width: 166
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00bc5984f4ac8fb0800000000000000
+      internalID: -4644155745542295537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_29
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 362
+        width: 166
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cc23f12ca6e91e0800000000000000
+      internalID: -2189194986875859845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_30
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 40
+        width: 164
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f8b516555dbe8a0800000000000000
+      internalID: -6274687093128327342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortoise_move-0_31
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 39
+        width: 171
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c7076a8635bd980800000000000000
+      internalID: -8513118961679696754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tortoise_move-0_0: 3410938889617587431
+      tortoise_move-0_1: 7703460229325905639
+      tortoise_move-0_10: -5665277153735684920
+      tortoise_move-0_11: -2048320774299971601
+      tortoise_move-0_12: -1446818536906202511
+      tortoise_move-0_13: -799716967886830544
+      tortoise_move-0_14: 1523992575935085347
+      tortoise_move-0_15: -3753431750788271982
+      tortoise_move-0_16: -5302331917527175477
+      tortoise_move-0_17: 3993410886301223156
+      tortoise_move-0_18: -2537175851409644768
+      tortoise_move-0_19: -1194134757586918222
+      tortoise_move-0_2: 3268023671240395881
+      tortoise_move-0_20: -7331902721469973828
+      tortoise_move-0_21: 2115824372138368413
+      tortoise_move-0_22: -6112499599852495154
+      tortoise_move-0_23: -911429502918621885
+      tortoise_move-0_24: -2677997429548503167
+      tortoise_move-0_25: -918839858552726810
+      tortoise_move-0_26: -4607743697946522920
+      tortoise_move-0_27: 8918610569681591876
+      tortoise_move-0_28: -4644155745542295537
+      tortoise_move-0_29: -2189194986875859845
+      tortoise_move-0_3: -8378572693972715092
+      tortoise_move-0_30: -6274687093128327342
+      tortoise_move-0_31: -8513118961679696754
+      tortoise_move-0_4: -8818254812138118338
+      tortoise_move-0_5: 4967067419106358257
+      tortoise_move-0_6: 68203307446518173
+      tortoise_move-0_7: 7810306411974171758
+      tortoise_move-0_8: -2704365424399518191
+      tortoise_move-0_9: -3579465022314427314
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

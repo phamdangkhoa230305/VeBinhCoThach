@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 4538679a1c0deb14382dc562e9a9e01f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5623470548463265236
+    second: frost_idle-1_0
+  - first:
+      213: -3048218343859575640
+    second: frost_idle-1_1
+  - first:
+      213: 2090609371595933653
+    second: frost_idle-1_2
+  - first:
+      213: 3680683723050903494
+    second: frost_idle-1_3
+  - first:
+      213: 5957422381497768695
+    second: frost_idle-1_4
+  - first:
+      213: -6251003372253060186
+    second: frost_idle-1_5
+  - first:
+      213: 1279942160787924957
+    second: frost_idle-1_6
+  - first:
+      213: -4134489445088736272
+    second: frost_idle-1_7
+  - first:
+      213: 6951507554536491925
+    second: frost_idle-1_8
+  - first:
+      213: -6953883107381946903
+    second: frost_idle-1_9
+  - first:
+      213: -6683235753734922181
+    second: frost_idle-1_10
+  - first:
+      213: 5077730864709964121
+    second: frost_idle-1_11
+  - first:
+      213: -5414688461871093534
+    second: frost_idle-1_12
+  - first:
+      213: -9121537830307195555
+    second: frost_idle-1_13
+  - first:
+      213: 2558262895552869301
+    second: frost_idle-1_14
+  - first:
+      213: 6432836753273592032
+    second: frost_idle-1_15
+  - first:
+      213: -5970085366655271196
+    second: frost_idle-1_16
+  - first:
+      213: 2967357620009467567
+    second: frost_idle-1_17
+  - first:
+      213: -2293846334317839631
+    second: frost_idle-1_18
+  - first:
+      213: -3990912547460231479
+    second: frost_idle-1_19
+  - first:
+      213: 2647476813161015954
+    second: frost_idle-1_20
+  - first:
+      213: 436839050084415138
+    second: frost_idle-1_21
+  - first:
+      213: -5679122075851642774
+    second: frost_idle-1_22
+  - first:
+      213: 5383085891699982703
+    second: frost_idle-1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost_idle-1_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1372
+        width: 168
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5260e5ba49a0e40800000000000000
+      internalID: 5623470548463265236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_1
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1372
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4ab60019d82b5d0800000000000000
+      internalID: -3048218343859575640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_2
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1372
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7041e9526530d10800000000000000
+      internalID: 2090609371595933653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_3
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1372
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7e203585a641330800000000000000
+      internalID: 3680683723050903494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_4
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1372
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fad22a97140da250800000000000000
+      internalID: 5957422381497768695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_5
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1372
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3661b5d89ff39a0800000000000000
+      internalID: -6251003372253060186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 924
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd76fc22d9443c110800000000000000
+      internalID: 1279942160787924957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_7
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 924
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb42e151c75f96c0800000000000000
+      internalID: -4134489445088736272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_8
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 924
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b87994a47b87060800000000000000
+      internalID: 6951507554536491925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_9
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 924
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5d8e63828de7f90800000000000000
+      internalID: -6953883107381946903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_10
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 925
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30a074cd706043a0800000000000000
+      internalID: -6683235753734922181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_11
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 925
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95113188159b77640800000000000000
+      internalID: 5077730864709964121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_12
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 477
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e864cc38892bd4b0800000000000000
+      internalID: -5414688461871093534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_13
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 476
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55904bdba9c96180800000000000000
+      internalID: -9121537830307195555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 476
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3bd7b9c86c08320800000000000000
+      internalID: 2558262895552869301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_15
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 476
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e813f8c1f6064950800000000000000
+      internalID: 6432836753273592032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_16
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 476
+        width: 167
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee31c96dfef52da0800000000000000
+      internalID: -5970085366655271196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_17
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 476
+        width: 166
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae763e980c2e2920800000000000000
+      internalID: 2967357620009467567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_18
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 28
+        width: 165
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa37a989ee9a20e0800000000000000
+      internalID: -2293846334317839631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_19
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 28
+        width: 166
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cecbfece2e6d98c0800000000000000
+      internalID: -3990912547460231479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_20
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 28
+        width: 166
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aab87722abdb420800000000000000
+      internalID: 2647476813161015954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_21
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 28
+        width: 168
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6fc443dc6ff0600800000000000000
+      internalID: 436839050084415138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_22
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 29
+        width: 170
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68a8c0bf84bf21b0800000000000000
+      internalID: -5679122075851642774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_idle-1_23
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 28
+        width: 169
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61c132091094ba40800000000000000
+      internalID: 5383085891699982703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost_idle-1_0: 5623470548463265236
+      frost_idle-1_1: -3048218343859575640
+      frost_idle-1_10: -6683235753734922181
+      frost_idle-1_11: 5077730864709964121
+      frost_idle-1_12: -5414688461871093534
+      frost_idle-1_13: -9121537830307195555
+      frost_idle-1_14: 2558262895552869301
+      frost_idle-1_15: 6432836753273592032
+      frost_idle-1_16: -5970085366655271196
+      frost_idle-1_17: 2967357620009467567
+      frost_idle-1_18: -2293846334317839631
+      frost_idle-1_19: -3990912547460231479
+      frost_idle-1_2: 2090609371595933653
+      frost_idle-1_20: 2647476813161015954
+      frost_idle-1_21: 436839050084415138
+      frost_idle-1_22: -5679122075851642774
+      frost_idle-1_23: 5383085891699982703
+      frost_idle-1_3: 3680683723050903494
+      frost_idle-1_4: 5957422381497768695
+      frost_idle-1_5: -6251003372253060186
+      frost_idle-1_6: 1279942160787924957
+      frost_idle-1_7: -4134489445088736272
+      frost_idle-1_8: 6951507554536491925
+      frost_idle-1_9: -6953883107381946903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 0e6d70da7c130a84a846795541ae906c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8496802175871241023
+    second: hoatinh_attack-0_0
+  - first:
+      213: 8484935651719601218
+    second: hoatinh_attack-0_1
+  - first:
+      213: -909704725510993735
+    second: hoatinh_attack-0_2
+  - first:
+      213: 5004693411728847520
+    second: hoatinh_attack-0_3
+  - first:
+      213: 6097040437065860605
+    second: hoatinh_attack-0_4
+  - first:
+      213: 9626361161763079
+    second: hoatinh_attack-0_5
+  - first:
+      213: 2077495351990202167
+    second: hoatinh_attack-0_6
+  - first:
+      213: 2089817619002848833
+    second: hoatinh_attack-0_7
+  - first:
+      213: 1411549299482187159
+    second: hoatinh_attack-0_8
+  - first:
+      213: 8199109403735882397
+    second: hoatinh_attack-0_9
+  - first:
+      213: -2277773317017900285
+    second: hoatinh_attack-0_10
+  - first:
+      213: -687444792794132319
+    second: hoatinh_attack-0_11
+  - first:
+      213: -5013702428030635957
+    second: hoatinh_attack-0_12
+  - first:
+      213: -7064764621513652784
+    second: hoatinh_attack-0_13
+  - first:
+      213: 2132420941904952522
+    second: hoatinh_attack-0_14
+  - first:
+      213: 4465255529224127473
+    second: hoatinh_attack-0_15
+  - first:
+      213: -5168451893634250814
+    second: hoatinh_attack-0_16
+  - first:
+      213: -7656009903351464119
+    second: hoatinh_attack-0_17
+  - first:
+      213: -8413292255679213748
+    second: hoatinh_attack-0_18
+  - first:
+      213: -225965629767840682
+    second: hoatinh_attack-0_19
+  - first:
+      213: 8536532273760310035
+    second: hoatinh_attack-0_20
+  - first:
+      213: -6705242089207265511
+    second: hoatinh_attack-0_21
+  - first:
+      213: 2582852392066513774
+    second: hoatinh_attack-0_22
+  - first:
+      213: 1669870377761695105
+    second: hoatinh_attack-0_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hoatinh_attack-0_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b429b9f84bae570800000000000000
+      internalID: 8496802175871241023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1373
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c5bc6250c80c570800000000000000
+      internalID: 8484935651719601218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_2
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1372
+        width: 191
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b84c693f541063f0800000000000000
+      internalID: -909704725510993735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_3
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1373
+        width: 180
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2f5d7542e347540800000000000000
+      internalID: 5004693411728847520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_4
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1373
+        width: 180
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5c08859f90d9450800000000000000
+      internalID: 6097040437065860605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_5
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 1373
+        width: 178
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709c68ddf13322000800000000000000
+      internalID: 9626361161763079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 925
+        width: 178
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fa6edf30fb4dc10800000000000000
+      internalID: 2077495351990202167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_7
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 925
+        width: 186
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146740a5d06800d10800000000000000
+      internalID: 2089817619002848833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 925
+        width: 177
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7955692fb94d69310800000000000000
+      internalID: 1411549299482187159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_9
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 925
+        width: 177
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9afd3cdf8619c170800000000000000
+      internalID: 8199109403735882397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_10
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 925
+        width: 178
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30be8408c39b360e0800000000000000
+      internalID: -2277773317017900285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_11
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 925
+        width: 178
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a050da6a94b576f0800000000000000
+      internalID: -687444792794132319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_12
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 477
+        width: 189
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4078b79430cb6ab0800000000000000
+      internalID: -5013702428030635957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 477
+        width: 177
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d58ee8e10ae4fd90800000000000000
+      internalID: -7064764621513652784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_14
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 477
+        width: 177
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc39d17c81e79d10800000000000000
+      internalID: 2132420941904952522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_15
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 477
+        width: 181
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3c0c2fe36c7fd30800000000000000
+      internalID: 4465255529224127473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_16
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 477
+        width: 181
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c74c39e268f548b0800000000000000
+      internalID: -5168451893634250814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_17
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 477
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ffcd16e8360c590800000000000000
+      internalID: -7656009903351464119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_18
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 29
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f02bcd44bfd3b80800000000000000
+      internalID: -8413292255679213748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_19
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 29
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c8d3af4753ddcf0800000000000000
+      internalID: -225965629767840682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_20
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 29
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313142fdfdad77670800000000000000
+      internalID: 8536532273760310035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_21
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 29
+        width: 180
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9178dc388d132f2a0800000000000000
+      internalID: -6705242089207265511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_22
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 29
+        width: 180
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b7468e09228d320800000000000000
+      internalID: 2582852392066513774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoatinh_attack-0_23
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 28
+        width: 186
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185ee6fd2429c2710800000000000000
+      internalID: 1669870377761695105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hoatinh_attack-0_0: 8496802175871241023
+      hoatinh_attack-0_1: 8484935651719601218
+      hoatinh_attack-0_10: -2277773317017900285
+      hoatinh_attack-0_11: -687444792794132319
+      hoatinh_attack-0_12: -5013702428030635957
+      hoatinh_attack-0_13: -7064764621513652784
+      hoatinh_attack-0_14: 2132420941904952522
+      hoatinh_attack-0_15: 4465255529224127473
+      hoatinh_attack-0_16: -5168451893634250814
+      hoatinh_attack-0_17: -7656009903351464119
+      hoatinh_attack-0_18: -8413292255679213748
+      hoatinh_attack-0_19: -225965629767840682
+      hoatinh_attack-0_2: -909704725510993735
+      hoatinh_attack-0_20: 8536532273760310035
+      hoatinh_attack-0_21: -6705242089207265511
+      hoatinh_attack-0_22: 2582852392066513774
+      hoatinh_attack-0_23: 1669870377761695105
+      hoatinh_attack-0_3: 5004693411728847520
+      hoatinh_attack-0_4: 6097040437065860605
+      hoatinh_attack-0_5: 9626361161763079
+      hoatinh_attack-0_6: 2077495351990202167
+      hoatinh_attack-0_7: 2089817619002848833
+      hoatinh_attack-0_8: 1411549299482187159
+      hoatinh_attack-0_9: 8199109403735882397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,142 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
+using UnityEngine.TestTools;
+using UnityEngine.UI;
+using VeBinhCoThach.Gameplay;
+
+namespace VeBinhCoThach.Tests
+{
+    public sealed class MainMenuStoryTests
+    {
+        [UnitySetUp] public IEnumerator Setup()
+        {
+            CampaignLoadout.Reset(); Time.timeScale = 1;
+            yield return SceneManager.LoadSceneAsync("MainMenu"); yield return null;
+        }
+        [UnityTearDown] public IEnumerator Cleanup()
+        {
+            yield return SceneManager.LoadSceneAsync("MainMenu"); yield return null;
+        }
+        private static void Click(string name) => GameObject.Find(name).GetComponent<Button>().onClick.Invoke();
+        private static void Capture(string name)
+        {
+            if (SystemInfo.graphicsDeviceType == UnityEngine.Rendering.GraphicsDeviceType.Null) return;
+            Type.GetType("VeBinhCoThach.Editor.ApprovedDesignIntegration, VeBinhCoThach.Editor")
+                .GetMethod("CaptureMenuStory").Invoke(null, new object[] { name });
+        }
+
+        [UnityTest] public IEnumerator GuideCoversTheHomeButtonsAndCloseReturnsToTheMenu()
+        {
+            var panels = UnityEngine.Object.FindAnyObjectByType<MainMenuPanels>();
+            var home = new[] { "BẮT ĐẦU", "Cốt truyện", "Cách chơi", "Cài đặt", "Thoát" };
+            Canvas.ForceUpdateCanvases();
+            var buttonPositions = new Dictionary<string, Vector2>();
+            foreach (string name in home)
+            {
+                var rect = (RectTransform)GameObject.Find(name).transform;
+                buttonPositions.Add(name, RectTransformUtility.WorldToScreenPoint(null, rect.TransformPoint(rect.rect.center)));
+            }
+
+            Click("Cách chơi");
+            yield return null;
+            Assert.That(panels.GuideVisible, Is.True);
+            var overlay = GameObject.Find("Guide overlay").transform;
+            var close = overlay.GetComponentInChildren<Button>();
+            Assert.That(EventSystem.current.currentSelectedGameObject, Is.SameAs(close.gameObject));
+            Canvas.ForceUpdateCanvases();
+            foreach (var position in buttonPositions.Values)
+            {
+                var pointer = new PointerEventData(EventSystem.current) { position = position };
+                var hits = new List<RaycastResult>();
+                EventSystem.current.RaycastAll(pointer, hits);
+                Assert.That(hits.Count, Is.GreaterThan(0));
+                var hit = hits[0].gameObject.transform;
+                Assert.That(hit == overlay || hit.IsChildOf(overlay), Is.True, hit.name);
+            }
+            panels.OpenStory();
+            panels.OpenExit();
+            Assert.That(panels.StoryVisible || panels.ExitVisible, Is.False);
+            close.onClick.Invoke();
+            Assert.That(panels.GuideVisible, Is.False);
+            Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Cách chơi"));
+            Click("Cốt truyện");
+            Assert.That(panels.StoryVisible, Is.True);
+        }
+
+        [UnityTest] public IEnumerator AllChaptersAreReadableAndDoNotUnlockOrSelectAnything()
+        {
+            var panels = UnityEngine.Object.FindAnyObjectByType<MainMenuPanels>();
+            var progress = new LocalCampaignStore();
+            string before = JsonUtility.ToJson(progress.Load());
+            foreach (string name in new[] { "BẮT ĐẦU", "Cốt truyện", "Cách chơi", "Cài đặt", "Thoát" })
+                Assert.That((GameObject.Find(name).GetComponent<Button>().targetGraphic as Image)?.sprite, Is.Not.Null, name);
+            Capture("unity-main-menu");
+            Click("Cốt truyện"); yield return null;
+            Assert.That(panels.StoryVisible, Is.True);
+            Assert.That(panels.ExitVisible, Is.False);
+            for (int i = 0; i < 4; i++)
+            {
+                Click("Read story chapter " + i); yield return null;
+                Assert.That(panels.CurrentChapter, Is.EqualTo(i));
+                Assert.That(GameObject.Find("Story body").GetComponent<Text>().text, Does.Contain(i == 3 ? "Xà Vương" : i == 2 ? "Băng Lam" : i == 1 ? "Lửa" : "Cung thủ Gió"));
+                Assert.That(GameObject.Find("Story map").GetComponent<Image>().sprite, Is.Not.Null);
+                Capture("unity-story-chapter-" + (i + 1));
+            }
+            Assert.That(panels.SelectChapter(4), Is.False);
+            Click("Next story chapter");
+            Assert.That(panels.StoryVisible, Is.False);
+            Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Cốt truyện"));
+            Click("Cốt truyện");
+            Assert.That(panels.CurrentChapter, Is.Zero);
+            Click("Close story reader");
+            Assert.That(CampaignLoadout.ConfirmedLevel, Is.Zero);
+            Assert.That(JsonUtility.ToJson(progress.Load()), Is.EqualTo(before));
+        }
+
+        [UnityTest] public IEnumerator ExitRequiresConfirmationCancelRestoresFocusAndConfirmOnlyRequestsOnce()
+        {
+            var panels = UnityEngine.Object.FindAnyObjectByType<MainMenuPanels>();
+            int quits = 0;
+            panels.SetQuitHandler(() => quits++);
+            panels.ConfirmExit();
+            Assert.That(quits, Is.Zero);
+            Click("Thoát"); yield return null;
+            Assert.That(panels.ExitVisible, Is.True);
+            Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Cancel game exit"));
+            Capture("unity-exit-confirmation");
+            Click("Cancel game exit");
+            Assert.That(panels.ExitVisible, Is.False);
+            Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Thoát"));
+            Assert.That(quits, Is.Zero);
+            Click("Thoát");
+            Click("Confirm game exit");
+            panels.ConfirmExit();
+            Assert.That(quits, Is.EqualTo(1));
+            Assert.That(panels.QuitRequested, Is.True);
+        }
+
+        [UnityTest] public IEnumerator OpenReaderAndExitDialogBlockClicksToTheMenuBehindThem()
+        {
+            var panels = UnityEngine.Object.FindAnyObjectByType<MainMenuPanels>();
+            foreach (bool exit in new[] { false, true })
+            {
+                if (exit) panels.OpenExit(); else panels.OpenStory();
+                yield return null;
+                Canvas.ForceUpdateCanvases();
+                var button = (RectTransform)GameObject.Find("BẮT ĐẦU").transform;
+                var pointer = new PointerEventData(EventSystem.current) { position = RectTransformUtility.WorldToScreenPoint(null, button.TransformPoint(button.rect.center)) };
+                var results = new List<RaycastResult>();
+                EventSystem.current.RaycastAll(pointer, results);
+                Assert.That(results.Count, Is.GreaterThan(0));
+                var overlay = GameObject.Find(exit ? "Exit confirmation" : "Story reader").transform;
+                Assert.That(results[0].gameObject.transform == overlay || results[0].gameObject.transform.IsChildOf(overlay), Is.True);
+                if (exit) panels.CancelExit(); else panels.CloseStory();
+            }
+        }
+    }
+}

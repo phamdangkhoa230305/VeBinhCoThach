@@ -1,0 +1,5462 @@
+fileFormatVersion: 2
+guid: 71ae99d40ca9a2943b9a1a3de646bf39
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8156671983424258602
+    second: relic_siege-ember-core-0_0
+  - first:
+      213: -5789728315154395418
+    second: relic_siege-ember-core-0_1
+  - first:
+      213: -4720927085559782066
+    second: relic_siege-ember-core-0_2
+  - first:
+      213: 7415211536778163459
+    second: relic_siege-ember-core-0_3
+  - first:
+      213: 140884021849308427
+    second: relic_siege-ember-core-0_4
+  - first:
+      213: 452562727903505754
+    second: relic_siege-ember-core-0_5
+  - first:
+      213: 1944239737345605113
+    second: relic_siege-ember-core-0_6
+  - first:
+      213: 8550589826302897409
+    second: relic_siege-ember-core-0_7
+  - first:
+      213: 1909460753788866558
+    second: relic_siege-ember-core-0_8
+  - first:
+      213: -5570113501255778156
+    second: relic_siege-ember-core-0_9
+  - first:
+      213: 8080085812751913327
+    second: relic_siege-ember-core-0_10
+  - first:
+      213: -613116832910762914
+    second: relic_siege-ember-core-0_11
+  - first:
+      213: 3637892099586899454
+    second: relic_siege-ember-core-0_12
+  - first:
+      213: -5531800481485973353
+    second: relic_siege-ember-core-0_13
+  - first:
+      213: -4807915492208588029
+    second: relic_siege-ember-core-0_14
+  - first:
+      213: -4612824444363815996
+    second: relic_siege-ember-core-0_15
+  - first:
+      213: 3594095485221325103
+    second: relic_siege-ember-core-0_16
+  - first:
+      213: 6467258788907364371
+    second: relic_siege-ember-core-0_17
+  - first:
+      213: -736333832147764519
+    second: relic_siege-ember-core-0_18
+  - first:
+      213: 6498308271507813011
+    second: relic_siege-ember-core-0_19
+  - first:
+      213: -3221020957863304241
+    second: relic_siege-ember-core-0_20
+  - first:
+      213: 8080765935362382203
+    second: relic_siege-ember-core-0_21
+  - first:
+      213: 5616102857474530160
+    second: relic_siege-ember-core-0_22
+  - first:
+      213: -4723373088194030503
+    second: relic_siege-ember-core-0_23
+  - first:
+      213: 7569663278031809119
+    second: relic_siege-ember-core-0_24
+  - first:
+      213: 7680723607831481085
+    second: relic_siege-ember-core-0_25
+  - first:
+      213: 679189368880577501
+    second: relic_siege-ember-core-0_26
+  - first:
+      213: -7288126000082908550
+    second: relic_siege-ember-core-0_27
+  - first:
+      213: 7524222144655010241
+    second: relic_siege-ember-core-0_28
+  - first:
+      213: -1181940300209914923
+    second: relic_siege-ember-core-0_29
+  - first:
+      213: 5914647949977347950
+    second: relic_siege-ember-core-0_30
+  - first:
+      213: -9097539535447946498
+    second: relic_siege-ember-core-0_31
+  - first:
+      213: -8396609535070665635
+    second: relic_siege-ember-core-0_32
+  - first:
+      213: -3221566704261622809
+    second: relic_siege-ember-core-0_33
+  - first:
+      213: -8494449187529689021
+    second: relic_siege-ember-core-0_34
+  - first:
+      213: -8887950313092397972
+    second: relic_siege-ember-core-0_35
+  - first:
+      213: -6258793234707744281
+    second: relic_siege-ember-core-0_36
+  - first:
+      213: 2917516259381509855
+    second: relic_siege-ember-core-0_37
+  - first:
+      213: 6441311313757656153
+    second: relic_siege-ember-core-0_38
+  - first:
+      213: -7746388446795606319
+    second: relic_siege-ember-core-0_39
+  - first:
+      213: -7987346095073211333
+    second: relic_siege-ember-core-0_40
+  - first:
+      213: -90733063855401203
+    second: relic_siege-ember-core-0_41
+  - first:
+      213: -878040672335780841
+    second: relic_siege-ember-core-0_42
+  - first:
+      213: -9086068378089211287
+    second: relic_siege-ember-core-0_43
+  - first:
+      213: 8596373235012187598
+    second: relic_siege-ember-core-0_44
+  - first:
+      213: -1123555339883918210
+    second: relic_siege-ember-core-0_45
+  - first:
+      213: -4070039714329610630
+    second: relic_siege-ember-core-0_46
+  - first:
+      213: 299598777661014504
+    second: relic_siege-ember-core-0_47
+  - first:
+      213: -6966673105664709827
+    second: relic_siege-ember-core-0_48
+  - first:
+      213: -3360999927441613136
+    second: relic_siege-ember-core-0_49
+  - first:
+      213: 5701385305709376404
+    second: relic_siege-ember-core-0_50
+  - first:
+      213: 331188054182600261
+    second: relic_siege-ember-core-0_51
+  - first:
+      213: 6104114094714571970
+    second: relic_siege-ember-core-0_52
+  - first:
+      213: -434022714273205436
+    second: relic_siege-ember-core-0_53
+  - first:
+      213: -6021775362880366849
+    second: relic_siege-ember-core-0_54
+  - first:
+      213: 781762856975812827
+    second: relic_siege-ember-core-0_55
+  - first:
+      213: -3361591710553106095
+    second: relic_siege-ember-core-0_56
+  - first:
+      213: 84746728642970372
+    second: relic_siege-ember-core-0_57
+  - first:
+      213: 4283454511461419057
+    second: relic_siege-ember-core-0_58
+  - first:
+      213: -190824121177121050
+    second: relic_siege-ember-core-0_59
+  - first:
+      213: 87530753033504757
+    second: relic_siege-ember-core-0_60
+  - first:
+      213: 8976401800810598160
+    second: relic_siege-ember-core-0_61
+  - first:
+      213: 6486266906517406941
+    second: relic_siege-ember-core-0_62
+  - first:
+      213: -7054315014199999449
+    second: relic_siege-ember-core-0_63
+  - first:
+      213: 3504803017791710795
+    second: relic_siege-ember-core-0_64
+  - first:
+      213: 3084904489416659655
+    second: relic_siege-ember-core-0_65
+  - first:
+      213: -940196532451392715
+    second: relic_siege-ember-core-0_66
+  - first:
+      213: 2486496918553344589
+    second: relic_siege-ember-core-0_67
+  - first:
+      213: -7179834064653606959
+    second: relic_siege-ember-core-0_68
+  - first:
+      213: -8079923932765399323
+    second: relic_siege-ember-core-0_69
+  - first:
+      213: -3061949954168222109
+    second: relic_siege-ember-core-0_70
+  - first:
+      213: 436756014036804193
+    second: relic_siege-ember-core-0_71
+  - first:
+      213: 1300971780233816122
+    second: relic_siege-ember-core-0_72
+  - first:
+      213: -6588459752399670426
+    second: relic_siege-ember-core-0_73
+  - first:
+      213: -7371404723535034847
+    second: relic_siege-ember-core-0_74
+  - first:
+      213: 1144993077110949057
+    second: relic_siege-ember-core-0_75
+  - first:
+      213: -1083241475224286032
+    second: relic_siege-ember-core-0_76
+  - first:
+      213: -3403706138900353776
+    second: relic_siege-ember-core-0_77
+  - first:
+      213: 4232442969379823051
+    second: relic_siege-ember-core-0_78
+  - first:
+      213: -2865504714799321154
+    second: relic_siege-ember-core-0_79
+  - first:
+      213: 3267052284499743808
+    second: relic_siege-ember-core-0_80
+  - first:
+      213: 5342955740493650948
+    second: relic_siege-ember-core-0_81
+  - first:
+      213: -3665207507103933745
+    second: relic_siege-ember-core-0_82
+  - first:
+      213: -5016633215177867086
+    second: relic_siege-ember-core-0_83
+  - first:
+      213: 4581943758021217231
+    second: relic_siege-ember-core-0_84
+  - first:
+      213: -164517044546637166
+    second: relic_siege-ember-core-0_85
+  - first:
+      213: -4883818898227530207
+    second: relic_siege-ember-core-0_86
+  - first:
+      213: 8797759697728947091
+    second: relic_siege-ember-core-0_87
+  - first:
+      213: 1861358330907649022
+    second: relic_siege-ember-core-0_88
+  - first:
+      213: -2199411024005399386
+    second: relic_siege-ember-core-0_89
+  - first:
+      213: 3839039514362035753
+    second: relic_siege-ember-core-0_90
+  - first:
+      213: -7449679142229618485
+    second: relic_siege-ember-core-0_91
+  - first:
+      213: 2978785969443456458
+    second: relic_siege-ember-core-0_92
+  - first:
+      213: 4798258432163333904
+    second: relic_siege-ember-core-0_93
+  - first:
+      213: 4718249934251079659
+    second: relic_siege-ember-core-0_94
+  - first:
+      213: 7215250313127409094
+    second: relic_siege-ember-core-0_95
+  - first:
+      213: 5778463003500583879
+    second: relic_siege-ember-core-0_96
+  - first:
+      213: -8563557710775184472
+    second: relic_siege-ember-core-0_97
+  - first:
+      213: -2732900357822696036
+    second: relic_siege-ember-core-0_98
+  - first:
+      213: -2682719379297081301
+    second: relic_siege-ember-core-0_99
+  - first:
+      213: -5796749453457019968
+    second: relic_siege-ember-core-0_100
+  - first:
+      213: -3277474571220172799
+    second: relic_siege-ember-core-0_101
+  - first:
+      213: -6080896136165438079
+    second: relic_siege-ember-core-0_102
+  - first:
+      213: -5692762253162904041
+    second: relic_siege-ember-core-0_103
+  - first:
+      213: 4582885099830019104
+    second: relic_siege-ember-core-0_104
+  - first:
+      213: 7301246273904027724
+    second: relic_siege-ember-core-0_105
+  - first:
+      213: -4925853886467004718
+    second: relic_siege-ember-core-0_106
+  - first:
+      213: -684049313416272794
+    second: relic_siege-ember-core-0_107
+  - first:
+      213: -6873490892006814132
+    second: relic_siege-ember-core-0_108
+  - first:
+      213: 3763817107226489477
+    second: relic_siege-ember-core-0_109
+  - first:
+      213: 8116153370971958163
+    second: relic_siege-ember-core-0_110
+  - first:
+      213: 2285146956021347646
+    second: relic_siege-ember-core-0_111
+  - first:
+      213: 1728217719718224963
+    second: relic_siege-ember-core-0_112
+  - first:
+      213: -7949456611729384022
+    second: relic_siege-ember-core-0_113
+  - first:
+      213: -4664610958177605897
+    second: relic_siege-ember-core-0_114
+  - first:
+      213: -5285788870744475355
+    second: relic_siege-ember-core-0_115
+  - first:
+      213: -983264770550818113
+    second: relic_siege-ember-core-0_116
+  - first:
+      213: -4516955217086166657
+    second: relic_siege-ember-core-0_117
+  - first:
+      213: 6596124801329567476
+    second: relic_siege-ember-core-0_118
+  - first:
+      213: -5162693772289563561
+    second: relic_siege-ember-core-0_119
+  - first:
+      213: 8977731151597071584
+    second: relic_siege-ember-core-0_120
+  - first:
+      213: 7101633828580344718
+    second: relic_siege-ember-core-0_121
+  - first:
+      213: 1000979438974031693
+    second: relic_siege-ember-core-0_122
+  - first:
+      213: 1273260411920865145
+    second: relic_siege-ember-core-0_123
+  - first:
+      213: -4496137992878339852
+    second: relic_siege-ember-core-0_124
+  - first:
+      213: 4956079461257076106
+    second: relic_siege-ember-core-0_125
+  - first:
+      213: -220152901513051011
+    second: relic_siege-ember-core-0_126
+  - first:
+      213: -2160356286493221422
+    second: relic_siege-ember-core-0_127
+  - first:
+      213: 9085594436404682613
+    second: relic_siege-ember-core-0_128
+  - first:
+      213: -3399318156032058031
+    second: relic_siege-ember-core-0_129
+  - first:
+      213: 6626232782585987937
+    second: relic_siege-ember-core-0_130
+  - first:
+      213: 546107795492631507
+    second: relic_siege-ember-core-0_131
+  - first:
+      213: 3950148454298253205
+    second: relic_siege-ember-core-0_132
+  - first:
+      213: -1017169311765047911
+    second: relic_siege-ember-core-0_133
+  - first:
+      213: 6454220717439784805
+    second: relic_siege-ember-core-0_134
+  - first:
+      213: -6852962569509255448
+    second: relic_siege-ember-core-0_135
+  - first:
+      213: 2396523818344149106
+    second: relic_siege-ember-core-0_136
+  - first:
+      213: 55825943148529635
+    second: relic_siege-ember-core-0_137
+  - first:
+      213: 7754829131798483522
+    second: relic_siege-ember-core-0_138
+  - first:
+      213: -8631071889816345405
+    second: relic_siege-ember-core-0_139
+  - first:
+      213: 5236067863615370469
+    second: relic_siege-ember-core-0_140
+  - first:
+      213: -4982061000926231282
+    second: relic_siege-ember-core-0_141
+  - first:
+      213: 4743898231995763380
+    second: relic_siege-ember-core-0_142
+  - first:
+      213: 7500481245100234489
+    second: relic_siege-ember-core-0_143
+  - first:
+      213: -8038963602748038333
+    second: relic_siege-ember-core-0_144
+  - first:
+      213: -2349969988835113923
+    second: relic_siege-ember-core-0_145
+  - first:
+      213: -6728766735052403268
+    second: relic_siege-ember-core-0_146
+  - first:
+      213: -7332767549754342028
+    second: relic_siege-ember-core-0_147
+  - first:
+      213: 9071707335201735891
+    second: relic_siege-ember-core-0_148
+  - first:
+      213: -2449491664562100948
+    second: relic_siege-ember-core-0_149
+  - first:
+      213: 6603865569914712019
+    second: relic_siege-ember-core-0_150
+  - first:
+      213: 3538409463046065809
+    second: relic_siege-ember-core-0_151
+  - first:
+      213: 3630528184052137955
+    second: relic_siege-ember-core-0_152
+  - first:
+      213: 3050040512245137011
+    second: relic_siege-ember-core-0_153
+  - first:
+      213: -2944156238099357095
+    second: relic_siege-ember-core-0_154
+  - first:
+      213: -8495375793342921973
+    second: relic_siege-ember-core-0_155
+  - first:
+      213: -5883761807491343492
+    second: relic_siege-ember-core-0_156
+  - first:
+      213: 845564872222576439
+    second: relic_siege-ember-core-0_157
+  - first:
+      213: 3031755041632617792
+    second: relic_siege-ember-core-0_158
+  - first:
+      213: 5071282252196183105
+    second: relic_siege-ember-core-0_159
+  - first:
+      213: 8445669944348503200
+    second: relic_siege-ember-core-0_160
+  - first:
+      213: 8301047271899279626
+    second: relic_siege-ember-core-0_161
+  - first:
+      213: -4442451787041604371
+    second: relic_siege-ember-core-0_162
+  - first:
+      213: 8218385118754894824
+    second: relic_siege-ember-core-0_163
+  - first:
+      213: 1973593415008255739
+    second: relic_siege-ember-core-0_164
+  - first:
+      213: -7236010562549140650
+    second: relic_siege-ember-core-0_165
+  - first:
+      213: 3748242756767912137
+    second: relic_siege-ember-core-0_166
+  - first:
+      213: 1677914881285265957
+    second: relic_siege-ember-core-0_167
+  - first:
+      213: 2071640709079483246
+    second: relic_siege-ember-core-0_168
+  - first:
+      213: 4340744598450876066
+    second: relic_siege-ember-core-0_169
+  - first:
+      213: -1913205510964272812
+    second: relic_siege-ember-core-0_170
+  - first:
+      213: -3864876313415748265
+    second: relic_siege-ember-core-0_171
+  - first:
+      213: -2288342017052767615
+    second: relic_siege-ember-core-0_172
+  - first:
+      213: -5006917213528948428
+    second: relic_siege-ember-core-0_173
+  - first:
+      213: 1850013131740666131
+    second: relic_siege-ember-core-0_174
+  - first:
+      213: -8270620278567464007
+    second: relic_siege-ember-core-0_175
+  - first:
+      213: 8159483252800048436
+    second: relic_siege-ember-core-0_176
+  - first:
+      213: -4409401876135043353
+    second: relic_siege-ember-core-0_177
+  - first:
+      213: 3665284306534701175
+    second: relic_siege-ember-core-0_178
+  - first:
+      213: -1898543323323208995
+    second: relic_siege-ember-core-0_179
+  - first:
+      213: -6961617400246903334
+    second: relic_siege-ember-core-0_180
+  - first:
+      213: -1455861055835993234
+    second: relic_siege-ember-core-0_181
+  - first:
+      213: -705571448129598464
+    second: relic_siege-ember-core-0_182
+  - first:
+      213: 6984986668811821912
+    second: relic_siege-ember-core-0_183
+  - first:
+      213: -2320956342237220772
+    second: relic_siege-ember-core-0_184
+  - first:
+      213: 6061035746256798911
+    second: relic_siege-ember-core-0_185
+  - first:
+      213: -812566904324772875
+    second: relic_siege-ember-core-0_186
+  - first:
+      213: -723536190269789450
+    second: relic_siege-ember-core-0_187
+  - first:
+      213: 408454613388377657
+    second: relic_siege-ember-core-0_188
+  - first:
+      213: -6395825454003965142
+    second: relic_siege-ember-core-0_189
+  - first:
+      213: 315965835011690440
+    second: relic_siege-ember-core-0_190
+  - first:
+      213: 2991323719554457568
+    second: relic_siege-ember-core-0_191
+  - first:
+      213: -2642813085820249111
+    second: relic_siege-ember-core-0_192
+  - first:
+      213: -96089351028859193
+    second: relic_siege-ember-core-0_193
+  - first:
+      213: -1133667582203574615
+    second: relic_siege-ember-core-0_194
+  - first:
+      213: 2614322571084010981
+    second: relic_siege-ember-core-0_195
+  - first:
+      213: 2708974932117914591
+    second: relic_siege-ember-core-0_196
+  - first:
+      213: -1370781138852881652
+    second: relic_siege-ember-core-0_197
+  - first:
+      213: 7625024355746240883
+    second: relic_siege-ember-core-0_198
+  - first:
+      213: 7212889902107728559
+    second: relic_siege-ember-core-0_199
+  - first:
+      213: -5931738005260402104
+    second: relic_siege-ember-core-0_200
+  - first:
+      213: 9026436976829596202
+    second: relic_siege-ember-core-0_201
+  - first:
+      213: -1744785396080367496
+    second: relic_siege-ember-core-0_202
+  - first:
+      213: -2341500656266358555
+    second: relic_siege-ember-core-0_203
+  - first:
+      213: 4640396306866965617
+    second: relic_siege-ember-core-0_204
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1805
+        width: 204
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224269f3f1523170800000000000000
+      internalID: 8156671983424258602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1982
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee833dc5c0c6afa0800000000000000
+      internalID: -5789728315154395418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2005
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4560b604d5eb7eb0800000000000000
+      internalID: -4720927085559782066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_3
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1804
+        width: 203
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3057a00fa9f18e660800000000000000
+      internalID: 7415211536778163459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_4
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1982
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d3bdc754584f100800000000000000
+      internalID: 140884021849308427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_5
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2006
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d254b3763d74600800000000000000
+      internalID: 452562727903505754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_6
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1804
+        width: 209
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdfea67db35bfa10800000000000000
+      internalID: 1944239737345605113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_7
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1982
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d6ad0e42cc9a670800000000000000
+      internalID: 8550589826302897409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_8
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2006
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff82265074cf7a10800000000000000
+      internalID: 1909460753788866558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_9
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1804
+        width: 209
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490ca07484bf2b2b0800000000000000
+      internalID: -5570113501255778156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_10
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 1981
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6150cf8c3b322070800000000000000
+      internalID: 8080085812751913327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_11
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 2003
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c9a882d75cd77f0800000000000000
+      internalID: -613116832910762914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_12
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1804
+        width: 204
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdb31717936c7230800000000000000
+      internalID: 3637892099586899454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_13
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1981
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79891b455c81b33b0800000000000000
+      internalID: -5531800481485973353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_14
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 2011
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b4fc0555ad64db0800000000000000
+      internalID: -4807915492208588029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_15
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1982
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3c47e8b94fbffb0800000000000000
+      internalID: -4612824444363815996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_16
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 2004
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29c37d2dcac0e130800000000000000
+      internalID: 3594095485221325103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_17
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1803
+        width: 203
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310b85f7a9150c950800000000000000
+      internalID: 6467258788907364371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_18
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1981
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dafabae74408c5f0800000000000000
+      internalID: -736333832147764519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_19
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 2004
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392b43481f0ae2a50800000000000000
+      internalID: 6498308271507813011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_20
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1803
+        width: 218
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc328782182ac43d0800000000000000
+      internalID: -3221020957863304241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_21
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1983
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b791a52fdc5a42070800000000000000
+      internalID: 8080765935362382203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_22
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 2002
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b53d12bc760fd40800000000000000
+      internalID: 5616102857474530160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_23
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1803
+        width: 218
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9541e88a335337eb0800000000000000
+      internalID: -4723373088194030503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_24
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1993
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5aa76445a8dc0960800000000000000
+      internalID: 7569663278031809119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_25
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 2002
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa80c65d69679a60800000000000000
+      internalID: 7680723607831481085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_26
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 1973
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb395be127fc6900800000000000000
+      internalID: 679189368880577501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_27
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 1973
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a05ce54006bda90800000000000000
+      internalID: -7288126000082908550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_28
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 1986
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c92a4fec286b6860800000000000000
+      internalID: 7524222144655010241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_29
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1954
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbf4442f87e89fe0800000000000000
+      internalID: -1181940300209914923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_30
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1967
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6764ed29fc051250800000000000000
+      internalID: 5914647949977347950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_31
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1954
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa8d8b4efb0fb180800000000000000
+      internalID: -9097539535447946498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_32
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1939
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5484707d10497b80800000000000000
+      internalID: -8396609535070665635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_33
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1939
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3924ca622ba43d0800000000000000
+      internalID: -3221566704261622809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_34
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1939
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348ffae2877ad1a80800000000000000
+      internalID: -8494449187529689021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_35
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1939
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c644ec6d748a7a480800000000000000
+      internalID: -8887950313092397972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_36
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1939
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e970aaa6bc4429a0800000000000000
+      internalID: -6258793234707744281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_37
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1938
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde7cda84991d7820800000000000000
+      internalID: 2917516259381509855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_38
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 1871
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954da382382246950800000000000000
+      internalID: 6441311313757656153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_39
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 1871
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6de80ffbc4f7490800000000000000
+      internalID: -7746388446795606319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_40
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1805
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cce099b0f372190800000000000000
+      internalID: -7987346095073211333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_41
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1812
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07148752c6adbef0800000000000000
+      internalID: -90733063855401203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_42
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1805
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714a41b19a290d3f0800000000000000
+      internalID: -878040672335780841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_43
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1804
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a351f33fcc7e180800000000000000
+      internalID: -9086068378089211287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_44
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1812
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5b39569e37c4770800000000000000
+      internalID: 8596373235012187598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_45
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1804
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cc9b80f545860f0800000000000000
+      internalID: -1123555339883918210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_46
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1804
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76b6ad91705487c0800000000000000
+      internalID: -4070039714329610630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_47
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1804
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e140ad3083682400800000000000000
+      internalID: 299598777661014504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_48
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1804
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b669ea8b7615f90800000000000000
+      internalID: -6966673105664709827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_49
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1810
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be9ab29f545b51d0800000000000000
+      internalID: -3360999927441613136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_50
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1804
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49370727ab36f1f40800000000000000
+      internalID: 5701385305709376404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_51
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1804
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e1863d7cd989400800000000000000
+      internalID: 331188054182600261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_52
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1804
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cccaeb9d6b26b450800000000000000
+      internalID: 6104114094714571970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_53
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1804
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4437b4314aa0af9f0800000000000000
+      internalID: -434022714273205436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_54
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1804
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff61152563b5e6ca0800000000000000
+      internalID: -6021775362880366849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_55
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1804
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd843ac2d2169da00800000000000000
+      internalID: 781762856975812827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_56
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1804
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1599594562a3951d0800000000000000
+      internalID: -3361591710553106095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_57
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1811
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40304a063b41d2100800000000000000
+      internalID: 84746728642970372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_58
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1804
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138c337fe23e17b30800000000000000
+      internalID: 4283454511461419057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_59
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1803
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee59aa097e0a5df0800000000000000
+      internalID: -190824121177121050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_60
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1803
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f70c7191c8f63100800000000000000
+      internalID: 87530753033504757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_61
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1811
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f0e7af0e5929c70800000000000000
+      internalID: 8976401800810598160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_62
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1803
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd48751c269d30a50800000000000000
+      internalID: 6486266906517406941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_63
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 1808
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72487e4bed90a1e90800000000000000
+      internalID: -7054315014199999449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_64
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1803
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46213386cf83a030800000000000000
+      internalID: 3504803017791710795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_65
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 1807
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c210b1e948cfca20800000000000000
+      internalID: 3084904489416659655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_66
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 1803
+        width: 45
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5334e203c30c3f2f0800000000000000
+      internalID: -940196532451392715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_67
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1803
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ab97df5cfc18220800000000000000
+      internalID: 2486496918553344589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_68
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1547
+        width: 227
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df921665fa1c5c90800000000000000
+      internalID: -7179834064653606959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_69
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1736
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6575f0ef75edf80800000000000000
+      internalID: -8079923932765399323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_70
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1746
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e87c55db4c185d0800000000000000
+      internalID: -3061949954168222109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_71
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1547
+        width: 218
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162ed2ed74baf0600800000000000000
+      internalID: 436756014036804193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_72
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1737
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38e4a7f0fafd0210800000000000000
+      internalID: 1300971780233816122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_73
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1745
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663724923c61194a0800000000000000
+      internalID: -6588459752399670426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_74
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1546
+        width: 218
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126ce06957283b990800000000000000
+      internalID: -7371404723535034847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_75
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1733
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4ca7f1325d3ef00800000000000000
+      internalID: 1144993077110949057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_76
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1745
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc49471e9d87f0f0800000000000000
+      internalID: -1083241475224286032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_77
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1546
+        width: 218
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d270fdc4b93c0d0800000000000000
+      internalID: -3403706138900353776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_78
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1726
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcddbf9c478acba30800000000000000
+      internalID: 4232442969379823051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_79
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1745
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfed2cd4aeab38d0800000000000000
+      internalID: -2865504714799321154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_80
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1546
+        width: 222
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0445c304eb6e65d20800000000000000
+      internalID: 3267052284499743808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_81
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1546
+        width: 226
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c12c210fdf52a40800000000000000
+      internalID: 5342955740493650948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_82
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 1546
+        width: 212
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca99fef031922dc0800000000000000
+      internalID: -3665207507103933745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_83
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1545
+        width: 212
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0c5e88ba6516ab0800000000000000
+      internalID: -5016633215177867086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_84
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1717
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb4cad5295569f30800000000000000
+      internalID: 4581943758021217231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_85
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1698
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292fc40ae9487bdf0800000000000000
+      internalID: -164517044546637166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_86
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1717
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126fecf6690393cb0800000000000000
+      internalID: -4883818898227530207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_87
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1698
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393c16225dbe71a70800000000000000
+      internalID: 8797759697728947091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_88
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1716
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3e6714a8fd4d910800000000000000
+      internalID: 1861358330907649022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_89
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1710
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac741f935f1a71e0800000000000000
+      internalID: -2199411024005399386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_90
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1697
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ebc342912074530800000000000000
+      internalID: 3839039514362035753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_91
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1716
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc054cc4a4c6d9890800000000000000
+      internalID: -7449679142229618485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_92
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1616
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac548929e06c65920800000000000000
+      internalID: 2978785969443456458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_93
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1614
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0174e9d2f96d69240800000000000000
+      internalID: 4798258432163333904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_94
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1614
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7bb8c11579a7140800000000000000
+      internalID: 4718249934251079659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_95
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1614
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c53c778ee7b12460800000000000000
+      internalID: 7215250313127409094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_96
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1573
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb936f6c79313050800000000000000
+      internalID: 5778463003500583879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_97
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1572
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a310bb32a1282980800000000000000
+      internalID: -8563557710775184472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_98
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1573
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95b075aa99c21ad0800000000000000
+      internalID: -2732900357822696036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_99
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1572
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28e0fc20f015cad0800000000000000
+      internalID: -2682719379297081301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_100
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1551
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb21c6a51fcd8fa0800000000000000
+      internalID: -5796749453457019968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_101
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1547
+        width: 44
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100cb060e321482d0800000000000000
+      internalID: -3277474571220172799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_102
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1551
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d40df9e215c9ba0800000000000000
+      internalID: -6080896136165438079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_103
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1547
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716097d64ee3ff0b0800000000000000
+      internalID: -5692762253162904041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_104
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1551
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0248cc597bda99f30800000000000000
+      internalID: 4582885099830019104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_105
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1546
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48a1bd6dcc335560800000000000000
+      internalID: 7301246273904027724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_106
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1551
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d628a11df9d3abb0800000000000000
+      internalID: -4925853886467004718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_107
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1546
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66429f016c4c186f0800000000000000
+      internalID: -684049313416272794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_108
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1547
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e0d0773747c90a0800000000000000
+      internalID: -6873490892006814132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_109
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1546
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582f5cba7b3cb3430800000000000000
+      internalID: 3763817107226489477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_110
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 1546
+        width: 33
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b6f5b5d7e52a070800000000000000
+      internalID: 8116153370971958163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_111
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1548
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35b73d9c0976bf10800000000000000
+      internalID: 2285146956021347646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_112
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1546
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344275e0cdcdbf710800000000000000
+      internalID: 1728217719718224963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_113
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1549
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad5d74645bdda190800000000000000
+      internalID: -7949456611729384022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_114
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 1545
+        width: 36
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ed663c09f34fb0800000000000000
+      internalID: -4664610958177605897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_115
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1289
+        width: 209
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529ff81070b15a6b0800000000000000
+      internalID: -5285788870744475355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_116
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1289
+        width: 208
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba992796edba52f0800000000000000
+      internalID: -983264770550818113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_117
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1289
+        width: 207
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f794b33792d8051c0800000000000000
+      internalID: -4516955217086166657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_118
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1500
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6946d1f842a8b50800000000000000
+      internalID: 6596124801329567476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_119
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1289
+        width: 208
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7542f820e5d6a58b0800000000000000
+      internalID: -5162693772289563561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_120
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1498
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ece6e39aee479c70800000000000000
+      internalID: 8977731151597071584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_121
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 1498
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83cd6d47521e8260800000000000000
+      internalID: 7101633828580344718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_122
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1288
+        width: 209
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47548f0f7134ed00800000000000000
+      internalID: 1000979438974031693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_123
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1289
+        width: 221
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9775c1f39978ba110800000000000000
+      internalID: 1273260411920865145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_124
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1316
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8495921528a91c0800000000000000
+      internalID: -4496137992878339852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_125
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1289
+        width: 222
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d56d6f20887c440800000000000000
+      internalID: 4956079461257076106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_126
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1315
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d740b0d3a1cd1fcf0800000000000000
+      internalID: -220152901513051011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_127
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1288
+        width: 208
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd1a4b476fd402e0800000000000000
+      internalID: -2160356286493221422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_128
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1290
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f9a2b9004861e70800000000000000
+      internalID: 9085594436404682613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_129
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1289
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d5c2fb52233d0d0800000000000000
+      internalID: -3399318156032058031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_130
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1290
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1630615cb9b15fb50800000000000000
+      internalID: 6626232782585987937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_131
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1289
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3f867852a249700800000000000000
+      internalID: 546107795492631507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_132
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1289
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5977184271fb1d630800000000000000
+      internalID: 3950148454298253205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_133
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1289
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995d0df66e942e1f0800000000000000
+      internalID: -1017169311765047911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_134
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1289
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56717fceb8ff19950800000000000000
+      internalID: 6454220717439784805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_135
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1289
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e64a510ad265e0a0800000000000000
+      internalID: -6852962569509255448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_136
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1289
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2707a2827b9224120800000000000000
+      internalID: 2396523818344149106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_137
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1289
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e78e96466556c000800000000000000
+      internalID: 55825943148529635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_138
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1289
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24213be2200be9b60800000000000000
+      internalID: 7754829131798483522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_139
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1289
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c423a878d5483880800000000000000
+      internalID: -8631071889816345405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_140
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1289
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4f1a6eaff3aa840800000000000000
+      internalID: 5236067863615370469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_141
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 1288
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05077e6ae92cdab0800000000000000
+      internalID: -4982061000926231282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_142
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1288
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba06b8ce46b5d140800000000000000
+      internalID: 4743898231995763380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_143
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1288
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6dda204ff071860800000000000000
+      internalID: 7500481245100234489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_144
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1288
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343a8ef023ddf6090800000000000000
+      internalID: -8038963602748038333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_145
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1288
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3487aeeeba336fd0800000000000000
+      internalID: -2349969988835113923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_146
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1288
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd8cb41e4e9e92a0800000000000000
+      internalID: -6728766735052403268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_147
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4758160a3c6cc3a90800000000000000
+      internalID: -7332767549754342028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_148
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d44105e1cd25ed70800000000000000
+      internalID: 9071707335201735891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_149
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1240
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25ee7d1f48a10ed0800000000000000
+      internalID: -2449491664562100948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_150
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfe23f3fb4a5ab50800000000000000
+      internalID: 6603865569914712019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_151
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ecdbac8a4fa1130800000000000000
+      internalID: 3538409463046065809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_152
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb875e52a326230800000000000000
+      internalID: 3630528184052137955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_153
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1032
+        width: 230
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37efbe2afabe35a20800000000000000
+      internalID: 3050040512245137011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_154
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1032
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95266d010814427d0800000000000000
+      internalID: -2944156238099357095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_155
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1032
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03c754f9bc5a1a80800000000000000
+      internalID: -8495375793342921973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_156
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 1176
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bd7714fcda85ea0800000000000000
+      internalID: -5883761807491343492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_157
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 776
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f006375cc0cbb00800000000000000
+      internalID: 845564872222576439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_158
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 920
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045038eb525f21a20800000000000000
+      internalID: 3031755041632617792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_159
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 776
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c75ede650d06640800000000000000
+      internalID: 5071282252196183105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_160
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 920
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ace51b311c053570800000000000000
+      internalID: 8445669944348503200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_161
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 776
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a013841538e333370800000000000000
+      internalID: 8301047271899279626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_162
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 920
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decf59503ad3952c0800000000000000
+      internalID: -4442451787041604371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_163
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 776
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3fdbef8b19d0270800000000000000
+      internalID: 8218385118754894824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_164
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 920
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfefd9021cc936b10800000000000000
+      internalID: 1973593415008255739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_165
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 776
+        width: 228
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653b84c3bb6849b90800000000000000
+      internalID: -7236010562549140650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_166
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 776
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c01511adee640430800000000000000
+      internalID: 3748242756767912137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_167
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 776
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a995ec1b6294710800000000000000
+      internalID: 1677914881285265957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_168
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 776
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63cbe6bf32ffbc10800000000000000
+      internalID: 2071640709079483246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_169
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 859
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae2c5bc63c6d3c30800000000000000
+      internalID: 4340744598450876066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_170
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 859
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451a7a079bde275e0800000000000000
+      internalID: -1913205510964272812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_171
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 520
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755780e48733d5ac0800000000000000
+      internalID: -3864876313415748265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_172
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 520
+        width: 228
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a08f44f0d2e30e0800000000000000
+      internalID: -2288342017052767615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_173
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43181d3725bd38ab0800000000000000
+      internalID: -5006917213528948428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_174
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 520
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319d53b34219ca910800000000000000
+      internalID: 1850013131740666131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_175
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b318df1daad83d80800000000000000
+      internalID: -8270620278567464007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_176
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 520
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d45e1a9ce4c3170800000000000000
+      internalID: 8159483252800048436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_177
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee970d0b58aec2c0800000000000000
+      internalID: -4409401876135043353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_178
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 520
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77890d348a4bdd230800000000000000
+      internalID: 3665284306534701175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_179
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda61a608e407a5e0800000000000000
+      internalID: -1898543323323208995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_180
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 520
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addda14dbdd536f90800000000000000
+      internalID: -6961617400246903334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_181
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b029c451ebbcbe0800000000000000
+      internalID: -1455861055835993234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_182
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 520
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cc396918e4536f0800000000000000
+      internalID: -705571448129598464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_183
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 520
+        width: 218
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8532e530e58afe060800000000000000
+      internalID: 6984986668811821912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_184
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 520
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50b2c1f08e4acfd0800000000000000
+      internalID: -2320956342237220772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_185
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 285
+        width: 202
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4c49206ef1d1450800000000000000
+      internalID: 6061035746256798911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_186
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 281
+        width: 203
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbab77a4be29b4f0800000000000000
+      internalID: -812566904324772875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_187
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 281
+        width: 208
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa64dc1bab75f5f0800000000000000
+      internalID: -723536190269789450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_188
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 281
+        width: 213
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e32e98e4f1ba500800000000000000
+      internalID: 408454613388377657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_189
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 281
+        width: 213
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2331b8d2a67d37a0800000000000000
+      internalID: -6395825454003965142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_190
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 281
+        width: 208
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf080db049826400800000000000000
+      internalID: 315965835011690440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_191
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 471
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef5e300311538920800000000000000
+      internalID: 2991323719554457568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_192
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 283
+        width: 228
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb1eeb2087d25bd0800000000000000
+      internalID: -2642813085820249111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_193
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 283
+        width: 227
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce1a3d8e3f9aaef0800000000000000
+      internalID: -96089351028859193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_194
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6416527576440f0800000000000000
+      internalID: -1133667582203574615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_195
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 28
+        width: 227
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e59fb1f680f74420800000000000000
+      internalID: 2614322571084010981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_196
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 25
+        width: 228
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd383561956389520800000000000000
+      internalID: 2708974932117914591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_197
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 25
+        width: 228
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b5ed121d10afce0800000000000000
+      internalID: -1370781138852881652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_198
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 25
+        width: 228
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379d4ff904781d960800000000000000
+      internalID: 7625024355746240883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_199
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 23
+        width: 209
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa12238625591460800000000000000
+      internalID: 7212889902107728559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_200
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 193
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84205cf36bb3eada0800000000000000
+      internalID: -5931738005260402104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_201
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 22
+        width: 209
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2201673b98544d70800000000000000
+      internalID: 9026436976829596202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_202
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 193
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87827513de649c7e0800000000000000
+      internalID: -1744785396080367496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_203
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 22
+        width: 205
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e056e51f81518fd0800000000000000
+      internalID: -2341500656266358555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: relic_siege-ember-core-0_204
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 22
+        width: 205
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c07dfeadff56040800000000000000
+      internalID: 4640396306866965617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      relic_siege-ember-core-0_0: 8156671983424258602
+      relic_siege-ember-core-0_1: -5789728315154395418
+      relic_siege-ember-core-0_10: 8080085812751913327
+      relic_siege-ember-core-0_100: -5796749453457019968
+      relic_siege-ember-core-0_101: -3277474571220172799
+      relic_siege-ember-core-0_102: -6080896136165438079
+      relic_siege-ember-core-0_103: -5692762253162904041
+      relic_siege-ember-core-0_104: 4582885099830019104
+      relic_siege-ember-core-0_105: 7301246273904027724
+      relic_siege-ember-core-0_106: -4925853886467004718
+      relic_siege-ember-core-0_107: -684049313416272794
+      relic_siege-ember-core-0_108: -6873490892006814132
+      relic_siege-ember-core-0_109: 3763817107226489477
+      relic_siege-ember-core-0_11: -613116832910762914
+      relic_siege-ember-core-0_110: 8116153370971958163
+      relic_siege-ember-core-0_111: 2285146956021347646
+      relic_siege-ember-core-0_112: 1728217719718224963
+      relic_siege-ember-core-0_113: -7949456611729384022
+      relic_siege-ember-core-0_114: -4664610958177605897
+      relic_siege-ember-core-0_115: -5285788870744475355
+      relic_siege-ember-core-0_116: -983264770550818113
+      relic_siege-ember-core-0_117: -4516955217086166657
+      relic_siege-ember-core-0_118: 6596124801329567476
+      relic_siege-ember-core-0_119: -5162693772289563561
+      relic_siege-ember-core-0_12: 3637892099586899454
+      relic_siege-ember-core-0_120: 8977731151597071584
+      relic_siege-ember-core-0_121: 7101633828580344718
+      relic_siege-ember-core-0_122: 1000979438974031693
+      relic_siege-ember-core-0_123: 1273260411920865145
+      relic_siege-ember-core-0_124: -4496137992878339852
+      relic_siege-ember-core-0_125: 4956079461257076106
+      relic_siege-ember-core-0_126: -220152901513051011
+      relic_siege-ember-core-0_127: -2160356286493221422
+      relic_siege-ember-core-0_128: 9085594436404682613
+      relic_siege-ember-core-0_129: -3399318156032058031
+      relic_siege-ember-core-0_13: -5531800481485973353
+      relic_siege-ember-core-0_130: 6626232782585987937
+      relic_siege-ember-core-0_131: 546107795492631507
+      relic_siege-ember-core-0_132: 3950148454298253205
+      relic_siege-ember-core-0_133: -1017169311765047911
+      relic_siege-ember-core-0_134: 6454220717439784805
+      relic_siege-ember-core-0_135: -6852962569509255448
+      relic_siege-ember-core-0_136: 2396523818344149106
+      relic_siege-ember-core-0_137: 55825943148529635
+      relic_siege-ember-core-0_138: 7754829131798483522
+      relic_siege-ember-core-0_139: -8631071889816345405
+      relic_siege-ember-core-0_14: -4807915492208588029
+      relic_siege-ember-core-0_140: 5236067863615370469
+      relic_siege-ember-core-0_141: -4982061000926231282
+      relic_siege-ember-core-0_142: 4743898231995763380
+      relic_siege-ember-core-0_143: 7500481245100234489
+      relic_siege-ember-core-0_144: -8038963602748038333
+      relic_siege-ember-core-0_145: -2349969988835113923
+      relic_siege-ember-core-0_146: -6728766735052403268
+      relic_siege-ember-core-0_147: -7332767549754342028
+      relic_siege-ember-core-0_148: 9071707335201735891
+      relic_siege-ember-core-0_149: -2449491664562100948
+      relic_siege-ember-core-0_15: -4612824444363815996
+      relic_siege-ember-core-0_150: 6603865569914712019
+      relic_siege-ember-core-0_151: 3538409463046065809
+      relic_siege-ember-core-0_152: 3630528184052137955
+      relic_siege-ember-core-0_153: 3050040512245137011
+      relic_siege-ember-core-0_154: -2944156238099357095
+      relic_siege-ember-core-0_155: -8495375793342921973
+      relic_siege-ember-core-0_156: -5883761807491343492
+      relic_siege-ember-core-0_157: 845564872222576439
+      relic_siege-ember-core-0_158: 3031755041632617792
+      relic_siege-ember-core-0_159: 5071282252196183105
+      relic_siege-ember-core-0_16: 3594095485221325103
+      relic_siege-ember-core-0_160: 8445669944348503200
+      relic_siege-ember-core-0_161: 8301047271899279626
+      relic_siege-ember-core-0_162: -4442451787041604371
+      relic_siege-ember-core-0_163: 8218385118754894824
+      relic_siege-ember-core-0_164: 1973593415008255739
+      relic_siege-ember-core-0_165: -7236010562549140650
+      relic_siege-ember-core-0_166: 3748242756767912137
+      relic_siege-ember-core-0_167: 1677914881285265957
+      relic_siege-ember-core-0_168: 2071640709079483246
+      relic_siege-ember-core-0_169: 4340744598450876066
+      relic_siege-ember-core-0_17: 6467258788907364371
+      relic_siege-ember-core-0_170: -1913205510964272812
+      relic_siege-ember-core-0_171: -3864876313415748265
+      relic_siege-ember-core-0_172: -2288342017052767615
+      relic_siege-ember-core-0_173: -5006917213528948428
+      relic_siege-ember-core-0_174: 1850013131740666131
+      relic_siege-ember-core-0_175: -8270620278567464007
+      relic_siege-ember-core-0_176: 8159483252800048436
+      relic_siege-ember-core-0_177: -4409401876135043353
+      relic_siege-ember-core-0_178: 3665284306534701175
+      relic_siege-ember-core-0_179: -1898543323323208995
+      relic_siege-ember-core-0_18: -736333832147764519
+      relic_siege-ember-core-0_180: -6961617400246903334
+      relic_siege-ember-core-0_181: -1455861055835993234
+      relic_siege-ember-core-0_182: -705571448129598464
+      relic_siege-ember-core-0_183: 6984986668811821912
+      relic_siege-ember-core-0_184: -2320956342237220772
+      relic_siege-ember-core-0_185: 6061035746256798911
+      relic_siege-ember-core-0_186: -812566904324772875
+      relic_siege-ember-core-0_187: -723536190269789450
+      relic_siege-ember-core-0_188: 408454613388377657
+      relic_siege-ember-core-0_189: -6395825454003965142
+      relic_siege-ember-core-0_19: 6498308271507813011
+      relic_siege-ember-core-0_190: 315965835011690440
+      relic_siege-ember-core-0_191: 2991323719554457568
+      relic_siege-ember-core-0_192: -2642813085820249111
+      relic_siege-ember-core-0_193: -96089351028859193
+      relic_siege-ember-core-0_194: -1133667582203574615
+      relic_siege-ember-core-0_195: 2614322571084010981
+      relic_siege-ember-core-0_196: 2708974932117914591
+      relic_siege-ember-core-0_197: -1370781138852881652
+      relic_siege-ember-core-0_198: 7625024355746240883
+      relic_siege-ember-core-0_199: 7212889902107728559
+      relic_siege-ember-core-0_2: -4720927085559782066
+      relic_siege-ember-core-0_20: -3221020957863304241
+      relic_siege-ember-core-0_200: -5931738005260402104
+      relic_siege-ember-core-0_201: 9026436976829596202
+      relic_siege-ember-core-0_202: -1744785396080367496
+      relic_siege-ember-core-0_203: -2341500656266358555
+      relic_siege-ember-core-0_204: 4640396306866965617
+      relic_siege-ember-core-0_21: 8080765935362382203
+      relic_siege-ember-core-0_22: 5616102857474530160
+      relic_siege-ember-core-0_23: -4723373088194030503
+      relic_siege-ember-core-0_24: 7569663278031809119
+      relic_siege-ember-core-0_25: 7680723607831481085
+      relic_siege-ember-core-0_26: 679189368880577501
+      relic_siege-ember-core-0_27: -7288126000082908550
+      relic_siege-ember-core-0_28: 7524222144655010241
+      relic_siege-ember-core-0_29: -1181940300209914923
+      relic_siege-ember-core-0_3: 7415211536778163459
+      relic_siege-ember-core-0_30: 5914647949977347950
+      relic_siege-ember-core-0_31: -9097539535447946498
+      relic_siege-ember-core-0_32: -8396609535070665635
+      relic_siege-ember-core-0_33: -3221566704261622809
+      relic_siege-ember-core-0_34: -8494449187529689021
+      relic_siege-ember-core-0_35: -8887950313092397972
+      relic_siege-ember-core-0_36: -6258793234707744281
+      relic_siege-ember-core-0_37: 2917516259381509855
+      relic_siege-ember-core-0_38: 6441311313757656153
+      relic_siege-ember-core-0_39: -7746388446795606319
+      relic_siege-ember-core-0_4: 140884021849308427
+      relic_siege-ember-core-0_40: -7987346095073211333
+      relic_siege-ember-core-0_41: -90733063855401203
+      relic_siege-ember-core-0_42: -878040672335780841
+      relic_siege-ember-core-0_43: -9086068378089211287
+      relic_siege-ember-core-0_44: 8596373235012187598
+      relic_siege-ember-core-0_45: -1123555339883918210
+      relic_siege-ember-core-0_46: -4070039714329610630
+      relic_siege-ember-core-0_47: 299598777661014504
+      relic_siege-ember-core-0_48: -6966673105664709827
+      relic_siege-ember-core-0_49: -3360999927441613136
+      relic_siege-ember-core-0_5: 452562727903505754
+      relic_siege-ember-core-0_50: 5701385305709376404
+      relic_siege-ember-core-0_51: 331188054182600261
+      relic_siege-ember-core-0_52: 6104114094714571970
+      relic_siege-ember-core-0_53: -434022714273205436
+      relic_siege-ember-core-0_54: -6021775362880366849
+      relic_siege-ember-core-0_55: 781762856975812827
+      relic_siege-ember-core-0_56: -3361591710553106095
+      relic_siege-ember-core-0_57: 84746728642970372
+      relic_siege-ember-core-0_58: 4283454511461419057
+      relic_siege-ember-core-0_59: -190824121177121050
+      relic_siege-ember-core-0_6: 1944239737345605113
+      relic_siege-ember-core-0_60: 87530753033504757
+      relic_siege-ember-core-0_61: 8976401800810598160
+      relic_siege-ember-core-0_62: 6486266906517406941
+      relic_siege-ember-core-0_63: -7054315014199999449
+      relic_siege-ember-core-0_64: 3504803017791710795
+      relic_siege-ember-core-0_65: 3084904489416659655
+      relic_siege-ember-core-0_66: -940196532451392715
+      relic_siege-ember-core-0_67: 2486496918553344589
+      relic_siege-ember-core-0_68: -7179834064653606959
+      relic_siege-ember-core-0_69: -8079923932765399323
+      relic_siege-ember-core-0_7: 8550589826302897409
+      relic_siege-ember-core-0_70: -3061949954168222109
+      relic_siege-ember-core-0_71: 436756014036804193
+      relic_siege-ember-core-0_72: 1300971780233816122
+      relic_siege-ember-core-0_73: -6588459752399670426
+      relic_siege-ember-core-0_74: -7371404723535034847
+      relic_siege-ember-core-0_75: 1144993077110949057
+      relic_siege-ember-core-0_76: -1083241475224286032
+      relic_siege-ember-core-0_77: -3403706138900353776
+      relic_siege-ember-core-0_78: 4232442969379823051
+      relic_siege-ember-core-0_79: -2865504714799321154
+      relic_siege-ember-core-0_8: 1909460753788866558
+      relic_siege-ember-core-0_80: 3267052284499743808
+      relic_siege-ember-core-0_81: 5342955740493650948
+      relic_siege-ember-core-0_82: -3665207507103933745
+      relic_siege-ember-core-0_83: -5016633215177867086
+      relic_siege-ember-core-0_84: 4581943758021217231
+      relic_siege-ember-core-0_85: -164517044546637166
+      relic_siege-ember-core-0_86: -4883818898227530207
+      relic_siege-ember-core-0_87: 8797759697728947091
+      relic_siege-ember-core-0_88: 1861358330907649022
+      relic_siege-ember-core-0_89: -2199411024005399386
+      relic_siege-ember-core-0_9: -5570113501255778156
+      relic_siege-ember-core-0_90: 3839039514362035753
+      relic_siege-ember-core-0_91: -7449679142229618485
+      relic_siege-ember-core-0_92: 2978785969443456458
+      relic_siege-ember-core-0_93: 4798258432163333904
+      relic_siege-ember-core-0_94: 4718249934251079659
+      relic_siege-ember-core-0_95: 7215250313127409094
+      relic_siege-ember-core-0_96: 5778463003500583879
+      relic_siege-ember-core-0_97: -8563557710775184472
+      relic_siege-ember-core-0_98: -2732900357822696036
+      relic_siege-ember-core-0_99: -2682719379297081301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

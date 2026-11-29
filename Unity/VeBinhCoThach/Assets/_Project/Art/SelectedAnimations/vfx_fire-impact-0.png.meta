@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 87694542a13096b4b84785dd91113b45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7317298441780601275
+    second: vfx_fire-impact-0_0
+  - first:
+      213: 3193062373367733318
+    second: vfx_fire-impact-0_1
+  - first:
+      213: 5275137831937057574
+    second: vfx_fire-impact-0_2
+  - first:
+      213: -2164858301421479209
+    second: vfx_fire-impact-0_3
+  - first:
+      213: 4223512886864049596
+    second: vfx_fire-impact-0_4
+  - first:
+      213: 6229064682550840012
+    second: vfx_fire-impact-0_5
+  - first:
+      213: -8671735328339569879
+    second: vfx_fire-impact-0_6
+  - first:
+      213: -280508473675299970
+    second: vfx_fire-impact-0_7
+  - first:
+      213: -3492804569229049456
+    second: vfx_fire-impact-0_8
+  - first:
+      213: -1477342776270774127
+    second: vfx_fire-impact-0_9
+  - first:
+      213: -7880723378131899934
+    second: vfx_fire-impact-0_10
+  - first:
+      213: 3754106556717062290
+    second: vfx_fire-impact-0_11
+  - first:
+      213: 4535074488727113236
+    second: vfx_fire-impact-0_12
+  - first:
+      213: 3424915036107404172
+    second: vfx_fire-impact-0_13
+  - first:
+      213: -4098468351190960397
+    second: vfx_fire-impact-0_14
+  - first:
+      213: -5538742037225550212
+    second: vfx_fire-impact-0_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 336
+        width: 244
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ed52ef5dbb37a90800000000000000
+      internalID: -7317298441780601275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 336
+        width: 244
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cdf3e9f49005c20800000000000000
+      internalID: 3193062373367733318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 329
+        width: 244
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62325d5c8ed053940800000000000000
+      internalID: 5275137831937057574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 329
+        width: 244
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da97b248d0e4f1e0800000000000000
+      internalID: -2164858301421479209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_4
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 320
+        width: 244
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5f0dde79eec9a30800000000000000
+      internalID: 4223512886864049596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_5
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 320
+        width: 244
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccacf566355127650800000000000000
+      internalID: 6229064682550840012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_6
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 314
+        width: 244
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9235d18e9aec7a780800000000000000
+      internalID: -8671735328339569879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_7
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 314
+        width: 244
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73c816870f6b1cf0800000000000000
+      internalID: -280508473675299970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 6
+        width: 240
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091cd3dffb0178fc0800000000000000
+      internalID: -3492804569229049456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_9
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 6
+        width: 240
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19024e0829c6f7be0800000000000000
+      internalID: -1477342776270774127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_10
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 12
+        width: 244
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9e45967db02a290800000000000000
+      internalID: -7880723378131899934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_11
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 12
+        width: 244
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298d512f504491430800000000000000
+      internalID: 3754106556717062290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_12
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 9
+        width: 244
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e048a3832dfee30800000000000000
+      internalID: 4535074488727113236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_13
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 9
+        width: 244
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c837311541eb78f20800000000000000
+      internalID: 3424915036107404172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_14
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 12
+        width: 244
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6f41ccfb05f17c0800000000000000
+      internalID: -4098468351190960397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire-impact-0_15
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 12
+        width: 244
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ec5a0767f6223b0800000000000000
+      internalID: -5538742037225550212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_fire-impact-0_0: -7317298441780601275
+      vfx_fire-impact-0_1: 3193062373367733318
+      vfx_fire-impact-0_10: -7880723378131899934
+      vfx_fire-impact-0_11: 3754106556717062290
+      vfx_fire-impact-0_12: 4535074488727113236
+      vfx_fire-impact-0_13: 3424915036107404172
+      vfx_fire-impact-0_14: -4098468351190960397
+      vfx_fire-impact-0_15: -5538742037225550212
+      vfx_fire-impact-0_2: 5275137831937057574
+      vfx_fire-impact-0_3: -2164858301421479209
+      vfx_fire-impact-0_4: 4223512886864049596
+      vfx_fire-impact-0_5: 6229064682550840012
+      vfx_fire-impact-0_6: -8671735328339569879
+      vfx_fire-impact-0_7: -280508473675299970
+      vfx_fire-impact-0_8: -3492804569229049456
+      vfx_fire-impact-0_9: -1477342776270774127
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

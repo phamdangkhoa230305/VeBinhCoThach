@@ -1,0 +1,17 @@
+KIỂM THỬ AR TRÊN THIẾT BỊ THẬT
+
+Ghi model điện thoại, Android, phiên bản Google Play Services for AR và hash APK.
+1. Cài sạch/mở save hiện có: AR không tự cấp cổ vật.
+2. Vượt Rừng, vào kho, mở AR từ cổ vật đã sở hữu.
+3. Từ chối quyền camera: thông báo rõ, trở về được.
+4. Cho phép camera trong settings, quay lại/bấm thử lại: không treo.
+5. In thẻ 20 x 11,26 cm, đủ sáng: marker nhận, sprite nằm trên thẻ.
+6. Dịch chuyển camera và thẻ: cổ vật đi cùng thẻ, tỷ lệ không nhảy.
+7. Che/lấy thẻ ra ngoài camera: cổ vật ẩn ngay; đưa thẻ lại: hiện đúng món.
+8. Đổi từng món đã mở, không chọn được món khóa.
+9. Xuống nền/khóa máy rồi quay lại: không hiện pose cũ trước khi tracking mới.
+10. Thoát về kho: đúng lựa chọn, camera ngừng; chơi map/menu vẫn bình thường.
+11. Máy không hỗ trợ AR: thông báo và trở về; game 2D vẫn chạy.
+12. Ghi FPS/load/nhiệt và quay video không cắt luồng demo chính.
+
+Kết quả hiện tại: CHƯA KIỂM THỬ THIẾT BỊ. Không điền Passed trước khi thực hiện.
