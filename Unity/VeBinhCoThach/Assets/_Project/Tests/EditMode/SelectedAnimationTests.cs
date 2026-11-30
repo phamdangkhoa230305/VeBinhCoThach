@@ -44,5 +44,10 @@ namespace VeBinhCoThach.Tests
   }
   [Test] public void SpellsAndRelicsKeepCompleteSelectedPlaybackData()
   {foreach(string id in new[]{"spell_meteor","spell_wind","spell_barrier","lightning_cloud","lightning_bolt","vfx_fireball"})Assert.That(Library.Clip(id),Is.Not.Null,id);var relics=Library.Clips.Where(c=>c.Id.StartsWith("relic_")).ToArray();Assert.That(relics,Has.Length.EqualTo(4));Assert.That(relics.All(c=>c.Loop&&Mathf.Abs(c.Duration-6)<.001f),Is.True);}
+  [Test] public void AllFourBattlesKeepAnExplicitVertexColorMaterialForLightningRibbons()
+  {
+   var ids=AssetDatabase.FindAssets("t:BattleSettings",new[]{"Assets/_Project/ScriptableObjects/Gameplay"});Assert.That(ids.Length,Is.EqualTo(4));
+   foreach(var id in ids){var settings=AssetDatabase.LoadAssetAtPath<BattleSettings>(AssetDatabase.GUIDToAssetPath(id));Assert.That(settings.LightningRibbonMaterial,Is.Not.Null);Assert.That(settings.LightningRibbonMaterial.shader.name,Is.EqualTo("VeBinh/BlizzardUnlit"));}
+  }
  }
 }

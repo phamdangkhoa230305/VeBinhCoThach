@@ -1,0 +1,280 @@
+{
+  "status": "implemented-and-unity-tested",
+  "date": "2026-12-01",
+  "change": "approved teal-and-gold surround with corner speed and settings controls",
+  "maps": 4,
+  "frame": {
+    "outerSurround": "teal gradient with continuous gold bevels",
+    "innerBorder": "aligned to the actual projected 32 x 16 map boundary",
+    "cornerOrnaments": false,
+    "blackMarginsReplaced": true,
+    "mapInteriorCovered": false,
+    "interceptsTouches": false,
+    "bottomDockUnchanged": true
+  },
+  "controls": {
+    "speed": "top left safe-area corner",
+    "settings": "top right safe-area corner",
+    "mirroredInsets": true,
+    "insideTopFrame": true,
+    "respectsSafeArea": true
+  },
+  "font": {
+    "asset": "Assets/_Project/Art/Fonts/DejaVuSans.ttf",
+    "family": "DejaVu Sans",
+    "embeddedFontData": true,
+    "titleNormalized": "NFC",
+    "titleFontSize": 25,
+    "titleBoxHeight": 42,
+    "measuredPreferredTitleHeight": 29.5574875,
+    "vietnameseExtendedBlockVerified": "U+1EA0–U+1EF9 plus ĂăÂâĐđÊêÔôƠơƯư and HUD symbols",
+    "missingGlyphs": 0,
+    "nativeTitleAndSettingsChecked": true
+  },
+  "verification": {
+    "editPassed": 74,
+    "relatedPlayPassed": 21,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "All Edit tests, plus BattleCommandHudTests, BattleDeploymentGameplayTests and AudioSettingsGameplayTests. The full unrelated gameplay suite was not rerun for this visual change. Four-map screenshots and a pixel comparison prove the surround is visible without altering the map interior.",
+    "nativeGpu": {
+      "status": "pass",
+      "maps": [
+        {
+          "map": "ForestBattle",
+          "renderedPngSize": [
+            1167,
+            659
+          ],
+          "marginCoordinates": [
+            [
+              100,
+              20
+            ],
+            [
+              10,
+              329
+            ],
+            [
+              1157,
+              329
+            ],
+            [
+              100,
+              639
+            ]
+          ],
+          "marginRGB": [
+            [
+              41,
+              69,
+              75
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              28,
+              54,
+              62
+            ]
+          ],
+          "tealSurroundVisible": true
+        },
+        {
+          "map": "IceBattle",
+          "renderedPngSize": [
+            1167,
+            659
+          ],
+          "marginCoordinates": [
+            [
+              100,
+              20
+            ],
+            [
+              10,
+              329
+            ],
+            [
+              1157,
+              329
+            ],
+            [
+              100,
+              639
+            ]
+          ],
+          "marginRGB": [
+            [
+              41,
+              69,
+              75
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              28,
+              54,
+              62
+            ]
+          ],
+          "tealSurroundVisible": true
+        },
+        {
+          "map": "SwampBattle",
+          "renderedPngSize": [
+            1167,
+            659
+          ],
+          "marginCoordinates": [
+            [
+              100,
+              20
+            ],
+            [
+              10,
+              329
+            ],
+            [
+              1157,
+              329
+            ],
+            [
+              100,
+              639
+            ]
+          ],
+          "marginRGB": [
+            [
+              41,
+              69,
+              75
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              28,
+              54,
+              62
+            ]
+          ],
+          "tealSurroundVisible": true
+        },
+        {
+          "map": "FortressBattle",
+          "renderedPngSize": [
+            1167,
+            659
+          ],
+          "marginCoordinates": [
+            [
+              100,
+              20
+            ],
+            [
+              10,
+              329
+            ],
+            [
+              1157,
+              329
+            ],
+            [
+              100,
+              639
+            ]
+          ],
+          "marginRGB": [
+            [
+              41,
+              69,
+              75
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              34,
+              63,
+              70
+            ],
+            [
+              28,
+              54,
+              62
+            ]
+          ],
+          "tealSurroundVisible": true
+        }
+      ],
+      "forestMapInteriorComparison": {
+        "cropPixels": [
+          45,
+          65,
+          1122,
+          594
+        ],
+        "changedPixels": 0,
+        "baseline": "forest-without-frame.png",
+        "framed": "battle-frame-map-1.png"
+      },
+      "captureSizing": "PNG dimensions are authoritative; the initial MCP Screen-size read occurred during an Editor Game-view resize."
+    }
+  },
+  "modelUnchanged": true,
+  "artAndAnimationsUnchanged": true,
+  "cloudChanged": false,
+  "githubPushed": false,
+  "phoneTested": false,
+  "apk": {
+    "arSceneVerifiedInApk": true,
+    "arRuntimeTypesInApk": true,
+    "gestureRuntimeTypesInApk": true,
+    "modelExecution": "external local Python service, not embedded offline inference",
+    "status": "pass",
+    "checkedAt": "2026-11-30T18:25:39.897433+00:00",
+    "apk": "D:\\CNM\\builds\\Android\\VeBinhCoThach-current.apk",
+    "bytes": 183813905,
+    "sha256": "e9c65b5733e1b34bff140fa96bd20c0483c045d2af75ca20820d1abaf1dfe77a",
+    "inputFilesVerified": 1149,
+    "byteIdenticalInputFiles": 1147,
+    "buildGeneratedMetadataFiles": 2,
+    "generatedDataPreserved": true,
+    "buildJobId": "build-6463a3d86a",
+    "arm64Il2cpp": true,
+    "zipCRC": true,
+    "prebattleSceneAndFourMapsInApk": true,
+    "phoneTested": false,
+    "excludedTransientPaths": [
+      "Assets/Resources.meta",
+      "Assets/Resources/PerformanceTestRunSettings.json",
+      "Assets/Resources/PerformanceTestRunSettings.json.meta"
+    ]
+  }
+}

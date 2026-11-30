@@ -94,6 +94,7 @@ MonoBehaviour:
     SkillMuzzle: {x: 0.68, y: 0.52}
   CannonPrice: 150
   SpriteMaterial: {fileID: 2100000, guid: 2af20cda06ecba84a81c7d2a1de400c2, type: 2}
+  LightningRibbonMaterial: {fileID: 2100000, guid: c1688eebae8dca74d90c61d580390756, type: 2}
   Enemies:
   - Id: slime
     DisplayName: 

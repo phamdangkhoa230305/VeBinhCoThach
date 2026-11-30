@@ -7,16 +7,24 @@ namespace VeBinhCoThach.Gameplay
         private int _group,_spawnedInGroup,_spawnOrdinal;
         private float _delay;
         private bool _spawning;
+        private float _preparationDelay;
         public int WaveNumber { get; private set; }
         public bool HasNext=>_battle!=null && WaveNumber<_battle.Settings.Waves.Length;
-        public void Initialize(BattleSession battle) { _battle=battle; }
+        public void Initialize(BattleSession battle) { _battle=battle;_preparationDelay=Mathf.Max(0,battle.Settings.FirstWaveDelay); }
         public void Begin()
         {
             WaveNumber++; _group=0; _spawnedInGroup=0; _delay=.4f; _spawnOrdinal=0; _spawning=true;
         }
         private void Update()
         {
-            if(_battle==null || !_battle.CanSimulate) return;
+            if(_battle==null || _battle.Paused) return;
+            if(_battle.Phase==BattlePhase.Preparation && HasNext)
+            {
+                _preparationDelay-=Time.deltaTime;
+                if(_preparationDelay<=0)_battle.StartNextWave();
+                return;
+            }
+            if(!_battle.CanSimulate)return;
             var wave=_battle.Settings.Waves[WaveNumber-1];
             if(_spawning)
             {
@@ -35,7 +43,7 @@ namespace VeBinhCoThach.Gameplay
                     }
                 }
             }
-            if(!_spawning && _battle.Spawner.ActiveCount==0) _battle.CompleteWave(wave.ClearBonus);
+            if(!_spawning && _battle.Spawner.ActiveCount==0){_preparationDelay=Mathf.Max(0,_battle.Settings.WaveInterval);_battle.CompleteWave(wave.ClearBonus);}
         }
     }
 }

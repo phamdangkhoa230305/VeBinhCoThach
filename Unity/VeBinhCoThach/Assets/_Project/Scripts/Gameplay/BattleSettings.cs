@@ -80,11 +80,14 @@ namespace VeBinhCoThach.Gameplay
         public CannonSkillSettings CannonSkill = new CannonSkillSettings();
         public int CannonPrice = 150;
         public Material SpriteMaterial;
+        public Material LightningRibbonMaterial;
         public EnemyStats[] Enemies;
         public BattleWave[] Waves;
         public DefenderTier[] ArcherTiers;
         public ArcherSkillSettings ArcherSkill = new ArcherSkillSettings();
         public int StartingGold = 240;
+        [Min(0)] public float FirstWaveDelay = 5;
+        [Min(0)] public float WaveInterval = 15;
         public int CastleHealth = 20;
         public int ArcherPrice = 90;
         [Range(0,1)] public float SellFraction = .7f;

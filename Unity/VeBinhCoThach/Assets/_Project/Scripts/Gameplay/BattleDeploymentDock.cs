@@ -10,6 +10,8 @@ namespace VeBinhCoThach.Gameplay
         private BattleDockAssets _art;
         private RectTransform _safe,_stage;
         private GameObject _controls,_selection;
+        private RectTransform _controlsRect,_heroStrip,_goldBadge,_spellWheel;
+        private int _visibleMask=-1;
         private readonly Button[] _heroes=new Button[4];
         private readonly Image[] _portraits=new Image[4];
         private readonly Text[] _prices=new Text[4];
@@ -25,8 +27,8 @@ namespace VeBinhCoThach.Gameplay
             var canvas=safe.GetComponentInParent<Canvas>();canvas.sortingLayerName="Effects";canvas.sortingOrder=100;
             _stage=BattleDockUi.Rect(safe,"Battle deployment stage",new Rect(0,0,1600,900));
             _stage.anchorMin=_stage.anchorMax=_stage.pivot=new Vector2(.5f,.5f);_stage.anchoredPosition=Vector2.zero;
-            var controls=BattleDockUi.Rect(_stage,"Deployment controls",new Rect(248,741,1104,141));_controls=controls.gameObject;
-            var plate=BattleDockUi.Image(controls,"Hero strip",new Rect(0,0,924,141),art.HeroPlate);plate.raycastTarget=true;
+            var controls=BattleDockUi.Rect(_stage,"Deployment controls",new Rect(248,741,1104,141));_controls=controls.gameObject;_controlsRect=controls;
+            var plate=BattleDockUi.Image(controls,"Hero strip",new Rect(0,0,924,141),art.HeroPlate);plate.raycastTarget=true;_heroStrip=(RectTransform)plate.transform;
             string[] names={"Cung thủ","Hỏa Tinh","Băng Lam","Lôi Vũ"};
             for(int i=0;i<4;i++)
             {
@@ -37,8 +39,10 @@ namespace VeBinhCoThach.Gameplay
                 _prices[i]=BattleDockUi.Text(button.transform,"Price",new Rect(104,55,112,30),"",art.InterfaceFont,18,BattleDockUi.Gold);
             }
             var badge=BattleDockUi.Image(controls,"Gold badge",new Rect(378,-22,168,42),art.GoldPlate);
+            _goldBadge=(RectTransform)badge.transform;
             BattleDockUi.Place((RectTransform)gold.transform,badge.transform,new Rect(5,0,158,42));gold.fontSize=22;gold.alignment=TextAnchor.MiddleCenter;gold.color=new Color(.9f,.79f,.55f);
             var wheel=BattleDockUi.Image(controls,"Three spell sectors",new Rect(945,0,141,141),art.SpellWheel);wheel.raycastTarget=true;
+            _spellWheel=(RectTransform)wheel.transform;
             _activate=BattleDockUi.Button(wheel.transform,"Activate drawing",new Rect(37.5f,37.5f,66,66),art.ActivateDisc,()=>GesturePanel.Open());
             BattleDockUi.Text(_activate.transform,"Label",new Rect(9,11,48,44),"KÍCH\nHOẠT",art.InterfaceFont,14,new Color(.12f,.2f,.22f),TextAnchor.MiddleCenter);
             _selection=BattleDockUi.Image(_stage,"Selected defender actions",new Rect(475,574,650,146),art.HeroPlate).gameObject;
@@ -73,9 +77,32 @@ namespace VeBinhCoThach.Gameplay
             if(_stage==null)return;float scale=Mathf.Min(_safe.rect.width/1600,_safe.rect.height/900);_stage.localScale=Vector3.one*scale;
         }
         private void LateUpdate()=>RefreshLayout();
+        private void RefreshRosterLayout(int mask)
+        {
+            if(_visibleMask==mask)return;
+            _visibleMask=mask;int count=0;
+            for(int i=0;i<_heroes.Length;i++)
+            {
+                bool visible=(mask&(1<<i))!=0;_heroes[i].gameObject.SetActive(visible);
+                if(!visible)continue;
+                ((RectTransform)_heroes[i].transform).anchoredPosition=new Vector2(15+count*225,-22);count++;
+            }
+            // Preserve portrait sizes; remove absent slots instead of spreading the survivors.
+            float stripWidth=count==0?0:24+count*225;
+            float wheelX=count==0?0:stripWidth+21;
+            float totalWidth=wheelX+141;
+            _heroStrip.gameObject.SetActive(count>0);_goldBadge.gameObject.SetActive(count>0);
+            _heroStrip.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,stripWidth);
+            _goldBadge.anchoredPosition=new Vector2((stripWidth-_goldBadge.rect.width)*.5f,22);
+            _spellWheel.anchoredPosition=new Vector2(wheelX,0);
+            _controlsRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,totalWidth);
+            _controlsRect.anchoredPosition=new Vector2((1600-totalWidth)*.5f,-741);
+        }
         public void Refresh()
         {
             bool over=_battle.Phase==BattlePhase.Victory||_battle.Phase==BattlePhase.Defeat;_controls.SetActive(!over);_selection.SetActive(!over&&_battle.SelectedTower!=null);
+            int visibleMask=0;for(int i=0;i<4;i++)if(_battle.CanDeploy((DefenderKind)i))visibleMask|=1<<i;
+            RefreshRosterLayout(visibleMask);
             for(int i=0;i<4;i++)
             {
                 var kind=(DefenderKind)i;bool available=_battle.CanDeploy(kind);bool selected=_battle.PlacementArmed&&_battle.SelectedKind==kind;

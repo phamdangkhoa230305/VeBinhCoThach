@@ -1,0 +1,136 @@
+{
+  "status": "implemented-and-unity-tested",
+  "date": "2026-12-01",
+  "change": "approved floating battle HUD, in-battle settings and automatic waves",
+  "maps": 4,
+  "hud": {
+    "title": "one centred stage title plaque",
+    "wave": "flag and wave count on left",
+    "castleHp": "round progress badge on right, icon and health text fully inside",
+    "separator": true,
+    "speed": "left floating x1/x2",
+    "settings": "right floating gear",
+    "fullWidthBar": false,
+    "pauseButton": false,
+    "startWaveButton": false,
+    "visibleCountdown": false,
+    "bottomDockAndSpellWheelPreserved": true
+  },
+  "settings": {
+    "header": "centred gear followed by Cài đặt",
+    "order": [
+      "Chơi tiếp",
+      "Nhạc nền",
+      "Hiệu ứng",
+      "Thoát trận"
+    ],
+    "realAudioSettings": true,
+    "localPersistence": true,
+    "resumeExactPreviousSpeed": true,
+    "previousPausePreserved": true,
+    "exitConfirmation": true,
+    "exitDestination": "LevelSelect",
+    "menuSettingsPreserved": true
+  },
+  "automaticWaves": {
+    "firstDelaySeconds": 5,
+    "afterClearDelaySeconds": 15,
+    "usesGameSpeed": true,
+    "pausedWithBattle": true,
+    "stopsAtVictoryOrDefeat": true,
+    "settingsFields": [
+      "BattleSettings.FirstWaveDelay",
+      "BattleSettings.WaveInterval"
+    ]
+  },
+  "verification": {
+    "editPassed": 73,
+    "existingPlayPassed": 99,
+    "hudPlayPassed": 5,
+    "uniquePlayTestsPassedAcrossRuns": 104,
+    "scope": "Initial full run: 102/104 passed. Two new test assertions were corrected: read each map actual maximum HP instead of hardcoded 20; wait one rendered frame between user clicks when a confirmation opens. Runtime code did not change. All five HUD Play tests were then rerun and passed. The initial and recheck results remain separately recorded. All 73 Edit tests passed after that recheck.",
+    "unresolvedFailures": 0,
+    "skipped": 0,
+    "nativeGpuScreenshots": 6,
+    "nativeMaps": [
+      {
+        "scene": "ForestBattle",
+        "title": "Ải 1: Rừng Cổ Thạch",
+        "hp": "20/20",
+        "wave": "0 / 6",
+        "oldTopVisible": false,
+        "firstDelay": 5.0,
+        "interval": 15.0,
+        "customShapes": 9,
+        "shapesWithRenderer": 9,
+        "screenshot": "D:\\CNM\\evidence\\BattleHud-2026-12-01\\battle-hud-map-1.png"
+      },
+      {
+        "scene": "IceBattle",
+        "title": "Ải 2: Thung Lũng Băng",
+        "hp": "24/24",
+        "wave": "0 / 8",
+        "oldTopVisible": false,
+        "firstDelay": 5.0,
+        "interval": 15.0,
+        "customShapes": 9,
+        "shapesWithRenderer": 9,
+        "screenshot": "D:\\CNM\\evidence\\BattleHud-2026-12-01\\battle-hud-map-2.png"
+      },
+      {
+        "scene": "SwampBattle",
+        "title": "Ải 3: Đầm Lầy U Ám",
+        "hp": "26/26",
+        "wave": "0 / 10",
+        "oldTopVisible": false,
+        "firstDelay": 5.0,
+        "interval": 15.0,
+        "customShapes": 9,
+        "shapesWithRenderer": 9,
+        "screenshot": "D:\\CNM\\evidence\\BattleHud-2026-12-01\\battle-hud-map-3.png"
+      },
+      {
+        "scene": "FortressBattle",
+        "title": "Ải 4: Pháo Đài Hắc Ám",
+        "hp": "30/30",
+        "wave": "0 / 12",
+        "oldTopVisible": false,
+        "firstDelay": 5.0,
+        "interval": 15.0,
+        "customShapes": 9,
+        "shapesWithRenderer": 9,
+        "screenshot": "D:\\CNM\\evidence\\BattleHud-2026-12-01\\battle-hud-map-4.png"
+      }
+    ]
+  },
+  "artAndAnimationUnchanged": true,
+  "modelUnchanged": true,
+  "cloudChanged": false,
+  "githubPushed": false,
+  "phoneTested": false,
+  "apk": {
+    "arSceneVerifiedInApk": true,
+    "arRuntimeTypesInApk": true,
+    "gestureRuntimeTypesInApk": true,
+    "modelExecution": "external local Python service, not embedded offline inference",
+    "status": "pass",
+    "checkedAt": "2026-11-30T17:42:32.846998+00:00",
+    "apk": "D:\\CNM\\builds\\Android\\VeBinhCoThach-current.apk",
+    "bytes": 167377072,
+    "sha256": "300432646b5d5145573a58a2b629c07011b75afac7a8f639a5044e72662f5531",
+    "inputFilesVerified": 1145,
+    "byteIdenticalInputFiles": 1143,
+    "buildGeneratedMetadataFiles": 2,
+    "generatedDataPreserved": true,
+    "buildJobId": "build-9eaa934af6",
+    "arm64Il2cpp": true,
+    "zipCRC": true,
+    "prebattleSceneAndFourMapsInApk": true,
+    "phoneTested": false,
+    "excludedTransientPaths": [
+      "Assets/Resources.meta",
+      "Assets/Resources/PerformanceTestRunSettings.json",
+      "Assets/Resources/PerformanceTestRunSettings.json.meta"
+    ]
+  }
+}

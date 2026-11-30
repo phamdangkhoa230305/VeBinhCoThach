@@ -6,7 +6,12 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 
 - Bốn ải: Rừng Cổ Thạch, Thung Lũng Băng, Đầm Lầy U Ám và Pháo Đài Hắc Ám.
 - Bốn vệ binh: Cung thủ Gió, Hỏa Tinh, Băng Lam và Lôi Vũ; sáu loại quái và boss.
+- Lôi Vũ dùng Lôi Vân Phân Nhánh: mây trên đầu pháp sư, một đợt sét tới mọi quái trong tầm, mỗi mục tiêu trúng một lần.
 - Đặt, nâng cấp, bán quân; chiến dịch, phần thưởng, lưu tiến trình cục bộ, nhạc và cài đặt âm thanh.
+- Thanh đặt quân chỉ hiện các tướng trong đội hình đã chọn và đã mở khóa; tự thu gọn, căn giữa cùng vòng phép. Thiếu vàng hoặc pause chỉ khóa thao tác, giữ nguyên bố cục.
+- HUD trong trận: tên ải ở giữa, cờ đợt quái bên trái và huy hiệu HP thành bên phải; tốc độ bên trái, cài đặt bên phải. Quái tự ra đợt, không có nút bắt đầu hoặc đồng hồ đếm ngược.
+- Cài đặt trong trận: Chơi tiếp → nhạc nền/hiệu ứng → Thoát trận có xác nhận, lưu âm lượng và khôi phục đúng tốc độ trước khi mở bảng.
+- Cả bốn map có khung xanh viền vàng thay phần nền đen; ×1/×2 và Cài đặt sát hai góc trên. Font DejaVu Sans được nhúng, tiêu đề chuẩn hóa NFC và chừa đủ chiều cao cho dấu tiếng Việt.
 - AR trưng bày bốn cổ vật bằng animation 2D trên một thẻ ảnh chung, rộng 20 cm.
 - Nhận diện nét vẽ bằng CNN ba lớp: tam giác → Thiên Thạch; zíc zắc → Bão Gió; vòng tròn → Kết Giới.
 - Thiên Thạch và Bão Gió tác động lên toàn bộ quái đang có trên mọi tuyến; Bão Gió hất tung rồi làm chậm. Kết Giới bảo vệ thành. Xem [bằng chứng kiểm thử phép toàn bản đồ](docs/release-evidence/global-spells.json).
@@ -31,7 +36,7 @@ Trên workspace gốc D:/CNM đã setup:
 powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Gesture-Demo.ps1
 ```
 
-Trong Unity: vào trận → bắt đầu đợt quái → Kích hoạt → vẽ rồi nhấc tay. Game tự nhận diện sau khoảng 0,65 giây ngừng vẽ; nhận đúng và đủ điều kiện sẽ tự dùng phép, đóng bảng. Confidence thấp/lỗi dịch vụ hiện thông báo, giữ bảng vẽ và không tiêu hao cooldown. Nét mới tự thay lượt bị từ chối để vẽ lại. Vẽ tiếp, xóa nét, đóng bảng, rời ứng dụng hoặc kết thúc trận sẽ hủy yêu cầu cũ. Không còn nút Nhận diện trong bảng vẽ.
+Trong Unity: vào trận → chờ quái tự xuất hiện → Kích hoạt → vẽ rồi nhấc tay. Game tự nhận diện sau khoảng 0,65 giây ngừng vẽ; nhận đúng và đủ điều kiện sẽ tự dùng phép, đóng bảng. Confidence thấp/lỗi dịch vụ hiện thông báo, giữ bảng vẽ và không tiêu hao cooldown. Nét mới tự thay lượt bị từ chối để vẽ lại. Vẽ tiếp, xóa nét, đóng bảng, rời ứng dụng hoặc kết thúc trận sẽ hủy yêu cầu cũ. Không còn nút Nhận diện trong bảng vẽ.
 
 Trên máy clone mới, dùng Python 3.10 với venv trong thư mục repository, cài dependency theo lock phù hợp Windows/Linux. Ví dụ Windows:
 
@@ -64,6 +69,14 @@ Tái tạo model runtime sau khi đổi môi trường:
 ```
 
 ## Kiểm thử và phạm vi xác minh
+
+Khung map đã chốt ngày 01/12 đạt **74 Edit Mode + 21 Play Mode liên quan**, không thất bại hoặc bỏ qua; có ảnh Unity cả bốn map, kiểm tra ký tự tiếng Việt và đối chiếu pixel chứng minh khung không đổi phần trong map. Xem [bằng chứng khung và font](docs/release-evidence/battle-frame.json). APK đã xuất lại; chưa thử trên điện thoại.
+
+Ngày 01/12/2026: giao diện trận mới và tự ra đợt đã vào cả bốn map. **73 Edit Mode, 99 kiểm thử Play Mode hiện có và 5 kiểm thử HUD mới** đã đạt qua lượt chạy toàn bộ và lượt kiểm tra lại. Ảnh GPU, phạm vi từng lượt chạy và APK mới nằm trong [bằng chứng HUD](docs/release-evidence/battle-hud.json). Chưa thử APK mới trên điện thoại.
+
+Kỹ năng Lôi Vân Phân Nhánh đạt **73 Edit Mode + 12 Play Mode liên quan** sau chỉnh vật liệu; đã kiểm chứng tia sét hiển thị trên cả bốn map bằng ảnh GPU. Lượt toàn bộ 99 Play Mode đạt trước chỉnh vật liệu, được ghi riêng. Xem [bằng chứng kỹ năng](docs/release-evidence/lightning-branch.json).
+
+Thay đổi thanh tướng theo đội hình đã đạt **72 Edit Mode + 14 Play Mode liên quan**, gồm bố cục 1–4 tướng trên cả bốn map, đặt quân và retry. Xem [bằng chứng thanh tướng](docs/release-evidence/selected-hero-dock.json).
 
 Bản phép toàn bản đồ ngày 30/11/2026 đã đạt **72 Unity Edit Mode + 90 Unity Play Mode**, không có test thất bại hoặc bỏ qua. APK ARM64/IL2CPP đã build và xác minh; chưa kiểm thử bản mới trên điện thoại. Xem [bằng chứng bản hiện hành](docs/release-evidence/global-spells.json).
 

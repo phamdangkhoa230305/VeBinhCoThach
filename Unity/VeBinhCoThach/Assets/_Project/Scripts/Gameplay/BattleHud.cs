@@ -46,7 +46,7 @@ namespace VeBinhCoThach.Gameplay
             _continue.GetComponentInChildren<Text>().text="ẢI TIẾP THEO";
             var panel=new GameObject("Boss status",typeof(RectTransform),typeof(Image));
             var rect=panel.GetComponent<RectTransform>();rect.SetParent(transform.Find("Safe area"),false);
-            rect.anchorMin=rect.anchorMax=rect.pivot=new Vector2(.5f,1);rect.anchoredPosition=new Vector2(0,-106);rect.sizeDelta=new Vector2(500,62);
+            rect.anchorMin=rect.anchorMax=rect.pivot=new Vector2(.5f,1);rect.anchoredPosition=new Vector2(0,-140);rect.sizeDelta=new Vector2(500,62);
             panel.GetComponent<Image>().color=new Color(.12f,.05f,.09f,.94f);panel.GetComponent<Image>().raycastTarget=false;
             var child=new GameObject("Boss health",typeof(RectTransform),typeof(Text));var r=child.GetComponent<RectTransform>();r.SetParent(rect,false);r.anchorMin=Vector2.zero;r.anchorMax=Vector2.one;r.offsetMin=new Vector2(8,4);r.offsetMax=new Vector2(-8,-4);
             _bossLabel=child.GetComponent<Text>();_bossLabel.font=_labels[0].font;_bossLabel.fontSize=22;_bossLabel.alignment=TextAnchor.MiddleCenter;_bossLabel.color=new Color(1,.73f,.48f);_bossLabel.raycastTarget=false;
@@ -94,6 +94,10 @@ namespace VeBinhCoThach.Gameplay
                 if(_roster!=null)_roster.SetActive(false);
             }
             CreateCampaignControls();
+            var floating=gameObject.AddComponent<BattleCommandHud>();
+            floating.Initialize(battle,(RectTransform)transform.Find("Safe area"),_labels[0].font);
+            transform.Find("Safe area/Top bar").gameObject.SetActive(false);
+            Control(BattleControl.NextWave).gameObject.SetActive(false);
             Control(BattleControl.NextWave).onClick.AddListener(battle.StartNextWave);
             Control(BattleControl.Pause).onClick.AddListener(battle.TogglePause);
             Control(BattleControl.Speed).onClick.AddListener(battle.ToggleSpeed);

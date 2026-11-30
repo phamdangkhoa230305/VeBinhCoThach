@@ -1,5 +1,7 @@
 # Animation hiện hành trong Unity — 26/10/2026
 
+> 30/11/2026: Lôi Vũ đã dùng **Lôi Vân Phân Nhánh** trong Unity. Mây neo trên đầu pháp sư; một đợt sét tới mọi quái còn sống trong tầm. Tạo hình, đòn thường và atlas nguồn giữ nguyên. Xem docs/release-evidence/lightning-branch.json.
+
 Revision: `consolidated-26-10-6.4`. Project: `D:/CNM/Unity/VeBinhCoThach`.
 
 ## Bộ đang sử dụng

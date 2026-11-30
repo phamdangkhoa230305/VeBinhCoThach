@@ -94,8 +94,12 @@ MonoBehaviour:
     SkillMuzzle: {x: 0.68, y: 0.52}
   CannonPrice: 150
   SpriteMaterial: {fileID: 2100000, guid: 2af20cda06ecba84a81c7d2a1de400c2, type: 2}
+  LightningRibbonMaterial: {fileID: 2100000, guid: c1688eebae8dca74d90c61d580390756, type: 2}
   Enemies:
   - Id: slime
+    DisplayName: 
+    IsBoss: 0
+    VisualScale: 1
     ArmorReduction: 0
     IsFlying: 0
     Prefab: {fileID: 8936910038986903536, guid: eecd1394b79bdf74ba6ab7ad5c9defc9, type: 3}
@@ -104,6 +108,9 @@ MonoBehaviour:
     Bounty: 12
     CastleDamage: 1
   - Id: wolf
+    DisplayName: 
+    IsBoss: 0
+    VisualScale: 1
     ArmorReduction: 0
     IsFlying: 0
     Prefab: {fileID: 204833206093718926, guid: 83a5a433dc195a34b9ca07837a8aa265, type: 3}

@@ -87,11 +87,71 @@ namespace VeBinhCoThach.Tests
         [UnityTest] public IEnumerator PortraitsHonorCampaignLoadoutLocksGoldAndPause()
         {
             _battle.UseProgressStore(new MemoryProgress{Data=new CampaignProgress{highestUnlockedLevel=1}});
+            Assert.That(_dock.HeroButton(DefenderKind.Fire).gameObject.activeSelf,Is.False);
             Assert.That(_dock.HeroButton(DefenderKind.Fire).interactable,Is.False);Assert.That(_battle.BeginPlacement(DefenderKind.Fire),Is.False);
             _battle.TogglePause();Assert.That(_dock.HeroButton(DefenderKind.Archer).interactable,Is.False);Assert.That(_battle.BeginPlacement(DefenderKind.Archer),Is.False);_battle.TogglePause();
             Assert.That(_battle.Wallet.TrySpend(_battle.Wallet.Gold),Is.True);_battle.NotifyChanged();Assert.That(_dock.HeroButton(DefenderKind.Archer).interactable,Is.False);Assert.That(_battle.BeginPlacement(DefenderKind.Archer),Is.False);
             var model=new HeroSelectionModel(1,new CampaignProgress{highestUnlockedLevel=4});model.Toggle(2);Assert.That(CampaignLoadout.Confirm(model),Is.True);yield return Load();
             Assert.That(_dock.HeroButton(DefenderKind.Archer).interactable,Is.False);Assert.That(_dock.HeroButton(DefenderKind.Frost).interactable,Is.True);Assert.That(_battle.BeginPlacement(DefenderKind.Archer),Is.False);
+            Assert.That(_dock.HeroButton(DefenderKind.Archer).gameObject.activeSelf,Is.False);
+            Assert.That(_dock.HeroButton(DefenderKind.Frost).gameObject.activeSelf,Is.True);
+        }
+        [UnityTest] public IEnumerator SelectedSquadsCollapseAbsentSlotsAndCenterTheWholeDockOnEveryMap()
+        {
+            string[] scenes={"ForestBattle","IceBattle","SwampBattle","FortressBattle"};
+            int[][] squads={new[]{3},new[]{0,2},new[]{0,1,3},new[]{0,1,2,3}};
+            for(int level=1;level<=4;level++)foreach(var squad in squads)
+            {
+                var model=new HeroSelectionModel(level,new CampaignProgress{highestUnlockedLevel=4});
+                foreach(int hero in squad)Assert.That(model.Toggle(hero),Is.True);
+                Assert.That(CampaignLoadout.Confirm(model),Is.True);yield return Load(scenes[level-1]);
+                var controls=(RectTransform)_dock.Stage.Find("Deployment controls");
+                var strip=(RectTransform)controls.Find("Hero strip");var wheel=(RectTransform)controls.Find("Three spell sectors");
+                var badge=(RectTransform)controls.Find("Gold badge");
+                Assert.That(strip.GetComponentsInChildren<Button>().Length,Is.EqualTo(squad.Length));
+                Assert.That(controls.anchoredPosition.x+controls.rect.width/2,Is.EqualTo(800).Within(.01f));
+                Assert.That(wheel.anchoredPosition.x-strip.rect.width,Is.EqualTo(21));
+                Assert.That(badge.anchoredPosition.x+badge.rect.width/2,Is.EqualTo(strip.rect.width/2));
+                Assert.That(wheel.rect.height,Is.EqualTo(strip.rect.height));
+                for(int hero=0;hero<4;hero++)
+                {
+                    var button=_dock.HeroButton((DefenderKind)hero);int slot=Array.IndexOf(squad,hero);
+                    Assert.That(button.gameObject.activeSelf,Is.EqualTo(slot>=0));
+                    if(slot<0)continue;
+                    Assert.That(((RectTransform)button.transform).anchoredPosition.x,Is.EqualTo(15+slot*225));
+                    Click(button);
+                }
+                if(level==1&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
+                    Type.GetType("VeBinhCoThach.Editor.DeepLearningIntegration, VeBinhCoThach.Editor").GetMethod("Capture").Invoke(null,new object[]{"selected-dock-"+squad.Length});
+            }
+        }
+        [UnityTest] public IEnumerator UnaffordableSelectedHeroesRemainVisibleAndPauseDoesNotResizeTheDock()
+        {
+            var model=new HeroSelectionModel(1,new CampaignProgress{highestUnlockedLevel=4});model.Toggle(0);model.Toggle(1);
+            Assert.That(CampaignLoadout.Confirm(model),Is.True);yield return Load();
+            var controls=(RectTransform)_dock.Stage.Find("Deployment controls");float width=controls.rect.width;
+            Assert.That(_battle.Wallet.TrySpend(_battle.Wallet.Gold),Is.True);_battle.NotifyChanged();
+            Assert.That(_dock.HeroButton(DefenderKind.Archer).gameObject.activeSelf,Is.True);
+            Assert.That(_dock.HeroButton(DefenderKind.Fire).gameObject.activeSelf,Is.True);
+            Assert.That(_dock.HeroButton(DefenderKind.Archer).interactable,Is.False);
+            Assert.That(_dock.HeroButton(DefenderKind.Frost).gameObject.activeSelf,Is.False);
+            Assert.That(controls.rect.width,Is.EqualTo(width));_battle.TogglePause();yield return null;
+            Assert.That(controls.rect.width,Is.EqualTo(width));Assert.That(_dock.ActivateButton.interactable,Is.False);
+            _battle.TogglePause();Assert.That(controls.rect.width,Is.EqualTo(width));
+        }
+        [UnityTest] public IEnumerator OnlyChosenHeroCanBeTouchedPlacedAndRestoredAfterRetry()
+        {
+            var model=new HeroSelectionModel(1,new CampaignProgress{highestUnlockedLevel=4});model.Toggle(2);
+            Assert.That(CampaignLoadout.Confirm(model),Is.True);yield return Load();
+            Click(_dock.HeroButton(DefenderKind.Frost));ClickPad(1);
+            Assert.That(_battle.TowerAt(1).Kind,Is.EqualTo(DefenderKind.Frost));
+            Assert.That(_battle.BeginPlacement(DefenderKind.Archer),Is.False);
+            _battle.Retry();yield return null;yield return null;
+            _battle=UnityEngine.Object.FindAnyObjectByType<BattleSession>();_battle.UseProgressStore(new MemoryProgress());
+            _dock=UnityEngine.Object.FindAnyObjectByType<BattleDeploymentDock>();Canvas.ForceUpdateCanvases();
+            Assert.That(_dock.HeroButton(DefenderKind.Frost).gameObject.activeInHierarchy,Is.True);
+            foreach(var kind in new[]{DefenderKind.Archer,DefenderKind.Fire,DefenderKind.Lightning})
+                Assert.That(_dock.HeroButton(kind).gameObject.activeInHierarchy,Is.False);
         }
         [UnityTest] public IEnumerator ActivationCapturesRealTouchInkWithoutInventingInferenceAndRestoresSpeed()
         {

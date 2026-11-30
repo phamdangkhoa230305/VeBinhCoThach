@@ -25,9 +25,9 @@ namespace VeBinhCoThach.Tests
   {
    var tower=Tower(DefenderKind.Frost);var enemy=Target(tower);Time.timeScale=4;battle.StartNextWave();yield return Until(()=>tower.IsUsingSkill);yield return Until(()=>enemy.Frozen);Assert.That(enemy.GetComponent<BattleActorView>().SelectedPlayer.Clip.Id,Does.EndWith("_frozen"));Assert.That(enemy.GetComponent<BattleActorView>().SelectedPlayer.Speed,Is.Zero);
   }
-  [UnityTest] public IEnumerator LightningUsesCloudAndAllFourTimedDischarges()
+  [UnityTest] public IEnumerator LightningUsesOverheadCloudAndOneBranchingVolley()
   {
-   var tower=Tower(DefenderKind.Lightning);Target(tower);Time.timeScale=4;battle.StartNextWave();yield return Until(()=>tower.IsUsingSkill);Assert.That(UnityEngine.Object.FindObjectsByType<VeBinhCoThach.Core.SpriteAnimationPlayer>(FindObjectsSortMode.None).Any(p=>p.Clip!=null&&p.Clip.Id=="lightning_cloud"),Is.True);yield return Until(()=>tower.SkillShotsFired==4);yield return Until(()=>!tower.IsUsingSkill);Assert.That(tower.SkillCasts,Is.EqualTo(1));
+   var tower=Tower(DefenderKind.Lightning);Target(tower);Time.timeScale=4;battle.StartNextWave();yield return Until(()=>tower.IsUsingSkill);Assert.That(UnityEngine.Object.FindObjectsByType<VeBinhCoThach.Core.SpriteAnimationPlayer>(FindObjectsSortMode.None).Any(p=>p.Clip!=null&&p.Clip.Id=="lightning_cloud"),Is.True);yield return Until(()=>tower.SkillShotsFired==1);yield return Until(()=>!tower.IsUsingSkill);Assert.That(tower.SkillCasts,Is.EqualTo(1));Assert.That(tower.SkillShotsFired,Is.EqualTo(1));
   }
   [UnityTest] public IEnumerator EnemyFreezePausesMovementThenResumesAndPoolingClearsFreeze()
   {

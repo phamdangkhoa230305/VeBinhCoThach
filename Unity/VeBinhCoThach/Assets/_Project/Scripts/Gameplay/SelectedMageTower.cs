@@ -50,6 +50,9 @@ namespace VeBinhCoThach.Gameplay
             while(_release<_clip.EventTimes.Length&&_elapsed>=_clip.EventTimes[_release])
             {
                 int index=_release++;
+                // The approved branching storm is one volley. Later cel events
+                // remain in the source animation but must not repeat its damage.
+                if(_skill&&_kind==DefenderKind.Lightning&&index>0)continue;
                 if(_target==null||!_target.Alive||_target.SpawnVersion!=_version){_target=Battle.FindTarget(transform.position,Stats.Range);_version=_target==null?0:_target.SpawnVersion;}
                 if(_target==null)continue;
                 _view.SeekSelected(_elapsed);SelectedCombatEffects.For(Battle).Release(this,_target,_skill,index);

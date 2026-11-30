@@ -12,6 +12,9 @@ namespace VeBinhCoThach.Audio
         private Slider _master,_music,_effects;private Toggle _musicToggle,_effectsToggle,_muteToggle,_backgroundToggle;
         private Text _masterValue,_musicValue,_effectsValue,_status;private Button _preview,_close;
         private BattleSession _battle;private bool _pausedByPanel,_open;private GameObject _previousFocus;
+        private RectTransform _menuCard,_battleCard;private GameObject _exitConfirmation;
+        private Slider _battleMusic,_battleEffects;private Text _battleMusicValue,_battleEffectsValue,_battleStatus;
+        private Button _menuClose,_battleClose,_resume;
         private static readonly Color Gold=new Color(.84f,.73f,.5f),Cream=new Color(.94f,.9f,.8f),Muted=new Color(.6f,.71f,.68f);
         public bool IsOpen=>_open;
         public void Configure(GameAudio audio){_audio=audio;Build();_content.SetActive(false);}
@@ -60,12 +63,56 @@ namespace VeBinhCoThach.Audio
             Button(_card,"Confirm audio settings","XONG",482,565,236,48,()=>Close(),true);
             Label(_card,"Settings help","Âm lượng được áp dụng ngay và giữ khi chuyển màn.\nMở cài đặt trong trận sẽ tạm dừng giao chiến.",38,643,680,44,13,Muted);
             var controls=_card.GetComponentsInChildren<Selectable>(true);for(int i=0;i<controls.Length;i++){var nav=new Navigation{mode=Navigation.Mode.Explicit,selectOnUp=controls[(i-1+controls.Length)%controls.Length],selectOnDown=controls[(i+1)%controls.Length]};controls[i].navigation=nav;}
+            _menuCard=_card;_menuClose=_close;BuildBattle();_card=_menuCard;_battleCard.gameObject.SetActive(false);
         }
+        private void BuildBattle()
+        {
+            var plate=BattleCommandHud.Plate(_safe,"Battle settings card",new Rect(0,0,580,538));_card=(RectTransform)plate.transform;_battleCard=_card;
+            _card.anchorMin=_card.anchorMax=_card.pivot=new Vector2(.5f,.5f);_card.anchoredPosition=Vector2.zero;
+            // The icon and title share one centred group; the close button occupies its own column.
+            var heading=Label(_card,"Battle settings title","Cài đặt",0,26,200,43,30,Cream,TextAnchor.MiddleLeft);
+            float titleWidth=heading.preferredWidth;float titleX=(580-31-11-titleWidth)*.5f;
+            BattleCommandHud.Icon(_card,"Title gear",new Rect(titleX,32,31,31),BattleHudShape.Shape.Gear);
+            ((RectTransform)heading.transform).anchoredPosition=new Vector2(titleX+42,-26);((RectTransform)heading.transform).sizeDelta=new Vector2(titleWidth+1,43);
+            _battleClose=BattleButton(_card,"Close audio settings","×",510,25,42,42,()=>Close());
+            _resume=BattleButton(_card,"Confirm audio settings","Chơi tiếp",34,96,512,62,()=>Close(),true);
+            _battleMusic=BattleVolumeRow("Battle music volume","Nhạc nền",196,v=>Change(s=>s.music=v),out _battleMusicValue);
+            _battleEffects=BattleVolumeRow("Battle effects volume","Hiệu ứng",290,v=>Change(s=>s.effects=v),out _battleEffectsValue);
+            _battleStatus=Label(_card,"Battle audio status","",34,378,512,30,13,Muted,TextAnchor.MiddleCenter);
+            BattleButton(_card,"Leave battle","Thoát trận",34,436,512,60,()=>_exitConfirmation.SetActive(true));
+            var confirm=BattleCommandHud.Plate(_card,"Confirm leaving battle",new Rect(0,0,580,538));confirm.color=new Color(.09f,.18f,.21f);confirm.raycastTarget=true;_exitConfirmation=confirm.gameObject;
+            Label(confirm.transform,"Exit title","Thoát trận?",34,117,512,48,30,Cream,TextAnchor.MiddleCenter);
+            Label(confirm.transform,"Exit explanation","Trở về màn chọn ải và kết thúc trận hiện tại?",48,183,484,82,20,Cream,TextAnchor.MiddleCenter);
+            BattleButton(confirm.transform,"Stay in battle","Ở lại",34,327,246,60,()=>_exitConfirmation.SetActive(false),true);
+            BattleButton(confirm.transform,"Confirm leave battle","Thoát trận",300,327,246,60,LeaveBattle);
+            _exitConfirmation.SetActive(false);
+        }
+        private Slider BattleVolumeRow(string name,string title,float y,Action<float> changed,out Text value)
+        {
+            Label(_card,name+" label",title,34,y,390,30,21,Cream);value=Label(_card,name+" value","",442,y,104,30,19,Gold,TextAnchor.MiddleRight);
+            var r=Rect(_card,name,34,y+37,512,36);var slider=r.gameObject.AddComponent<Slider>();slider.minValue=0;slider.maxValue=1;
+            var hit=r.gameObject.AddComponent<Image>();hit.color=Color.clear;
+            var track=Box(r,"Track",0,14,512,8,new Color(.05f,.12f,.14f));
+            var fill=Box(track.transform,"Fill",0,0,512,8,new Color(.56f,.7f,.66f));fill.rectTransform.anchorMin=Vector2.zero;fill.rectTransform.anchorMax=Vector2.one;fill.rectTransform.offsetMin=fill.rectTransform.offsetMax=Vector2.zero;
+            var area=Rect(r,"Handle area",10,0,492,36);var handle=BattleCommandHud.Plate(area,"Handle",new Rect(0,6,24,24));handle.Radius=12;handle.color=Gold;handle.Border=Cream;
+            handle.rectTransform.pivot=new Vector2(.5f,.5f);handle.rectTransform.sizeDelta=new Vector2(24,-12);
+            slider.fillRect=fill.rectTransform;slider.handleRect=handle.rectTransform;slider.targetGraphic=handle;slider.direction=Slider.Direction.LeftToRight;slider.onValueChanged.AddListener(v=>changed(v));return slider;
+        }
+        private Button BattleButton(Transform parent,string name,string text,float x,float y,float w,float h,Action action,bool primary=false)
+        {
+            var plate=BattleCommandHud.Plate(parent,name,new Rect(x,y,w,h));plate.raycastTarget=true;plate.Radius=8;
+            plate.color=primary?Gold:new Color(.12f,.24f,.26f);plate.Border=primary?new Color(.94f,.86f,.64f):new Color(.52f,.52f,.4f);
+            var button=plate.gameObject.AddComponent<Button>();button.targetGraphic=plate;button.onClick.AddListener(()=>action());
+            Label(plate.transform,"Label",text,6,2,w-12,h-4,22,primary?new Color(.06f,.13f,.16f):Cream,TextAnchor.MiddleCenter);plate.gameObject.AddComponent<UiAudioFeedback>();return button;
+        }
+        private void LeaveBattle(){var battle=_battle;Close(false);if(battle!=null)battle.BackToMap();}
         private void Change(Action<AudioSettingsData> change){var s=_audio.Settings;change(s);_audio.ApplySettings(s);}
         public void Open()
         {
             if(_open)return;_open=true;_battle=UnityEngine.Object.FindFirstObjectByType<BattleSession>();_pausedByPanel=_battle!=null&&!_battle.Paused&&(_battle.Phase==BattlePhase.Preparation||_battle.Phase==BattlePhase.Fighting);
-            if(_pausedByPanel)_battle.TogglePause();_previousFocus=EventSystem.current==null?null:EventSystem.current.currentSelectedGameObject;_content.SetActive(true);_audio.Changed+=Refresh;Refresh();_close.Select();
+            _menuCard.gameObject.SetActive(_battle==null);_battleCard.gameObject.SetActive(_battle!=null);_card=_battle==null?_menuCard:_battleCard;_close=_battle==null?_menuClose:_battleClose;_fit=Vector2.zero;_exitConfirmation.SetActive(false);
+            _content.GetComponent<Image>().color=new Color(.01f,.04f,.055f,_battle==null?.95f:.69f);
+            if(_pausedByPanel)_battle.TogglePause();_previousFocus=EventSystem.current==null?null:EventSystem.current.currentSelectedGameObject;_content.SetActive(true);_audio.Changed+=Refresh;Refresh();if(_battle!=null)_resume.Select();else _close.Select();
         }
         public void Close(bool resumeBattle=true)
         {
@@ -79,11 +126,14 @@ namespace VeBinhCoThach.Audio
             _masterValue.text=Mathf.RoundToInt(s.master*100)+"%";_musicValue.text=Mathf.RoundToInt(s.music*100)+"%";_effectsValue.text=Mathf.RoundToInt(s.effects*100)+"%";
             _musicToggle.SetIsOnWithoutNotify(s.musicEnabled);_effectsToggle.SetIsOnWithoutNotify(s.effectsEnabled);_muteToggle.SetIsOnWithoutNotify(s.muted);_backgroundToggle.SetIsOnWithoutNotify(s.quietInBackground);
             _preview.interactable=!s.muted&&s.effectsEnabled&&s.effects>0&&s.master>0;_status.text=_audio.PersistenceError??"Cài đặt được lưu tự động trên thiết bị.";
+            _battleMusic.SetValueWithoutNotify(s.music);_battleEffects.SetValueWithoutNotify(s.effects);
+            _battleMusicValue.text=Mathf.RoundToInt(s.music*100)+"%";_battleEffectsValue.text=Mathf.RoundToInt(s.effects*100)+"%";
+            _battleStatus.text=_audio.PersistenceError??(s.muted||s.master<=0?"Âm thanh tổng đang tắt trong cài đặt trang chủ.":!s.musicEnabled||!s.effectsEnabled?"Một kênh âm thanh đang tắt trong cài đặt trang chủ.":"");
         }
         private void Update()
         {
             if(!_open)return;var size=_safe.rect.size;if(size!=_fit){_fit=size;_card.localScale=Vector3.one*Mathf.Min(1,Mathf.Min(size.x/800,size.y/740));}
-            if(Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame)Close();
+            if(Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame){if(_exitConfirmation.activeSelf)_exitConfirmation.SetActive(false);else Close();}
         }
         private void OnDestroy(){if(_audio!=null)_audio.Changed-=Refresh;}
     }

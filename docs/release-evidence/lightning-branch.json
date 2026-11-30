@@ -1,0 +1,101 @@
+{
+  "status": "implemented-and-unity-tested",
+  "date": "2026-11-30",
+  "selectedVariant": "Phân Nhánh",
+  "skill": "Lôi Vân",
+  "visual": "animated approved cloud directly over caster with two faint wisps; continuous jagged violet/white lightning ribbons start at the cloud underside and end at actual enemy AimPoints",
+  "targets": "all currently living enemies within the caster tier range at release, including flying units; excludes later arrivals; leaving range before impact cancels that hit",
+  "damage": "one hit of 2 × tier damage per eligible target; normal armor reduction; first original cel event triggers one volley; three later legacy events do not repeat damage",
+  "spreadSeconds": 0.105,
+  "impactDelaySeconds": 0.055,
+  "cloudHeightWorldUnits": 2.9,
+  "sourceSkillSeconds": 4.1,
+  "cooldownSeconds": 12,
+  "batchMeshRenderersPerCaster": 2,
+  "explicitRibbonMaterial": "Art/BlizzardUnlit.mat shared read-only through all four BattleSettings; sprite material is retained for cloud sprites",
+  "pauseFreezeVerified": true,
+  "poolVersionGuardVerified": true,
+  "sellAndPhaseCleanupVerified": true,
+  "bodyProportionsAndApprovedAtlasesUnchanged": true,
+  "finalEditPassed": 73,
+  "finalTargetedPlayPassed": 12,
+  "fullPlayBeforeMaterialCorrection": 99,
+  "verificationScope": "99 full Play tests passed before the ribbon material correction. Final 12 relevant Play tests and all 73 Edit tests passed after correction. Four-map GPU image differences additionally prove visible ribbons.",
+  "nativeBeamVisibility": {
+    "status": "pass",
+    "method": "Two native GPU renders at the same paused instant; only ribbon meshes toggled. Threshold is max RGB delta >24; require >250 visible pixels on each map.",
+    "maps": [
+      {
+        "map": 1,
+        "visiblyChangedPixels": 7683,
+        "beamBounds": [
+          618,
+          302,
+          890,
+          509
+        ]
+      },
+      {
+        "map": 2,
+        "visiblyChangedPixels": 3110,
+        "beamBounds": [
+          701,
+          347,
+          968,
+          551
+        ]
+      },
+      {
+        "map": 3,
+        "visiblyChangedPixels": 7507,
+        "beamBounds": [
+          969,
+          113,
+          1251,
+          320
+        ]
+      },
+      {
+        "map": 4,
+        "visiblyChangedPixels": 6762,
+        "beamBounds": [
+          546,
+          244,
+          816,
+          451
+        ]
+      }
+    ]
+  },
+  "failed": 0,
+  "skipped": 0,
+  "modelUnchanged": true,
+  "cloudChanged": false,
+  "githubPushed": false,
+  "androidTested": false,
+  "apk": {
+    "arSceneVerifiedInApk": true,
+    "arRuntimeTypesInApk": true,
+    "gestureRuntimeTypesInApk": true,
+    "modelExecution": "external local Python service, not embedded offline inference",
+    "status": "pass",
+    "checkedAt": "2026-11-30T15:01:03.247942+00:00",
+    "apk": "D:\\CNM\\builds\\Android\\VeBinhCoThach-current.apk",
+    "bytes": 167377072,
+    "sha256": "73c93f002ffb2f4184023f078855b6b4c62eff6c4a7ae4dcdabb15ed8b5d4cda",
+    "inputFilesVerified": 1139,
+    "byteIdenticalInputFiles": 1137,
+    "buildGeneratedMetadataFiles": 2,
+    "generatedDataPreserved": true,
+    "buildJobId": "build-c0e33b2855",
+    "arm64Il2cpp": true,
+    "zipCRC": true,
+    "prebattleSceneAndFourMapsInApk": true,
+    "phoneTested": false,
+    "excludedTransientPaths": [
+      "Assets/Resources.meta",
+      "Assets/Resources/PerformanceTestRunSettings.json",
+      "Assets/Resources/PerformanceTestRunSettings.json.meta"
+    ]
+  }
+}

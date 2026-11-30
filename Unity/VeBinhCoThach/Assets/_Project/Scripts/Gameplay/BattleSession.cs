@@ -110,7 +110,7 @@ namespace VeBinhCoThach.Gameplay
             var tower=Instantiate(prefab,LevelDefinition.MapToWorld(_settings.Level.Pads[SelectedPad]),Quaternion.identity,_towerRoot);
             tower.Initialize(this,SelectedPad);_towers[SelectedPad]=tower;
             PlacementArmed=false;
-            GameAudio.Play(SoundCue.Build);SetMessage("Đã đặt "+tower.DisplayName+". Chọn bệ khác hoặc bắt đầu đợt quái.");return true;
+            GameAudio.Play(SoundCue.Build);SetMessage("Đã đặt "+tower.DisplayName+". Các đợt quái sẽ tự xuất hiện.");return true;
         }
         public bool TryUpgradeSelected()
         {

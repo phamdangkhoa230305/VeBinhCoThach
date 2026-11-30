@@ -11,8 +11,6 @@ namespace VeBinhCoThach.Gameplay
     {
         private readonly Stack<SelectedCombatEffect> _pool=new Stack<SelectedCombatEffect>();
         private readonly List<PendingHit> _pending=new List<PendingHit>();
-        private readonly Dictionary<DefenderTower,LockedEnemy[]> _stormTargets=new Dictionary<DefenderTower,LockedEnemy[]>();
-        private struct LockedEnemy {public EnemyAgent enemy;public int version;}
         private BattleSession _battle;
         private struct PendingHit {public EnemyAgent enemy;public int version,damage;public float at,range;public Vector3 centre;public bool freeze;}
         public static SelectedCombatEffects For(BattleSession battle)
@@ -35,13 +33,7 @@ namespace VeBinhCoThach.Gameplay
         {
             GameAudio.Play((int)tower.Kind==1?SoundCue.FireCharge:(int)tower.Kind==2?SoundCue.FrostSkill:SoundCue.LightningCharge);
             if((int)tower.Kind==2)FrostBlizzardEffect.For(tower,_battle).Begin(tower.SkillDuration);
-            if((int)tower.Kind==3)
-            {
-                var picks=new List<LockedEnemy>();Vector3 centre=Vector3.zero;
-                foreach(var enemy in _battle.Spawner.ActiveEnemies){if(!enemy.Alive||(enemy.transform.position-tower.transform.position).sqrMagnitude>tower.Stats.Range*tower.Stats.Range)continue;picks.Add(new LockedEnemy{enemy=enemy,version=enemy.SpawnVersion});centre+=enemy.AimPoint;if(picks.Count==4)break;}
-                if(picks.Count==0){picks.Add(new LockedEnemy{enemy=target,version=target.SpawnVersion});centre=target.AimPoint;}
-                _stormTargets[tower]=picks.ToArray();At("lightning_cloud",centre/picks.Count+Vector3.up*1.83f,1);
-            }
+            if((int)tower.Kind==3)LightningBranchEffect.For(tower,_battle).Begin(tower.SkillDuration);
         }
         public void Release(DefenderTower tower,EnemyAgent target,bool skill,int index)
         {
@@ -60,11 +52,7 @@ namespace VeBinhCoThach.Gameplay
             }
             else
             {
-                // A strike is positioned at the actual target, independent of the
-                // cloud asset's original illustration layout.
-                if(_stormTargets.TryGetValue(tower,out var picks)&&picks.Length>0){var pick=picks[index%picks.Length];if(pick.enemy!=null&&pick.enemy.Alive&&pick.enemy.SpawnVersion==pick.version)target=pick.enemy;}
-                At("lightning_bolt",target.AimPoint);GameAudio.Play(SoundCue.LightningBolt);
-                _pending.Add(new PendingHit{enemy=target,version=target.SpawnVersion,damage=tower.Stats.Damage*2,at=Time.time+.07f});
+                if(index==0)LightningBranchEffect.For(tower,_battle).Release();
             }
         }
         public int AreaDamage(Vector3 centre,float radius,int damage,float penetration)
