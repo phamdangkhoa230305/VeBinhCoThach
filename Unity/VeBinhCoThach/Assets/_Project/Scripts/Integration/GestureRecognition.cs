@@ -15,7 +15,7 @@ namespace VeBinhCoThach.Integration
     public static class GesturePredictionPolicy
     {
         public const string InvalidMessage="Ký hiệu không hợp lệ. Vui lòng vẽ lại.";
-        public const string ServiceMessage="Chưa thể nhận dạng. Vui lòng thử lại.";
+        public const string ServiceMessage="Chưa thể nhận dạng. Vui lòng vẽ lại.";
         public static int SpellId(string label)=>label=="meteor"?0:label=="wind"?1:label=="barrier"?2:-1;
         public static string SpellName(int id)=>id==0?"Thiên Thạch":id==1?"Bão Gió":"Kết Giới";
         public static GestureDecision Evaluate(PredictionResponse response,string requestId,string modelVersion,float threshold,out int spell)

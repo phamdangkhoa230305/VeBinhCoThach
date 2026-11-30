@@ -1,0 +1,72 @@
+{
+  "status": "implemented-and-unity-tested",
+  "date": "2026-11-30",
+  "change": "automatic recognition after stroke pause",
+  "strokePauseSeconds": 0.65,
+  "manualRecognitionButton": false,
+  "automaticCloseAfterSuccessfulCast": true,
+  "nextStrokeReplacesRejectedAttempt": true,
+  "continuousDrawingCancelsOldRequests": true,
+  "noSameImageRetryLoop": true,
+  "cooldownsAndTargetsPreserved": true,
+  "unchangedModel": true,
+  "editPolicyPassed": 16,
+  "playPassed": 19,
+  "scope": "Gesture recognition gameplay and battle deployment controls; prior full-suite baseline was 72 Edit and 79 Play before this change.",
+  "failed": 0,
+  "skipped": 0,
+  "initialPlayRun": {
+    "total": 19,
+    "passed": 18,
+    "failed": 1,
+    "skipped": 0,
+    "durationSeconds": 34.4620029,
+    "resultState": "Failed(Child)"
+  },
+  "initialFailureDiagnostic": "multistroke-diagnostic.json",
+  "finalPlayReport": "play-tests.json",
+  "modelServer": "local Python API",
+  "androidTested": false,
+  "cloudChanged": false,
+  "githubPushed": false,
+  "apk": {
+    "arSceneVerifiedInApk": true,
+    "arRuntimeTypesInApk": true,
+    "gestureRuntimeTypesInApk": true,
+    "modelExecution": "external local Python service, not embedded offline inference",
+    "status": "pass",
+    "checkedAt": "2026-11-29T19:55:34.037072+00:00",
+    "apk": "D:\\CNM\\builds\\Android\\VeBinhCoThach-current.apk",
+    "bytes": 183808556,
+    "sha256": "0f5de276c760da75acafd28841908bae476bdd7d0ec228580377dfcf0a183a01",
+    "inputFilesVerified": 1133,
+    "byteIdenticalInputFiles": 1131,
+    "buildGeneratedMetadataFiles": 2,
+    "generatedDataPreserved": true,
+    "buildJobId": "build-c9e42e3e1a",
+    "arm64Il2cpp": true,
+    "zipCRC": true,
+    "prebattleSceneAndFourMapsInApk": true,
+    "phoneTested": false,
+    "excludedTransientPaths": [
+      "Assets/Resources.meta",
+      "Assets/Resources/PerformanceTestRunSettings.json",
+      "Assets/Resources/PerformanceTestRunSettings.json.meta"
+    ]
+  },
+  "preservedFiles": 153,
+  "realRequestIds": [
+    {
+      "requestId": "88f9e397-c9e7-47a6-8488-0a936dedd8b4",
+      "label": "meteor"
+    },
+    {
+      "requestId": "0b5b095e-709f-45bc-a160-d59aa7024696",
+      "label": "wind"
+    },
+    {
+      "requestId": "ffcd1e08-6bb8-4533-ba3c-f3672d0c07a5",
+      "label": "barrier"
+    }
+  ]
+}

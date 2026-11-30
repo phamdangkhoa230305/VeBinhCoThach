@@ -1,0 +1,53 @@
+{
+  "status": "implemented-and-unity-tested",
+  "date": "2026-11-30",
+  "meteor": "one 160-damage hit per current live enemy, 30 percent armor penetration, impact after 1.1 seconds, 35 second cooldown",
+  "wind": "one tornado per current live enemy; movement held during 0.22 second windup and 1.3 second smooth flight; then resumes with 50 percent slow, 4 seconds total slow, 25 second cooldown",
+  "bossWind": "0.8 second flight and reduced 0.6 unit height; ordinary units 1.3 unit height",
+  "targetScope": "snapshot of all current live enemies on every route; later spawns are excluded; spawn version guards prevent pooled unit retargeting",
+  "barrier": "unchanged: castle protection, two charges, about 9 seconds, boss repelled rather than deleted",
+  "visuals": "existing approved clips; ground-following target effects; sprite lifted without changing root route position or visual scale",
+  "pauseAndPoolingTested": true,
+  "allSevenEnemyVariantsWindCheck": {
+    "status": "pass",
+    "enemies": 7,
+    "bossIncluded": true,
+    "flyingIncluded": true,
+    "scaleAndRouteRootUnchanged": true,
+    "failures": ""
+  },
+  "fullEditPassed": 72,
+  "fullPlayPassed": 90,
+  "failed": 0,
+  "skipped": 0,
+  "targetedTests": 6,
+  "initialTargetedFailure": "Death test used int.MaxValue, causing float-to-int damage overflow; corrected fixture to actual health-based lethal damage. Original report retained.",
+  "androidTested": false,
+  "cloudChanged": false,
+  "githubPushed": false,
+  "apk": {
+    "arSceneVerifiedInApk": true,
+    "arRuntimeTypesInApk": true,
+    "gestureRuntimeTypesInApk": true,
+    "modelExecution": "external local Python service, not embedded offline inference",
+    "status": "pass",
+    "checkedAt": "2026-11-29T20:19:59.506199+00:00",
+    "apk": "D:\\CNM\\builds\\Android\\VeBinhCoThach-current.apk",
+    "bytes": 183810959,
+    "sha256": "8c1f85ff1651517c66dd31ea5a25e25d1016c59643885771978d9eb859449ff1",
+    "inputFilesVerified": 1135,
+    "byteIdenticalInputFiles": 1133,
+    "buildGeneratedMetadataFiles": 2,
+    "generatedDataPreserved": true,
+    "buildJobId": "build-4681538c6a",
+    "arm64Il2cpp": true,
+    "zipCRC": true,
+    "prebattleSceneAndFourMapsInApk": true,
+    "phoneTested": false,
+    "excludedTransientPaths": [
+      "Assets/Resources.meta",
+      "Assets/Resources/PerformanceTestRunSettings.json",
+      "Assets/Resources/PerformanceTestRunSettings.json.meta"
+    ]
+  }
+}

@@ -29,4 +29,4 @@ if($Android){
     & $gestureAdb -s $Serial reverse tcp:18801 tcp:18801
     if($LASTEXITCODE -ne 0){throw 'Không tạo được kết nối USB tới API cục bộ.'}
 }
-Write-Output 'Model ba lớp sẵn sàng tại http://127.0.0.1:18801. Mở Play trong Unity, vào trận, bấm Kích hoạt, vẽ rồi bấm Nhận diện.'
+Write-Output 'Model ba lớp sẵn sàng tại http://127.0.0.1:18801. Mở Play trong Unity, vào trận, bấm Kích hoạt, vẽ rồi nhấc tay để tự dùng phép.'

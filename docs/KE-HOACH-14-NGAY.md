@@ -1,5 +1,7 @@
 # VỆ BINH CỔ THẠCH — KẾ HOẠCH ĐẦY ĐỦ TRONG 14 NGÀY
 
+> Cập nhật quyết định 30/11/2026: nền tảng cloud đã chốt là **Adafruit IO**. Phần yêu cầu chọn provider bên dưới là kế hoạch ban đầu; xem docs/DECISIONS.md. Chưa có bằng chứng kết nối Adafruit IO thực tế.
+
 Ngày lập: 23/10/2026. Nguồn yêu cầu: ảnh rubric do người dùng cung cấp và các thiết kế đã chọn trong cuộc trò chuyện.
 
 Điều kiện: một người thực hiện, còn hai tuần; giữ đầy đủ chức năng và yêu cầu hình thức đẹp. Đây là kế hoạch triển khai, không phải xác nhận các chức năng đã được lập trình. Ngày 1 là ngày bắt đầu thực hiện; hạn nộp chính xác chưa được cung cấp. Lịch dự trù khoảng 8–10 giờ tập trung/ngày; tiến độ thực tế phải được cập nhật sau mỗi mốc chạy thử. Không quy đổi checklist thành điểm do giảng viên chưa cung cấp thang điểm thành phần.

@@ -26,6 +26,8 @@ namespace VeBinhCoThach.Gameplay
         }
         public SelectedCombatEffect At(string id,Vector3 position,float scale=1)
         {var clip=_battle.Settings.SelectedAnimations.Clip(id);if(clip==null)return null;var effect=Rent();effect.At(clip,position,scale);return effect;}
+        public SelectedCombatEffect AtTarget(string id,EnemyAgent target,float scale,bool stopOnLost=false)
+        {var effect=At(id,target.transform.position,scale);if(effect!=null)effect.Follow(target,stopOnLost);return effect;}
         public void Shot(string flight,string impact,Vector3 muzzle,EnemyAgent target,int damage,float scale,float radius=0,float penetration=.55f,bool skillShot=false)
         {var clip=_battle.Settings.SelectedAnimations.Clip(flight);if(clip==null)return;Rent().Shot(clip,_battle.Settings.SelectedAnimations.Clip(impact),muzzle,target,damage,scale,radius,penetration,skillShot);}
         internal void Recycle(SelectedCombatEffect effect){effect.gameObject.SetActive(false);effect.transform.rotation=Quaternion.identity;_pool.Push(effect);}
@@ -77,7 +79,7 @@ namespace VeBinhCoThach.Gameplay
     {
         private SelectedCombatEffects _owner;private BattleSession _battle;private SpriteAnimationPlayer _player;
         private SpriteClipDefinition _impact;private EnemyAgent _target;private Vector3 _from,_to;
-        private int _version,_damage;private float _age,_duration,_scale,_radius,_penetration;private bool _shot;
+        private int _version,_damage;private float _age,_duration,_scale,_radius,_penetration;private bool _shot,_follow,_stopOnLost;
         public bool IsSkillShot { get; private set; }
         public bool Impacted { get; private set; }
         public int HitCount { get; private set; }
@@ -87,13 +89,21 @@ namespace VeBinhCoThach.Gameplay
         public float ArmorPenetration=>_penetration;
         public void Configure(SelectedCombatEffects owner,BattleSession battle,SpriteAnimationPlayer player){_owner=owner;_battle=battle;_player=player;}
         public void At(SpriteClipDefinition clip,Vector3 point,float scale)
-        {_shot=false;_target=null;_age=0;IsSkillShot=false;Impacted=false;HitCount=0;_duration=clip.Duration;_scale=scale;transform.SetPositionAndRotation(point,Quaternion.identity);transform.localScale=Vector3.one*scale;_player.Speed=1;_player.Play(clip);}
+        {_shot=false;_follow=false;_stopOnLost=false;_target=null;_age=0;IsSkillShot=false;Impacted=false;HitCount=0;_duration=clip.Duration;_scale=scale;transform.SetPositionAndRotation(point,Quaternion.identity);transform.localScale=Vector3.one*scale;_player.Speed=1;_player.Play(clip);}
+        public void Follow(EnemyAgent target,bool stopOnLost)
+        {_follow=true;_target=target;_version=target.SpawnVersion;_stopOnLost=stopOnLost;}
         public void Shot(SpriteClipDefinition clip,SpriteClipDefinition impact,Vector3 from,EnemyAgent target,int damage,float scale,float radius,float penetration,bool skillShot)
         {At(clip,from,scale);_shot=true;_impact=impact;_from=from;_to=target.AimPoint;_target=target;_version=target.SpawnVersion;_damage=damage;_radius=radius;_penetration=penetration;IsSkillShot=skillShot;_duration=Mathf.Clamp(Vector3.Distance(from,_to)/13,.2f,.6f);}
         private void Update()
         {
             if(_battle.Phase!=BattlePhase.Fighting){_owner.Recycle(this);return;}if(!_battle.CanSimulate)return;
             _age+=Time.deltaTime;
+            if(_follow)
+            {
+                if(_target!=null&&_target.Alive&&_target.SpawnVersion==_version)transform.position=_target.transform.position;
+                else if(_stopOnLost){_owner.Recycle(this);return;}
+                else _follow=false;
+            }
             if(_shot){if(_target!=null&&_target.Alive&&_target.SpawnVersion==_version)_to=_target.AimPoint;float q=Mathf.Clamp01(_age/_duration);Vector3 point=Vector3.Lerp(_from,_to,q);point.y+=(_radius>0?.65f:.08f)*Mathf.Sin(q*Mathf.PI);transform.position=point;Vector3 direction=_to-_from;transform.rotation=Quaternion.Euler(0,0,Mathf.Atan2(direction.y,direction.x)*Mathf.Rad2Deg);}
             if(_age<_duration)return;
             if(_shot){GameAudio.Play(_player.Clip.Id=="vfx_fireball"?SoundCue.FireHit:_player.Clip.Id.Contains("frost")?SoundCue.FrostHit:SoundCue.LightningHit);Impacted=true;if(_radius>0)HitCount=_owner.AreaDamage(_to,_radius,_damage,_penetration);else if(_target!=null&&_target.Alive&&_target.SpawnVersion==_version&&_target.TakeDamage(_damage,_penetration))HitCount=1;if(_impact!=null)_owner.At(_impact.Id,_to,_scale);}

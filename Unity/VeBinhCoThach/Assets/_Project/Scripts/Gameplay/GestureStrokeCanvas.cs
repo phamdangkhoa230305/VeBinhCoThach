@@ -17,8 +17,10 @@ namespace VeBinhCoThach.Gameplay
         private List<Vector2> _current;
         private int? _pointer;
         private bool _dirty;
+        public event Action StrokeStarted;
         public event Action StrokeCompleted;
         public bool InputEnabled {get;set;}=true;
+        public bool IsDrawing=>_pointer.HasValue;
         public int StrokeCount=>_strokes.Count;
         public int PointCount {get{int n=0;foreach(var stroke in _strokes)n+=stroke.Count;return n;}}
         public Texture2D StrokeTexture=>_texture;
@@ -37,6 +39,8 @@ namespace VeBinhCoThach.Gameplay
         public void OnPointerDown(PointerEventData data)
         {
             if(!InputEnabled||_pointer.HasValue||data.button!=PointerEventData.InputButton.Left||!Position(data,out var point))return;
+            // Notify before creating the stroke so a rejected attempt can be cleared safely.
+            StrokeStarted?.Invoke();
             _pointer=data.pointerId;_current=new List<Vector2>{point};_strokes.Add(_current);Draw(point,point);
         }
         public void OnDrag(PointerEventData data)

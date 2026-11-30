@@ -11,14 +11,18 @@ namespace VeBinhCoThach.Gameplay
         private readonly List<Hit> _hits=new List<Hit>();private struct Hit {public EnemyAgent target;public int version;public float time;}
         private float _barrierUntil;private int _charges;
         public int BarrierCharges=>Time.time<_barrierUntil?_charges:0;
+        public int LastCastTargetCount {get;private set;}
+        public bool HasTargets
+        {get{foreach(var enemy in _battle.Spawner.ActiveEnemies)if(enemy!=null&&enemy.Alive)return true;return false;}}
         public static SelectedPlayerSpells Attach(BattleSession battle)
         {var spells=battle.GetComponent<SelectedPlayerSpells>();if(spells==null){spells=battle.gameObject.AddComponent<SelectedPlayerSpells>();spells._battle=battle;}return spells;}
         public float Remaining(int id)=>Mathf.Max(0,_ready[id]-Time.time);
         public bool Cast(int id)
         {
             if(id<0||id>2||!_battle.CanSimulate||Remaining(id)>0)return false;
-            var fx=SelectedCombatEffects.For(_battle);var target=_battle.FindTarget(Vector3.zero,100);
-            if(id!=2&&target==null)return false;_ready[id]=Time.time+(id==0?35:id==1?25:40);
+            if(id!=2&&!HasTargets)return false;
+            var fx=SelectedCombatEffects.For(_battle);LastCastTargetCount=0;
+            _ready[id]=Time.time+(id==0?35:id==1?25:40);
             if(id==2)
             {
                 GameAudio.Play(SoundCue.Barrier);_charges=2;_barrierUntil=Time.time+8.99f;var point=_battle.Route.PositionAt(_battle.Route.Length);
@@ -26,13 +30,25 @@ namespace VeBinhCoThach.Gameplay
             }
             else if(id==0)
             {
-                GameAudio.Play(SoundCue.Meteor);var at=target.transform.position;fx.At("spell_meteor",at,1.6f);
-                foreach(var enemy in _battle.Spawner.ActiveEnemies)if(enemy.Alive&&(enemy.transform.position-at).sqrMagnitude<9)_hits.Add(new Hit{target=enemy,version=enemy.SpawnVersion,time=Time.time+1.1f});
+                GameAudio.Play(SoundCue.Meteor);
+                foreach(var enemy in _battle.Spawner.ActiveEnemies)if(enemy.Alive)
+                {
+                    fx.AtTarget("spell_meteor",enemy,enemy.Stats.IsBoss?1.4f:1f);
+                    _hits.Add(new Hit{target=enemy,version=enemy.SpawnVersion,time=Time.time+1.1f});
+                    LastCastTargetCount++;
+                }
+                _battle.SetMessage("Thiên Thạch giáng xuống "+LastCastTargetCount+" kẻ địch trên toàn bản đồ!");
             }
             else
             {
-                GameAudio.Play(SoundCue.Wind);var at=target.transform.position;fx.At("spell_wind",at,1.7f);
-                foreach(var enemy in _battle.Spawner.ActiveEnemies)if(enemy.Alive&&(enemy.transform.position-at).sqrMagnitude<9)enemy.Slow(.5f,4);
+                GameAudio.Play(SoundCue.Wind);
+                foreach(var enemy in _battle.Spawner.ActiveEnemies)if(enemy.Alive)
+                {
+                    fx.AtTarget("spell_wind",enemy,enemy.Stats.IsBoss?1.4f:1.1f,true);
+                    enemy.Slow(.5f,4);enemy.KnockUp(enemy.Stats.IsBoss?.8f:1.3f,enemy.Stats.IsBoss?.6f:1.3f);
+                    LastCastTargetCount++;
+                }
+                _battle.SetMessage("Bão Gió hất tung "+LastCastTargetCount+" kẻ địch trên toàn bản đồ!");
             }
             return true;
         }
@@ -41,6 +57,7 @@ namespace VeBinhCoThach.Gameplay
         private void Update()
         {
             if(_battle==null)return;
+            if(_battle.Phase!=BattlePhase.Fighting){_hits.Clear();return;}
             if(!_battle.CanSimulate)return;
             bool sounded=false;for(int i=_hits.Count-1;i>=0;i--){var hit=_hits[i];if(Time.time<hit.time)continue;if(!sounded){GameAudio.Play(SoundCue.MeteorHit);sounded=true;}if(hit.target!=null&&hit.target.Alive&&hit.target.SpawnVersion==hit.version)hit.target.TakeDamage(160,.3f);_hits.RemoveAt(i);}
         }

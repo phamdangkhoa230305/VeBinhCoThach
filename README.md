@@ -9,6 +9,7 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 - Đặt, nâng cấp, bán quân; chiến dịch, phần thưởng, lưu tiến trình cục bộ, nhạc và cài đặt âm thanh.
 - AR trưng bày bốn cổ vật bằng animation 2D trên một thẻ ảnh chung, rộng 20 cm.
 - Nhận diện nét vẽ bằng CNN ba lớp: tam giác → Thiên Thạch; zíc zắc → Bão Gió; vòng tròn → Kết Giới.
+- Thiên Thạch và Bão Gió tác động lên toàn bộ quái đang có trên mọi tuyến; Bão Gió hất tung rồi làm chậm. Kết Giới bảo vệ thành. Xem [bằng chứng kiểm thử phép toàn bản đồ](docs/release-evidence/global-spells.json).
 
 ![Vùng vẽ nhận diện trong Unity](docs/images/gesture-drawing.png)
 
@@ -22,7 +23,7 @@ Các asset, scene, prefab và file .meta cần để chạy game đều được
 
 ## Chạy nhận diện nét vẽ
 
-Inference hiện chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. Cloud/Adafruit IO chưa được triển khai hoặc chọn làm nền tảng.
+Inference hiện chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. Nền tảng cloud đã chốt là **Adafruit IO** ngày 30/11/2026; chưa triển khai kết nối. Dự kiến dùng feeds/dashboard cho trao đổi dữ liệu, còn model tiếp tục chạy trong backend.
 
 Trên workspace gốc D:/CNM đã setup:
 
@@ -30,7 +31,7 @@ Trên workspace gốc D:/CNM đã setup:
 powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Gesture-Demo.ps1
 ```
 
-Trong Unity: vào trận → bắt đầu đợt quái → Kích hoạt → vẽ → Nhận diện. Confidence thấp/lỗi dịch vụ giữ bảng vẽ và không tiêu hao cooldown. Xóa nét, đóng bảng, rời ứng dụng hoặc kết thúc trận sẽ hủy yêu cầu cũ.
+Trong Unity: vào trận → bắt đầu đợt quái → Kích hoạt → vẽ rồi nhấc tay. Game tự nhận diện sau khoảng 0,65 giây ngừng vẽ; nhận đúng và đủ điều kiện sẽ tự dùng phép, đóng bảng. Confidence thấp/lỗi dịch vụ hiện thông báo, giữ bảng vẽ và không tiêu hao cooldown. Nét mới tự thay lượt bị từ chối để vẽ lại. Vẽ tiếp, xóa nét, đóng bảng, rời ứng dụng hoặc kết thúc trận sẽ hủy yêu cầu cũ. Không còn nút Nhận diện trong bảng vẽ.
 
 Trên máy clone mới, dùng Python 3.10 với venv trong thư mục repository, cài dependency theo lock phù hợp Windows/Linux. Ví dụ Windows:
 
@@ -64,7 +65,9 @@ Tái tạo model runtime sau khi đổi môi trường:
 
 ## Kiểm thử và phạm vi xác minh
 
-Bản ngày 30/11/2026 đã đạt **12 backend + 72 Unity Edit Mode + 79 Unity Play Mode**. Luồng HTTP/model thật đã kích hoạt ba phép trong Unity, có kiểm tra cả bốn map; test lỗi transport/lifecycle dùng test double được ghi rõ và tách riêng. Đối chiếu 4.500 ảnh test giữa Kaggle và runtime khớp mọi nhãn/quyết định chấp nhận.
+Bản phép toàn bản đồ ngày 30/11/2026 đã đạt **72 Unity Edit Mode + 90 Unity Play Mode**, không có test thất bại hoặc bỏ qua. APK ARM64/IL2CPP đã build và xác minh; chưa kiểm thử bản mới trên điện thoại. Xem [bằng chứng bản hiện hành](docs/release-evidence/global-spells.json).
+
+Mốc tích hợp CNN ban đầu đạt **12 backend + 72 Unity Edit Mode + 79 Unity Play Mode**. Thay đổi tự thi triển hiện hành đã đạt **16 kiểm thử chính sách + 19 Play Mode** (14 nhận diện tự động, 5 điều khiển trận). Xem [bằng chứng tự thi triển](docs/release-evidence/auto-gesture.json). Luồng HTTP/model thật đã kích hoạt ba phép trong Unity, có kiểm tra cả bốn map; test lỗi transport/lifecycle dùng test double được ghi rõ và tách riêng. Đối chiếu 4.500 ảnh test giữa Kaggle và runtime khớp mọi nhãn/quyết định chấp nhận.
 
 ```powershell
 .\.venv-ml\Scripts\python.exe -m pytest backend/tests -q -o pythonpath=backend
