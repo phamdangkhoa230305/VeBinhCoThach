@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "change": "Approved campaign and castle UI, readable Vietnamese type and compact standard controls",
+  "finalBehavior": [
+    "Campaign map fills its stage without an outer decorative frame.",
+    "Top logo/campaign title and bottom mission panel removed.",
+    "Number and name form a centered group in each region panel.",
+    "Region and castle panels share translucent artwork and opaque rounded double borders.",
+    "Castle caption is closer to the castle, using live Vietnamese text without the old subtitle.",
+    "Region click opens the empty prebattle roster only when that level is unlocked.",
+    "Campaign back arrow returns home and preserves selected level; castle back arrow returns through the hall.",
+    "Back and settings controls share the approved 54-by-54 teal/gold style; settings are not duplicated."
+  ],
+  "fonts": {
+    "Lora-SemiBold.ttf": {
+      "vietnameseBlock": "U+1EA0–U+1EF9",
+      "additional": "ĂăÂâĐđÊêÔôƠơƯư0123456789",
+      "missing": [],
+      "includeFontData": true,
+      "sha256": "678b83f88ff293db56a1136eba210cb56c9137d2e4317be910e7edb9e7f588df"
+    },
+    "BeVietnamPro-Regular.ttf": {
+      "vietnameseBlock": "U+1EA0–U+1EF9",
+      "additional": "ĂăÂâĐđÊêÔôƠơƯư0123456789",
+      "missing": [],
+      "includeFontData": true,
+      "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3"
+    }
+  },
+  "validation": {
+    "standardCampaignControls": {
+      "playMode": {
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 5.8672544,
+        "resultState": "Passed"
+      },
+      "scope": "Before castle back conversion and the final decorative outer-frame removal."
+    },
+    "castleBackAndSettings": {
+      "playMode": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 4.2088426,
+        "resultState": "Passed"
+      },
+      "scope": "After the castle arrow/settings update; before the final decorative outer-frame removal."
+    },
+    "finalOuterFrameRemoval": {
+      "compileErrors": 0,
+      "freshConsoleErrors": 0,
+      "nativeGpuCaptureInspected": true,
+      "runtimeLayout": {
+        "outerFrameRemoved": true,
+        "worldSize": "(1600.00, 900.00)",
+        "panelBorders": 5,
+        "cornerControlsPresent": true
+      }
+    },
+    "assetCheckAtPush": {
+      "status": "pass",
+      "sourceRevision": "consolidated-26-10-6.4",
+      "sourceClips": 52,
+      "sourceFrames": 2621,
+      "sourceAtlases": 147,
+      "maps": 4
+    },
+    "unityRerunAtPush": false,
+    "reason": "Unity Editor and its local MCP endpoint were not running at push preparation. Recorded Unity checks and native captures from the implementation turns are retained; unrelated suites were not rerun."
+  },
+  "nativeScreenshots": {
+    "workspaceOnly": true,
+    "campaign": "evidence/CampaignNoOuterFrame-2026-12-01/campaign-no-outer-frame.png",
+    "castle": "evidence/CastleStandardBack-2026-12-01/castle-standard-back.png"
+  },
+  "android": {
+    "matchesLatestUnity": false,
+    "phoneTested": false,
+    "lastBuiltApk": {
+      "bytes": 167377072,
+      "sha256": "acea8a925b64efbc10a2a35301f7a13a067b99104d0ef07a2e293153b0a951e4",
+      "revision": "Before compact standard arrows, castle arrow and final campaign outer-frame removal."
+    },
+    "note": "A new Android build is needed for the final UI. APKs remain outside Git."
+  }
+}

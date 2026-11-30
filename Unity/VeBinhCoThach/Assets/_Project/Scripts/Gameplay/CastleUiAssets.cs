@@ -22,6 +22,8 @@ namespace VeBinhCoThach.Gameplay
         public Sprite RelicInfo;
 
         [Header("Campaign artwork")]
+        public Font CampaignBodyFont;
+        public Font CampaignHeadingFont;
         public Sprite World;
         public Sprite RegionNormal;
         public Sprite RegionSelected;

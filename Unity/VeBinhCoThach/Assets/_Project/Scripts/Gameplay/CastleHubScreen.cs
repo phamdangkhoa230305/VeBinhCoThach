@@ -4,6 +4,7 @@ using UnityEngine.UI;
 using VeBinhCoThach.Core;
 using VeBinhCoThach.Data;
 using VeBinhCoThach.AR;
+using VeBinhCoThach.Audio;
 
 namespace VeBinhCoThach.Gameplay
 {
@@ -17,7 +18,6 @@ namespace VeBinhCoThach.Gameplay
         private CampaignProgress _progress;
         private GameObject _home;
         private GameObject _collection;
-        private Text _backLabel;
         private Text _count;
         private Text _role;
         private Text _name;
@@ -102,8 +102,12 @@ namespace VeBinhCoThach.Gameplay
             var stage = _ui.Stage;
             _background = _ui.Picture(stage, "Hall background", _assets.HallBackground, new Rect(0, 0, 1600, 900), false);
             _title = _ui.Picture(stage, "Castle title", _assets.HallTitle, new Rect(0, 136, 1600, 74));
-            var back = _ui.Button(stage, "Back from castle", new Rect(68, 24, 220, 45), Back);
-            _backLabel = _ui.Label(back.transform, "Back label", "", new Rect(0, 0, 220, 45), 14, CastleUi.Cream, TextAnchor.MiddleLeft);
+            var back = _ui.Button(stage, "Back from castle", new Rect(30, 26, 54, 54), Back);
+            back.targetGraphic = BattleCommandHud.Plate(back.transform, "Castle back plate", new Rect(0, 0, 54, 54));
+            _ui.Label(back.transform, "Castle back arrow", "←", new Rect(0, 0, 54, 54), 32, BattleDockUi.Gold, TextAnchor.MiddleCenter);
+            var settings = _ui.Button(stage, "Open audio settings", new Rect(1516, 26, 54, 54), GameAudio.ShowSettings);
+            settings.targetGraphic = BattleCommandHud.Plate(settings.transform, "Castle settings plate", new Rect(0, 0, 54, 54));
+            BattleCommandHud.Icon(settings.transform, "Settings gear", new Rect(12, 12, 30, 30), BattleHudShape.Shape.Gear);
             _home = CastleUi.Rect(stage, "Castle hall choices", new Rect(0, 0, 1600, 900)).gameObject;
             BuildHomeChoice(false, new Rect(390, 308, 350, 414), _assets.HomeHeroes);
             BuildHomeChoice(true, new Rect(860, 308, 350, 414), _assets.HomeRelics);
@@ -189,7 +193,6 @@ namespace VeBinhCoThach.Gameplay
             _background.sprite = _assets.CollectionBackground;
             _title.sprite = room == CastleRoom.Heroes ? _assets.HeroesTitle : _assets.RelicsTitle;
             _title.rectTransform.anchoredPosition = new Vector2(800, -135);
-            _backLabel.text = "Trở về";
             PopulateCollection();
         }
 
@@ -267,7 +270,6 @@ namespace VeBinhCoThach.Gameplay
             _background.sprite = _assets.HallBackground;
             _title.sprite = _assets.HallTitle;
             _title.rectTransform.anchoredPosition = new Vector2(800, -173);
-            _backLabel.text = "Bản đồ 4 ải";
         }
 
         private void LateUpdate() => _ui?.Fit();

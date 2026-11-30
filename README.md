@@ -5,6 +5,7 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 ## Tính năng hiện hành
 
 - Bốn ải: Rừng Cổ Thạch, Thung Lũng Băng, Đầm Lầy U Ám và Pháo Đài Hắc Ám.
+- Bản đồ chọn ải tràn nền, số/tên ải căn giữa, chữ sáng có viền tối; bốn ô ải và nhãn thành dùng nền trong với viền vàng riêng. Bấm trực tiếp ải đã mở để chọn đội hình. Nút mũi tên trở về và cài đặt dùng chung mẫu khung nhỏ ở cả bản đồ và lâu đài; font Lora/Be Vietnam Pro có đủ dấu được nhúng riêng cho màn chọn ải.
 - Bốn vệ binh: Cung thủ Gió, Hỏa Tinh, Băng Lam và Lôi Vũ; sáu loại quái và boss.
 - Lôi Vũ dùng Lôi Vân Phân Nhánh: mây trên đầu pháp sư, một đợt sét tới mọi quái trong tầm, mỗi mục tiêu trúng một lần.
 - Đặt, nâng cấp, bán quân; chiến dịch, phần thưởng, lưu tiến trình cục bộ, nhạc và cài đặt âm thanh.
@@ -69,6 +70,8 @@ Tái tạo model runtime sau khi đổi môi trường:
 ```
 
 ## Kiểm thử và phạm vi xác minh
+
+Giao diện chọn ải/lâu đài đã kiểm tra font tiếng Việt, căn giữa, viền khung và nút điều hướng. Phạm vi kiểm thử và ảnh Unity được ghi trong [bằng chứng giao diện chọn ải](docs/release-evidence/campaign-map.json). APK trên máy được build trước các chỉnh sửa nút mũi tên và bỏ khung ngoài cuối cùng, cần build lại để có giao diện mới nhất trên Android; APK và các gói thiết kế không đưa lên Git.
 
 Khung map đã chốt ngày 01/12 đạt **74 Edit Mode + 21 Play Mode liên quan**, không thất bại hoặc bỏ qua; có ảnh Unity cả bốn map, kiểm tra ký tự tiếng Việt và đối chiếu pixel chứng minh khung không đổi phần trong map. Xem [bằng chứng khung và font](docs/release-evidence/battle-frame.json). APK đã xuất lại; chưa thử trên điện thoại.
 

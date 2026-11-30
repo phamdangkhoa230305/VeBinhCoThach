@@ -106,7 +106,7 @@ namespace VeBinhCoThach.Tests
             map.UseProgressStore(new Store());
             map.SelectLevel(2);
             Assert.That(map.CanEnter, Is.True);
-            Click("Choose campaign mission");
+            Click("Select campaign region 1");
             yield return null; yield return null;
             var roster = UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();
             Assert.That(roster, Is.Not.Null);
@@ -130,6 +130,81 @@ namespace VeBinhCoThach.Tests
             Assert.That(hub.Room, Is.EqualTo(CastleRoom.Heroes));
             Assert.That(hub.SelectedIndex, Is.EqualTo(2));
             Assert.That(GameAudio.Current, Is.SameAs(audio));
+        }
+
+        [UnityTest] public IEnumerator CampaignBackReturnsHomeWithoutChangingProgress()
+        {
+            yield return SceneManager.LoadSceneAsync("LevelSelect"); yield return null;
+            var store = new Store();
+            var map = UnityEngine.Object.FindAnyObjectByType<CampaignMapScreen>();
+            map.UseProgressStore(store);
+            map.SelectLevel(2);
+            string before = JsonUtility.ToJson(store.Data);
+            var back = GameObject.Find("Back to campaign home").GetComponent<Button>();
+            var settings = GameObject.Find("Open audio settings").GetComponent<Button>();
+            var backPlate = (BattleHudShape)back.targetGraphic;
+            var settingsPlate = (BattleHudShape)settings.targetGraphic;
+            Assert.That(back.GetComponent<RectTransform>().rect.size, Is.EqualTo(settings.GetComponent<RectTransform>().rect.size));
+            Assert.That(backPlate.color, Is.EqualTo(settingsPlate.color));
+            Assert.That(backPlate.Border, Is.EqualTo(settingsPlate.Border));
+            Assert.That(backPlate.Radius, Is.EqualTo(settingsPlate.Radius));
+            Assert.That(back.transform.Find("Campaign back arrow").GetComponent<UnityEngine.UI.Text>().text, Is.EqualTo("←"));
+            foreach (var border in map.GetComponentsInChildren<CampaignPanelBorder>())
+            {
+                Assert.That(border.raycastTarget, Is.False);
+                Assert.That(border.color.a, Is.EqualTo(1));
+            }
+            Click("Back to campaign home");
+            yield return null; yield return null;
+            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("MainMenu"));
+            Assert.That(CampaignMapScreen.LastSelectedLevel, Is.EqualTo(2));
+            Assert.That(store.Saves, Is.Zero);
+            Assert.That(JsonUtility.ToJson(store.Data), Is.EqualTo(before));
+            Click("BẮT ĐẦU");
+            yield return null; yield return null;
+            Assert.That(UnityEngine.Object.FindAnyObjectByType<CampaignMapScreen>().SelectedLevel, Is.EqualTo(2));
+        }
+
+        [UnityTest] public IEnumerator CampaignLabelsFitAndLockedRegionsCannotBypassProgression()
+        {
+            yield return SceneManager.LoadSceneAsync("LevelSelect");
+            yield return null; yield return null;
+            Canvas.ForceUpdateCanvases();
+            var map = UnityEngine.Object.FindAnyObjectByType<CampaignMapScreen>();
+            var store = new Store();
+            map.UseProgressStore(store);
+            foreach (string obsolete in new[] { "Brand", "Campaign subtitle", "Campaign title", "Campaign progress", "Campaign mission panel", "Choose campaign mission" })
+                Assert.That(GameObject.Find(obsolete), Is.Null, obsolete);
+            var caption = GameObject.Find("Castle caption").GetComponent<UnityEngine.UI.Text>();
+            Assert.That(caption.text, Is.EqualTo("Thành Cổ Thạch"));
+            Assert.That(GameObject.Find("Castle caption frame").GetComponent<Image>().sprite, Is.SameAs(map.Assets.RegionNormal));
+            Assert.That(GameObject.Find("Castle caption frame").GetComponent<Image>().color.a, Is.EqualTo(.76f).Within(.001f));
+            for (int i = 0; i < 4; i++)
+            {
+                var row = GameObject.Find("Select campaign region " + i).transform.Find("Centered region heading").GetComponent<RectTransform>();
+                var number = row.Find("Region number").GetComponent<UnityEngine.UI.Text>();
+                var name = row.Find("Region name").GetComponent<UnityEngine.UI.Text>();
+                Assert.That(number.text, Is.EqualTo((i + 1).ToString("00")));
+                foreach (var label in new[] { number, name, caption })
+                {
+                    Assert.That(label.preferredHeight, Is.LessThanOrEqualTo(label.rectTransform.rect.height), label.text);
+                    Assert.That(label.font, Is.SameAs(map.Assets.CampaignHeadingFont));
+                    foreach (char glyph in label.text) Assert.That(label.font.HasCharacter(glyph), Is.True, label.text);
+                }
+                float left = number.rectTransform.anchoredPosition.x;
+                float right = name.rectTransform.anchoredPosition.x + name.rectTransform.rect.width;
+                Assert.That((left + right) / 2, Is.EqualTo(row.rect.width / 2).Within(.5f), name.text);
+            }
+            Click("Select campaign region 3");
+            yield return null;
+            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("LevelSelect"));
+            Assert.That(map.CanEnter, Is.False);
+            Assert.That(store.Saves, Is.Zero);
+            Click("Open audio settings");
+            yield return null;
+            Assert.That(GameAudio.Current.SettingsOpen, Is.True);
+            UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>().Close();
+            Assert.That(map.SelectedLevel, Is.EqualTo(4));
         }
     }
 }
