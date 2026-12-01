@@ -29,7 +29,7 @@ Các asset, scene, prefab và file .meta cần để chạy game đều được
 
 ## Chạy nhận diện nét vẽ
 
-Inference hiện chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. Nền tảng cloud đã chốt là **Adafruit IO** ngày 30/11/2026; chưa triển khai kết nối. Dự kiến dùng feeds/dashboard cho trao đổi dữ liệu, còn model tiếp tục chạy trong backend.
+Inference hiện chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; model tiếp tục chạy trong backend Docker. Adafruit IO không chạy model hoặc thay thế máy chủ API.
 
 Trên workspace gốc D:/CNM đã setup:
 
@@ -69,6 +69,26 @@ Tái tạo model runtime sau khi đổi môi trường:
 .\.venv-ml\Scripts\python.exe ml/tools/prepare_inference_model.py --source ml/approved --destination backend/models
 ```
 
+## Đồng bộ Adafruit IO
+
+Luồng hiện hành: Unity → API trong Docker → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, gửi tối đa một giá trị mỗi 5 giây, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
+
+Trên workspace D:/CNM, nhập khóa tại chỗ bằng PowerShell, không đưa khóa vào Unity hoặc Git:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Setup-Adafruit.ps1
+powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -Docker
+D:/CNM/.venv/Scripts/python.exe D:/CNM/tools/check_adafruit.py
+```
+
+`D:/CNM/.env.adafruit` chứa cấu hình riêng và được Git bỏ qua; `.env.adafruit.example` chỉ có mẫu trống. `/cloud/status` phân biệt chưa cấu hình, lỗi kết nối, lần đồng bộ thành công và số mục còn chờ. Một feed riêng cho mỗi mã cài đặt (`vbc-progress-…`), một feed chung `vbc-recognition`; tất cả private. Chỉ gửi tiến trình, nhãn/confidence/modelVersion và request ID; không gửi ảnh nét vẽ, AIO Key hoặc token cài đặt lên feeds.
+
+Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
+
+Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
+
+**Phạm vi đã thử:** Unity trên Windows, backend Docker, ghi/đọc cloud thật và dashboard. API vẫn bind `127.0.0.1:18801`; chưa có API HTTPS công khai và chưa xác minh luồng này trên Android. Không coi địa chỉ localhost là endpoint cloud có thể gọi từ điện thoại. Chưa build APK cho thay đổi Adafruit này. Xem [bằng chứng Adafruit](docs/release-evidence/adafruit-io.json).
+
 ## Kiểm thử và phạm vi xác minh
 
 Giao diện chọn ải/lâu đài đã kiểm tra font tiếng Việt, căn giữa, viền khung và nút điều hướng. Phạm vi kiểm thử và ảnh Unity được ghi trong [bằng chứng giao diện chọn ải](docs/release-evidence/campaign-map.json). APK trên máy được build trước các chỉnh sửa nút mũi tên và bỏ khung ngoài cuối cùng, cần build lại để có giao diện mới nhất trên Android; APK và các gói thiết kế không đưa lên Git.
@@ -91,7 +111,7 @@ Mốc tích hợp CNN ban đầu đạt **12 backend + 72 Unity Edit Mode + 79 U
 
 Unity: Window → General → Test Runner. Các Play Mode test GestureRecognitionGameplayTests cần dịch vụ nhận diện đang chạy. Khi Editor đang mở, dùng Unity MCP; đóng Editor trước khi chạy batch tools/Unity.ps1 trên cùng project.
 
-APK AR trước đây đã được cài và khởi chạy trên Samsung A14 5G. **Nhận diện nét Android và AR tracking thật chưa được xác minh** trong bản tích hợp DL này. Cloud và lần chạy Docker mới chưa được xác minh. Xem [bằng chứng tóm tắt](docs/release-evidence/completion.json), [API](docs/API.md), [AR và thẻ in](ar/README.md).
+APK AR trước đây đã được cài và khởi chạy trên Samsung A14 5G. **Nhận diện nét Android và AR tracking thật chưa được xác minh** trong bản tích hợp DL này. Docker và Adafruit IO đã xác minh trên máy phát triển ngày 01/12/2026, theo phạm vi bên trên. Xem [bằng chứng tóm tắt](docs/release-evidence/completion.json), [API](docs/API.md), [AR và thẻ in](ar/README.md).
 
 ## Cấu trúc và tệp giữ ngoài Git
 

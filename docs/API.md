@@ -1,4 +1,4 @@
-# API local v0.2.0-gesture-three-class
+# API local v0.3.0-adafruit-io
 
 Chạy Docker hoặc Python từ README gốc; dùng một cách tại một thời điểm để tránh trùng cổng 18801.
 
@@ -6,6 +6,7 @@ Chạy Docker hoặc Python từ README gốc; dùng một cách tại một th�
 |---|---|---|
 | GET | /health | Trạng thái API và `modelReady`; API khỏe không đồng nghĩa model đã sẵn sàng |
 | GET | /ready | 503 khi chưa có model; 200 sau khi nạp đúng model |
+| GET | /cloud/status | provider, configured, connected, lastSuccess, lastError, pending; không trả credential |
 | POST | /predict?request_id=<UUID> | multipart field `image`: PNG tối đa 1 MiB, 4 megapixel; nét đen nền trắng/trong suốt |
 | GET | /progress | Header Authorization: Bearer <64 hex characters> |
 | PUT | /progress | Cùng header; JSON requestId, expectedRevision, completedLevels |
@@ -13,6 +14,8 @@ Chạy Docker hoặc Python từ README gốc; dùng một cách tại một th�
 Token cài đặt là 32 byte ngẫu nhiên do client tạo/lưu, không phải mật khẩu cloud. Không log token. API lưu hash token, tách profile, từ chối thiếu/sai định dạng. Đây chưa phải hệ thống đăng nhập tài khoản hoặc đồng bộ nhiều thiết bị.
 
 Tiến trình chỉ nhận prefix tuần tự `forest, ice, swamp, fortress`. Server suy ra quân/cổ vật đã mở từ các ải hoàn thành. Save dùng revision để từ chối ghi đè bản mới; requestId lặp cùng payload trả lại kết quả trước, lặp với payload khác trả 409. Không coi client save này là xác minh chống gian lận kết quả trận.
+
+Khi Adafruit được cấu hình, GET /progress đọc snapshot private đúng hash profile, chỉ hợp nhất tiến trình cao hơn; cloud hỏng/mất mạng không chặn local SQLite. PUT /progress ghi SQLite và hàng đợi cloud trong cùng transaction, không hứa đã lên cloud ngay khi trả 200. Theo dõi pending/lastError tại /cloud/status. Backend gửi một mục mỗi 5 giây, lùi 60 giây khi lỗi/429; hàng đợi còn sau restart. Các lần nhận diện được gộp theo bản mới nhất ở `vbc-recognition`, không gửi ảnh PNG. Mỗi profile có một feed `vbc-progress-<16 ký tự đầu hash>`, đồng thời kiểm tra full hash trong snapshot để tránh đọc nhầm khi prefix trùng.
 
 Nhận dạng trả requestId, label, confidence, accepted, modelVersion và confidenceThreshold. Không có model hợp lệ thì 503. Nhãn/thứ tự hiện hành: meteor (tam giác), wind (zíc zắc), barrier (vòng tròn); không có lớp invalid. Ngưỡng đã chốt trên validation là 0,55, giữ nguyên sau test. Unity kiểm tra request ID, modelVersion, threshold, dữ liệu hữu hạn, trạng thái trận, mục tiêu và cooldown trước khi thi triển. Confidence thấp yêu cầu vẽ lại; không trừ cooldown. Nét lạ confidence cao vẫn có thể nhận nhầm: chưa có đánh giá từ chối nét ngoài ba lớp.
 
@@ -32,6 +35,6 @@ Thiếu TensorFlow, sai nhãn/shape/checksum/preprocessing/ngưỡng hoặc khô
 
 Để thử Android qua USB sau này, chạy cùng script với -Android (hoặc -Android -Serial mã_máy); script dùng adb reverse tcp:18801 tcp:18801. Đây là kết nối phát triển tới máy tính, không phải cloud và không phải inference offline trên điện thoại. Luồng Android này chưa được kiểm thử trong lần tích hợp 30/11 theo lựa chọn chỉ thử Unity của người dùng. Backend/model cần đang chạy để nhận diện; gameplay/các phần khác vẫn chạy khi dịch vụ tắt và bảng vẽ báo lỗi rõ ràng.
 
-Nền tảng cloud đã chốt là Adafruit IO (30/11/2026), chưa triển khai kết nối hay tạo feeds/dashboard. Chưa đưa Adafruit IO key vào Unity hoặc mã nguồn. Dockerfile/Compose được giữ; Docker Desktop không chạy trong phiên này nên không có bằng chứng container mới. Chạy trực tiếp bằng Python cục bộ là bằng chứng DL/Unity, không thay thế bằng chứng Docker/cloud.
+Adafruit IO đã kết nối thật ngày 01/12/2026: Unity Windows → backend Docker → private feeds/dashboard, đã đối chiếu tiến trình ba phía và ghi/đọc cùng request ID nhận diện. AIO Key chỉ ở `.env.adafruit` được Git bỏ qua, Compose đọc vào backend; không nằm trong Unity hoặc mã nguồn. Model/API vẫn chạy cục bộ, chưa có endpoint HTTPS công khai hay kiểm thử cloud trên Android. Xem `docs/release-evidence/adafruit-io.json`; bằng chứng đầy đủ ở `evidence/AdafruitIO-2026-12-01` trên workspace.
 
 Bằng chứng: evidence/DeepLearning-2026-11-30. Kết quả test Quick Draw là accuracy 98,0667%, macro F1 98,0679% trên 4.500 ảnh ba lớp; 57/4.436 dự đoán được chấp nhận là sai (1,2849%), 64 ảnh bị từ chối. Không phải kết quả nét vẽ tự do Android. Chỉ số test không dùng để chỉnh ngưỡng. Kiểm thử transport/lifecycle dùng test double được tách khỏi kiểm thử RealModel dùng HTTP tới model thật.

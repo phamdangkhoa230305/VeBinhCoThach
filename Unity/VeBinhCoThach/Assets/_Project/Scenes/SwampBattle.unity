@@ -696,6 +696,51 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 69896696}
   m_CullTransparentMesh: 1
+--- !u!1 &70826424
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 70826426}
+  - component: {fileID: 70826425}
+  m_Layer: 0
+  m_Name: Cloud scene entry
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &70826425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70826424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bd96448572e7224c8ba370702cc7087, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Integration.CloudSceneEntry
+  _catalog: {fileID: 11400000, guid: 811fc9942cccf9d4bb3be4339d2b8aa9, type: 2}
+--- !u!4 &70826426
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70826424}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &80520432
 GameObject:
   m_ObjectHideFlags: 0
@@ -10246,3 +10291,4 @@ SceneRoots:
   - {fileID: 391121010}
   - {fileID: 529785767}
   - {fileID: 1611143389}
+  - {fileID: 70826426}

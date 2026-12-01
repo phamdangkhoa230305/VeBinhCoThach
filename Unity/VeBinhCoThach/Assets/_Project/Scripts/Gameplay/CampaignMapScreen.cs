@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using VeBinhCoThach.Audio;
+using VeBinhCoThach.Integration;
 
 namespace VeBinhCoThach.Gameplay
 {
@@ -40,6 +41,13 @@ namespace VeBinhCoThach.Gameplay
         private static void ResetSelection() => LastSelectedLevel = 1;
 
         public void Configure(CastleUiAssets assets) => _assets = assets;
+
+        private void OnEnable() => CloudCampaignSync.ProgressRestored += RefreshCloudProgress;
+        private void OnDisable() => CloudCampaignSync.ProgressRestored -= RefreshCloudProgress;
+        private void RefreshCloudProgress()
+        {
+            if (_ui != null && _store != null) UseProgressStore(_store);
+        }
 
         private void Start()
         {

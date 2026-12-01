@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "provider": "Adafruit IO",
+  "serviceVersion": "0.3.0-adafruit-io",
+  "scope": "Unity Windows -> local Docker API -> private Adafruit HTTPS feeds/dashboard",
+  "liveChecks": {
+    "accountAuthentication": true,
+    "privateFeedWriteReadback": true,
+    "unityBackendCloudProgressMatched": true,
+    "realModelRecognitionRequestReadBackFromCloud": true,
+    "recognitionTestInput": "Synthetic triangle PNG; this check does not claim an Android hand-drawn test",
+    "unityRuntimeReportedConnected": true,
+    "unityConsoleErrors": 0,
+    "pendingAtFinalCheck": 0,
+    "dashboardFeedLinksVerified": 2
+  },
+  "checks": {
+    "backendTestsInDocker": { "passed": 19, "failed": 0, "skipped": 0 },
+    "unityCloudMergeEditMode": { "passed": 3, "failed": 0, "skipped": 0 },
+    "selectedAssetValidation": "pass"
+  },
+  "behavior": {
+    "unitySyncIntervalSeconds": 30,
+    "minimumDataPublishIntervalSeconds": 5,
+    "errorBackoffSeconds": 60,
+    "progressOutboxPersistent": true,
+    "recognitionCoalescedToLatest": true,
+    "olderProgressCannotOverwriteMoreCompletedLevels": true,
+    "cloudCredentialsInUnityOrGit": false,
+    "installationTokensOrDrawingImagesInFeeds": false
+  },
+  "cleanup": { "explicitlyAuthorizedOldFeedDeletions": 10, "remainingOldFeeds": 0 },
+  "limitations": [
+    "API is still local-only on 127.0.0.1:18801, not a publicly reachable HTTPS model service",
+    "Cloud flow has not been tested on Android and no APK was rebuilt for this change",
+    "No player login/account migration UI; preserving installation token is required to restore the same profile",
+    "Adafruit free plan quotas and retention apply; local JSON/SQLite saves remain necessary",
+    "Recognition feed is an observation stream, not an audit log of every successfully cast spell"
+  ],
+  "fullLocalEvidence": "evidence/AdafruitIO-2026-12-01"
+}

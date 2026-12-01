@@ -12,6 +12,9 @@ services:
     environment:
       DATA_PATH: /data/progress.sqlite3
       MODEL_DIR: /models
+    env_file:
+      - path: .env.adafruit
+        required: false
     volumes:
       - ./backend/data:/data
       - ./backend/models:/models:ro

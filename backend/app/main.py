@@ -15,8 +15,9 @@ import numpy as np
 from fastapi import FastAPI, File, Header, HTTPException, UploadFile
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 from .preprocessing import preprocess_png
+from .adafruit import AdafruitCloud, CloudError
 
-VERSION = '0.2.0-gesture-three-class'
+VERSION = '0.3.0-adafruit-io'
 LABELS = ['meteor', 'wind', 'barrier']
 LEVELS = ['forest', 'ice', 'swamp', 'fortress']
 HEROES = ['archer', 'cannon', 'frost', 'lightning']
@@ -36,11 +37,13 @@ class ProgressWrite(BaseModel):
             raise ValueError('Completed levels must be a unique sequential prefix of the campaign.')
         return value
 
-def create_app(database_path: str | None = None, model_dir: str | None = None) -> FastAPI:
+def create_app(database_path: str | None = None, model_dir: str | None = None,
+               cloud: AdafruitCloud | None = None, cloud_background: bool = True) -> FastAPI:
     db_path = Path(database_path or os.getenv('DATA_PATH', 'backend/data/progress.sqlite3'))
     models = Path(model_dir or os.getenv('MODEL_DIR', 'backend/models'))
     lock = threading.Lock()
     state = {'model': None, 'metadata': None, 'error': None}
+    cloud = cloud if cloud is not None else AdafruitCloud.from_env()
 
     def connect():
         db = sqlite3.connect(db_path, timeout=10)
@@ -53,6 +56,7 @@ def create_app(database_path: str | None = None, model_dir: str | None = None) -
         with connect() as db:
             db.execute('CREATE TABLE IF NOT EXISTS progress (profile TEXT PRIMARY KEY, revision INTEGER NOT NULL, levels TEXT NOT NULL)')
             db.execute('CREATE TABLE IF NOT EXISTS requests (profile TEXT, request_id TEXT, payload TEXT, response TEXT, PRIMARY KEY(profile,request_id))')
+        cloud.start(connect, background=cloud_background)
         model_file = models/'gesture.keras'
         metadata_file = models/'metadata.json'
         if model_file.exists() and metadata_file.exists():
@@ -78,9 +82,16 @@ def create_app(database_path: str | None = None, model_dir: str | None = None) -
             except Exception as exc:
                 state['error'] = type(exc).__name__
                 log.error('Model unavailable: %s', type(exc).__name__)
-        yield
+        try:
+            yield
+        finally:
+            cloud.close()
 
     api = FastAPI(title='Ve Binh Co Thach API', version=VERSION, lifespan=lifespan)
+
+    @api.get('/cloud/status')
+    def cloud_status():
+        return cloud.status()
 
     @api.get('/health')
     def health():
@@ -116,8 +127,10 @@ def create_app(database_path: str | None = None, model_dir: str | None = None) -
         threshold = float(metadata['confidenceThreshold'])
         accepted = confidence >= threshold
         log.info('predict request_id=%s accepted=%s label=%s', request_id, accepted, label)
-        return {'requestId':str(request_id),'label':label,'confidence':confidence,'accepted':accepted,
+        result = {'requestId':str(request_id),'label':label,'confidence':confidence,'accepted':accepted,
                 'modelVersion':metadata['version'],'confidenceThreshold':threshold}
+        cloud.queue_recognition(result)
+        return result
 
     def profile(authorization):
         if not authorization or not re.fullmatch(r'Bearer [a-fA-F0-9]{64}', authorization):
@@ -130,8 +143,22 @@ def create_app(database_path: str | None = None, model_dir: str | None = None) -
     @api.get('/progress')
     def get_progress(authorization: str | None = Header(default=None)):
         identity = profile(authorization)
+        try:
+            remote = cloud.read_progress(identity)
+        except CloudError:
+            remote = None
         with connect() as db:
+            db.execute('BEGIN IMMEDIATE')
             row = db.execute('SELECT * FROM progress WHERE profile=?',(identity,)).fetchone()
+            local_levels = json.loads(row['levels']) if row else []
+            if remote and len(remote['completedLevels']) > len(local_levels):
+                revision = max(row['revision'] if row else 0, remote['revision']) + 1
+                db.execute('INSERT INTO progress VALUES (?,?,?) ON CONFLICT(profile) DO UPDATE SET revision=excluded.revision,levels=excluded.levels',
+                           (identity, revision, json.dumps(remote['completedLevels'])))
+                row = db.execute('SELECT * FROM progress WHERE profile=?',(identity,)).fetchone()
+            if row and (remote is None or len(json.loads(row['levels'])) > len(remote['completedLevels'])):
+                # Recreate an expired/missing cloud snapshot and retry after outages.
+                cloud.queue_progress(db, identity, row['revision'], json.loads(row['levels']))
         return response(row['revision'], json.loads(row['levels'])) if row else response(0, [])
 
     @api.put('/progress')
@@ -155,6 +182,7 @@ def create_app(database_path: str | None = None, model_dir: str | None = None) -
             result=response(revision+1,body.completedLevels)
             db.execute('INSERT INTO progress VALUES (?,?,?) ON CONFLICT(profile) DO UPDATE SET revision=excluded.revision,levels=excluded.levels',(identity,revision+1,json.dumps(body.completedLevels)))
             db.execute('INSERT INTO requests VALUES (?,?,?,?)',(identity,request_id,payload,json.dumps(result)))
+            cloud.queue_progress(db,identity,result['revision'],body.completedLevels)
         log.info('progress request_id=%s revision=%s',request_id,result['revision'])
         return result
     return api
