@@ -25,6 +25,8 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 2. Dùng Unity **6000.6.5f1**, cài Android Build Support kèm SDK/NDK/OpenJDK nếu build APK.
 3. Chờ Unity khôi phục package, mở **Assets/_Project/Scenes/MainMenu.unity** rồi bấm Play.
 
+Nút Play trong Editor luôn chạy qua `Bootstrap` rồi vào **menu chính**, dù đang mở màn chọn ải hoặc một map khác. Khi dừng Play, Unity trả lại scene đang chỉnh sửa. Unity Test Runner vẫn dùng scene kiểm thử riêng.
+
 Các asset, scene, prefab và file .meta cần để chạy game đều được version trong repository. Không chạy Generate để mở project: lệnh đó tái tạo scene/prefab và chỉ dùng khi có chủ đích dựng lại nền.
 
 ## Chạy nhận diện nét vẽ
