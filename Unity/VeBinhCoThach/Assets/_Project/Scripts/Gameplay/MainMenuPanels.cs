@@ -107,7 +107,7 @@ namespace VeBinhCoThach.Gameplay
             root.AddComponent<Image>().color = Color.clear; // Blocks menu clicks behind the modal.
             var backdrop = _ui.Picture(root.transform, "Modal backdrop", _content.Backdrop, new Rect(0, 0, 1600, 900), false);
             backdrop.color = new Color(.28f, .34f, .40f);
-            _ui.Picture(root.transform, "Modal artwork", frame, bounds, false);
+            if (frame != null) _ui.Picture(root.transform, "Modal artwork", frame, bounds, false);
             return root;
         }
 
@@ -174,16 +174,48 @@ namespace VeBinhCoThach.Gameplay
 
         private void BuildExit()
         {
-            var layout = _content.Layout;
-            _quit = Overlay("Exit confirmation", _content.QuitFrame, layout.quit);
-            var parent = _quit.transform;
-            _ui.Picture(parent, "Exit emblem", _content.PowerIcon, new Rect(779, 341, 42, 42));
-            _ui.Label(parent, "Exit brand", "VỆ BINH CỔ THẠCH", new Rect(615, 402, 370, 17), 10, CastleUi.Gold, TextAnchor.MiddleCenter);
-            _ui.Label(parent, "Exit title", "Thoát game?", new Rect(615, 425, 370, 46), 32, CastleUi.Cream, TextAnchor.MiddleCenter);
-            _ui.Label(parent, "Exit description", "Bạn muốn kết thúc phiên chơi?", new Rect(615, 481, 370, 22), 13, CastleUi.Muted, TextAnchor.MiddleCenter);
-            _quitCancel = Plate(parent, "Cancel game exit", _content.QuitCancel, layout.quitCancel, CancelExit, "Ở lại");
-            var confirm = Plate(parent, "Confirm game exit", _content.QuitConfirm, layout.quitConfirm, ConfirmExit, "Thoát");
-            confirm.GetComponentInChildren<Text>().color = new Color(.12f, .20f, .24f);
+            _quit = Overlay("Exit confirmation", null, new Rect());
+            var shadow = BattleCommandHud.Plate(_quit.transform, "Exit card shadow", new Rect(460,295,680,326));
+            shadow.Radius=20;shadow.Stroke=0;shadow.Border=Color.clear;shadow.color=new Color(.01f,.04f,.06f,.6f);
+            var card = BattleCommandHud.Plate(_quit.transform, "Exit card", new Rect(460,287,680,326));
+            card.Radius=18;card.Stroke=1.5f;card.Border=new Color(.84f,.75f,.53f);card.Gradient=true;card.color=new Color(.19f,.31f,.35f);card.BottomColor=new Color(.10f,.21f,.25f);
+            var parent=card.transform;
+            var inset=BattleCommandHud.Plate(parent,"Exit inner bevel",new Rect(6,6,668,314));
+            inset.Radius=13;inset.Stroke=1;inset.Border=new Color(.70f,.65f,.47f,.35f);inset.Gradient=true;inset.color=new Color(.19f,.31f,.35f);inset.BottomColor=new Color(.10f,.21f,.25f);
+            var badge=BattleCommandHud.Plate(parent,"Exit emblem badge",new Rect(304,24,72,72));
+            badge.Radius=36;badge.Stroke=1.5f;badge.Border=new Color(.77f,.69f,.49f,.70f);badge.Gradient=true;badge.color=new Color(.23f,.35f,.36f);badge.BottomColor=new Color(.11f,.23f,.27f);
+            var power=BattleCommandHud.Icon(badge.transform,"Exit emblem",new Rect(14,14,44,44),BattleHudShape.Shape.Power);power.Stroke=2.5f;power.color=new Color(.96f,.85f,.59f);
+            _ui.Label(parent,"Exit description","Bạn có muốn thoát khỏi trò chơi?",new Rect(36,120,608,40),25,new Color(.99f,.97f,.91f),TextAnchor.MiddleCenter);
+            var rule=BattleCommandHud.Plate(parent,"Exit divider",new Rect(36,184,608,1));rule.Radius=0;rule.Stroke=0;rule.Border=Color.clear;rule.color=new Color(.77f,.71f,.51f,.25f);
+            _quitCancel=ExitButton(parent,"Cancel game exit","Hủy",new Rect(36,210,294,68),CancelExit,false);
+            var confirm=ExitButton(parent,"Confirm game exit","Thoát",new Rect(350,210,294,68),ConfirmExit,true);
+            _quitCancel.navigation=new Navigation{mode=Navigation.Mode.Explicit,selectOnRight=confirm};
+            confirm.navigation=new Navigation{mode=Navigation.Mode.Explicit,selectOnLeft=_quitCancel};
+        }
+
+        private Button ExitButton(Transform parent,string name,string label,Rect bounds,Action action,bool primary)
+        {
+            if(primary)
+            {
+                var shadow=BattleCommandHud.Plate(parent,name+" shadow",new Rect(bounds.x,bounds.y+4,bounds.width,bounds.height));
+                shadow.Radius=10;shadow.Stroke=0;shadow.color=new Color(.07f,.15f,.18f);
+            }
+            var button=_ui.Button(parent,name,bounds,action);
+            var plate=BattleCommandHud.Plate(button.transform,"Button artwork",new Rect(0,0,bounds.width,bounds.height));
+            plate.Radius=10;plate.Stroke=1.5f;plate.Gradient=true;
+            plate.Border=primary?new Color(.98f,.9f,.71f):new Color(.57f,.65f,.59f);
+            plate.color=primary?new Color(.95f,.87f,.68f):new Color(.21f,.34f,.37f);
+            plate.BottomColor=primary?new Color(.76f,.65f,.41f):new Color(.12f,.24f,.28f);
+            button.targetGraphic=plate;
+            var text=_ui.Label(button.transform,"Label",label,new Rect(0,0,bounds.width,bounds.height),24,primary?new Color(.10f,.21f,.25f):new Color(.98f,.95f,.86f),TextAnchor.MiddleCenter);
+            text.horizontalOverflow=HorizontalWrapMode.Overflow;
+            if(primary)
+            {
+                float width=text.preferredWidth+12,left=(bounds.width-width-38)*.5f;
+                var icon=BattleCommandHud.Icon(button.transform,"Exit action icon",new Rect(left,21,26,26),BattleHudShape.Shape.Exit);icon.color=text.color;icon.Stroke=1.8f;
+                Place(text.rectTransform,new Rect(left+38,0,width+1,bounds.height));text.alignment=TextAnchor.MiddleLeft;
+            }
+            return button;
         }
 
         public void OpenStory()

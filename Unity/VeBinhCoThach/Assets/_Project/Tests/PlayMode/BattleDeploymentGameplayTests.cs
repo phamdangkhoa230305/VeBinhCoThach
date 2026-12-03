@@ -61,7 +61,8 @@ namespace VeBinhCoThach.Tests
                 Assert.That(wheel.GetComponent<Image>().sprite.name,Is.EqualTo("spell-wheel"));
                 Assert.That(UnityEngine.Object.FindObjectsByType<Button>(FindObjectsSortMode.None).Any(b=>b.name=="Thiên Thạch"||b.name=="Bão Gió"||b.name=="Kết Giới"),Is.False);
                 var badge=(RectTransform)controls.Find("Gold badge");Assert.That(badge.anchoredPosition.x+badge.rect.width/2,Is.EqualTo(strip.rect.width/2));
-                Assert.That(badge.GetComponentInChildren<Text>().text,Is.EqualTo("◈  "+_battle.Wallet.Gold));
+                Assert.That(badge.GetComponentInChildren<Text>().text,Is.EqualTo(_battle.Wallet.Gold.ToString()));
+                Assert.That(badge.Find("Currency").GetComponent<BattleHudShape>().Kind,Is.EqualTo(BattleHudShape.Shape.Diamond));
                 for(int i=0;i<4;i++)Assert.That(_dock.HeroButton((DefenderKind)i).transform.Find("Portrait").GetComponent<Image>().sprite.name,Is.EqualTo(DefenderRoster.Id((DefenderKind)i)+"-portrait"));
                 var audio=UnityEngine.Object.FindObjectsByType<Button>(FindObjectsSortMode.None).Single(b=>b.name=="Open audio settings");
                 var corners=new Vector3[4];((RectTransform)audio.transform).GetWorldCorners(corners);Assert.That(RectTransformUtility.WorldToScreenPoint(null,corners[2]).x,Is.LessThanOrEqualTo(Screen.width));
@@ -74,14 +75,14 @@ namespace VeBinhCoThach.Tests
         {
             int gold=_battle.Wallet.Gold;Click(_dock.HeroButton(DefenderKind.Archer));Assert.That(_battle.PlacementArmed,Is.True);yield return null;Capture("unity-placement");
             ClickPad(1);Assert.That(_battle.TowerAt(1),Is.Not.Null);Assert.That(_battle.Wallet.Gold,Is.EqualTo(gold-_battle.Price(DefenderKind.Archer)));Assert.That(_battle.PlacementArmed,Is.False);
-            Click(_dock.HeroButton(DefenderKind.Archer));ClickPad(1);Assert.That(_battle.PlacementArmed,Is.True);Assert.That(_battle.Wallet.Gold,Is.EqualTo(gold-90));
-            Click(_dock.HeroButton(DefenderKind.Archer));Assert.That(_battle.PlacementArmed,Is.False);ClickPad(1);
+            Click(_dock.HeroButton(DefenderKind.Archer));ClickPad(1);Assert.That(_battle.PlacementArmed,Is.False);Assert.That(_battle.Wallet.Gold,Is.EqualTo(gold-90));
+            ClickPad(1);
             var selection=_dock.Stage.Find("Selected defender actions");Assert.That(selection.gameObject.activeSelf,Is.True);
             yield return null;
-            var upgrade=selection.GetComponentsInChildren<Button>().Single(b=>b.GetComponentInChildren<Text>().text.StartsWith("NÂNG CẤP"));Click(upgrade);
+            var upgrade=_dock.UpgradeButton;Click(upgrade);
             Assert.That(_battle.SelectedTower.Tier,Is.EqualTo(1));Assert.That(_battle.Wallet.Gold,Is.EqualTo(40));
             yield return null;Capture("unity-upgrade");
-            var sell=selection.GetComponentsInChildren<Button>().Single(b=>b.GetComponentInChildren<Text>().text.StartsWith("BÁN QUÂN"));Click(sell);
+            var sell=_dock.SellButton;Click(sell);
             Assert.That(_battle.TowerAt(1),Is.Null);Assert.That(_battle.Wallet.Gold,Is.EqualTo(180));Assert.That(selection.gameObject.activeSelf,Is.False);yield return null;
         }
         [UnityTest] public IEnumerator PortraitsHonorCampaignLoadoutLocksGoldAndPause()
@@ -109,7 +110,9 @@ namespace VeBinhCoThach.Tests
                 var strip=(RectTransform)controls.Find("Hero strip");var wheel=(RectTransform)controls.Find("Three spell sectors");
                 var badge=(RectTransform)controls.Find("Gold badge");
                 Assert.That(strip.GetComponentsInChildren<Button>().Length,Is.EqualTo(squad.Length));
-                Assert.That(controls.anchoredPosition.x+controls.rect.width/2,Is.EqualTo(800).Within(.01f));
+                var selection=(RectTransform)_dock.SelectionPanel.transform;
+                Assert.That((selection.anchoredPosition.x+controls.anchoredPosition.x+controls.rect.width)/2,Is.EqualTo(800).Within(.01f),"The reserved inspection panel and deployment dock form one centered group.");
+                Assert.That(selection.anchoredPosition.x+selection.rect.width,Is.LessThan(controls.anchoredPosition.x));
                 Assert.That(wheel.anchoredPosition.x-strip.rect.width,Is.EqualTo(21));
                 Assert.That(badge.anchoredPosition.x+badge.rect.width/2,Is.EqualTo(strip.rect.width/2));
                 Assert.That(wheel.rect.height,Is.EqualTo(strip.rect.height));

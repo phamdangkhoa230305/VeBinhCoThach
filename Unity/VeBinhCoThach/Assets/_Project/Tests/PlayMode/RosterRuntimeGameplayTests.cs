@@ -7,6 +7,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEngine.UI;
 using VeBinhCoThach.Gameplay;
+using VeBinhCoThach.Audio;
 namespace VeBinhCoThach.Tests
 {
  public sealed class RosterRuntimeGameplayTests
@@ -16,6 +17,76 @@ namespace VeBinhCoThach.Tests
   [UnityTearDown]public IEnumerator Cleanup(){CampaignLoadout.Reset();Time.timeScale=1;yield return SceneManager.LoadSceneAsync("MainMenu");yield return null;}
   private IEnumerator Selection(){yield return SceneManager.LoadSceneAsync("HeroSelect");yield return null;var ui=UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();ui.UseProgressStore(new Store());Assert.That(ui.SelectLevel(4),Is.True);yield return null;}
   private static void Capture(string name){if(SystemInfo.graphicsDeviceType==UnityEngine.Rendering.GraphicsDeviceType.Null)return;var type=Type.GetType("VeBinhCoThach.Editor.SelectedRuntimeUpdate, VeBinhCoThach.Editor");type.GetMethod("CaptureCurrent").Invoke(null,new object[]{name});}
+  private static void CaptureReadable(HeroSelectionScreen ui,string name)
+  {
+   // The capture target is 1600 x 900; ignore the Editor Game view's temporary scale.
+   var frame=ui.transform.Find("Safe area/Selection stage");var scale=frame.localScale;
+   try{frame.localScale=Vector3.one;Capture(name);}finally{frame.localScale=scale;}
+  }
+  private static void AssertReadable(HeroSelectionScreen ui)
+  {
+   Canvas.ForceUpdateCanvases();
+   foreach(var text in ui.GetComponentsInChildren<Text>())
+   {
+    if(string.IsNullOrEmpty(text.text))continue;
+    Assert.That(text.fontSize,Is.GreaterThanOrEqualTo(14),text.name);
+    Assert.That(text.preferredHeight,Is.LessThanOrEqualTo(text.rectTransform.rect.height+1),text.name+": "+text.text);
+    text.font.RequestCharactersInTexture(text.text,text.fontSize,text.fontStyle);
+    foreach(char character in text.text)if(char.IsLetterOrDigit(character))Assert.That(text.font.HasCharacter(character),Is.True,"Missing Vietnamese glyph: "+character);
+   }
+  }
+  [UnityTest]public IEnumerator LargerSelectionStepsAndReadableCopyFitAllMapsAndHeroProfiles()
+  {
+   yield return Selection();var ui=UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();
+   var steps=ui.transform.Find("Safe area/Selection stage/Selection steps");Assert.That(steps,Is.Not.Null);
+   foreach(string name in new[]{"Choose stage","Choose squad","Defend castle"})Assert.That(steps.Find(name).GetComponent<Text>().fontSize,Is.GreaterThanOrEqualTo(22));
+   for(int level=1;level<=4;level++)
+   {
+    Assert.That(ui.SelectLevel(level),Is.True);yield return null;AssertReadable(ui);
+    for(int hero=0;hero<4;hero++){ui.FocusHero(hero);yield return null;AssertReadable(ui);}
+    for(int enemy=0;enemy<ui.Enemies.Count;enemy++)
+    {
+     ui.FocusEnemy(enemy);yield return null;AssertReadable(ui);
+     ui.OpenEnemyInfo();yield return null;AssertReadable(ui);ui.CloseEnemyInfo();
+    }
+   }
+   ui.SelectLevel(1);yield return null;CaptureReadable(ui,"readable-roster-empty");
+   ui.ToggleHero(0);ui.ToggleHero(1);yield return null;AssertReadable(ui);CaptureReadable(ui,"readable-roster-selected");
+   if(SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
+   {
+    string root=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../.."));string destination=System.IO.Path.Combine(root,"evidence/RosterReadability-2026-12-03");System.IO.Directory.CreateDirectory(destination);
+    foreach(string name in new[]{"readable-roster-empty","readable-roster-selected"})System.IO.File.Copy(System.IO.Path.Combine(root,"evidence/RuntimeUpdate-2026-11-11",name+".png"),System.IO.Path.Combine(destination,name+".png"),true);
+   }
+  }
+  [UnityTest] public IEnumerator RosterUsesStandardCornerControlsWithoutRemovedCopy()
+  {
+   yield return Selection();
+   var ui = UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();
+   foreach (string removed in new[] { "Brand", "Eyebrow", "Title", "Subtitle", "Selection instruction", "Selection controls" })
+    Assert.That(ui.transform.Find("Safe area/Selection stage/" + removed), Is.Null, removed);
+   var back = GameObject.Find("Back to campaign").GetComponent<Button>();
+   var settings = GameObject.Find("Open audio settings").GetComponent<Button>();
+   Assert.That(UnityEngine.Object.FindObjectsByType<Button>(FindObjectsSortMode.None).Count(b => b.name == "Open audio settings"), Is.EqualTo(1));
+   foreach (var button in new[] { back, settings })
+   {
+    Assert.That(((RectTransform)button.transform).sizeDelta, Is.EqualTo(new Vector2(54,54)));
+    Assert.That(button.targetGraphic, Is.TypeOf<BattleHudShape>());
+   }
+   Assert.That(back.GetComponentInChildren<Text>().text, Is.EqualTo("←"));
+   Assert.That(settings.GetComponentInChildren<BattleHudShape>().Kind, Is.EqualTo(BattleHudShape.Shape.Plate));
+   ui.ToggleHero(0);
+   int mask = ui.Model.Mask;
+   settings.onClick.Invoke();
+   yield return null;
+   Assert.That(GameAudio.Current.SettingsOpen, Is.True);
+   GameObject.Find("Close audio settings").GetComponent<Button>().onClick.Invoke();
+   yield return null;
+   Assert.That(ui.Model.Mask, Is.EqualTo(mask));
+   back.onClick.Invoke();
+   yield return null;
+   yield return null;
+   Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("LevelSelect"));
+  }
   [UnityTest]public IEnumerator CampaignGateRoutesThroughEmptyPrebattleRoster()
   {yield return SceneManager.LoadSceneAsync("LevelSelect");yield return null;var map=UnityEngine.Object.FindAnyObjectByType<CampaignMapScreen>();Assert.That(map.SelectLevel(1),Is.True);GameObject.Find("Select campaign region 0").GetComponent<Button>().onClick.Invoke();yield return null;yield return null;Assert.That(SceneManager.GetActiveScene().name,Is.EqualTo("HeroSelect"));var ui=UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();Assert.That(ui.Model.Mask,Is.Zero);Assert.That(ui.Enemies.Count,Is.EqualTo(2));Assert.That(ui.EnterBattle(),Is.False);Assert.That(GameObject.Find("Enter battle").GetComponent<Button>().interactable,Is.False);}
   [UnityTest]public IEnumerator ScoutingAndHeroProfilesDoNotAutoSelectAndBossInfoMatchesWave()

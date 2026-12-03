@@ -67,15 +67,14 @@ namespace VeBinhCoThach.Gameplay
         {
             if(_skillLabel==null || _skillFill==null) return;
             var tower=_battle.SelectedTower;
-            float cooldown=tower==null?0:tower.SkillCooldownRemaining;
             _skillLabel.text=tower==null ? _battle.SkillName+" • Tự động"+(_battle.DisplayKind==DefenderKind.Archer?" • Liên xạ trên không":" • Kỹ năng riêng")
                 : tower.IsUsingSkill ? tower.SkillName.ToUpperInvariant()+" • ĐANG THI TRIỂN"
-                : cooldown<=0 ? tower.SkillName+" • SẴN SÀNG"
-                : tower.SkillName+" • Hồi "+cooldown.ToString("0.0")+"s";
+                : tower.SkillReady ? tower.SkillName+" • SẴN SÀNG"
+                : tower.SkillName+" • "+tower.NormalAttacksTowardSkill+" / "+DefenderTower.NormalAttacksPerSkill+" đòn thường";
             _skillLabel.color=tower!=null && tower.IsUsingSkill ? new Color(1,.85f,.45f) : new Color(.64f,.93f,.78f);
             _skillFill.fillAmount=tower==null?0:tower.IsUsingSkill
                 ? Mathf.Clamp01(tower.SkillElapsed/tower.SkillDuration)
-                : 1-Mathf.Clamp01(cooldown/tower.SkillCooldownLength);
+                : (float)tower.NormalAttacksTowardSkill/DefenderTower.NormalAttacksPerSkill;
             _skillFill.color=tower!=null && tower.IsUsingSkill ? new Color(1,.79f,.35f) : new Color(.34f,.81f,.61f);
         }
         private Text Label(BattleLabel id)=>_labels[(int)id];
@@ -117,7 +116,7 @@ namespace VeBinhCoThach.Gameplay
         private void Sell() { _battle.TrySellSelected(); }
         private void Refresh()
         {
-            Label(BattleLabel.Gold).text=(_deploymentDock!=null?"◈  ":"VÀNG  ")+_battle.Wallet.Gold;
+            Label(BattleLabel.Gold).text=(_deploymentDock!=null?"":"VÀNG  ")+_battle.Wallet.Gold;
             Label(BattleLabel.Castle).text="THÀNH  "+_battle.CastleHealth+" / "+_battle.Settings.CastleHealth;
             Label(BattleLabel.Castle).color=_battle.CastleHealth<=5?new Color(1,.48f,.4f):new Color(.94f,.88f,.7f);
             Label(BattleLabel.Wave).text="ĐỢT  "+_battle.Waves.WaveNumber+" / "+_battle.Settings.Waves.Length;
@@ -166,9 +165,9 @@ namespace VeBinhCoThach.Gameplay
             Label(BattleLabel.Build).text=("ĐẶT "+_battle.DefenderName.ToUpperInvariant())+"\n"+_battle.Price(_battle.SelectedKind)+" VÀNG";
             bool max=!empty && tower.Tier>=tower.Tiers.Length-1;
             Control(BattleControl.Upgrade).interactable=!empty && !max && _battle.CanManage && _battle.Wallet.Gold>=stats.UpgradeCost;
-            Label(BattleLabel.Upgrade).text=max?"CẤP TỐI ĐA":"NÂNG CẤP\n"+stats.UpgradeCost+" VÀNG";
+            Label(BattleLabel.Upgrade).text=_deploymentDock!=null?(max?"Tối đa":"Nâng cấp"):max?"CẤP TỐI ĐA":"NÂNG CẤP\n"+stats.UpgradeCost+" VÀNG";
             Control(BattleControl.Sell).interactable=!empty && _battle.CanManage;
-            Label(BattleLabel.Sell).text="BÁN QUÂN\n+"+_battle.SelectedSellValue+" VÀNG";
+            Label(BattleLabel.Sell).text=_deploymentDock!=null?"Bán":"BÁN QUÂN\n+"+_battle.SelectedSellValue+" VÀNG";
             RefreshSkill();
             if(_deploymentDock!=null)_deploymentDock.Refresh();
             _resultPanel.SetActive(over);

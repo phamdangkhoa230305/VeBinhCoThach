@@ -63,21 +63,68 @@ namespace VeBinhCoThach.Tests
         }
         private static Rect InFrame(RectTransform rect,RectTransform frame)
         {var corners=new Vector3[4];rect.GetWorldCorners(corners);Vector3 a=frame.InverseTransformPoint(corners[0]),b=frame.InverseTransformPoint(corners[2]);return Rect.MinMaxRect(a.x,a.y,b.x,b.y);}
+        [UnityTest]public IEnumerator GoldenSettingsKeepButtonsTouchableAndRemoveTheMutedNoticeOnEveryMap()
+        {
+            foreach(string scene in new[]{"ForestBattle","IceBattle","SwampBattle","FortressBattle"})
+            {
+                if(scene!="ForestBattle")yield return Load(scene);
+                _battle.Waves.enabled=false;
+                var settings=GameAudio.Current.Settings;settings.muted=true;settings.music=.45f;settings.effects=.8f;GameAudio.Current.ApplySettings(settings);
+                Click(_hud.SettingsButton);yield return null;Canvas.ForceUpdateCanvases();
+                var card=GameObject.Find("Battle settings card").GetComponent<RectTransform>();
+                Assert.That(card.Find("Battle audio status"),Is.Null);
+                Assert.That(card.GetComponentsInChildren<Text>().Any(t=>t.text.Contains("Âm thanh tổng đang tắt")),Is.False);
+                Assert.That(card.GetComponent<BattleHudShape>().Gradient,Is.True);
+                var resume=Control<Button>("Confirm audio settings");var exit=Control<Button>("Leave battle");
+                Assert.That(resume.targetGraphic,Is.TypeOf<BattleHudShape>());Assert.That(((BattleHudShape)resume.targetGraphic).Gradient,Is.True);
+                Assert.That(resume.transform.Find("Action icon").GetComponent<BattleHudShape>().Kind,Is.EqualTo(BattleHudShape.Shape.Play));
+                foreach(var button in new[]{resume,exit,Control<Button>("Close audio settings")})
+                {
+                    var bounds=InFrame((RectTransform)button.transform,card);Assert.That(card.rect.Contains(bounds.min)&&card.rect.Contains(bounds.max),Is.True,button.name);
+                }
+                foreach(var label in card.GetComponentsInChildren<Text>())
+                {
+                    Assert.That(label.preferredHeight,Is.LessThanOrEqualTo(label.rectTransform.rect.height+1),label.text);
+                    label.font.RequestCharactersInTexture(label.text,label.fontSize,label.fontStyle);
+                    foreach(char ch in label.text)if(!char.IsWhiteSpace(ch))Assert.That(label.font.HasCharacter(ch),Is.True,"Missing glyph: "+ch);
+                }
+                if(SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
+                {
+                    string name="golden-settings-"+scene;
+                    System.Type.GetType("VeBinhCoThach.Editor.SelectedRuntimeUpdate, VeBinhCoThach.Editor").GetMethod("CaptureCurrent").Invoke(null,new object[]{name});
+                    string root=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../.."));string destination=System.IO.Path.Combine(root,"evidence/GoldenSettings-2026-12-03");System.IO.Directory.CreateDirectory(destination);
+                    System.IO.File.Copy(System.IO.Path.Combine(root,"evidence/RuntimeUpdate-2026-11-11",name+".png"),System.IO.Path.Combine(destination,name+".png"),true);
+                }
+                Click(exit);yield return null;Click(Control<Button>("Stay in battle"));yield return null;
+                Assert.That(_battle.Paused,Is.True);Assert.That(GameAudio.Current.Settings.muted,Is.True,"Removing a notice must not alter the user's audio settings.");
+                Click(resume);Assert.That(_battle.Paused,Is.False);Assert.That(GameAudio.Current.SettingsOpen,Is.False);
+            }
+        }
         [UnityTest]public IEnumerator SettingsPauseResumeAtExactSpeedAndPersistBothVolumes()
         {
             Click(_hud.SpeedButton);Click(_hud.SettingsButton);yield return null;
             Assert.That(_battle.Paused,Is.True);Assert.That(Time.timeScale,Is.Zero);
             var resume=(RectTransform)Control<Button>("Confirm audio settings").transform;
-            var music=(RectTransform)Control<Slider>("Battle music volume").transform;
-            var effects=(RectTransform)Control<Slider>("Battle effects volume").transform;
+            var music=(RectTransform)Control<Slider>("Music volume").transform;
+            var effects=(RectTransform)Control<Slider>("Effects volume").transform;
             var exit=(RectTransform)Control<Button>("Leave battle").transform;
-            Assert.That(resume.anchoredPosition.y,Is.GreaterThan(music.anchoredPosition.y));Assert.That(music.anchoredPosition.y,Is.GreaterThan(effects.anchoredPosition.y));Assert.That(effects.anchoredPosition.y,Is.GreaterThan(exit.anchoredPosition.y));
-            var slider=Control<Slider>("Battle music volume");var r=(RectTransform)slider.transform;
+            var card=GameObject.Find("Battle settings card").GetComponent<RectTransform>();
+            Assert.That(InFrame(resume,card).center.y,Is.GreaterThan(InFrame(music,card).center.y));Assert.That(InFrame(music,card).center.y,Is.GreaterThan(InFrame(effects,card).center.y));Assert.That(InFrame(effects,card).center.y,Is.GreaterThan(InFrame(exit,card).center.y));
+            var slider=Control<Slider>("Music volume");var r=(RectTransform)slider.transform;
             var pointer=new PointerEventData(EventSystem.current){button=PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(new Vector3(r.rect.xMin+r.rect.width*.3f,r.rect.center.y)))};
             slider.OnPointerDown(pointer);slider.OnPointerUp(pointer);Assert.That(GameAudio.Current.Settings.music,Is.EqualTo(.3f).Within(.03f));
-            Control<Slider>("Battle effects volume").value=.61f;
+            foreach(float endpoint in new[]{0f,1f})
+            {
+                pointer.position=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(new Vector3(Mathf.Lerp(r.rect.xMin,r.rect.xMax,endpoint),r.rect.center.y)));
+                slider.OnPointerDown(pointer);slider.OnPointerUp(pointer);Canvas.ForceUpdateCanvases();
+                Assert.That(GameAudio.Current.Settings.music,Is.EqualTo(endpoint).Within(.001f));
+                var handleBounds=InFrame(slider.handleRect,r);
+                Assert.That(handleBounds.xMin,Is.GreaterThanOrEqualTo(r.rect.xMin-.1f));Assert.That(handleBounds.xMax,Is.LessThanOrEqualTo(r.rect.xMax+.1f));
+                Assert.That(handleBounds.yMin,Is.GreaterThanOrEqualTo(r.rect.yMin-.1f));Assert.That(handleBounds.yMax,Is.LessThanOrEqualTo(r.rect.yMax+.1f));
+            }
+            Control<Slider>("Effects volume").value=.61f;
             Click(Control<Button>("Confirm audio settings"));Assert.That(_battle.Paused,Is.False);Assert.That(Time.timeScale,Is.EqualTo(2));Assert.That(_audio.Data.effects,Is.EqualTo(.61f));
-            Click(_hud.SettingsButton);yield return null;Assert.That(Control<Slider>("Battle effects volume").value,Is.EqualTo(.61f));
+            Click(_hud.SettingsButton);yield return null;Assert.That(Control<Slider>("Effects volume").value,Is.EqualTo(.61f));
             Click(Control<Button>("Close audio settings"));_battle.TogglePause();GameAudio.ShowSettings();yield return null;Click(Control<Button>("Confirm audio settings"));Assert.That(_battle.Paused,Is.True,"A previously paused battle must remain paused.");
         }
         [UnityTest]public IEnumerator ExitConfirmationCanCancelThenReturnToLevelSelection()

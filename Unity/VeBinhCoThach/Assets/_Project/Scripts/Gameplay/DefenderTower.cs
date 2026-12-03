@@ -22,9 +22,18 @@ namespace VeBinhCoThach.Gameplay
         public abstract int SkillCasts { get; protected set; }
         public abstract int SkillShotsFired { get; protected set; }
         public abstract int NormalShotsFired { get; protected set; }
+        public const int NormalAttacksPerSkill = 3;
+        public int NormalAttacksTowardSkill { get; private set; }
+        public bool SkillReady => NormalAttacksTowardSkill >= NormalAttacksPerSkill;
+        protected void RecordNormalAttack()
+        {
+            NormalAttacksTowardSkill = Mathf.Min(NormalAttacksPerSkill, NormalAttacksTowardSkill + 1);
+        }
+        protected void ConsumeSkillCharge() => NormalAttacksTowardSkill = 0;
         protected void InitializeBase(BattleSession battle,int pad)
         {
             Battle=battle;PadIndex=pad;Tier=0;InvestedGold=battle.Price(Kind);
+            NormalAttacksTowardSkill = 0;
         }
         public abstract void Initialize(BattleSession battle,int pad);
         public virtual bool TryUpgrade()

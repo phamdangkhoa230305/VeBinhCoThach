@@ -62,7 +62,7 @@ namespace VeBinhCoThach.Tests
                     for(int i=0;i<ribbons.Length;i++)ribbons[i].enabled=enabled[i];
                 }
                 _battle.TogglePause();yield return Until(()=>!_tower.IsUsingSkill);
-                Assert.That(_tower.SkillShotsFired,Is.EqualTo(1));Assert.That(_tower.SkillCooldownRemaining,Is.GreaterThan(11));
+                Assert.That(_tower.SkillShotsFired,Is.EqualTo(1));Assert.That(_tower.NormalAttacksTowardSkill,Is.Zero);
                 Assert.That(outside.Health,Is.EqualTo(outsideHealth));Assert.That(_tower.transform.position,Is.EqualTo(position));
                 Assert.That(_tower.GetComponent<BattleActorView>().Renderer.transform.localScale,Is.EqualTo(scale));
                 Assert.That(effect.Visible,Is.False);Assert.That(JsonUtility.ToJson(_battle.Settings),Is.EqualTo(_settings));

@@ -70,24 +70,24 @@ namespace VeBinhCoThach.Tests
             var arrow=UnityEngine.Object.FindObjectsByType<ArrowProjectile>(FindObjectsSortMode.None).First(a=>a.IsSkillArrow);
             Assert.That(arrow.GetComponentInChildren<SpriteRenderer>().sprite.name,Does.StartWith("vfx_archer_"));
             yield return Until(()=>!_tower.IsUsingSkill);
-            float endedAt=Time.time; // Measure the cooldown from cast completion, before the impact wait.
+            Assert.That(_tower.NormalAttacksTowardSkill, Is.Zero);
             yield return new WaitForSeconds(.28f);
             Assert.That(_tower.SkillCasts,Is.EqualTo(1));Assert.That(_tower.SkillShotsFired,Is.EqualTo(_battle.Settings.ArcherSkill.ReleaseTimes.Length));
             Assert.That(target.Health,Is.EqualTo(health-_battle.Settings.ArcherSkill.ReleaseTimes.Length*_tower.Stats.Damage),"Impact frames must not apply repeated damage.");
             Assert.That(_tower.NormalShotsFired,Is.EqualTo(normalShots),"Normal attack must not overlap the cast.");
-            Assert.That(_tower.SkillCooldownRemaining,Is.GreaterThan(11));
+            Assert.That(normalShots,Is.EqualTo(3));
             yield return Until(()=>_tower.NormalShotsFired>normalShots);
             yield return Until(()=>_tower.SkillCasts==2);
-            Assert.That(Time.time-endedAt,Is.GreaterThanOrEqualTo(11.7f),"A second cast must wait for the full cooldown.");
+            Assert.That(_tower.NormalShotsFired,Is.EqualTo(6),"Each skill requires three new normal attacks.");
             Assert.That(_tower.SkillShotsFired,Is.EqualTo(_battle.Settings.ArcherSkill.ReleaseTimes.Length),"The second windup must not emit arrows immediately.");
 
         }
-        [UnityTest] public IEnumerator PauseAndSpeedPreserveSkillPoseReleaseCursorAndCooldown()
+        [UnityTest] public IEnumerator PauseAndSpeedPreserveSkillPoseReleaseCursorAndCharge()
         {
             _battle.StartNextWave();var target=Target();Time.timeScale=4;
             yield return Until(()=>_tower.IsUsingSkill && _tower.SkillElapsed>.35f);
             _battle.TogglePause();yield return null;
-            float elapsed=_tower.SkillElapsed,cooldown=_tower.SkillCooldownRemaining;
+            float elapsed=_tower.SkillElapsed; int charge=_tower.NormalAttacksTowardSkill;
             int shots=_tower.SkillShotsFired,health=target.Health;
             var sprite=_tower.GetComponent<BattleActorView>().Renderer.sprite;
             var presentation=_tower.GetComponent<ArcherSkillPresentation>();
@@ -96,7 +96,7 @@ namespace VeBinhCoThach.Tests
             Assert.That(poseScale.x,Is.EqualTo(1).Within(.001f),"Aerial lift belongs in the approved frames; the body must not be stretched.");
             _battle.ToggleSpeed();yield return new WaitForSecondsRealtime(.2f);
             Assert.That(Time.timeScale,Is.Zero);Assert.That(_tower.SkillElapsed,Is.EqualTo(elapsed));
-            Assert.That(_tower.SkillCooldownRemaining,Is.EqualTo(cooldown));
+            Assert.That(_tower.NormalAttacksTowardSkill,Is.EqualTo(charge));
             Assert.That(_tower.SkillShotsFired,Is.EqualTo(shots));Assert.That(target.Health,Is.EqualTo(health));
             Assert.That(_tower.GetComponent<BattleActorView>().Renderer.sprite,Is.SameAs(sprite));
             Assert.That(pose.localScale,Is.EqualTo(poseScale));Assert.That(pose.localPosition,Is.EqualTo(posePosition));
@@ -122,42 +122,42 @@ namespace VeBinhCoThach.Tests
         }
         [UnityTest] public IEnumerator ReadySkillWaitsForTargetAndPreparationCannotRechargeOrLeakShots()
         {
-            float initial=_tower.SkillCooldownRemaining;
+            int initial=_tower.NormalAttacksTowardSkill;
             yield return new WaitForSeconds(.15f);
-            Assert.That(_tower.SkillCooldownRemaining,Is.EqualTo(initial));
+            Assert.That(_tower.NormalAttacksTowardSkill,Is.EqualTo(initial));
             _battle.StartNextWave();Time.timeScale=6;
-            yield return Until(()=>_tower.SkillCooldownRemaining<=0);
+            yield return new WaitForSeconds(.5f);
             Assert.That(_tower.SkillCasts,Is.Zero);
             Assert.That(_tower.NormalShotsFired,Is.Zero);
             var target=Target();
             yield return Until(()=>_tower.IsUsingSkill && _tower.SkillElapsed>.35f);
             _battle.CompleteWave(0);yield return null;
             Assert.That(_tower.IsUsingSkill,Is.False);
-            float cooldown=_tower.SkillCooldownRemaining;
+            int charge=_tower.NormalAttacksTowardSkill;
             yield return new WaitForSeconds(.5f);
-            Assert.That(_tower.SkillShotsFired,Is.Zero);Assert.That(_tower.SkillCooldownRemaining,Is.EqualTo(cooldown));
+            Assert.That(_tower.SkillShotsFired,Is.Zero);Assert.That(_tower.NormalAttacksTowardSkill,Is.EqualTo(charge));
             _battle.StartNextWave();yield return new WaitForSeconds(.5f);
             Assert.That(_tower.SkillCasts,Is.EqualTo(1));Assert.That(_tower.SkillShotsFired,Is.Zero);
         }
-        [UnityTest] public IEnumerator UpgradeKeepsCurrentVolleyDamageAndTowersHaveIndependentCooldowns()
+        [UnityTest] public IEnumerator UpgradeKeepsCurrentVolleyDamageAndTowersHaveIndependentCharge()
         {
             _battle.StartNextWave();var target=Target();Time.timeScale=4;
             yield return Until(()=>_tower.IsUsingSkill);
             int originalDamage=_tower.Stats.Damage,health=target.Health;
             _battle.Wallet.Credit(200);Assert.That(_battle.TryUpgradeSelected(),Is.True);
             _battle.SelectPad(2);Assert.That(_battle.TryBuildSelected(),Is.True);var second=_battle.SelectedTower;second.transform.position=new Vector3(15,-6);
-            Assert.That(second.SkillCooldownRemaining,Is.EqualTo(_battle.Settings.ArcherSkill.InitialCooldown));
+            Assert.That(second.NormalAttacksTowardSkill,Is.Zero);
             Assert.That(second.SkillCasts,Is.Zero);
             _battle.SelectPad(1);
             yield return Until(()=>!_tower.IsUsingSkill);
             yield return new WaitForSeconds(.28f);
             Assert.That(target.Health,Is.EqualTo(health-_battle.Settings.ArcherSkill.ReleaseTimes.Length*originalDamage),"Upgrading mid-cast must not change damage half way through a volley.");
-            Assert.That(second.SkillCooldownRemaining,Is.LessThan(_tower.SkillCooldownRemaining));
+            Assert.That(second.NormalShotsFired,Is.Zero);Assert.That(_tower.NormalShotsFired,Is.EqualTo(3));
             var status=UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Single(t=>t.name=="Archer skill status");
-            Assert.That(status.text,Does.Contain("Hồi"));
-            float cooldown=_tower.SkillCooldownRemaining;
+            Assert.That(status.text,Does.Contain("đòn thường"));
+            int charge=_tower.NormalAttacksTowardSkill;
             Assert.That(_battle.TrySellSelected(),Is.True);yield return null;
-            Assert.That(second,Is.Not.Null);Assert.That(second.SkillCooldownRemaining,Is.LessThan(cooldown));
+            Assert.That(second,Is.Not.Null);Assert.That(second.NormalAttacksTowardSkill,Is.Zero);
         }
     }
 }

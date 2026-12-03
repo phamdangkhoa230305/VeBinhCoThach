@@ -20,6 +20,16 @@ namespace VeBinhCoThach.Tests
   private IEnumerator Battle(){yield return SceneManager.LoadSceneAsync("ForestBattle");yield return null;var b=UnityEngine.Object.FindAnyObjectByType<BattleSession>();b.UseProgressStore(new Progress());b.Waves.enabled=false;yield return null;}
   private static Button Button(string name)=>GameObject.Find(name).GetComponent<Button>();
   private static T Control<T>(string name)where T:Component=>GameObject.Find(name).GetComponent<T>();
+  private static void SetOption(string name,bool value)
+  {
+   var toggle=Control<Toggle>(name);if(toggle.isOn==value)return;Canvas.ForceUpdateCanvases();
+   var track=(RectTransform)toggle.transform.Find("Switch track");
+   var pointer=new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current){button=UnityEngine.EventSystems.PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,track.TransformPoint(track.rect.center))};
+   var hits=new System.Collections.Generic.List<UnityEngine.EventSystems.RaycastResult>();UnityEngine.EventSystems.EventSystem.current.RaycastAll(pointer,hits);
+   Assert.That(hits.Count,Is.GreaterThan(0),name);
+   Assert.That(UnityEngine.EventSystems.ExecuteEvents.GetEventHandler<UnityEngine.EventSystems.IPointerClickHandler>(hits[0].gameObject),Is.EqualTo(toggle.gameObject),name);
+   UnityEngine.EventSystems.ExecuteEvents.Execute(toggle.gameObject,pointer,UnityEngine.EventSystems.ExecuteEvents.pointerClickHandler);Assert.That(toggle.isOn,Is.EqualTo(value),name);
+  }
   private static void Capture(string name){if(SystemInfo.graphicsDeviceType==UnityEngine.Rendering.GraphicsDeviceType.Null)return;Type.GetType("VeBinhCoThach.Editor.AudioSettingsSetup, VeBinhCoThach.Editor").GetMethod("CaptureCurrent").Invoke(null,new object[]{name});}
   [UnityTest]
   public IEnumerator EveryMapUsesItsSelectedTrackAndReturningToMenuRestoresTheMenuTrack()
@@ -58,11 +68,42 @@ namespace VeBinhCoThach.Tests
    var link=UnityEngine.Object.FindObjectsByType<VeBinhCoThach.Core.PanelLink>(FindObjectsSortMode.None).Single(p=>p.OpensAudioSettings);link.GetComponent<Button>().onClick.Invoke();yield return null;Assert.That(Audio.SettingsOpen,Is.True);
    Canvas.ForceUpdateCanvases();var slider=Control<Slider>("Master volume");var sr=(RectTransform)slider.transform;var point=sr.TransformPoint(new Vector3(sr.rect.xMin+sr.rect.width*.25f,sr.rect.center.y,0));var pointer=new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current){button=UnityEngine.EventSystems.PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,point)};slider.OnPointerDown(pointer);slider.OnPointerUp(pointer);Assert.That(Audio.Settings.master,Is.EqualTo(.25f).Within(.025f));
    Control<Slider>("Master volume").value=.62f;Control<Slider>("Music volume").value=.31f;Control<Slider>("Effects volume").value=.73f;Assert.That(Audio.Settings.master,Is.EqualTo(.62f));Assert.That(Audio.MusicGain,Is.EqualTo(.62f*.31f).Within(.001f));
-   int count=Audio.PlayedCount(SoundCue.FrostHit);Button("Preview effect").onClick.Invoke();Assert.That(Audio.PlayedCount(SoundCue.FrostHit),Is.EqualTo(count+1));
-   Capture("settings-menu");Button("Confirm audio settings").onClick.Invoke();Assert.That(Audio.SettingsOpen,Is.False);Assert.That(_store.Data.effects,Is.EqualTo(.73f));Assert.That(_store.Saves,Is.GreaterThan(0));GameAudio.ShowSettings();yield return null;Assert.That(Control<Slider>("Master volume").value,Is.EqualTo(.62f));
-   Control<Toggle>("Mute all").isOn=true;Assert.That(Audio.MusicGain,Is.Zero);Assert.That(Audio.EffectsGain,Is.Zero);Assert.That(Button("Preview effect").interactable,Is.False);Control<Toggle>("Mute all").isOn=false;Assert.That(Audio.Settings.master,Is.EqualTo(.62f));Button("Reset audio defaults").onClick.Invoke();Assert.That(Control<Slider>("Music volume").value,Is.EqualTo(.45f));
+   Capture("settings-menu");Button("Close audio settings").onClick.Invoke();Assert.That(Audio.SettingsOpen,Is.False);Assert.That(_store.Data.effects,Is.EqualTo(.73f));Assert.That(_store.Saves,Is.GreaterThan(0));GameAudio.ShowSettings();yield return null;Assert.That(Control<Slider>("Master volume").value,Is.EqualTo(.62f));
+   Control<Toggle>("Mute all").isOn=true;Assert.That(Audio.MusicGain,Is.Zero);Assert.That(Audio.EffectsGain,Is.Zero);Control<Toggle>("Mute all").isOn=false;Assert.That(Audio.Settings.master,Is.EqualTo(.62f));Button("Reset audio defaults").onClick.Invoke();Assert.That(Control<Slider>("Music volume").value,Is.EqualTo(.45f));
   }
   private static void AssertGearBelongsToActiveScene(){var buttons=UnityEngine.Object.FindObjectsByType<Button>(FindObjectsSortMode.None).Where(b=>b.name=="Open audio settings").ToArray();Assert.That(buttons.Length,Is.EqualTo(1));Assert.That(buttons[0].gameObject.scene,Is.EqualTo(SceneManager.GetActiveScene()));}
+  [UnityTest]public IEnumerator EverySettingsEntrySharesAllAudioControlsAndPersistsAcrossScenes()
+  {
+   var settings=Audio.Settings;settings.master=.62f;settings.music=.31f;settings.effects=.73f;Audio.ApplySettings(settings);
+   foreach(string scene in new[]{"MainMenu","LevelSelect","CastleHub","HeroSelect","ForestBattle","IceBattle","SwampBattle","FortressBattle"})
+   {
+    yield return SceneManager.LoadSceneAsync(scene);yield return null;yield return null;
+    var battle=UnityEngine.Object.FindAnyObjectByType<BattleSession>();if(battle!=null){battle.UseProgressStore(new Progress());battle.Waves.enabled=false;}
+    if(scene=="MainMenu")UnityEngine.Object.FindObjectsByType<VeBinhCoThach.Core.PanelLink>(FindObjectsSortMode.None).Single(p=>p.OpensAudioSettings).GetComponent<Button>().onClick.Invoke();
+    else Button("Open audio settings").onClick.Invoke();
+    yield return null;Canvas.ForceUpdateCanvases();Assert.That(Audio.SettingsOpen,Is.True,scene);
+    var panel=UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>();
+    Assert.That(panel.GetComponentsInChildren<Slider>().Length,Is.EqualTo(3),scene);Assert.That(panel.GetComponentsInChildren<Toggle>().Length,Is.EqualTo(3),scene);
+    Assert.That(Control<Slider>("Master volume").value,Is.EqualTo(.62f));Assert.That(Control<Slider>("Music volume").value,Is.EqualTo(.31f));Assert.That(Control<Slider>("Effects volume").value,Is.EqualTo(.73f));
+    SetOption("Enable music",false);Assert.That(Audio.MusicGain,Is.Zero);SetOption("Enable music",true);
+    SetOption("Enable effects",false);Assert.That(Audio.EffectsGain,Is.Zero);SetOption("Enable effects",true);
+    SetOption("Mute all",true);Assert.That(Audio.MusicGain,Is.Zero);Assert.That(Audio.EffectsGain,Is.Zero);SetOption("Mute all",false);
+    Assert.That(GameObject.Find("Quiet in background"),Is.Null);Assert.That(GameObject.Find("Preview effect"),Is.Null);
+    Button("Reset audio defaults").onClick.Invoke();Assert.That(Control<Slider>("Music volume").value,Is.EqualTo(.45f));Audio.ApplySettings(settings);
+    Assert.That(panel.GetComponentsInChildren<Text>().Any(t=>t.text=="Xong"),Is.False);
+    if(battle!=null)Assert.That(Button("Confirm audio settings").GetComponentInChildren<Text>().text,Is.EqualTo("Chơi tiếp"));else Assert.That(GameObject.Find("Confirm audio settings"),Is.Null);
+    Assert.That(GameObject.Find("Leave battle")!=null,Is.EqualTo(battle!=null));if(battle!=null)Assert.That(battle.Paused,Is.True);
+    foreach(var label in panel.GetComponentsInChildren<Text>())Assert.That(label.preferredHeight,Is.LessThanOrEqualTo(label.rectTransform.rect.height+1),scene+": "+label.text);
+    if((scene=="MainMenu"||scene=="ForestBattle")&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
+    {
+     string name="unified-settings-"+scene;Type.GetType("VeBinhCoThach.Editor.SelectedRuntimeUpdate, VeBinhCoThach.Editor").GetMethod("CaptureCurrent").Invoke(null,new object[]{name});
+     string root=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../.."));string destination=System.IO.Path.Combine(root,"evidence/SimplifiedSettings-2026-12-03");System.IO.Directory.CreateDirectory(destination);
+     System.IO.File.Copy(System.IO.Path.Combine(root,"evidence/RuntimeUpdate-2026-11-11",name+".png"),System.IO.Path.Combine(destination,name+".png"),true);
+    }
+    Button("Close audio settings").onClick.Invoke();Assert.That(Audio.SettingsOpen,Is.False);Assert.That(_store.Data.master,Is.EqualTo(.62f));Assert.That(_store.Data.music,Is.EqualTo(.31f));Assert.That(_store.Data.effects,Is.EqualTo(.73f));
+    if(battle!=null)Assert.That(battle.Paused,Is.False);
+   }
+  }
   [UnityTest]public IEnumerator MenuScenesShareOneMusicInstanceAndBattleCrossfadesWithoutPitchChanges()
   {var instance=Audio;GameAudio.ShowSettings();UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>().Close();int changes=Audio.MusicTransitions;yield return SceneManager.LoadSceneAsync("LevelSelect");yield return null;yield return null;AssertGearBelongsToActiveScene();yield return SceneManager.LoadSceneAsync("HeroSelect");yield return null;yield return null;AssertGearBelongsToActiveScene();Capture("settings-entry-roster");Assert.That(Audio,Is.SameAs(instance));Assert.That(Audio.MusicTransitions,Is.EqualTo(changes));yield return Battle();Assert.That(Audio.CurrentMusic,Is.EqualTo(Audio.Catalog.MusicForLevel(1)));Assert.That(Audio.MusicTransitions,Is.EqualTo(changes+1));var b=UnityEngine.Object.FindAnyObjectByType<BattleSession>();b.ToggleSpeed();yield return null;Assert.That(Audio.GetComponentsInChildren<AudioSource>().All(s=>s.pitch==1),Is.True);Assert.That(UnityEngine.Object.FindObjectsByType<GameAudio>(FindObjectsSortMode.None).Length,Is.EqualTo(1));}
   [UnityTest]public IEnumerator BattleSettingsPauseAndRestoreExactSpeedWhilePreviouslyPausedStaysPaused()

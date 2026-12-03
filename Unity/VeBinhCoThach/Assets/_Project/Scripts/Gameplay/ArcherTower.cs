@@ -12,7 +12,7 @@ namespace VeBinhCoThach.Gameplay
         private EnemyAgent _target;
         private int _targetVersion, _nextSkillShot, _actionDamage;
         private float _clock, _period, _facing=1, _actionRange, _animationSpeed=1;
-        private float _skillCooldown, _skillDuration, _skillClipLength;
+        private float _skillDuration, _skillClipLength;
         private static readonly int SkillState=Animator.StringToHash("skill");
         private bool _released;
         private ActionKind _action;
@@ -20,7 +20,7 @@ namespace VeBinhCoThach.Gameplay
         public override int SkillShotsFired { get; protected set; }
         public override int NormalShotsFired { get; protected set; }
         public override bool IsUsingSkill => _action==ActionKind.Skill;
-        public override float SkillCooldownRemaining => _skillCooldown;
+        public override float SkillCooldownRemaining => 0;
         public override float SkillDuration => _skillDuration;
         public override float SkillElapsed => IsUsingSkill ? _clock : 0;
         public override Vector3 Muzzle => _view.UsesSelectedAnimation?_view.Emitter:transform.position+new Vector3(.72f*_facing,1);
@@ -31,7 +31,7 @@ namespace VeBinhCoThach.Gameplay
         public override void Initialize(BattleSession battle,int pad)
         {
             _battle=battle; InitializeBase(battle,pad);
-            _clock=0; _action=ActionKind.None; _skillCooldown=Skill.InitialCooldown;_presentation.ResetPose();
+            _clock=0; _action=ActionKind.None;_presentation.ResetPose();
             _skillDuration=0;
             foreach(float duration in Skill.Animation.Durations) _skillDuration+=duration;
             _skillClipLength=_skillDuration;
@@ -51,7 +51,6 @@ namespace VeBinhCoThach.Gameplay
                     FinishAction();
                 return;
             }
-            if(!IsUsingSkill) _skillCooldown=Mathf.Max(0,_skillCooldown-Time.deltaTime);
             if(_action==ActionKind.None)
             {
                 var target=_battle.FindTarget(transform.position,Stats.Range);
@@ -59,8 +58,9 @@ namespace VeBinhCoThach.Gameplay
                 _target=target; _targetVersion=target.SpawnVersion;
                 _facing=target.transform.position.x<transform.position.x?-1:1;
                 _view.Face(_facing); _clock=0; _actionRange=Stats.Range;
-                if(_skillCooldown<=0)
+                if(SkillReady)
                 {
+                    ConsumeSkillCharge();
                     _action=ActionKind.Skill; GameAudio.Play(SoundCue.ArcherSkill);SkillCasts++; _nextSkillShot=0;
                     _period=_skillDuration; _animationSpeed=1;
                     _actionDamage=Mathf.Max(1,Mathf.RoundToInt(Stats.Damage*Skill.DamageMultiplier));
@@ -101,6 +101,7 @@ namespace VeBinhCoThach.Gameplay
                 {
                     _battle.FireArrow(this,_target,_actionDamage,_facing);
                     NormalShotsFired++;
+                    RecordNormalAttack();
                 }
             }
             if(_clock>=_period) FinishAction();
@@ -111,7 +112,6 @@ namespace VeBinhCoThach.Gameplay
         private void FinishAction()
         {
             bool wasSkill=IsUsingSkill;
-            if(wasSkill) _skillCooldown=Skill.Cooldown;
             _action=ActionKind.None; _target=null; _animationSpeed=1; _presentation.ResetPose();_view.Play("idle",1,true);
             if(wasSkill)_battle.NotifyChanged();
         }

@@ -42,7 +42,7 @@ namespace VeBinhCoThach.Tests
     if(bossSeen&&boss!=null&&!boss.Alive&&boss.SpawnVersion==bossVersion&&boss.Health==0)bossKilled=true;
     if(Time.time>=next){next=Time.time+.35f;
      if(wave!=battle.Waves.WaveNumber){wave=battle.Waves.WaveNumber;trace+=" | w"+wave+" hp"+battle.CastleHealth+" gold"+battle.Wallet.Gold;}
-     foreach(int pad in order){battle.SelectPad(pad);if(battle.SelectedTower!=null)continue;var kind=fire.Contains(pad)?DefenderKind.Fire:frost.Contains(pad)?DefenderKind.Frost:lightning.Contains(pad)?DefenderKind.Lightning:DefenderKind.Archer;Assert.That(battle.ChooseDefender(kind),Is.True);if(battle.Wallet.Gold>=battle.Price(kind))Assert.That(battle.TryBuildSelected(),Is.True);else break;}
+     foreach(int pad in order){battle.SelectPad(pad);if(battle.TowerAt(pad)!=null)continue;var kind=fire.Contains(pad)?DefenderKind.Fire:frost.Contains(pad)?DefenderKind.Frost:lightning.Contains(pad)?DefenderKind.Lightning:DefenderKind.Archer;Assert.That(battle.ChooseDefender(kind),Is.True);if(battle.Wallet.Gold>=battle.Price(kind))Assert.That(battle.TryBuildSelected(),Is.True);else break;}
      if(battle.GetComponentsInChildren<DefenderTower>().Length==order.Length)
       foreach(int pad in fire.Concat(lightning).Concat(frost).Concat(order.Except(fire.Concat(lightning).Concat(frost)))){battle.SelectPad(pad);var t=battle.SelectedTower;if(t.Tier>=t.Tiers.Length-1)continue;if(battle.Wallet.Gold>=t.Stats.UpgradeCost)Assert.That(battle.TryUpgradeSelected(),Is.True);else break;}
      if(battle.Phase==BattlePhase.Preparation)battle.StartNextWave();

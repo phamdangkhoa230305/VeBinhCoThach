@@ -14,6 +14,7 @@ namespace VeBinhCoThach.Gameplay
         [SerializeField] private BattleHud _hud;
         [SerializeField] private BattleSelection _selection;
         private DefenderTower[] _towers;
+        private int _inspectedPad=-1;
         private int _loadoutMask=15;
         public int LoadoutMask=>_loadoutMask;
         private CampaignProgress _loadedProgress;
@@ -40,7 +41,7 @@ namespace VeBinhCoThach.Gameplay
         public string SaveError { get; private set; }
         public bool CanSimulate=>Phase==BattlePhase.Fighting && !Paused;
         public bool CanManage=>(Phase==BattlePhase.Preparation || Phase==BattlePhase.Fighting) && !Paused;
-        public DefenderTower SelectedTower=>_towers!=null && SelectedPad>=0?_towers[SelectedPad]:null;
+        public DefenderTower SelectedTower=>TowerAt(_inspectedPad);
         public void Configure(BattleSettings settings,BattleSpawner spawner,WaveDirector waves,BattleHud hud,BattleSelection selection)
         { _settings=settings;_spawner=spawner;_waves=waves;_hud=hud;_selection=selection; }
         public void UseProgressStore(ICampaignStore store)
@@ -73,11 +74,11 @@ namespace VeBinhCoThach.Gameplay
             if(Wallet.Gold<Price(kind)){GameAudio.Play(SoundCue.UiDeny);SetMessage("Chưa đủ vàng để đặt "+DefenderRoster.Name(kind)+".");return false;}
             SelectedKind=kind;SelectedPad=-1;PlacementArmed=true;NotifyChanged();return true;
         }
-        public void CancelPlacement(){if(!PlacementArmed)return;PlacementArmed=false;SelectedPad=-1;NotifyChanged();}
+        public void CancelPlacement(){if(!PlacementArmed)return;PlacementArmed=false;SelectedPad=_inspectedPad;NotifyChanged();}
         public DefenderTower TowerAt(int index)=>_towers!=null&&index>=0&&index<_towers.Length?_towers[index]:null;
         public void PreviewPlacementPad(int index)
-        {if(PlacementArmed&&CanManage&&TowerAt(index)==null&&index>=0&&index<_towers.Length)_selection.Show(LevelDefinition.MapToWorld(_settings.Level.Pads[index]),PreviewStats.Range);}
-        public void ClearPlacementPreview(){if(PlacementArmed)_selection.Show(null,0);}
+        {if(PlacementArmed&&CanManage&&TowerAt(index)==null&&index>=0&&index<_towers.Length)_selection.Show(LevelDefinition.MapToWorld(_settings.Level.Pads[index]),Tiers(SelectedKind)[0].Range);}
+        public void ClearPlacementPreview(){if(PlacementArmed)RefreshSelection();}
         private void Start()
         {
             Application.targetFrameRate=60;
@@ -95,20 +96,24 @@ namespace VeBinhCoThach.Gameplay
         public void SelectPad(int index)
         {
             if(!CanManage || index<0 || index>=_towers.Length) return;
-            if(PlacementArmed&&_towers[index]!=null){SetMessage("Bệ này đã có quân.");return;}
+            if(_towers[index]!=null)
+            {
+                PlacementArmed=false;SelectedPad=_inspectedPad=index;
+                SetMessage(SelectedTower.DisplayName+" tự chọn quái gần thành nhất trong tầm.");return;
+            }
             SelectedPad=index;
-            if(PlacementArmed){if(TryBuildSelected()){SelectedPad=-1;NotifyChanged();}return;}
-            Message=_towers[index]==null?"Bệ trống — chọn loại quân rồi đặt để bảo vệ tuyến đường.":SelectedTower.DisplayName+" tự chọn quái gần thành nhất trong tầm.";
+            if(PlacementArmed){TryBuildSelected();return;}
+            Message="Bệ trống — chọn loại quân rồi đặt để bảo vệ tuyến đường.";
             NotifyChanged();
         }
         public bool TryBuildSelected()
         {
-            if(!CanManage || SelectedPad<0 || SelectedTower!=null || !CanDeploy(SelectedKind)) return false;
+            if(!CanManage || SelectedPad<0 || TowerAt(SelectedPad)!=null || !CanDeploy(SelectedKind)) return false;
             if(!Wallet.TrySpend(Price(SelectedKind))) { GameAudio.Play(SoundCue.UiDeny);SetMessage("Chưa đủ vàng để đặt quân.");return false; }
             DefenderTower prefab=_settings.SelectedDefenderPrefabs!=null && (int)SelectedKind<_settings.SelectedDefenderPrefabs.Length
                 ? _settings.SelectedDefenderPrefabs[(int)SelectedKind] : SelectedKind==DefenderKind.Archer?(DefenderTower)_settings.ArcherPrefab:_settings.CannonPrefab;
             var tower=Instantiate(prefab,LevelDefinition.MapToWorld(_settings.Level.Pads[SelectedPad]),Quaternion.identity,_towerRoot);
-            tower.Initialize(this,SelectedPad);_towers[SelectedPad]=tower;
+            tower.Initialize(this,SelectedPad);_towers[SelectedPad]=tower;_inspectedPad=SelectedPad;
             PlacementArmed=false;
             GameAudio.Play(SoundCue.Build);SetMessage("Đã đặt "+tower.DisplayName+". Các đợt quái sẽ tự xuất hiện.");return true;
         }
@@ -123,7 +128,10 @@ namespace VeBinhCoThach.Gameplay
         {
             if(!CanManage || SelectedTower==null) return false;
             int refund=SelectedSellValue; var tower=SelectedTower;
-            _towers[SelectedPad]=null; Destroy(tower.gameObject);Wallet.Credit(refund);
+            _towers[tower.PadIndex]=null;Destroy(tower.gameObject);Wallet.Credit(refund);
+            _inspectedPad=-1;
+            for(int i=0;i<_towers.Length;i++)if(_towers[i]!=null){_inspectedPad=i;break;}
+            SelectedPad=_inspectedPad;PlacementArmed=false;
             GameAudio.Play(SoundCue.Sell);SetMessage("Đã bán quân, nhận lại "+refund+" vàng.");return true;
         }
         public void StartNextWave()
@@ -176,8 +184,15 @@ namespace VeBinhCoThach.Gameplay
         public void SetMessage(string message) { Message=message;NotifyChanged(); }
         public void NotifyChanged()
         {
-            if(_towers!=null)_selection.Show(SelectedPad<0?null:(Vector3?)LevelDefinition.MapToWorld(_settings.Level.Pads[SelectedPad]),PreviewStats.Range);
+            RefreshSelection();
             Changed?.Invoke();
+        }
+        private void RefreshSelection()
+        {
+            if(_towers==null)return;
+            var inspected=SelectedTower;
+            int pad=inspected!=null?inspected.PadIndex:SelectedPad;
+            _selection.Show(pad<0?null:(Vector3?)LevelDefinition.MapToWorld(_settings.Level.Pads[pad]),inspected!=null?inspected.Stats.Range:Tiers(SelectedKind)[0].Range);
         }
         public void Retry() { Time.timeScale=1;SceneManager.LoadScene(CampaignRules.SceneName(_settings.CampaignLevel)); }
         public bool ContinueCampaign()

@@ -96,7 +96,7 @@ namespace VeBinhCoThach.Tests
                     for(int i=0;i<order.Length;i++)
                     {
                         _battle.SelectPad(order[i]);
-                        if(_battle.SelectedTower==null && _battle.Wallet.Gold>=90)_battle.TryBuildSelected();
+                        if(_battle.TowerAt(order[i])==null && _battle.Wallet.Gold>=90)_battle.TryBuildSelected();
                     }
                     for(int i=0;i<order.Length;i++)
                     {_battle.SelectPad(order[i]);if(_battle.SelectedTower!=null)_battle.TryUpgradeSelected();}

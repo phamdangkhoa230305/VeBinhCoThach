@@ -23,6 +23,14 @@ namespace VeBinhCoThach.Tests
             yield return SceneManager.LoadSceneAsync("MainMenu"); yield return null;
         }
         private static void Click(string name) => GameObject.Find(name).GetComponent<Button>().onClick.Invoke();
+        private static void ClickPointer(string name)
+        {
+            Canvas.ForceUpdateCanvases();var button=GameObject.Find(name).GetComponent<Button>();var rect=(RectTransform)button.transform;
+            var pointer=new PointerEventData(EventSystem.current){button=PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(rect.rect.center))};
+            var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(pointer,hits);Assert.That(hits.Count,Is.GreaterThan(0),name);
+            Assert.That(ExecuteEvents.GetEventHandler<IPointerClickHandler>(hits[0].gameObject),Is.EqualTo(button.gameObject),name);
+            ExecuteEvents.Execute(button.gameObject,pointer,ExecuteEvents.pointerClickHandler);
+        }
         private static void Capture(string name)
         {
             if (SystemInfo.graphicsDeviceType == UnityEngine.Rendering.GraphicsDeviceType.Null) return;
@@ -108,13 +116,20 @@ namespace VeBinhCoThach.Tests
             Click("Thoát"); yield return null;
             Assert.That(panels.ExitVisible, Is.True);
             Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Cancel game exit"));
+            Canvas.ForceUpdateCanvases();
+            foreach(var text in GameObject.Find("Exit card").GetComponentsInChildren<Text>())
+            {
+                Assert.That(text.preferredHeight,Is.LessThanOrEqualTo(text.rectTransform.rect.height+1),text.name);
+                text.font.RequestCharactersInTexture(text.text,text.fontSize,text.fontStyle);
+                foreach(char character in text.text)if(char.IsLetterOrDigit(character))Assert.That(text.font.HasCharacter(character),Is.True,"Missing glyph: "+character);
+            }
             Capture("unity-exit-confirmation");
-            Click("Cancel game exit");
+            ClickPointer("Cancel game exit");
             Assert.That(panels.ExitVisible, Is.False);
             Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Thoát"));
             Assert.That(quits, Is.Zero);
             Click("Thoát");
-            Click("Confirm game exit");
+            ClickPointer("Confirm game exit");
             panels.ConfirmExit();
             Assert.That(quits, Is.EqualTo(1));
             Assert.That(panels.QuitRequested, Is.True);

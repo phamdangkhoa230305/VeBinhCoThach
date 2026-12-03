@@ -141,7 +141,7 @@ namespace VeBinhCoThach.Tests
             yield return Until(()=>!tower.IsUsingSkill);yield return new WaitForSeconds(.2f);
             Assert.That(target.Health,Is.EqualTo(health-88));Assert.That(tower.NormalShotsFired,Is.EqualTo(normal));
             Assert.That(tower.SkillCasts,Is.EqualTo(1));Assert.That(tower.SkillShotsFired,Is.EqualTo(1));
-            Assert.That(tower.SkillCooldownRemaining,Is.GreaterThan(13));
+            Assert.That(tower.NormalAttacksTowardSkill,Is.Zero);
             var label=UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Single(t=>t.name=="Archer skill status");
             Assert.That(label.text,Does.Contain("Hỏa Tâm Bộc Phá"));
         }
