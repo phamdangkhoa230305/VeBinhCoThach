@@ -16,6 +16,7 @@ namespace VeBinhCoThach.Audio
         [SerializeField] private AudioClip[] _campaignBattleMusic;
         public SoundDefinition[] Effects;
         public Font InterfaceFont;
+        public Font HeadingFont;
 
         public AudioClip MusicForLevel(int level)
         {

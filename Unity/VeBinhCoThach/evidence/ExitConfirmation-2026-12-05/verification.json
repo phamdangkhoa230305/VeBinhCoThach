@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Cancel returns to audio settings and keeps battle paused",
+    "Confirm returns to LevelSelect",
+    "Shared audio controls across all screens"
+  ],
+  "capture": "in-game.png",
+  "passed": 2,
+  "date": "2026-12-05",
+  "mode": "PlayMode",
+  "failed": 0,
+  "console_errors": 0,
+  "design": "Royal crest, gold title ribbon, no description, Huy and Xac nhan",
+  "job_id": "e0e70fd80a624bc7b3436d73c623d084"
+}

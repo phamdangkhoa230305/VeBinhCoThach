@@ -19,12 +19,17 @@ namespace VeBinhCoThach.Gameplay
 
             const int width = 480;
             int height = Mathf.RoundToInt((float)source.height * width / source.width);
-            _backdrop = new RenderTexture(width, height, 0, RenderTextureFormat.ARGB32)
+            if (_backdrop == null || _backdrop.height != height)
             {
-                name = "Soft campaign backdrop",
-                filterMode = FilterMode.Bilinear,
-                wrapMode = TextureWrapMode.Clamp
-            };
+                if (_backdrop != null)
+                    UnityEngine.Object.Destroy(_backdrop);
+                _backdrop = new RenderTexture(width, height, 0, RenderTextureFormat.ARGB32)
+                {
+                    name = "Soft campaign backdrop",
+                    filterMode = FilterMode.Bilinear,
+                    wrapMode = TextureWrapMode.Clamp
+                };
+            }
             var material = new Material(shader);
             Graphics.Blit(source, _backdrop, material);
             UnityEngine.Object.Destroy(material);

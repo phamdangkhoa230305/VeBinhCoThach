@@ -1,0 +1,17 @@
+{
+  "failed": 0,
+  "passed": 4,
+  "design": "Approved royal chronicle, text left and region map right",
+  "job_id": "14ae5ff7ec6f43129092bfffca12f386",
+  "mode": "PlayMode",
+  "date": "2026-12-05",
+  "console_errors": 0,
+  "checks": [
+    "All four chapters readable with original content",
+    "Arabic chapter numbers in header, tabs and footer",
+    "No visible back button",
+    "Final chapter action labeled Thoat closes story and restores menu focus",
+    "Story reader does not change campaign progress",
+    "Overlay blocks menu clicks"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Restarted Play Mode before checking to clear an audio domain-reload error",
+  "project": "D:/CNM/Unity/VeBinhCoThach",
+  "checks": [
+    "Both mission dividers 2x52, alpha 0.8",
+    "Resume and Leave buttons have no Action icon, labels MiddleCenter",
+    "Resume closes settings and unpauses battle",
+    "Leave shows confirmation and returns to campaign"
+  ],
+  "method": "Live Unity MCP",
+  "date": "2026-12-04"
+}

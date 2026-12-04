@@ -14,6 +14,8 @@ namespace VeBinhCoThach.Audio
         private BattleSession _battle;private bool _pausedByPanel,_open;private GameObject _previousFocus;
         private RectTransform _controls;private BattleHudShape _bevel;private GameObject _exitConfirmation;
         private Button _resume,_leave;
+        private RectTransform _confirmationCard;
+        private Button _cancelExit;
         private readonly System.Collections.Generic.List<OptionView> _options=new();
         private sealed class OptionView
         {
@@ -48,7 +50,7 @@ namespace VeBinhCoThach.Audio
         }
         private void Build()
         {
-            var canvas=gameObject.AddComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceOverlay;canvas.sortingOrder=30000;
+            var canvas=gameObject.AddComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceOverlay;canvas.sortingLayerName="Effects";canvas.sortingOrder=30000;
             var scaler=gameObject.AddComponent<CanvasScaler>();scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;scaler.referenceResolution=new Vector2(1600,900);scaler.screenMatchMode=CanvasScaler.ScreenMatchMode.Expand;gameObject.AddComponent<GraphicRaycaster>();
             var root=(RectTransform)transform;root.anchorMin=Vector2.zero;root.anchorMax=Vector2.one;root.offsetMin=root.offsetMax=Vector2.zero;
             var content=Box(transform,"Settings modal",0,0,1600,900,new Color(.01f,.04f,.055f,.95f));content.raycastTarget=true;content.rectTransform.anchorMin=Vector2.zero;content.rectTransform.anchorMax=Vector2.one;content.rectTransform.offsetMin=content.rectTransform.offsetMax=Vector2.zero;_content=content.gameObject;
@@ -77,13 +79,34 @@ namespace VeBinhCoThach.Audio
             _muteToggle=Option("Mute all","Tắt toàn bộ âm thanh",34,438,v=>Change(s=>s.muted=v));
             BattleButton(_controls,"Reset audio defaults","Mặc định",390,438,336,56,()=>_audio.RestoreDefaults());
             _status=Label(_controls,"Settings status","",34,506,692,26,16,Muted,TextAnchor.MiddleCenter);
-            _leave=BattleButton(_card,"Leave battle","Thoát trận",34,724,692,60,()=>_exitConfirmation.SetActive(true));
-            var confirm=BattleCommandHud.Plate(_card,"Confirm leaving battle",new Rect(0,0,760,808));confirm.Radius=18;confirm.color=new Color(.09f,.18f,.21f);confirm.raycastTarget=true;_exitConfirmation=confirm.gameObject;
-            Label(confirm.transform,"Exit title","Thoát trận?",34,220,692,48,30,Cream,TextAnchor.MiddleCenter);
-            Label(confirm.transform,"Exit explanation","Trở về màn chọn ải và kết thúc trận hiện tại?",48,286,664,82,20,Cream,TextAnchor.MiddleCenter);
-            BattleButton(confirm.transform,"Stay in battle","Ở lại",34,425,336,60,()=>_exitConfirmation.SetActive(false),true);
-            BattleButton(confirm.transform,"Confirm leave battle","Thoát trận",390,425,336,60,LeaveBattle);
+            _leave=BattleButton(_card,"Leave battle","Thoát trận",34,724,692,60,()=>ShowExitConfirmation(true));
+            BuildExitConfirmation();
+        }
+        private void BuildExitConfirmation()
+        {
+            var overlay=Box(_safe,"Confirm leaving battle",0,0,1600,900,Color.clear);
+            overlay.raycastTarget=true;
+            overlay.rectTransform.anchorMin=Vector2.zero;
+            overlay.rectTransform.anchorMax=Vector2.one;
+            overlay.rectTransform.offsetMin=overlay.rectTransform.offsetMax=Vector2.zero;
+            _exitConfirmation=overlay.gameObject;
+
+            var frame=BattleCommandHud.Plate(overlay.transform,"Exit confirmation card",new Rect(0,0,600,292));
+            _confirmationCard=frame.rectTransform;
+            _confirmationCard.anchorMin=_confirmationCard.anchorMax=_confirmationCard.pivot=new Vector2(.5f,.5f);
+            _confirmationCard.anchoredPosition=Vector2.zero;
+            RoyalDialogFrame.Decorate(frame,"Battle exit","Thoát trận?",
+                _audio.Catalog.HeadingFont!=null?_audio.Catalog.HeadingFont:_audio.Catalog.InterfaceFont,40);
+
+            _cancelExit=BattleButton(frame.transform,"Stay in battle","Hủy",34,204,257,60,()=>ShowExitConfirmation(false),true);
+            BattleButton(frame.transform,"Confirm leave battle","Xác nhận",309,204,257,60,LeaveBattle);
             _exitConfirmation.SetActive(false);
+        }
+        private void ShowExitConfirmation(bool visible)
+        {
+            _card.gameObject.SetActive(!visible);
+            _exitConfirmation.SetActive(visible);
+            if(visible)_cancelExit.Select();else _leave.Select();
         }
         private Slider VolumeRow(string name,string title,float y,Action<float> changed,out Text value)
         {
@@ -109,12 +132,6 @@ namespace VeBinhCoThach.Audio
             var button=plate.gameObject.AddComponent<Button>();button.targetGraphic=plate;button.onClick.AddListener(()=>action());
             var label=Label(plate.transform,"Label",text,6,2,w-12,h-4,primary?24:22,primary?new Color(.12f,.23f,.27f):Cream,TextAnchor.MiddleCenter);label.fontStyle=FontStyle.Normal;
             if(primary){var brackets=BattleCommandHud.Icon(plate.transform,"Inset brackets",new Rect(4,3,w-8,h-6),BattleHudShape.Shape.ButtonBrackets);brackets.color=new Color(.5f,.42f,.26f,.48f);brackets.Stroke=1;}
-            if(name=="Resume battle"||name=="Leave battle")
-            {
-                float labelWidth=label.preferredWidth,groupWidth=labelWidth+37,left=(w-groupWidth)*.5f;
-                var icon=BattleCommandHud.Icon(plate.transform,"Action icon",new Rect(left,(h-25)*.5f,25,25),primary?BattleHudShape.Shape.Play:BattleHudShape.Shape.Exit);icon.color=primary?new Color(.12f,.23f,.27f):Gold;icon.Stroke=1.7f;
-                var r=(RectTransform)label.transform;r.anchoredPosition=new Vector2(left+37,-2);r.sizeDelta=new Vector2(labelWidth+1,h-4);label.alignment=TextAnchor.MiddleLeft;
-            }
             plate.gameObject.AddComponent<UiAudioFeedback>();return button;
         }
         private void LeaveBattle(){var battle=_battle;Close(false);if(battle!=null)battle.BackToMap();}
@@ -127,7 +144,7 @@ namespace VeBinhCoThach.Audio
             _bevel.rectTransform.sizeDelta=new Vector2(748,height-12);_bevel.SetVerticesDirty();_controls.anchoredPosition=new Vector2(0,inBattle?-164:-88);
             _resume.gameObject.SetActive(inBattle);_card.Find("Resume battle shadow").gameObject.SetActive(inBattle);
             _leave.gameObject.SetActive(inBattle);_resume.name=inBattle?"Confirm audio settings":"Resume battle";
-            _fit=Vector2.zero;_exitConfirmation.SetActive(false);
+            _fit=Vector2.zero;ShowExitConfirmation(false);
             _content.GetComponent<Image>().color=new Color(.01f,.04f,.055f,_battle==null?.95f:.69f);
             if(_pausedByPanel)_battle.TogglePause();_previousFocus=EventSystem.current==null?null:EventSystem.current.currentSelectedGameObject;_content.SetActive(true);_audio.Changed+=Refresh;Refresh();if(_battle!=null)_resume.Select();else _close.Select();
         }
@@ -148,8 +165,13 @@ namespace VeBinhCoThach.Audio
         }
         private void Update()
         {
-            if(!_open)return;var size=_safe.rect.size;if(size!=_fit){_fit=size;_card.localScale=Vector3.one*Mathf.Min(1,Mathf.Min(size.x/820,size.y/(_card.sizeDelta.y+50)));}
-            if(Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame){if(_exitConfirmation.activeSelf)_exitConfirmation.SetActive(false);else Close();}
+            if(!_open)return;var size=_safe.rect.size;if(size!=_fit)
+            {
+                _fit=size;
+                _card.localScale=Vector3.one*Mathf.Min(1,Mathf.Min(size.x/820,size.y/(_card.sizeDelta.y+50)));
+                _confirmationCard.localScale=Vector3.one*Mathf.Min(1,Mathf.Min(size.x/660,size.y/410));
+            }
+            if(Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame){if(_exitConfirmation.activeSelf)ShowExitConfirmation(false);else Close();}
         }
         private void OnDestroy(){if(_audio!=null)_audio.Changed-=Refresh;}
     }

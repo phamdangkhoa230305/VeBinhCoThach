@@ -6,6 +6,7 @@ namespace VeBinhCoThach.Gameplay
     public sealed class BattleDockAssets : ScriptableObject
     {
         public Font InterfaceFont;
+        public Font HeadingFont;
         public Sprite HeroPlate,GoldPlate,SpellWheel,ActivateDisc,DrawingPlate,DrawingGrid;
         public Sprite[] Portraits,SelectedPortraits;
     }

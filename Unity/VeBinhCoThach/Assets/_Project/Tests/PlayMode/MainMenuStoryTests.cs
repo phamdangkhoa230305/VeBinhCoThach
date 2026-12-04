@@ -89,8 +89,14 @@ namespace VeBinhCoThach.Tests
             Assert.That(panels.ExitVisible, Is.False);
             for (int i = 0; i < 4; i++)
             {
-                Click("Read story chapter " + i); yield return null;
+                ClickPointer("Read story chapter " + i); yield return null;
                 Assert.That(panels.CurrentChapter, Is.EqualTo(i));
+                Canvas.ForceUpdateCanvases();
+                Assert.That(GameObject.Find("Story chapter kicker").GetComponent<Text>().text, Does.StartWith("CHƯƠNG "+(i+1).ToString("00")+" ·"));
+                Assert.That(GameObject.Find("Story chapter counter").GetComponent<Text>().text, Is.EqualTo("Chương "+(i+1).ToString("00")+" / 04"));
+                Assert.That(GameObject.Find("Read story chapter "+i).transform.Find("Chapter number").GetComponent<Text>().text,Is.EqualTo((i+1).ToString("00")));
+                foreach(var text in GameObject.Find("Story reader").GetComponentsInChildren<Text>())
+                    Assert.That(text.preferredHeight,Is.LessThanOrEqualTo(text.rectTransform.rect.height+1),"Chapter "+(i+1)+": "+text.name);
                 Assert.That(GameObject.Find("Story body").GetComponent<Text>().text, Does.Contain(i == 3 ? "Xà Vương" : i == 2 ? "Băng Lam" : i == 1 ? "Lửa" : "Cung thủ Gió"));
                 Assert.That(GameObject.Find("Story map").GetComponent<Image>().sprite, Is.Not.Null);
                 Capture("unity-story-chapter-" + (i + 1));
@@ -101,7 +107,14 @@ namespace VeBinhCoThach.Tests
             Assert.That(EventSystem.current.currentSelectedGameObject.name, Is.EqualTo("Cốt truyện"));
             Click("Cốt truyện");
             Assert.That(panels.CurrentChapter, Is.Zero);
-            Click("Close story reader");
+            Assert.That(GameObject.Find("Close story reader"),Is.Null);
+            for(int i=0;i<4;i++)
+            {
+                Assert.That(GameObject.Find("Next story chapter").GetComponentInChildren<Text>().text,Is.EqualTo(i==3?"Thoát":"Chương tiếp"));
+                ClickPointer("Next story chapter");yield return null;
+            }
+            Assert.That(panels.StoryVisible,Is.False);
+            Assert.That(panels.QuitRequested,Is.False);
             Assert.That(CampaignLoadout.ConfirmedLevel, Is.Zero);
             Assert.That(JsonUtility.ToJson(progress.Load()), Is.EqualTo(before));
         }

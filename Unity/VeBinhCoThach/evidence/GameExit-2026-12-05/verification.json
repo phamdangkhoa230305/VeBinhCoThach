@@ -1,0 +1,15 @@
+{
+  "job_id": "dbf04737efb940b99e4d2db2237c574a",
+  "failed": 0,
+  "capture": "in-game.png",
+  "design": "Same royal crest and gold ribbon as battle exit, no action icon, Huy and Xac nhan",
+  "checks": [
+    "Cancel closes dialog and restores menu focus",
+    "Confirm requests native quit once using test handler",
+    "Overlay blocks menu clicks",
+    "Vietnamese text fits"
+  ],
+  "date": "2026-12-05",
+  "passed": 2,
+  "mode": "PlayMode"
+}

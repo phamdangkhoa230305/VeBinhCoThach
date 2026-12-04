@@ -1,0 +1,14 @@
+{
+  "mode": "PlayMode",
+  "checks": [
+    "Only unlocked heroes shown for progress levels 1 through 4",
+    "Locked heroes rejected by selection model",
+    "Choose and remove restore the unlocked waiting list",
+    "Chosen loadout reaches combat and survives retry"
+  ],
+  "console_errors": 0,
+  "date": "2026-12-05",
+  "job_id": "ae17267aebe4442bbd415d8540c6b53e",
+  "failed": 0,
+  "passed": 3
+}

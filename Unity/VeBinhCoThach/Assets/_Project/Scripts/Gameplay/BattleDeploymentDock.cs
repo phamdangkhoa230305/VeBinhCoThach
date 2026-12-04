@@ -106,11 +106,11 @@ namespace VeBinhCoThach.Gameplay
                 root.gameObject.SetActive(false);
             }
         }
-        private void RefreshRanks()
+        private void RefreshRanks(bool visible)
         {
             for(int i=0;i<_rankBadges.Length;i++)
             {
-                var tower=_battle.TowerAt(i);_rankBadges[i].gameObject.SetActive(tower!=null);
+                var tower=_battle.TowerAt(i);_rankBadges[i].gameObject.SetActive(tower!=null&&visible);
                 if(tower==null){_rankTiers[i]=0;_rankTimes[i]=0;continue;}
                 int tier=tower.Tier+1;if(_rankTiers[i]>0&&tier>_rankTiers[i])_rankTimes[i]=.8f;
                 _rankTiers[i]=tier;_rankStars[i].SetStars(tier);
@@ -196,7 +196,7 @@ namespace VeBinhCoThach.Gameplay
                 if(!max)Money(_upgradeAmount,_upgradeIcon,tower.Stats.UpgradeCost,new Rect(4,29,108,23));
                 Money(_sellAmount,_sellIcon,_battle.SelectedSellValue,new Rect(4,29,108,23));
             }
-            RefreshRanks();
+            RefreshRanks(!over);
             _activate.interactable=_battle.CanManage;
             for(int i=0;i<_pads.Length;i++)_pads[i].enabled=_battle.CanManage&&_battle.PlacementArmed&&_battle.TowerAt(i)==null;
         }

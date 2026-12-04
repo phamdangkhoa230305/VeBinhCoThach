@@ -7,7 +7,7 @@ namespace VeBinhCoThach.Gameplay
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class BattleHudShape : MaskableGraphic
     {
-        public enum Shape { Plate, Ring, Castle, Flag, Gear, Divider, Diamond, Stars, EllipseRing, Play, Exit, Close, Music, Volume, ButtonBrackets, Power }
+        public enum Shape { Plate, Ring, Castle, Flag, Gear, Divider, Diamond, Stars, EllipseRing, Play, Exit, Close, Music, Volume, ButtonBrackets, Power, Gamepad }
         public Shape Kind;
         [Range(1,3)] public int StarCount=1;
         public Color Border = new Color(.7f,.64f,.45f);
@@ -20,6 +20,15 @@ namespace VeBinhCoThach.Gameplay
         protected override void OnPopulateMesh(VertexHelper vh)
         {
             vh.Clear();var r=rectTransform.rect;
+            if(Kind==Shape.Gamepad)
+            {
+                Path(vh,r,new[]{new Vector2(.12f,.68f),new Vector2(.22f,.78f),new Vector2(.78f,.78f),new Vector2(.88f,.68f),new Vector2(.95f,.25f),new Vector2(.88f,.15f),new Vector2(.78f,.18f),new Vector2(.64f,.38f),new Vector2(.36f,.38f),new Vector2(.22f,.18f),new Vector2(.12f,.15f),new Vector2(.05f,.25f)},true);
+                Path(vh,r,new[]{new Vector2(.19f,.56f),new Vector2(.43f,.56f)},false);
+                Path(vh,r,new[]{new Vector2(.31f,.44f),new Vector2(.31f,.68f)},false);
+                Rounded(vh,new Rect(r.x+r.width*.66f,r.y+r.height*.57f,r.width*.09f,r.height*.09f),r.width*.045f,color);
+                Rounded(vh,new Rect(r.x+r.width*.78f,r.y+r.height*.44f,r.width*.09f,r.height*.09f),r.width*.045f,color);
+                return;
+            }
             if(Kind==Shape.Power)
             {
                 Vector2 center=new Vector2(r.center.x,r.y+r.height*.45f);float radius=Mathf.Min(r.width,r.height)*.35f;

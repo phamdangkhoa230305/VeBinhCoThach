@@ -17,6 +17,8 @@ namespace VeBinhCoThach.Gameplay
         [SerializeField] private Image _portrait;
         [SerializeField] private BattleDockAssets _deploymentArt;
         private BattleDeploymentDock _deploymentDock;
+        private BattleDefeatPanel _defeatPanel;
+        private BattleVictoryPanel _victoryPanel;
         public void ConfigureDeploymentArt(BattleDockAssets art)=>_deploymentArt=art;
         public BattleDeploymentDock DeploymentDock=>_deploymentDock;
         public void ConfigureRoster(GameObject roster,Button archer,Button cannon,Text cannonLabel,Image portrait)
@@ -107,6 +109,14 @@ namespace VeBinhCoThach.Gameplay
             Control(BattleControl.Menu).onClick.AddListener(battle.BackToMap);
             Control(BattleControl.ResultMenu).onClick.AddListener(battle.BackToMap);
             Control(BattleControl.SaveRetry).onClick.AddListener(battle.SaveVictory);
+            _defeatPanel=gameObject.AddComponent<BattleDefeatPanel>();
+            _defeatPanel.Initialize(battle,transform,_deploymentArt!=null?_deploymentArt.InterfaceFont:_labels[0].font,
+                _deploymentArt!=null&&_deploymentArt.HeadingFont!=null?_deploymentArt.HeadingFont:_labels[0].font);
+            if(_deploymentArt!=null)
+            {
+                _victoryPanel=gameObject.AddComponent<BattleVictoryPanel>();
+                _victoryPanel.Initialize(battle,transform,_deploymentArt);
+            }
             if(_archerChoice!=null)_archerChoice.onClick.AddListener(ChooseArcher);
             if(_cannonChoice!=null)_cannonChoice.onClick.AddListener(ChooseCannon);
             Refresh();
@@ -170,9 +180,12 @@ namespace VeBinhCoThach.Gameplay
             Label(BattleLabel.Sell).text=_deploymentDock!=null?"Bán":"BÁN QUÂN\n+"+_battle.SelectedSellValue+" VÀNG";
             RefreshSkill();
             if(_deploymentDock!=null)_deploymentDock.Refresh();
-            _resultPanel.SetActive(over);
-            if(over)
+            _resultPanel.SetActive(_battle.Phase==BattlePhase.Victory&&_victoryPanel==null);
+            _defeatPanel.SetVisible(_battle.Phase==BattlePhase.Defeat);
+            if(_victoryPanel!=null)_victoryPanel.SetVisible(_battle.Phase==BattlePhase.Victory);
+            if(_battle.Phase==BattlePhase.Victory&&_victoryPanel==null)
             {
+                _resultPanel.transform.SetAsLastSibling();
                 bool won=_battle.Phase==BattlePhase.Victory;
                 Label(BattleLabel.ResultTitle).text=won?"CHIẾN THẮNG":"THÀNH ĐÃ THẤT THỦ";
                 Label(BattleLabel.ResultTitle).color=won?new Color(1,.84f,.46f):new Color(1,.57f,.46f);

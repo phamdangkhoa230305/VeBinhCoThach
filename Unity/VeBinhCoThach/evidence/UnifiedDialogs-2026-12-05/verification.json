@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-05",
+  "mode": "PlayMode",
+  "console_errors": 0,
+  "failed": 0,
+  "note": "Defeat keeps its approved red ribbon, with the same shared border, corners and medallion",
+  "passed": 8,
+  "dialogs": [
+    "Victory",
+    "Defeat",
+    "Game exit",
+    "Battle exit",
+    "Enemy dossier"
+  ],
+  "checks": [
+    "Four-map rewards and result copy",
+    "Safe area scaling",
+    "Menu click blocking and quit confirmation",
+    "Battle exit cancel and confirm",
+    "All-map roster and dossier readability"
+  ],
+  "job_id": "1307e1a33de7412aba907c6b934c85cf",
+  "shared_frame": "RoyalDialogFrame"
+}

@@ -15,11 +15,11 @@ namespace VeBinhCoThach.Gameplay
         [SerializeField] private RectTransform _guideCard;
         private CastleUi _ui;
         private GameObject _reader, _quit, _guideOverlay;
-        private Text _kicker, _lead, _body, _quote, _note, _ally, _counter, _nextLabel;
-        private Image _title, _region, _land;
+        private Text _kicker, _lead, _body, _quote, _note, _counter, _nextLabel, _storyTitle, _regionName;
+        private Image _land;
         private readonly Image[] _tabs = new Image[4];
         private readonly Sprite[] _mapCrops = new Sprite[4];
-        private Button _readerClose, _quitCancel;
+        private Button _nextChapter, _quitCancel;
         private Action _quitAction = ExitApplication;
 
         public bool StoryVisible => _reader != null && _reader.activeSelf;
@@ -63,6 +63,29 @@ namespace VeBinhCoThach.Gameplay
             BuildStory(); BuildExit();
             _reader.SetActive(false); _quit.SetActive(false);
             if (_guideCard != null) BuildGuide();
+            BuildMenuIcon(_guideButton, BattleHudShape.Shape.Gamepad);
+        }
+
+        private static void BuildMenuIcon(Button button, BattleHudShape.Shape shape)
+        {
+            if(button==null)return;
+            var art=button.transform.Find("Approved button artwork");
+            if(art==null)return;
+            var badge=BattleCommandHud.Plate(art,"Menu icon badge",new Rect());
+            var rect=badge.rectTransform;
+            // Replace the book emblem inside the approved raster button frame.
+            rect.anchorMin=new Vector2(50f/376,1-104f/148);
+            rect.anchorMax=new Vector2(107f/376,1-47f/148);
+            rect.offsetMin=rect.offsetMax=Vector2.zero;
+            badge.Radius=100;badge.Stroke=1.7f;
+            badge.Border=new Color(.63f,.60f,.43f);
+            badge.color=new Color(.10f,.22f,.26f);
+            var icon=BattleCommandHud.Icon(badge.transform,"Menu "+shape+" icon",new Rect(),shape);
+            icon.rectTransform.anchorMin=new Vector2(.19f,.19f);
+            icon.rectTransform.anchorMax=new Vector2(.81f,.81f);
+            icon.rectTransform.offsetMin=icon.rectTransform.offsetMax=Vector2.zero;
+            icon.color=new Color(.94f,.84f,.61f);
+            icon.Stroke=1.8f;
         }
 
         private void BuildGuide()
@@ -111,56 +134,63 @@ namespace VeBinhCoThach.Gameplay
             return root;
         }
 
-        private Button Plate(Transform parent, string name, Sprite sprite, Rect bounds, Action action, string label)
+        private Font StoryBodyFont=>_content.CastleAssets.CampaignBodyFont!=null
+            ?_content.CastleAssets.CampaignBodyFont:_content.CastleAssets.InterfaceFont;
+        private Font StoryHeadingFont=>_content.CastleAssets.CampaignHeadingFont!=null
+            ?_content.CastleAssets.CampaignHeadingFont:StoryBodyFont;
+
+        private Text StoryText(Transform parent,string name,string value,Rect bounds,int size,Color color,
+            TextAnchor alignment=TextAnchor.UpperLeft,bool heading=false)
         {
-            var button = _ui.Button(parent, name, bounds, action);
-            var image = _ui.Picture(button.transform, "Button artwork", sprite, new Rect(0, 0, bounds.width, bounds.height), false);
-            button.targetGraphic = image;
-            _ui.Label(button.transform, "Label", label, new Rect(0, 0, bounds.width, bounds.height), 12, CastleUi.Cream, TextAnchor.MiddleCenter);
-            return button;
+            var label=_ui.Label(parent,name,value,bounds,size,color,alignment);
+            label.font=heading?StoryHeadingFont:StoryBodyFont;
+            return label;
         }
 
         private void BuildStory()
         {
-            var layout = _content.Layout;
-            _reader = Overlay("Story reader", _content.ReaderFrame, layout.reader);
-            var parent = _reader.transform;
-            _ui.Label(parent, "Chronicle brand", "VỆ BINH CỔ THẠCH", new Rect(253, 123, 700, 17), 11, CastleUi.Gold);
-            _ui.Label(parent, "Chronicle heading", "Lời thề của bốn vệ binh", new Rect(253, 143, 800, 36), 25, CastleUi.Cream);
-            _readerClose = Plate(parent, "Close story reader", _content.ReaderClose, layout.close, CloseStory, "Về menu");
-            _land = _ui.Picture(parent, "Story map", null, layout.land, false);
-            _ui.Picture(parent, "Story map shade", _content.LandShade, layout.land, false);
-            _title = _ui.Picture(parent, "Story chapter title", null, layout.chapters[0].titleBounds, false);
-            _region = _ui.Picture(parent, "Story region title", null, layout.chapters[0].regionBounds, false);
-            _kicker = Copy(parent, "Story chapter kicker", 10, CastleUi.Gold);
-            _lead = Copy(parent, "Story lead", 15, new Color(.81f, .86f, .84f)); _lead.lineSpacing = 1.48f;
-            _body = Copy(parent, "Story body", 12, CastleUi.Muted); _body.lineSpacing = 1.5f;
-            _quote = Copy(parent, "Story quote", 15, CastleUi.Gold); _quote.fontStyle = FontStyle.Italic; _quote.lineSpacing = 1.3f;
-            _note = Copy(parent, "Story map note", 10, CastleUi.Gold);
-            _ally = Copy(parent, "Story map ally", 11, CastleUi.Muted);
-            _counter = _ui.Label(parent, "Story chapter counter", "", layout.counter, 10, CastleUi.Muted);
-            _counter.verticalOverflow = VerticalWrapMode.Overflow;
-            for (int i = 0; i < 4; i++)
-            {
-                int index = i;
-                var bounds = layout.tabs[i];
-                var button = _ui.Button(parent, "Read story chapter " + i, bounds, () => SelectChapter(index));
-                _tabs[i] = _ui.Picture(button.transform, "Chapter artwork", _content.NormalChapter, new Rect(0, 0, bounds.width, bounds.height), false);
-                button.targetGraphic = _tabs[i];
-                _ui.Label(button.transform, "Chapter number", (i + 1).ToString("00"), new Rect(14, 0, 35, bounds.height), 18, CastleUi.Gold, TextAnchor.MiddleLeft);
-                _ui.Label(button.transform, "Chapter label", layout.tabLabels[i], new Rect(45, 0, bounds.width - 55, bounds.height), 11, CastleUi.Cream, TextAnchor.MiddleLeft);
-                _mapCrops[i] = CropMap(_content.CastleAssets.Maps[i].Level.Background, layout.land.size);
-            }
-            var next = Plate(parent, "Next story chapter", _content.QuitConfirm, layout.next, NextChapter, "Chương tiếp");
-            _nextLabel = next.GetComponentInChildren<Text>();
-            _nextLabel.color = new Color(.12f, .20f, .24f);
-        }
+            _reader=Overlay("Story reader",null,new Rect());
+            var card=BattleCommandHud.Plate(_reader.transform,"Story card",new Rect(55,64,1490,810));
+            RoyalDialogFrame.Decorate(card,"Story","Cốt truyện",StoryHeadingFont,42);
+            var parent=card.transform;
+            var copy=CastleUi.Rect(parent,"Story copy",new Rect(44,210,742,416));
+            var flow=copy.gameObject.AddComponent<VerticalLayoutGroup>();
+            flow.spacing=16;
+            flow.childControlWidth=flow.childControlHeight=true;
+            flow.childForceExpandWidth=true;flow.childForceExpandHeight=false;
+            _kicker=StoryText(copy,"Story chapter kicker","",new Rect(),18,CastleUi.Gold);
+            _storyTitle=StoryText(copy,"Story chapter title","",new Rect(),40,RoyalDialogFrame.Cream,heading:true);
+            _lead=StoryText(copy,"Story lead","",new Rect(),22,new Color(.94f,.92f,.84f));
+            _body=StoryText(copy,"Story body","",new Rect(),22,new Color(.81f,.87f,.85f));
+            _lead.lineSpacing=_body.lineSpacing=1.08f;
+            _quote=StoryText(copy,"Story quote","",new Rect(),24,new Color(.90f,.80f,.58f),heading:true);
+            _quote.fontStyle=FontStyle.Italic;_quote.lineSpacing=1.05f;
 
-        private Text Copy(Transform parent, string name, int size, Color color)
-        {
-            var text = _ui.Label(parent, name, "", new Rect(), size, color);
-            text.verticalOverflow = VerticalWrapMode.Overflow;
-            return text;
+            var mapBounds=new Rect(814,210,632,416);
+            var mapFrame=BattleCommandHud.Plate(parent,"Story map frame",mapBounds);
+            mapFrame.Radius=1;mapFrame.Stroke=1;mapFrame.Border=CastleUi.Gold;mapFrame.color=new Color(.04f,.12f,.16f);
+            _land=_ui.Picture(mapFrame.transform,"Story map",null,new Rect(2,2,628,412),false);
+            _ui.Picture(mapFrame.transform,"Story map shade",_content.LandShade,new Rect(2,2,628,412),false);
+            _regionName=StoryText(mapFrame.transform,"Story region title","",new Rect(26,313,580,50),35,RoyalDialogFrame.Cream,heading:true);
+            _note=StoryText(mapFrame.transform,"Story map note","",new Rect(26,368,580,32),18,new Color(.80f,.86f,.82f));
+
+            for(int i=0;i<4;i++)
+            {
+                int index=i;
+                var bounds=new Rect(44+i*352,650,342,64);
+                var button=_ui.Button(parent,"Read story chapter "+i,bounds,()=>SelectChapter(index));
+                _tabs[i]=_ui.Card(button.transform,"Chapter artwork",new Rect(0,0,342,64),Color.white,false);
+                button.targetGraphic=_tabs[i];
+                StoryText(button.transform,"Chapter number",(i+1).ToString("00"),new Rect(16,0,44,64),28,CastleUi.Gold,TextAnchor.MiddleLeft,heading:true);
+                StoryText(button.transform,"Chapter label",_content.Layout.tabLabels[i],new Rect(72,4,254,56),18,RoyalDialogFrame.Cream,TextAnchor.MiddleLeft);
+                _mapCrops[i]=CropMap(_content.CastleAssets.Maps[i].Level.Background,new Vector2(628,412));
+            }
+            var divider=BattleCommandHud.Plate(parent,"Story footer divider",new Rect(44,734,1402,1));
+            divider.Stroke=0;divider.Radius=0;divider.color=new Color(.70f,.62f,.44f,.32f);
+            _counter=StoryText(parent,"Story chapter counter","",new Rect(44,749,600,39),19,new Color(.80f,.79f,.68f),TextAnchor.MiddleLeft);
+            _nextChapter=ExitButton(parent,"Next story chapter","Chương tiếp",new Rect(1196,749,250,42),NextChapter,true);
+            _nextLabel=_nextChapter.GetComponentInChildren<Text>();
+            _nextLabel.font=StoryBodyFont;
         }
 
         private static Sprite CropMap(Sprite original, Vector2 size)
@@ -175,20 +205,14 @@ namespace VeBinhCoThach.Gameplay
         private void BuildExit()
         {
             _quit = Overlay("Exit confirmation", null, new Rect());
-            var shadow = BattleCommandHud.Plate(_quit.transform, "Exit card shadow", new Rect(460,295,680,326));
-            shadow.Radius=20;shadow.Stroke=0;shadow.Border=Color.clear;shadow.color=new Color(.01f,.04f,.06f,.6f);
-            var card = BattleCommandHud.Plate(_quit.transform, "Exit card", new Rect(460,287,680,326));
-            card.Radius=18;card.Stroke=1.5f;card.Border=new Color(.84f,.75f,.53f);card.Gradient=true;card.color=new Color(.19f,.31f,.35f);card.BottomColor=new Color(.10f,.21f,.25f);
+            var shadow = BattleCommandHud.Plate(_quit.transform, "Exit card shadow", new Rect(500,312,600,292));
+            shadow.Radius=2;shadow.Stroke=0;shadow.Border=Color.clear;shadow.color=new Color(.01f,.04f,.06f,.6f);
+            var card = BattleCommandHud.Plate(_quit.transform, "Exit card", new Rect(500,304,600,292));
+            RoyalDialogFrame.Decorate(card,"Game exit","Thoát?",
+                _content.CastleAssets.CampaignHeadingFont!=null?_content.CastleAssets.CampaignHeadingFont:_content.CastleAssets.InterfaceFont,40);
             var parent=card.transform;
-            var inset=BattleCommandHud.Plate(parent,"Exit inner bevel",new Rect(6,6,668,314));
-            inset.Radius=13;inset.Stroke=1;inset.Border=new Color(.70f,.65f,.47f,.35f);inset.Gradient=true;inset.color=new Color(.19f,.31f,.35f);inset.BottomColor=new Color(.10f,.21f,.25f);
-            var badge=BattleCommandHud.Plate(parent,"Exit emblem badge",new Rect(304,24,72,72));
-            badge.Radius=36;badge.Stroke=1.5f;badge.Border=new Color(.77f,.69f,.49f,.70f);badge.Gradient=true;badge.color=new Color(.23f,.35f,.36f);badge.BottomColor=new Color(.11f,.23f,.27f);
-            var power=BattleCommandHud.Icon(badge.transform,"Exit emblem",new Rect(14,14,44,44),BattleHudShape.Shape.Power);power.Stroke=2.5f;power.color=new Color(.96f,.85f,.59f);
-            _ui.Label(parent,"Exit description","Bạn có muốn thoát khỏi trò chơi?",new Rect(36,120,608,40),25,new Color(.99f,.97f,.91f),TextAnchor.MiddleCenter);
-            var rule=BattleCommandHud.Plate(parent,"Exit divider",new Rect(36,184,608,1));rule.Radius=0;rule.Stroke=0;rule.Border=Color.clear;rule.color=new Color(.77f,.71f,.51f,.25f);
-            _quitCancel=ExitButton(parent,"Cancel game exit","Hủy",new Rect(36,210,294,68),CancelExit,false);
-            var confirm=ExitButton(parent,"Confirm game exit","Thoát",new Rect(350,210,294,68),ConfirmExit,true);
+            _quitCancel=ExitButton(parent,"Cancel game exit","Hủy",new Rect(34,204,257,60),CancelExit,true);
+            var confirm=ExitButton(parent,"Confirm game exit","Xác nhận",new Rect(309,204,257,60),ConfirmExit,false);
             _quitCancel.navigation=new Navigation{mode=Navigation.Mode.Explicit,selectOnRight=confirm};
             confirm.navigation=new Navigation{mode=Navigation.Mode.Explicit,selectOnLeft=_quitCancel};
         }
@@ -198,22 +222,21 @@ namespace VeBinhCoThach.Gameplay
             if(primary)
             {
                 var shadow=BattleCommandHud.Plate(parent,name+" shadow",new Rect(bounds.x,bounds.y+4,bounds.width,bounds.height));
-                shadow.Radius=10;shadow.Stroke=0;shadow.color=new Color(.07f,.15f,.18f);
+                shadow.Radius=10;shadow.Stroke=0;shadow.color=new Color(.18f,.23f,.23f);
             }
             var button=_ui.Button(parent,name,bounds,action);
             var plate=BattleCommandHud.Plate(button.transform,"Button artwork",new Rect(0,0,bounds.width,bounds.height));
-            plate.Radius=10;plate.Stroke=1.5f;plate.Gradient=true;
-            plate.Border=primary?new Color(.98f,.9f,.71f):new Color(.57f,.65f,.59f);
-            plate.color=primary?new Color(.95f,.87f,.68f):new Color(.21f,.34f,.37f);
-            plate.BottomColor=primary?new Color(.76f,.65f,.41f):new Color(.12f,.24f,.28f);
+            plate.Radius=primary?10:8;plate.Stroke=1.5f;plate.Gradient=true;
+            plate.Border=primary?new Color(.98f,.89f,.69f):new Color(.55f,.59f,.49f,.85f);
+            plate.color=primary?new Color(.94f,.87f,.69f):new Color(.19f,.31f,.35f);
+            plate.BottomColor=primary?new Color(.77f,.66f,.42f):new Color(.13f,.23f,.27f);
             button.targetGraphic=plate;
-            var text=_ui.Label(button.transform,"Label",label,new Rect(0,0,bounds.width,bounds.height),24,primary?new Color(.10f,.21f,.25f):new Color(.98f,.95f,.86f),TextAnchor.MiddleCenter);
+            var text=_ui.Label(button.transform,"Label",label,new Rect(0,0,bounds.width,bounds.height),primary?24:22,primary?new Color(.12f,.23f,.27f):new Color(.98f,.96f,.90f),TextAnchor.MiddleCenter);
             text.horizontalOverflow=HorizontalWrapMode.Overflow;
             if(primary)
             {
-                float width=text.preferredWidth+12,left=(bounds.width-width-38)*.5f;
-                var icon=BattleCommandHud.Icon(button.transform,"Exit action icon",new Rect(left,21,26,26),BattleHudShape.Shape.Exit);icon.color=text.color;icon.Stroke=1.8f;
-                Place(text.rectTransform,new Rect(left+38,0,width+1,bounds.height));text.alignment=TextAnchor.MiddleLeft;
+                var brackets=BattleCommandHud.Icon(button.transform,"Inset brackets",new Rect(4,3,bounds.width-8,bounds.height-6),BattleHudShape.Shape.ButtonBrackets);
+                brackets.color=new Color(.5f,.42f,.26f,.48f);brackets.Stroke=1;
             }
             return button;
         }
@@ -221,7 +244,7 @@ namespace VeBinhCoThach.Gameplay
         public void OpenStory()
         {
             if (_reader == null || ExitVisible || GuideVisible || QuitRequested) return;
-            SelectChapter(0); _reader.SetActive(true); Focus(_readerClose);
+            SelectChapter(0); _reader.SetActive(true); Focus(_nextChapter);
         }
 
         public bool SelectChapter(int index)
@@ -229,26 +252,19 @@ namespace VeBinhCoThach.Gameplay
             if (_ui == null || index < 0 || index >= _content.Layout.chapters.Length) return false;
             CurrentChapter = index;
             var chapter = _content.Layout.chapters[index];
-            _title.sprite = chapter.TitleArt; Place(_title.rectTransform, chapter.titleBounds);
-            _region.sprite = chapter.RegionArt; Place(_region.rectTransform, chapter.regionBounds);
+            _storyTitle.text=chapter.title;
+            _regionName.text=chapter.region;
             _land.sprite = _mapCrops[index];
             _land.material = _content.CastleAssets.Maps[index].Level.MapUiMaterial;
-            Set(_kicker, chapter.kicker, chapter.kickerBounds); Set(_lead, chapter.lead, chapter.leadBounds);
-            Set(_body, chapter.body, chapter.bodyBounds); Set(_quote, chapter.quote, chapter.quoteBounds);
-            Set(_note, chapter.note, chapter.noteBounds); Set(_ally, chapter.ally, chapter.allyBounds);
-            for (int i = 0; i < 4; i++) _tabs[i].sprite = i == index ? _content.SelectedChapter : _content.NormalChapter;
-            _counter.text = "Sử ký Cổ Thạch · " + (index + 1) + " / 4";
-            _nextLabel.text = index == 3 ? "Khép sử ký" : "Chương tiếp";
+            int separator=chapter.kicker.IndexOf('·');
+            _kicker.text="CHƯƠNG "+(index+1).ToString("00")+(separator>=0?" "+chapter.kicker.Substring(separator):"");
+            _lead.text=chapter.lead;_body.text=chapter.body;_quote.text=chapter.quote;_note.text=chapter.note;
+            for(int i=0;i<4;i++)_ui.PaintCard(_tabs[i],CastleUi.Gold,i==index);
+            _counter.text = "Chương " + (index + 1).ToString("00") + " / 04";
+            _nextLabel.text = index == 3 ? "Thoát" : "Chương tiếp";
             return true;
         }
 
-        private static void Place(RectTransform rect, Rect bounds)
-        {
-            rect.pivot = new Vector2(0, 1);
-            rect.anchoredPosition = new Vector2(bounds.x, -bounds.y);
-            rect.sizeDelta = bounds.size;
-        }
-        private static void Set(Text text, string value, Rect bounds) { text.text = value; Place(text.rectTransform, bounds); }
         private static void Focus(Selectable control) { if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(control.gameObject); }
         public void NextChapter() { if (!StoryVisible) return; if (CurrentChapter == 3) CloseStory(); else SelectChapter(CurrentChapter + 1); }
         public void CloseStory() { if (_reader == null) return; _reader.SetActive(false); Focus(_storyButton); }

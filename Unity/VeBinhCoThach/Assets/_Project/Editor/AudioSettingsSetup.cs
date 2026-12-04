@@ -29,6 +29,7 @@ namespace VeBinhCoThach.Editor
    }
    var catalog=AssetDatabase.LoadAssetAtPath<GameAudioCatalog>(CatalogPath);if(catalog==null){catalog=ScriptableObject.CreateInstance<GameAudioCatalog>();AssetDatabase.CreateAsset(catalog,CatalogPath);}
    catalog.MenuMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/menu-music.wav");catalog.BattleMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/battle-music.wav");catalog.InterfaceFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/DejaVuSans.ttf");
+   catalog.HeadingFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/Campaign/Lora-SemiBold.ttf");
    catalog.Effects=Enum.GetValues(typeof(SoundCue)).Cast<SoundCue>().Select(c=>
    {
     string name=Regex.Replace(c.ToString(),"(?<!^)([A-Z])","-$1").ToLowerInvariant();
