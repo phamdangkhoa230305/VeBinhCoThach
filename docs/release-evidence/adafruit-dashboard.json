@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "serviceVersion": "0.3.1-adafruit-dashboard",
+  "dashboardUrl": "https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach",
+  "private": true,
+  "feedCount": 10,
+  "blockTypes": [
+    "gauge",
+    "line_chart",
+    "multiline_text",
+    "stream",
+    "text"
+  ],
+  "originalFeedDataPreserved": true,
+  "tests": {
+    "backendPassed": 25,
+    "failed": 0,
+    "modelTestsIncluded": true
+  },
+  "liveVerification": {
+    "passed": true,
+    "input": "Synthetic triangle PNG sent to real model in Docker; not a new phone drawing or gameplay test.",
+    "label": "meteor",
+    "apiConfidence": 1.0,
+    "cloudConfidencePercent": 100.0,
+    "secondsToCloudReadback": 21.2,
+    "cloudConnected": true,
+    "pending": 0,
+    "modelUnchanged": true
+  },
+  "displayFix": {
+    "observedProblem": "Native web frontend rendered rich_text blocks as JSON; found through actual browser accessibility and screenshot.",
+    "currentStaticBlockTypes": [
+      "text",
+      "multiline_text"
+    ],
+    "nativeMetadataVerified": true,
+    "allResponsiveLayoutsCheckedForOverlap": true,
+    "appearanceAfterFixVerified": false,
+    "appearanceLimitation": "Chrome was minimized or receiving user input; no final screenshot after static-text/light-theme changes."
+  },
+  "androidRebuildRequired": false,
+  "fullLocalEvidence": "evidence/AdafruitDashboard-2026-12-07"
+}

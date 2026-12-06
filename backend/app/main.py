@@ -17,7 +17,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 from .preprocessing import preprocess_png
 from .adafruit import AdafruitCloud, CloudError
 
-VERSION = '0.3.0-adafruit-io'
+VERSION = '0.3.1-adafruit-dashboard'
 LABELS = ['meteor', 'wind', 'barrier']
 LEVELS = ['forest', 'ice', 'swamp', 'fortress']
 HEROES = ['archer', 'cannon', 'frost', 'lightning']

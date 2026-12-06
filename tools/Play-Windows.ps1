@@ -22,7 +22,7 @@ try {
             $localCloudConfig = Join-Path $windowsRoot '.env.adafruit'
             if (Test-Path -LiteralPath $localCloudConfig) {
                 foreach ($configLine in [IO.File]::ReadAllLines($localCloudConfig)) {
-                    if ($configLine -match '^(ADAFRUIT_IO_USERNAME|ADAFRUIT_IO_KEY)=(.*)$') {
+                    if ($configLine -match '^(ADAFRUIT_IO_USERNAME|ADAFRUIT_IO_KEY|ADAFRUIT_DASHBOARD_PROFILE)=(.*)$') {
                         [Environment]::SetEnvironmentVariable($Matches[1], $Matches[2], 'Process')
                     }
                 }
@@ -37,7 +37,7 @@ try {
     } finally {
         Pop-Location
         # The game process never receives the backend cloud keys.
-        foreach ($secretName in @('ADAFRUIT_IO_USERNAME', 'ADAFRUIT_IO_KEY')) { [Environment]::SetEnvironmentVariable($secretName, $null, 'Process') }
+        foreach ($secretName in @('ADAFRUIT_IO_USERNAME', 'ADAFRUIT_IO_KEY', 'ADAFRUIT_DASHBOARD_PROFILE')) { [Environment]::SetEnvironmentVariable($secretName, $null, 'Process') }
     }
     Add-Type -AssemblyName System.Windows.Forms
     $workingArea = [System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea

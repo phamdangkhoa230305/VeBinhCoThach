@@ -1,7 +1,8 @@
 """Private Adafruit IO snapshots; credentials never leave the backend.
 
 SQLite is the durable local store. A coalescing outbox publishes at most one
-data point every five seconds; a failed request backs off for a minute.
+data point every five seconds (grouped updates reserve five seconds per point);
+a failed request backs off for a minute.
 """
 import json
 import os
@@ -11,6 +12,7 @@ import time
 from datetime import datetime, timezone
 
 import httpx
+from .dashboard import recognition_values, campaign_text, CAMPAIGN_TEXT_FEED
 
 LEVELS = ['forest', 'ice', 'swamp', 'fortress']
 
@@ -20,9 +22,10 @@ class CloudError(Exception):
 
 
 class AdafruitCloud:
-    def __init__(self, username='', key='', transport=None):
+    def __init__(self, username='', key='', transport=None, dashboard_profile=''):
         self.configured = bool(re.fullmatch(r'[a-zA-Z0-9_-]+', username) and key)
         self.username = username
+        self.dashboard_profile = dashboard_profile if re.fullmatch(r'[a-f0-9]{64}', dashboard_profile) else ''
         self.client = httpx.Client(
             base_url='https://io.adafruit.com/api/v2/', timeout=5,
             headers={'X-AIO-Key': key}, follow_redirects=False, transport=transport,
@@ -38,7 +41,8 @@ class AdafruitCloud:
 
     @classmethod
     def from_env(cls):
-        return cls(os.getenv('ADAFRUIT_IO_USERNAME', '').strip(), os.getenv('ADAFRUIT_IO_KEY', '').strip())
+        return cls(os.getenv('ADAFRUIT_IO_USERNAME', '').strip(), os.getenv('ADAFRUIT_IO_KEY', '').strip(),
+                   dashboard_profile=os.getenv('ADAFRUIT_DASHBOARD_PROFILE', '').strip())
 
     @staticmethod
     def progress_feed(identity):
@@ -178,6 +182,30 @@ class AdafruitCloud:
             self._success()
             return value
 
+    def publish_points(self, points, created_at=None):
+        """Publish one logical snapshot together; never acknowledge skipped group feeds."""
+        for feed in points:
+            self._ensure_feed(feed, create=True)
+        if len(points) == 1:
+            feed, value = next(iter(points.items()))
+            payload = {'value': value}
+            if created_at:
+                payload['created_at'] = created_at
+            result = self._request('POST', f'{self.username}/feeds/{feed}/data', json=payload)
+            if result.status_code not in (200, 201):
+                raise CloudError('cloud-write-failed')
+            return
+        payload = {'feeds': [{'key': feed, 'value': value} for feed, value in points.items()]}
+        if created_at:
+            payload['created_at'] = created_at
+        result = self._request('POST', f'{self.username}/groups/default/data', json=payload)
+        if result.status_code not in (200, 201):
+            raise CloudError('cloud-write-failed')
+        records = result.json()
+        if (not isinstance(records, list)
+                or {item.get('feed_key') for item in records if isinstance(item, dict)} != set(points)):
+            raise CloudError('cloud-group-write-incomplete')
+
     def flush_one(self):
         if not self.configured or time.monotonic() < self._next_attempt:
             return False
@@ -196,14 +224,18 @@ class AdafruitCloud:
                         # An offline client must never overwrite a more advanced save.
                         if len(remote['completedLevels']) > len(value['completedLevels']):
                             value = remote
-                result = self._request('POST', f"{self.username}/feeds/{row['feed']}/data",
-                                       json={'value': json.dumps(value, separators=(',', ':'))})
-                if result.status_code not in (200, 201):
-                    raise CloudError('cloud-write-failed')
+                points = {row['feed']: json.dumps(value, separators=(',', ':'))}
+                if self.dashboard_profile:
+                    if row['feed'] == 'vbc-recognition':
+                        points.update(recognition_values(value))
+                    elif (row['feed'].startswith('vbc-progress-')
+                          and value.get('profile') == self.dashboard_profile):
+                        points[CAMPAIGN_TEXT_FEED] = campaign_text(value)
+                self.publish_points(points)
                 with self._connect() as db:
                     # A concurrent save may have replaced the queued value during the request.
                     db.execute('DELETE FROM cloud_outbox WHERE feed=? AND value=?', (row['feed'], row['value']))
-                self._next_attempt = time.monotonic() + 5
+                self._next_attempt = time.monotonic() + 5 * len(points)
                 self._success()
                 return True
             except CloudError as exc:

@@ -77,7 +77,7 @@ Tái tạo model runtime sau khi đổi môi trường:
 
 ## Đồng bộ Adafruit IO
 
-Luồng hiện hành: Unity → API trong Docker → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, gửi tối đa một giá trị mỗi 5 giây, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
+Luồng hiện hành: Unity → API trong Docker → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, dành tối thiểu 5 giây cho mỗi điểm dữ liệu, kể cả các điểm gửi chung thành nhóm, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
 
 Trên workspace D:/CNM, nhập khóa tại chỗ bằng PowerShell, không đưa khóa vào Unity hoặc Git:
 
@@ -89,7 +89,7 @@ D:/CNM/.venv/Scripts/python.exe D:/CNM/tools/check_adafruit.py
 
 `D:/CNM/.env.adafruit` chứa cấu hình riêng và được Git bỏ qua; `.env.adafruit.example` chỉ có mẫu trống. `/cloud/status` phân biệt chưa cấu hình, lỗi kết nối, lần đồng bộ thành công và số mục còn chờ. Một feed riêng cho mỗi mã cài đặt (`vbc-progress-…`), một feed chung `vbc-recognition`; tất cả private. Chỉ gửi tiến trình, nhãn/confidence/modelVersion và request ID; không gửi ảnh nét vẽ, AIO Key hoặc token cài đặt lên feeds.
 
-Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
+Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Từ ngày 07/12/2026, dashboard có biểu đồ/gauge confidence, kết quả nhận diện dễ đọc và tiến trình bốn ải; dùng thêm ba feed hiển thị, còn snapshot JSON gốc được giữ nguyên. Xem [cấu hình dashboard](docs/API.md#dashboard-phân-tích-adafruit--07122026) và [bằng chứng cập nhật](docs/release-evidence/adafruit-dashboard.json). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
 
 Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
 
