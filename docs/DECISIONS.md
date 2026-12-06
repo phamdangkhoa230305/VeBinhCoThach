@@ -1,21 +1,24 @@
-# Quyết định và thông tin cần chốt
+# Các quyết định đang áp dụng — 07/12/2026
 
-Đã giữ: gameplay thuần 2D, bốn map, bốn quân, sáu quái, ba phép, bốn cổ vật; AR trưng bày cổ vật. Giữ tạo hình đã chọn và bỏ các phương án đã loại. Một người, hai tuần, yêu cầu hoàn thiện hình thức.
+| Phần | Bản đã chốt |
+| --- | --- |
+| Sản phẩm | Game tower defense thuần 2D, Android; có bản Windows để chơi/demo |
+| Chiến dịch | Bốn map, bốn vệ binh, sáu quái; boss cuối và tiến trình mở khóa |
+| Vệ binh | Cung thủ Gió, Hỏa Tinh, Băng Lam, Lôi Vũ; ba cấp sao; kỹ năng sau ba đòn đánh thường |
+| Animation | Nguồn `consolidated-26-10-6.4`, cộng các hiệu ứng runtime đã chọn; không khôi phục gói cũ |
+| Phép người chơi | Tam giác → Thiên Thạch; zíc zắc → Bão Gió; hình tròn → Kết Giới |
+| Model | CNN ba lớp, ngưỡng 0,55, không có lớp invalid; giữ model lần train 2, chưa train lại |
+| Tự thi triển | Nhấc tay/ngừng vẽ 0,65 giây → nhận diện; đủ điều kiện thì cast và đóng bảng; lỗi giữ bảng để vẽ lại |
+| Phạm vi phép | Thiên Thạch/Bão Gió tác động quái đang sống trên toàn map; Kết Giới neo tại thành |
+| Cloud | Adafruit IO; backend giữ khóa riêng, đồng bộ private feeds và dashboard native |
+| Inference | Backend Python/Docker ở `127.0.0.1:18801`; không chạy model trong APK; HTTPS công khai tạm hoãn |
+| AR | Trưng bày sprite/animation cổ vật trên một thẻ lâu đài chung rộng 20 cm; chỉ chọn cổ vật đã sở hữu |
+| UI | Font Lora và fallback ký hiệu, logo riêng; các popup/nút theo thiết kế đã duyệt |
+| Dữ liệu | `dl/notebook` giữ notebook đã chạy; `dl/approved` model gốc; `backend/models` model runtime; `dl/data` NPY cục bộ |
+| Git | Giữ Public theo xác nhận người dùng; không đưa khóa, save cá nhân, cache, APK và data NPY lớn lên Git |
 
-## Đã chốt ngày 30/11/2026
+Adafruit đã được xác minh ghi/đọc thật trên Unity Windows ngày 01/12; dashboard phân tích cập nhật ngày 07/12. Việc xóa 10 feed cũ là thao tác lịch sử đã được người dùng cho phép, không phải hướng dẫn phải lặp lại khi setup.
 
-- Nền tảng cloud là **Adafruit IO**, theo xác nhận trực tiếp của người dùng. Kết nối và kiểm thử thật hoàn thành trên Unity Windows ngày 01/12/2026; chưa thử Android.
-- Model CNN ba lớp và ngưỡng 0,55 tạm giữ nguyên, chưa thêm invalid hay train lại.
-- Luồng đã triển khai: Unity → backend trong Docker → Adafruit IO qua HTTPS/feeds private, có dashboard và đọc lại tiến trình. Model vẫn do backend cục bộ thực thi; chưa triển khai API HTTPS công khai.
-- Ngày 01/12: người dùng yêu cầu xóa cả 10 feed cũ cùng dữ liệu. Đã xóa đúng 10 feed được kiểm kê, sau đó tạo feed riêng cho game. Không xóa dashboard/tài khoản cũ hoặc thay đổi dịch vụ trả phí.
+Thiết bị đã cài/khởi chạy APK: Samsung SM-A146P (A14 5G), ngày 06/12. Điều đó không thay thế kiểm thử gameplay, cloud hoặc AR tracking đầy đủ trên điện thoại.
 
-## Thông tin còn cần xác nhận
-
-
-- Giảng viên áp dụng mục “Unity 2D and 3D” thế nào cho game thuần 2D? Không tự thêm gameplay 3D.
-- Mẫu điện thoại và phiên bản Android để xác minh ARCore, FPS và giao diện.
-- Cách cho Android truy cập backend (dev qua USB/ADB reverse hoặc triển khai HTTPS được cấp phép), và kiểm thử cloud trên điện thoại. Khóa Adafruit hiện lưu riêng ở backend, ngoài Git.
-- Kích hoạt kỹ năng riêng của quân; chỉ số, số wave và luật cổ vật/trang bị.
-- Hạn nộp chính xác; lịch hiện tính ngày 1–14 từ ngày bắt đầu thực tế.
-
-Giá trị trong UnitDefinition là dữ liệu nháp để dựng cấu trúc, chưa cân bằng hoặc xác nhận luật chơi.
+Còn cần xác nhận yêu cầu rubric “Unity 2D and 3D”, hạn nộp và đo chất lượng trên thiết bị. Không tự thêm gameplay 3D, tài khoản người chơi, trang bị cổ vật hoặc dịch vụ tính phí. Xem [backlog hiện hành](BACKLOG.md) và [phạm vi xác minh](CURRENT-STATE.md).

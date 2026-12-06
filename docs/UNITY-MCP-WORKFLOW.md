@@ -37,7 +37,7 @@ Giữ package `com.coplaydev.unity-mcp` và hash Git trong `packages-lock.json`.
 
 Gỡ các package Unity AI/Inference, Collab Proxy, tutorial, Pipeline, Visual Scripting, bộ tổng 2D Tooling cùng các importer Aseprite/PSD và SpriteShape chưa dùng. Built-in modules cần cho Unity/MCP được giữ. Xóa trang Welcome và SampleScene sau khi sao lưu. Giữ nguồn/animation hiện hành đã chốt. Không khôi phục các gói animation cũ đã được người dùng yêu cầu xóa; viewer hiện hành là outputs/tong-hop-animation-da-chot-31-10.
 
-Bản sao project template trước setup: `evidence/Setup/mcp-reconfiguration/project-before-setup.zip`. Thay đổi package được ghi tại `evidence/Setup/mcp-reconfiguration/package-changes.json`.
+Các báo cáo setup ban đầu là lịch sử cục bộ; không hướng dẫn khôi phục template/backup cũ để chạy game. Package hiện hành đối chiếu trực tiếp `Packages/manifest.json`, `packages-lock.json` và inventory dependency.
 
 ## Phạm vi kiểm chứng hiện hành
 

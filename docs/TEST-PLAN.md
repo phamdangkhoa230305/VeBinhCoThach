@@ -1,16 +1,35 @@
-# Kiểm thử
+# Kiểm thử bản hiện hành — 07/12/2026
 
-## Setup đã có công cụ kiểm chứng
+Chạy từ gốc repository. Trên workspace D:/CNM, nạp `tools/Project-Environment.ps1` trước công cụ Python để dùng cache cục bộ.
 
-- `python tools/validate_assets.py`: SHA-256 so với bản đã duyệt, số khung/clip và cổng/bệ.
-- `./tools/Unity.ps1 -Task Verify`: asset, dữ liệu và missing scripts trong tám scene.
-- `./tools/Unity.ps1 -Task Tests`: năm Edit Mode tests, gồm nguồn Lôi Vũ/Băng Lam hiện hành và neo tư thế nhảy của Sói.
-- `./tools/Unity.ps1 -Task PlayTests`: scene menu, chọn ải và rừng nạp trong Play Mode.
-- `./.venv/Scripts/python.exe -m pytest backend/tests -q -o pythonpath=backend`: model chưa có, auth/profile, save/idempotency/conflict/restart và PNG preprocessing.
-- `./.venv/Scripts/python.exe tools/smoke_backend.py`: test API container thật ở local 18800 với profile dùng thử; restart riêng container dự án, kiểm tra dữ liệu còn. Chỉ chạy khi không có người đang dùng API vì lệnh có restart.
+## Các lệnh hiện hành
 
-## Kiểm thử khi làm gameplay
+| Lệnh | Phạm vi |
+| --- | --- |
+| `.venv/Scripts/python.exe tools/validate_assets.py` | SHA-256 nguồn đã duyệt, 52 clip/147 atlas/2.621 khung và cấu hình bốn map; cần `outputs` gốc trên máy |
+| `.venv-ml/Scripts/python.exe -m pytest backend/tests tools/tests -q -o pythonpath=backend` | API, model thật, cloud/outbox/chính sách và công cụ kiểm tra; dữ liệu kiểm thử tách riêng |
+| `tools/Unity.ps1 -Task Verify` | Danh sách 10 scene/cấu hình hiện hành; không gán lại sprite hoặc tái tạo scene |
+| `tools/Unity.ps1 -Task Tests` | Toàn bộ Unity Edit Mode; lấy số lượng/kết quả từ XML mới, không dùng con số foundation cũ |
+| `tools/Unity.ps1 -Task PlayTests` | Toàn bộ Play Mode; nhóm RealModel cần backend/model thật chạy ở cổng 18801 |
+| `.venv/Scripts/python.exe tools/smoke_backend.py` | Đọc `/health` và `/ready` của API local 18801; yêu cầu model thật sẵn sàng, không ghi tiến trình hoặc restart |
+| `.venv/Scripts/python.exe tools/smoke_backend.py --restart` | Thêm vòng ghi/đọc/idempotency bằng profile thử riêng và restart container `api`; chỉ chạy trong cửa sổ kiểm thử khi không ai dùng API |
+| `.venv/Scripts/python.exe tools/record_build_evidence.py` | Đối chiếu APK với build report, fingerprint nguồn, ARM64/IL2CPP, CRC và 10 scene |
 
-Theo T01–T16 trong kế hoạch hiện hành. Ưu tiên tự động cho tiền/sát thương/trạng thái, wave, mở khóa và save. Hình ảnh/âm thanh/cảm ứng/AR cần quan sát trên build và điện thoại, ghi rõ thiết bị.
+Không chạy batch Unity khi Editor của cùng project đang mở; dùng MCP và chờ compilation/domain reload. Không chạy `Generate` để kiểm tra. Lệnh smoke `--restart` thay đổi trạng thái dịch vụ, không chạy tự động trong lượt rà tài liệu/GitHub.
 
-Mỗi lỗi ghi mã, build, bước tái hiện, kết quả mong đợi/thực tế, mức độ, cách sửa và lần kiểm tra lại. Không đánh dấu các test combat/AR/cloud là pass từ các kiểm tra foundation này.
+## Các kết quả đã ghi
+
+Ngày 07/12 sau dọn mã: 35 bài Python và 78 Unity Edit Mode đạt; kiểm tra nguồn animation/map đạt. Đợt dọn ảnh lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không đổi. Xem [workspace-cleanup.json](release-evidence/workspace-cleanup.json).
+
+Bản 06/12 có kết quả 77 Edit Mode + 146 Play Mode trước đợt dọn cuối; sau đó có lượt 78 Edit Mode và một Play Mode smoke riêng. Các lượt không được cộng thành một lần chạy chung. Xem [current-2026-12-06.json](release-evidence/current-2026-12-06.json). Bằng chứng có ngày giữ nguyên; kiểm tra mới được lưu thành báo cáo mới.
+
+
+Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ](release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
+
+## Kiểm thử hành vi và thiết bị
+
+Áp dụng T01–T16 trong [kế hoạch](KE-HOACH-14-NGAY.md): tiền/đặt/nâng cấp/bán, mọi tuyến, trạng thái/khống chế, ba đòn thường rồi kỹ năng, tự ra đợt, phép toàn map, cooldown, pause, thắng/thua/mở khóa, save/cloud, phản hồi muộn và vòng đời ứng dụng.
+
+AR phải có video camera thật, mất/nhận lại thẻ và quyền camera; test pose trong Editor không chứng minh tracking. Android cần ghi model máy/OS, hash APK, FPS/bộ nhớ và luồng vẽ tới phép/cloud. Kết quả Quick Draw ba lớp không chứng minh khả năng từ chối mọi nét lạ.
+
+Mỗi lỗi ghi build, bước tái hiện, mong đợi/thực tế, mức độ và lần kiểm tra lại. Log đầy đủ nằm trong `evidence/` cục bộ; bản tóm tắt đã chọn nằm ở `docs/release-evidence/` trên Git.

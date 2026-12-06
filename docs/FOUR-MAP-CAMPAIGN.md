@@ -1,51 +1,44 @@
-> Báo cáo chiến dịch tại mốc 26/10/2026. Cách đặt quân, đợt quái tự động và giao diện hiện hành xem [README](../README.md).
+# Chiến dịch bốn map — 07/12/2026
 
-# Chiến dịch bốn màn — 26/10/2026
+Project `Unity/VeBinhCoThach`, Unity 6000.6.5f1. Giữ bốn ảnh map và nguồn animation đã duyệt.
 
-Project đang sử dụng: `D:/CNM/Unity/VeBinhCoThach`, Unity 6000.6.5f1. Giữ nguyên bốn ảnh map và bộ animation `consolidated-26-10-6.4` đã duyệt.
+| Ải | Map | Cổng | Bệ | Đợt | Vàng đầu | HP thành | Tướng được mở thêm trước ải |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 01 | Rừng Cổ Thạch | 1 | 8 | 6 | 240 | 20 | Cung thủ Gió |
+| 02 | Thung Lũng Băng | 2 | 10 | 8 | 480 | 24 | Hỏa Tinh |
+| 03 | Đầm Lầy U Ám | 3 | 12 | 10 | 600 | 26 | Băng Lam |
+| 04 | Pháo Đài Hắc Ám | 3 | 14 | 12 | 720 | 30 | Lôi Vũ |
 
-## Nội dung từng màn
+## Luồng chơi hiện hành
 
-| Màn | Cổng | Bệ | Đợt | Vàng đầu | Máu thành | Đội hình khi vào lần đầu |
-|---|---:|---:|---:|---:|---:|---|
-| Rừng Cổ Thạch | 1 | 8 | 6 | 240 | 20 | Cung thủ Gió |
-| Thung Lũng Băng | 2 | 10 | 8 | 480 | 24 | Cung thủ Gió, Hỏa Tinh |
-| Đầm Lầy U Ám | 3 | 12 | 10 | 600 | 26 | Thêm Băng Lam |
-| Pháo Đài Hắc Ám | 3 | 14 | 12 | 720 | 30 | Thêm Lôi Vũ, đủ bốn tướng |
+1. MainMenu → Bắt đầu → bản đồ chọn ải. Bấm ải đã mở để chọn đội hình.
+2. Đội hình ban đầu trống; danh sách chỉ hiện vệ binh đã mở khóa. Chọn tướng ở dưới để đưa vào ô trên; × để bỏ chọn. Trinh sát hiển thị quái của ải và gợi ý phù hợp.
+3. Vào trận, chọn chân dung trên thanh dưới rồi chạm bệ trống để đặt. Thanh chỉ chứa tướng trong đội hình đã chọn.
+4. Chọn quân trên map để nâng cấp/bán bằng bảng gọn; quân vừa đặt tự được chọn. Ba cấp sao có dấu trên map.
+5. Quái tự ra đợt theo thời gian; không có nút bắt đầu đợt hoặc đếm ngược. Tốc độ ×1/×2 ở trái; Cài đặt ở phải, có Chơi tiếp/âm thanh/Thoát trận.
+6. Vệ binh tự dùng kỹ năng sau ba đòn đánh thường khi có mục tiêu. Phép người chơi mở qua Kích hoạt, nhận diện ba ký hiệu và tự thi triển khi hợp lệ.
 
-Nhân vật đã mở dùng được khi chơi lại màn trước. Mỗi quân có ba cấp, đánh thường và tự dùng kỹ năng riêng. Các phép Thiên Thạch / Bão Gió / Kết Giới dùng bằng nút trong trận, hồi chiêu theo thời gian chiến đấu. Kết Giới bao quanh thành, chặn hai lượt quái và đứng yên trong thời gian hiệu lực.
+Thiên Thạch/Bão Gió tác động toàn bộ quái đang sống trên mọi tuyến; Bão Gió hất tung/làm chậm. Kết Giới neo tại thành, chặn tối đa hai lượt; boss có xử lý riêng. Xem [API và luồng vẽ](API.md), [animation hiện hành](ANIMATION-HIEN-HANH.md).
 
-Rừng và Băng giữ cấu hình đã chơi được. Đầm Lầy bổ sung Bọ Hung Gai và Dơi, trộn với Slime, Sói, Rùa Đá Giáp. Dùng Hỏa Tinh cho cụm quái/giáp, Băng Lam ở khúc cua để giữ chân, Cung thủ ở tuyến chung để bắn dơi. Pháo Đài có đủ sáu loại quái; Lôi Vũ đánh nhiều mục tiêu bằng Lôi Vân. Đợt cuối có một **Xà Vương Hắc Ám** dùng tạo hình Rắn Chúa đã duyệt, phóng lớn đồng đều 1,55 lần, 3.600 máu, 40% giáp, tốc độ 0,85 và gây 30 sát thương thành nếu lọt. Có bảng máu boss riêng ở giữa phía trên. Kết Giới tiêu hao một lượt để đẩy boss lùi 4 đơn vị và đóng băng 1,5 giây; không xóa boss như quái thường. Cần hạ boss trước khi nó lọt vào thành.
-
-Tất cả cổng dùng đường riêng tới nút giao rồi theo đường chung vào đúng cửa thành. Không đổi vị trí cổng, bệ hoặc vẽ lại đường. Các tuyến được lấy mẫu theo chiều dài để quái đi đều qua khúc cua.
+Pháo Đài có đủ sáu loại quái và boss Xà Vương ở đợt cuối. Boss dùng tạo hình Rắn Chúa đã duyệt, không phải một bộ nhân vật mới. Tuyến đường, cổng và bệ khớp ảnh map.
 
 ## Tiến trình và phần thưởng
 
-1. Thắng Rừng: Hỏa Tinh, màn Băng, Ấn Phong Lâm.
-2. Thắng Băng: Băng Lam, Đầm Lầy, Lõi Hỏa Thành.
-3. Thắng Đầm Lầy: Lôi Vũ, Pháo Đài, Tinh Hoa Băng.
-4. Thắng Pháo Đài: hoàn tất chiến dịch, Tâm Lôi Cổ; đủ bốn cổ vật.
+| Thắng ải | Phần thưởng và mở khóa |
+| --- | --- |
+| Rừng | Hỏa Tinh, Thung Lũng Băng, Ấn Phong Lâm |
+| Băng | Băng Lam, Đầm Lầy U Ám, Lõi Hỏa Thành |
+| Đầm Lầy | Lôi Vũ, Pháo Đài Hắc Ám, Tinh Hoa Băng |
+| Pháo Đài | Hoàn tất chiến dịch, Tâm Lôi Cổ |
 
-Màn thắng chỉ hiện **Ải tiếp theo** sau khi lưu thành công. Màn cuối không chuyển sang scene không tồn tại. Chơi lại giữ đúng map; thua không được cấp phần thưởng. Có thể thử lưu lại khi lưu thất bại. Các ải đã thắng hiện **Đã chinh phục** trong chọn màn; gallery cổ vật phản ánh bốn cờ sở hữu thật.
+Tướng đã mở dùng được khi quay lại ải trước. Thua không cấp thưởng; retry giữ đúng map/đội hình; sang ải mở lại chọn đội hình. Kết quả chỉ cho sang ải sau khi lưu thành công. Màn cuối không chuyển sang scene không tồn tại.
 
-Save schema 1 được mở rộng bằng cờ hoàn thành/cổ vật của hai màn cuối; save cũ vẫn đọc được, không xóa tiến trình. File thật của Editor ở `.cache/game/campaign.json`; Android dùng `Application.persistentDataPath`. Kiểm thử dùng store trong bộ nhớ hoặc file tạm riêng.
+Save Editor/Windows của workspace dùng `.cache/game/campaign.json`; Android dùng `Application.persistentDataPath`. Schema cũ vẫn được đọc. Adafruit đồng bộ tiến trình qua backend; không xóa save khi dọn cache.
 
-## Chạy thử
+## Nguồn và kiểm chứng
 
-Mở `Assets/_Project/Scenes/MainMenu.unity`, Play, chọn **Bắt đầu**. Thắng từng màn để mở màn tiếp theo; các map vẫn khóa theo tiến trình thật. Trong trận: chọn bệ → chọn tướng → Đặt quân; chọn quân để nâng cấp/bán, chủ động bắt đầu mỗi đợt. Có tạm dừng, tốc độ ×1/×2, chơi lại và trở về chọn màn.
+Cấu hình chiến đấu trong `Assets/_Project/ScriptableObjects/Gameplay/`, dữ liệu map trong `Assets/_Project/ScriptableObjects/Levels/` của project Unity. Không chạy lại setup foundation để chơi. Bản đồ chọn ải tràn nền; khung của bốn map chiến đấu là phần riêng, không thêm lại viền ngoài bản đồ chọn ải đã bị bỏ.
 
-Cấu hình từng màn: `Assets/_Project/ScriptableObjects/Gameplay/{Forest,Ice,Swamp,Fortress}Battle.asset`. Không chạy Generate foundation. Menu kiểm tra: **Ve Binh → Gameplay → Validate four-map campaign**. Trình cài nội dung `FourMapCampaignSetup` đã chạy; không cần chạy lại khi chơi, vì chạy lại sẽ áp dụng lại thông số gốc của hai màn mới.
+Bằng chứng có ngày: [phép toàn map](release-evidence/global-spells.json), [HUD](release-evidence/battle-hud.json), [thanh đội hình](release-evidence/selected-hero-dock.json), [khung map](release-evidence/battle-frame.json), [bản 06/12](release-evidence/current-2026-12-06.json), [kiểm tra sau dọn](release-evidence/workspace-cleanup.json).
 
-## Kiểm chứng và giới hạn
-
-Kết quả thực tế ở `evidence/FourMapCampaign`: kiểm thử Edit/Play Mode, diễn biến 10/12 đợt bằng vàng khởi đầu và vàng kiếm được, nhánh thua/chơi lại, mở khóa, cổ vật và boss. Tốc độ cao trong kiểm thử chỉ rút ngắn thời gian chờ, không thêm vàng/máu hoặc giảm máu quái. Bản sao trước khi sửa nằm ở `before-implementation.zip`.
-
-**Kết quả cuối:** 30/30 Edit Mode và 35/35 Play Mode đạt (65 kiểm thử riêng biệt). Đầm Lầy vượt đủ 10 đợt; Pháo Đài vượt đủ 12 đợt và hạ boss. Hai màn đầu cũng qua kiểm tra hồi quy thắng/thua. Hash tiến trình thật giữ nguyên.
-
-**APK tại mốc báo cáo:** bản ngày 26/10 đã được dọn. Dùng [APK hiện hành](../Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk); xem [README](../README.md) và `evidence/Setup/android-verified-artifact.json` để xác minh build hiện tại.
-
-APK cũ ngày 24/10 vẫn được giữ để đối chiếu. AR, deep learning, cloud, âm thanh và kiểm thử thiết bị là các phần độc lập chưa được xác nhận hoàn tất trong lần này. Chưa khẳng định APK chạy tốt trên điện thoại vì chưa thử thiết bị thật.
-
-## Cập nhật sau chiến dịch gốc — 11/11/2026
-
-Luồng chọn ải hiện đi qua `HeroSelect`: xem quái, chọn đội hình trống ban đầu rồi vào trận chỉ với tướng đã chọn. Retry giữ đội hình; sang ải mở lại chọn đội hình. Cung thủ có cánh gió, Hỏa Tinh kỹ năng 1,4×. Kết quả mới 36 Edit + 40 Play; APK hiện hành `builds/Android/VeBinhCoThach-current.apk`. Bản APK 26/10 phía trên là bằng chứng lịch sử. Xem [hướng dẫn cập nhật](../archive/docs/history/RUNTIME-UPDATE-2026-11-11.md).
+APK/EXE ở thư mục Builds cục bộ, không có trong Git. APK cũ đã loại không được mô tả là bản dự phòng còn giữ. Kiểm tra fingerprint nguồn trước khi phân phối lại APK. Cân bằng và chất lượng cảm ứng/hiệu năng vẫn cần lượt kiểm thử Android đầy đủ.

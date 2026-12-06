@@ -1,6 +1,6 @@
-NOTEBOOK HIỆN HÀNH — BA LỚP, BA FILE NPY — 28/11/2026
+NOTEBOOK HIỆN HÀNH — BA LỚP, BA FILE NPY — CẬP NHẬT 07/12/2026
 
-1. Giải nén Numpy_bitmap_files.rar. Tạo Kaggle Dataset từ triangle, zigzag, circle. Nếu có cả square/star, notebook sẽ bỏ qua.
+1. Ba tệp gốc đã có ở D:/CNM/dl/data trên workspace (xem dl/data/README.md). Khi train lại, tạo Kaggle Dataset từ triangle, zigzag, circle. Nếu có cả square/star, notebook sẽ bỏ qua.
 2. Tạo Notebook, Import 03-train-quickdraw-zigzag.ipynb.
 3. Add Input Dataset ở bước 1. Chỉ thêm một bản của 3 file cần dùng.
 4. Có thể bật GPU trong Accelerator nếu có sẵn; không cần bật Internet.
@@ -19,4 +19,4 @@ https://github.com/googlecreativelab/quickdraw-dataset
 Bitmap không có ID người vẽ; không khẳng định test độc lập người. Không có lớp invalid nên không đo khả năng từ chối nét lạ; cần thử nét vẽ Android sau này. Backend hiện hành đã tích hợp model ba lớp; không chép đè model khi thử nghiệm mới.
 
 Hai notebook 01/02 trong archive/dl/research/baseline-4class/kaggle dành cho bộ 622 PNG xoắn ốc. Không cần chạy chúng cho bộ NPY này.
-Notebook mới không có sẵn model hoặc chỉ số cũ; bạn tự chạy huấn luyện.
+Notebook hiện hành đã chạy lần 2 và giữ output/kết quả. Chỉ mở để xem thì không Run All; chủ động chạy lại là một lần train mới, xuất model vào vị trí thử nghiệm trước khi chốt thay thế.

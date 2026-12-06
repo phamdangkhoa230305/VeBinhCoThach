@@ -1,60 +1,36 @@
-# Backlog bắt đầu triển khai
+# Công việc hiện hành — 07/12/2026
 
-## Foundation
-- [x] Cấu trúc workspace, Git ignore và venv riêng.
-- [x] Unity 6000.6.5f1, URP 2D, package manifest/lock.
-- [x] Copy tài nguyên hiện hành và lưu SHA-256.
-- [x] Tạo dữ liệu sprite, clip, controller và prefab hình ảnh.
-- [x] Tạo scene Bootstrap/MainMenu/LevelSelect/bốn map/RelicAR.
-- [x] Backend health/progress/preprocessing, tests và Docker.
-- [x] Khung chia dataset theo phiên, CNN train/evaluate; không có dữ liệu giả.
+Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã chốt](CURRENT-STATE.md), [kiểm thử](TEST-PLAN.md) và bằng chứng có ngày; checklist triển khai không tự chứng minh kiểm thử thiết bị.
 
-## Chiến dịch hiện hành — 26/10/2026
-- [x] Căn tuyến đường/bệ và chiến đấu màn Rừng.
-- [x] Quái theo đường tới thành, pooling, sát thương và thưởng vàng.
-- [x] Đặt/nâng cấp/bán bốn quân, đạn và kỹ năng riêng đã chọn.
-- [x] Hoàn thiện bốn màn với 6/8/10/12 đợt, ba phép chủ động.
-- [x] Đầm Lầy có Bọ Hung/Dơi; Pháo Đài đủ sáu loại và Xà Vương ở đợt cuối.
-- [x] Thắng/thua, pause/tốc độ, chơi lại đúng màn, sang màn kế tiếp.
-- [x] Mở khóa bốn tướng, bốn cổ vật và hoàn tất chiến dịch; đọc được save schema 1 cũ.
-- [ ] Cân bằng và kiểm tra cảm ứng/hiệu năng trên điện thoại thật.
-- [x] Build/xác minh APK bốn màn ngày 26/10; APK ngày 24/10 là bản lịch sử.
+## Đã triển khai
 
-Hướng dẫn và bằng chứng: [FOUR-MAP-CAMPAIGN.md](FOUR-MAP-CAMPAIGN.md), `evidence/FourMapCampaign`.
+- [x] Unity 6000.6.5f1 / URP 2D, 10 scene và chiến dịch bốn map.
+- [x] Bốn vệ binh, sáu quái, boss cuối; đặt/nâng cấp/bán và tiến trình mở khóa.
+- [x] Mỗi vệ binh tự dùng kỹ năng sau ba đòn đánh thường; ba cấp sao.
+- [x] Cung thủ có cánh gió; Hỏa Tinh phát kỹ năng 1,4×; Băng Lam dùng Bão Tuyết Xoáy; Lôi Vũ dùng Lôi Vân Phân Nhánh.
+- [x] Đợt quái tự xuất hiện; HUD gọn, HP thành và cờ đợt quái; thanh tướng chỉ gồm đội hình đã chọn.
+- [x] Chọn đội hình ban đầu trống, chỉ hiện vệ binh đã mở; trinh sát quái và gợi ý tướng.
+- [x] Menu, cốt truyện chương 01–04, hướng dẫn tương tác, sảnh xem kỹ năng với thông số 1–3 sao, kho cổ vật.
+- [x] Font Lora có dấu và fallback ký hiệu; logo giữ riêng; popup thống nhất khung và nút.
+- [x] Nhạc menu/bốn map, hiệu ứng và bảng cài đặt âm thanh dùng chung; trong trận có Chơi tiếp/Thoát trận.
+- [x] CNN Quick Draw ba lớp, notebook đã chạy lần 2, model gốc/runtime và báo cáo; data NPY lưu cục bộ tại `dl/data`.
+- [x] Unity gọi model thật qua backend; vẽ đúng tự thi triển/đóng bảng, lỗi giữ bảng để vẽ lại, hủy phản hồi muộn.
+- [x] Thiên Thạch/Bão Gió tác động toàn bộ quái đang sống; gió hất tung và làm chậm; Kết Giới bảo vệ thành.
+- [x] Backend Docker, SQLite bền vững, kiểm tra model/checksum và trạng thái 503 khi không sẵn sàng.
+- [x] Adafruit IO ghi/đọc tiến trình và nhận diện; dashboard native có confidence và kết quả dễ đọc.
+- [x] AR cổ vật bằng sprite/animation 2D trên một thẻ ảnh rộng 20 cm; UI đã có nút Quét dưới danh sách cổ vật.
+- [x] Build Windows và APK Development; APK đã cài/khởi chạy trên Samsung SM-A146P ngày 06/12.
+- [x] Dọn mã không dùng và bản lưu trữ trùng; xác minh tài nguyên, model và tiến trình không đổi.
 
-## Tích hợp sau foundation
-- [ ] Dataset thật, model huấn luyện và đánh giá độc lập.
-- [ ] Unity gọi API nhận dạng/save và xử lý kết quả đến muộn.
-- [ ] Cloud HTTPS và log end-to-end từ điện thoại.
-- [ ] Nội dung/tracking AR, quyền camera, mất tracking và quay về game.
-- [x] Nhạc menu/trận, 31 hiệu ứng, âm lượng/mute/lưu cài đặt và bảng cài đặt native trong trận.
-- [ ] APK được kiểm thử trên thiết bị thật; cân bằng âm thanh/UI/hiệu năng.
+## Còn cần bằng chứng hoặc cải thiện
 
-Trạng thái kiểm chứng setup cụ thể xem SETUP-STATUS.md và evidence/Setup; không đánh dấu chức năng gameplay hoàn tất từ việc tạo scene.
+- [ ] Quay và ghi log một lượt chơi Android đầy đủ: cảm ứng, nhận diện, cooldown, cloud, background/resume.
+- [ ] Kiểm thử AR tracking thật, mất thẻ, camera permission và khôi phục trên thiết bị hỗ trợ ARCore.
+- [ ] Đo FPS/bộ nhớ/thời gian tải, cân bằng wave và mức âm trên điện thoại.
+- [ ] Kiểm tra lại cảnh báo shader URP của bản Windows bằng build/log mới; chưa ghi nhận đã sửa.
+- [ ] Xác nhận hình ảnh dashboard Adafruit sau lần sửa native text/light theme; API/bố cục đã đối chiếu nhưng chưa có ảnh xác nhận cuối.
+- [ ] Đánh giá nét ngoài ba lớp nếu tiếp tục cải thiện khả năng từ chối; hiện giữ model ba lớp/ngưỡng 0,55 theo quyết định người dùng.
+- [ ] Build lại APK nếu cần phân phối bản khớp chính xác fingerprint nguồn sau đợt bỏ script Editor.
+- [ ] Hoàn thiện video demo và bảng đối chiếu rubric; xác nhận yêu cầu riêng về Unity 3D với giảng viên.
 
-## Runtime đã chốt — 11/11/2026
-- [x] Chọn đội hình trước trận: quái/boss đúng wave, chỉ số/gợi ý, đội hình ban đầu trống.
-- [x] Chỉ đặt tướng đã chọn; retry giữ đội hình, sang ải mở lại chọn đội hình.
-- [x] Cánh thuần gió Cung thủ và nhịp kỹ năng Hỏa Tinh 1,4× trong Unity.
-- [x] 36 Edit Mode + 40 Play Mode đạt; save thật không đổi.
-- [ ] Kiểm thử APK cập nhật trên điện thoại thật.
-
-## Âm thanh và cài đặt — 11/11/2026
-- [x] Hai nhạc nền fantasy gốc và 31 hiệu ứng, phát theo sự kiện đánh/trúng/chiêu/quái/UI/thắng–thua.
-- [x] Bảng cài đặt native, ba âm lượng, toggle/mute/background, nghe thử/mặc định, lưu JSON riêng.
-- [x] Settings giữ pause/tốc độ, gear theo scene và không bị tạo trùng, nhạc không khởi động lại qua các menu.
-- [x] 44 Edit Mode + 47 Play Mode đạt; APK âm thanh mới build/xác minh; campaign save không đổi.
-- [ ] Cân chỉnh mức âm/độ trễ/gián đoạn trên điện thoại thật.
-
-## Thiết kế đã chọn vào Unity — 11/11/2026
-- [x] Đội hình trống ở trên, tướng chờ ở dưới, bỏ chọn bằng × và giữ thứ tự chọn.
-- [x] Bão Tuyết Xoáy 360°, giữ hình băng đồng nhất và không chạm quái ngoài vùng.
-- [x] Cánh gió Cung thủ 1,25× trong APK mới.
-- [x] 96 kiểm thử đạt, APK xác minh, save thật không đổi.
-- [ ] Chơi thử và kiểm tra hiệu năng/độ rõ VFX trên Android thật.
-
-## Thanh tướng và vùng vẽ — 15/11/2026
-- [x] Thanh bốn chân dung, vàng giữa, chọn tướng rồi chạm bệ đặt ngay trên cả bốn map.
-- [x] Vòng ba phép cùng chiều cao thanh tướng; hình nằm trong viền; một nút Kích hoạt.
-- [x] Vùng vẽ cảm ứng native, clear/close/Escape, pause và PNG thật.
-- [ ] Nối model nhận diện thật và kết quả hợp lệ đến ba phép; hiện báo chưa kết nối.
+API HTTPS công khai đang tạm hoãn theo yêu cầu người dùng. Backend local/ADB reverse không được mô tả là triển khai cloud inference. Cổ vật hiện để trưng bày, chưa có hệ thống trang bị/tăng chỉ số được chốt.

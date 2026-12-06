@@ -4,11 +4,16 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 
 ## Cập nhật ngày 07/12/2026
 
+[Bản đã chốt hiện hành và hình Unity](docs/CURRENT-STATE.md) là mục lục chức năng đang dùng. Tài liệu kế hoạch/backlog/kiểm thử đã được đồng bộ; báo cáo có ngày trong `docs/release-evidence` là bằng chứng theo từng lượt, không phải chỉ dẫn dùng phiên bản cũ.
+
 Đã kết nối dashboard phân tích ngay trên Adafruit IO; xem [bằng chứng dashboard](docs/release-evidence/adafruit-dashboard.json). Đợt dọn workspace đã gỡ script Editor không dùng, import thừa, tệp tạm sau build và các bản lưu trữ trùng không được tham chiếu. Mã/tài nguyên runtime, model và tiến trình được giữ nguyên.
 
 Kiểm tra sau dọn mã đạt **35 bài Python và 78 Unity Edit Mode**; kiểm tra tài nguyên đạt với 4 map và 52 clip animation. Đợt dọn lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không thay đổi. Xem [phạm vi và bằng chứng dọn workspace](docs/release-evidence/workspace-cleanup.json). Đây không phải một lượt build APK hoặc kiểm thử thiết bị mới; nguồn Unity đã thay đổi do bỏ script Editor, cần build lại trước khi phân phối APK khớp chính xác nguồn hiện tại.
 
 Dữ liệu train gốc hiện nằm tại `dl/data` trên workspace: ba tệp NPY, 366.118 ảnh, đã khớp checksum lần train đã chốt. Git lưu [hướng dẫn dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo; dữ liệu NPY lớn vẫn được bỏ qua theo `.gitignore`.
+
+
+Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ](docs/release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
 
 ## Tính năng hiện hành
 
@@ -25,7 +30,9 @@ Dữ liệu train gốc hiện nằm tại `dl/data` trên workspace: ba tệp N
 - Nhận diện nét vẽ bằng CNN ba lớp: tam giác → Thiên Thạch; zíc zắc → Bão Gió; vòng tròn → Kết Giới.
 - Thiên Thạch và Bão Gió tác động lên toàn bộ quái đang có trên mọi tuyến; Bão Gió hất tung rồi làm chậm. Kết Giới bảo vệ thành. Xem [bằng chứng kiểm thử phép toàn bản đồ](docs/release-evidence/global-spells.json).
 
-![Vùng vẽ nhận diện trong Unity](docs/images/gesture-drawing.png)
+![Giao diện chọn đội hình hiện hành trong Unity](docs/images/hero-selection.png)
+
+Ảnh Unity ngày 06/12 dùng profile đã mở bốn vệ binh để xem bố cục; người chơi mới vẫn chỉ thấy tướng đã mở theo tiến trình.
 
 ## Chơi trên laptop Windows
 
@@ -115,32 +122,18 @@ Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/An
 
 ## Kiểm thử và phạm vi xác minh
 
-Mốc sửa lỗi ngày 06/12/2026: **77/77 Edit Mode, 146/146 Play Mode**, 19 kiểm thử backend/model (11 trong .venv, 8 model thật trong .venv-ml) và 10 kiểm thử công cụ xác minh APK đều đạt. Đã kiểm tra domain reload thật khi chạy MainMenu: audio giữ nguyên bài nhạc, 14 nguồn và cài đặt; console không có lỗi. UI cập nhật sau khôi phục cloud, bảo toàn đội hình đã chọn. Bằng chứng tại `Unity/VeBinhCoThach/evidence/Fixes-2026-12-06/`.
+Lượt dọn mã ngày 07/12 đạt 35 bài Python và 78 Unity Edit Mode; tài nguyên bốn map/52 clip hợp lệ. Đợt dọn archive/cache sau đó chỉ dùng kiểm tra checksum và tài nguyên, không phải lượt Play Mode/thiết bị mới. Xem [bằng chứng dọn workspace](docs/release-evidence/workspace-cleanup.json).
 
-Các mốc có ngày trước đó bên dưới là lịch sử, không phải kết quả kiểm thử của mã nguồn/APK hiện tại.
-
-
-Giao diện chọn ải/lâu đài đã kiểm tra font tiếng Việt, căn giữa, viền khung và nút điều hướng. Phạm vi kiểm thử và ảnh Unity được ghi trong [bằng chứng giao diện chọn ải](docs/release-evidence/campaign-map.json). APK và các gói thiết kế không đưa lên Git. Các báo cáo có ngày bên dưới là mốc lịch sử; không thay thế việc xác minh APK với mã nguồn hiện tại.
-
-Khung map đã chốt ngày 01/12 đạt **74 Edit Mode + 21 Play Mode liên quan**, không thất bại hoặc bỏ qua; có ảnh Unity cả bốn map, kiểm tra ký tự tiếng Việt và đối chiếu pixel chứng minh khung không đổi phần trong map. Xem [bằng chứng khung và font](docs/release-evidence/battle-frame.json). APK đã xuất lại; chưa thử trên điện thoại.
-
-Ngày 01/12/2026: giao diện trận mới và tự ra đợt đã vào cả bốn map. **73 Edit Mode, 99 kiểm thử Play Mode hiện có và 5 kiểm thử HUD mới** đã đạt qua lượt chạy toàn bộ và lượt kiểm tra lại. Ảnh GPU, phạm vi từng lượt chạy và APK mới nằm trong [bằng chứng HUD](docs/release-evidence/battle-hud.json). Chưa thử APK mới trên điện thoại.
-
-Kỹ năng Lôi Vân Phân Nhánh đạt **73 Edit Mode + 12 Play Mode liên quan** sau chỉnh vật liệu; đã kiểm chứng tia sét hiển thị trên cả bốn map bằng ảnh GPU. Lượt toàn bộ 99 Play Mode đạt trước chỉnh vật liệu, được ghi riêng. Xem [bằng chứng kỹ năng](docs/release-evidence/lightning-branch.json).
-
-Thay đổi thanh tướng theo đội hình đã đạt **72 Edit Mode + 14 Play Mode liên quan**, gồm bố cục 1–4 tướng trên cả bốn map, đặt quân và retry. Xem [bằng chứng thanh tướng](docs/release-evidence/selected-hero-dock.json).
-
-Bản phép toàn bản đồ ngày 30/11/2026 đã đạt **72 Unity Edit Mode + 90 Unity Play Mode**, không có test thất bại hoặc bỏ qua. APK ARM64/IL2CPP đã build và xác minh; chưa kiểm thử bản mới trên điện thoại. Xem [bằng chứng bản hiện hành](docs/release-evidence/global-spells.json).
-
-Mốc tích hợp CNN ban đầu đạt **12 backend + 72 Unity Edit Mode + 79 Unity Play Mode**. Thay đổi tự thi triển hiện hành đã đạt **16 kiểm thử chính sách + 19 Play Mode** (14 nhận diện tự động, 5 điều khiển trận). Xem [bằng chứng tự thi triển](docs/release-evidence/auto-gesture.json). Luồng HTTP/model thật đã kích hoạt ba phép trong Unity, có kiểm tra cả bốn map; test lỗi transport/lifecycle dùng test double được ghi rõ và tách riêng. Đối chiếu 4.500 ảnh test giữa Kaggle và runtime khớp mọi nhãn/quyết định chấp nhận.
+Lượt đầy đủ trước đó ngày 06/12 đạt 77 Edit Mode và 146 Play Mode; sau dọn cuối có 78 Edit Mode và một Play Mode smoke riêng. Không cộng các lượt này thành một lần chạy. Xem [báo cáo 06/12](docs/release-evidence/current-2026-12-06.json) và [hướng dẫn kiểm thử hiện hành](docs/TEST-PLAN.md).
 
 ```powershell
-.\.venv-ml\Scripts\python.exe -m pytest backend/tests -q -o pythonpath=backend
+. .\tools\Project-Environment.ps1
+.\.venv-ml\Scripts\python.exe -m pytest backend/tests tools/tests -q -o pythonpath=backend
 ```
 
-Unity: Window → General → Test Runner. Các Play Mode test GestureRecognitionGameplayTests cần dịch vụ nhận diện đang chạy. Khi Editor đang mở, dùng Unity MCP; đóng Editor trước khi chạy batch tools/Unity.ps1 trên cùng project.
+Unity: Window → General → Test Runner; nhóm RealModel cần backend đang chạy. Khi Editor mở, dùng MCP; đóng Editor trước batch cùng project. Các XML/log gốc nằm trong `evidence/` trên workspace, bản tóm tắt trên Git ở `docs/release-evidence/`.
 
-APK AR trước đây đã được cài và khởi chạy trên Samsung A14 5G. **Nhận diện nét Android và AR tracking thật chưa được xác minh** trong bản tích hợp DL này. Docker và Adafruit IO đã xác minh trên máy phát triển ngày 01/12/2026, theo phạm vi bên trên. Xem [bằng chứng tóm tắt](docs/release-evidence/completion.json), [API](docs/API.md), [AR và thẻ in](ar/README.md).
+APK Development đã cài/khởi chạy trên Samsung A14 ngày 06/12; AR tracking thật, luồng Android đầy đủ và hiệu năng chưa được xác minh bằng lượt thử mới. Theo dõi [công việc còn lại](docs/BACKLOG.md); không suy ra đạt toàn bộ rubric chỉ từ ảnh giao diện hoặc build thành công.
 
 ## Cấu trúc và tệp giữ ngoài Git
 

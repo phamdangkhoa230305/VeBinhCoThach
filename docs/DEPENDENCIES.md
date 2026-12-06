@@ -1,6 +1,6 @@
 # Bộ gói offline của D:/CNM
 
-Có wheelhouse Windows CPython 3.10 x64, wheelhouse Linux CPython 3.10 x64, 41 archive Unity đúng package lock và archive Docker API CPU + Python base. Danh mục dung lượng và SHA-256: `dependency-download-inventory.json`.
+Có wheelhouse Windows CPython 3.10 x64, wheelhouse Linux CPython 3.10 x64, 70 mục dependency Unity theo inventory và archive Docker API CPU + Python base. Danh mục dung lượng và SHA-256: `dependency-download-inventory.json`.
 
 ## Khôi phục Python
 
@@ -30,6 +30,8 @@ Unity dùng manifest/lock, PackageCache của project và cache `.cache/upm`. Ar
 ./tools/Verify-AndroidOffline.ps1
 ```
 
-Đóng Editor của chính project D:/CNM trước khi chạy batch. Không chạy `Generate` trừ khi chủ động muốn tái tạo toàn bộ foundation; dùng `Verify` để kiểm tra và chuẩn hóa ID sprite. Ảnh nguồn đã duyệt được giữ nguyên.
+Đóng Editor của chính project D:/CNM trước khi chạy batch. Không chạy `Generate` trừ khi chủ động muốn tái tạo toàn bộ foundation; dùng `Verify` để kiểm tra cấu hình hiện hành, không chuẩn hóa ID sprite hoặc viết lại scene. Ảnh nguồn đã duyệt được giữ nguyên.
 
-Chưa có model được train hay dataset thật chỉ nhờ cài package. Không đưa credential cloud/token vào source. Không tự tạo dịch vụ công khai hoặc tính phí khi setup.
+Model đã train hiện được version tại `dl/approved` và `backend/models`; ba tệp dữ liệu gốc được lưu cục bộ tại `dl/data`. Cài package chỉ khôi phục môi trường, không tự huấn luyện model hoặc chứng minh chất lượng nhận diện. Không đưa credential cloud/token vào source. Không tự tạo dịch vụ công khai hoặc tính phí khi setup.
+
+Archive Docker offline là snapshot tại lúc đóng gói, không bảo đảm đã chứa mã backend/dashboard mới nhất. Sau khi đổi source cần build lại image bằng `tools/Start-Backend.ps1 -Docker`; không dùng tag `latest` để suy ra source đã cập nhật. `Fetch-Dependencies.ps1` hiện khôi phục wheel Windows; clone chỉ có Git chưa có wheelhouse Linux thì cần chuẩn bị các wheel theo `backend/requirements-full-linux.lock.txt` trước khi build Docker offline.
