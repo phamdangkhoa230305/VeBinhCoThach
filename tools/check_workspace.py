@@ -1,5 +1,5 @@
 """Check this workspace without inventing trained-model or gameplay completion."""
-import argparse, hashlib, json, os, subprocess, sys, urllib.error, urllib.request
+import argparse, hashlib, json, subprocess, sys, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path

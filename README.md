@@ -2,6 +2,14 @@
 
 Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP 2D**. Repository chứa project Unity, tài nguyên đang dùng, backend Python, model CNN do tác giả huấn luyện, notebook và tài liệu.
 
+## Cập nhật ngày 07/12/2026
+
+Đã kết nối dashboard phân tích ngay trên Adafruit IO; xem [bằng chứng dashboard](docs/release-evidence/adafruit-dashboard.json). Đợt dọn workspace đã gỡ script Editor không dùng, import thừa, tệp tạm sau build và các bản lưu trữ trùng không được tham chiếu. Mã/tài nguyên runtime, model và tiến trình được giữ nguyên.
+
+Kiểm tra sau dọn mã đạt **35 bài Python và 78 Unity Edit Mode**; kiểm tra tài nguyên đạt với 4 map và 52 clip animation. Đợt dọn lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không thay đổi. Xem [phạm vi và bằng chứng dọn workspace](docs/release-evidence/workspace-cleanup.json). Đây không phải một lượt build APK hoặc kiểm thử thiết bị mới; nguồn Unity đã thay đổi do bỏ script Editor, cần build lại trước khi phân phối APK khớp chính xác nguồn hiện tại.
+
+Dữ liệu train gốc hiện nằm tại `dl/data` trên workspace: ba tệp NPY, 366.118 ảnh, đã khớp checksum lần train đã chốt. Git lưu [hướng dẫn dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo; dữ liệu NPY lớn vẫn được bỏ qua theo `.gitignore`.
+
 ## Tính năng hiện hành
 
 - Bốn ải: Rừng Cổ Thạch, Thung Lũng Băng, Đầm Lầy U Ám và Pháo Đài Hắc Ám.
@@ -142,7 +150,7 @@ Xem [sơ đồ thư mục và quy tắc lưu trữ](docs/FOLDER-SCOPE.md); các 
 |---|---|
 | Unity/VeBinhCoThach | Assets, Packages, ProjectSettings của game |
 | backend | FastAPI, model runtime, tiền xử lý, tests, Dockerfile |
-| dl | Notebook Quick Draw 3 lớp, model gốc và báo cáo lần 2; phần nghiên cứu cũ ở archive/dl |
+| dl | Notebook đã chạy, model gốc và báo cáo lần 2; data/ lưu NPY cục bộ kèm hướng dẫn trên Git |
 | ar | Thẻ quét và hướng dẫn |
 | archive | Nghiên cứu, checkpoint phụ, tài liệu và bằng chứng cũ; không dùng khi chạy game |
 | docs | Kế hoạch, kiến trúc, hướng dẫn, bằng chứng đã chọn |

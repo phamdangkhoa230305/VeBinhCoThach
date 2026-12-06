@@ -1,5 +1,4 @@
 """Compatibility entry point for the canonical current-APK verifier."""
-from pathlib import Path
 from datetime import datetime,timezone
 import argparse,json
 from record_build_evidence import ROOT,PROJECT,OUT,FINGERPRINT_SCHEME,inputs_hash,verify

@@ -4,6 +4,7 @@ Bộ đang dùng là **Quick Draw 3 lớp**: tam giác → `meteor`, zíc zắc 
 
 | Thư mục | Nội dung |
 | --- | --- |
+| `data/` | Ba tệp NPY gốc để train: triangle, zigzag, circle; dữ liệu lớn chỉ lưu cục bộ |
 | `notebook/` | Notebook đã chạy lần 2, giữ log/hình/kết quả và mã policy trong cell; kèm hướng dẫn |
 | `approved/` | Model gốc lần train 2 và metadata đã chốt |
 | `approved/reports/` | Chỉ số, phân chia dữ liệu và báo cáo của model đã chốt |

@@ -1,5 +1,5 @@
 """Read-only checks for the configured development environment."""
-import argparse,json,subprocess,urllib.request,xml.etree.ElementTree as ET
+import json,subprocess,urllib.request,xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]

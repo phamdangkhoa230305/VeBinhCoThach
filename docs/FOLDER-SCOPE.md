@@ -9,6 +9,7 @@
 | `backend/models/` | Model runtime và metadata |
 | `backend/data/` | Dữ liệu cục bộ, hàng đợi đồng bộ; không xóa khi dọn cache |
 | `dl/` | Notebook/model/báo cáo đã chốt; xem `dl/README.md` |
+| `dl/data/` | Ba tệp NPY Quick Draw để train; Git giữ README, bỏ qua dữ liệu lớn |
 | `archive/dl/research/baseline-4class/` | Bộ thử nghiệm trước đây cùng dữ liệu nguồn; tách khỏi pipeline hiện hành |
 | `ar/` | Thẻ ảnh AR để in và hướng dẫn kiểm thử thiết bị |
 | `docs/` | Tài liệu hiện hành, manifest và inventory |

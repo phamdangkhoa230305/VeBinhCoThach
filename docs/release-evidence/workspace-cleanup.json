@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-07",
+  "scope": "Workspace cleanup and training dataset organization; no gameplay behavior change.",
+  "cleanup": {
+    "removedFiles": 952,
+    "removedBytes": 724553543,
+    "unusedEditorSourceRemoved": "Assets/_Project/Editor/WorkspacePreparation.cs",
+    "unusedPythonImportsRemoved": 3,
+    "unreferencedExactArchiveDuplicatesRemoved": 52
+  },
+  "verification": {
+    "pythonTests": {
+      "passed": 35,
+      "failed": 0
+    },
+    "unityEditMode": {
+      "passed": 78,
+      "failed": 0
+    },
+    "finalProtectedFilesChecked": 2110,
+    "unexpectedProtectedChanges": 0,
+    "savedProgressUnchanged": true,
+    "duplicateUnityGuids": 0,
+    "approvedAssets": "pass: 52 clips, 147 atlases, 2621 frames, 4 maps",
+    "testScope": "Python and Unity Edit Mode ran after the unused Editor source/import cleanup. The final archival/cache cleanup used hash preservation and asset validation; no additional Play Mode or device tests."
+  },
+  "trainingData": {
+    "localDirectory": "dl/data",
+    "files": [
+      {
+        "file": "full_numpy_bitmap_triangle.npy",
+        "category": "triangle",
+        "samples": 123170,
+        "shape": [
+          123170,
+          784
+        ],
+        "dtype": "uint8",
+        "bytes": 96565360,
+        "sha256": "a7f8bcc974fbeca129736d3bf60284bb825a9267cf51be3c2ace42a453175bde"
+      },
+      {
+        "file": "full_numpy_bitmap_zigzag.npy",
+        "category": "zigzag",
+        "samples": 120072,
+        "shape": [
+          120072,
+          784
+        ],
+        "dtype": "uint8",
+        "bytes": 94136528,
+        "sha256": "58b840324b70ad2270f7d104cee08bb28b4167e63f55751b729e608357956104"
+      },
+      {
+        "file": "full_numpy_bitmap_circle.npy",
+        "category": "circle",
+        "samples": 122876,
+        "shape": [
+          122876,
+          784
+        ],
+        "dtype": "uint8",
+        "bytes": 96334864,
+        "sha256": "edeeb735e0b2caecc9ee6a2239e0316177ceb5e030f1e085575d9a93a53d84ea"
+      }
+    ],
+    "totalImages": 366118,
+    "matchesApprovedTrainingManifest": true,
+    "rawFilesVersioned": false,
+    "versionedInstructions": "dl/data/README.md"
+  },
+  "preserved": [
+    "Runtime source, scenes, prefabs and approved art",
+    "Approved and runtime models",
+    "Existing Android/Windows binaries",
+    "Saved progress and private configuration",
+    "Dependencies and unique archived evidence"
+  ],
+  "artifactLimitations": [
+    "No new APK/Windows build or device test during cleanup.",
+    "The exact Unity source fingerprint changed after removing the unused Editor source; rebuild before distributing an APK claimed to match the cleaned source exactly."
+  ],
+  "fullLocalEvidence": [
+    "evidence/Cleanup-2026-12-07",
+    "evidence/FinalAudit-2026-12-07",
+    "evidence/Data-2026-12-07"
+  ]
+}
