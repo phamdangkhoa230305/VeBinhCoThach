@@ -29,7 +29,7 @@ def main():
         'editMode':test_result(ROOT/'evidence/Setup/unity-editmode.xml'),
         'playMode':test_result(ROOT/'evidence/Setup/unity-playmode.xml'),
         'backendTests':test_result(ROOT/'evidence/Setup/backend-tests.xml'),
-        'apkExists':(ROOT/'builds/Android/VeBinhCoThach-setup.apk').exists(),
+        'apkExists':(ROOT/'Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk').exists(),
         'trainedModelExists':(ROOT/'backend/models/gesture.keras').exists(),
         'gitBranch':run(['git','branch','--show-current'])
     }

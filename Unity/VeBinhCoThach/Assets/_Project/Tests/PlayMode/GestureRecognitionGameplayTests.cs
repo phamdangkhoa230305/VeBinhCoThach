@@ -94,6 +94,20 @@ namespace VeBinhCoThach.Tests
             foreach(string scene in new[]{"IceBattle","SwampBattle","FortressBattle"})
             {yield return Load(scene);_panel.Open();Draw("circle");yield return WaitForResponse();Assert.That(_panel.LastCastSpell,Is.EqualTo(2),scene+": "+_panel.StatusMessage);Assert.That(_spells.BarrierCharges,Is.EqualTo(2));}
         }
+        [UnityTest] public IEnumerator FramedDrawingCloseIsReadableTouchableAndRestoresBattle()
+        {
+            _panel.Open();yield return null;Canvas.ForceUpdateCanvases();
+            var close=GameObject.Find("Close drawing").GetComponent<Button>();
+            Assert.That(close.targetGraphic,Is.TypeOf<BattleHudShape>());
+            var plate=(BattleHudShape)close.targetGraphic;Assert.That(plate.Border.a,Is.GreaterThan(.9f));
+            Assert.That(close.transform.Find("Drawing close cross").GetComponent<BattleHudShape>().Stroke,Is.GreaterThanOrEqualTo(2));
+            var rect=(RectTransform)close.transform;
+            var pointer=new PointerEventData(EventSystem.current){button=PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(rect.rect.center))};
+            var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(pointer,hits);
+            Assert.That(hits.Count,Is.GreaterThan(0));Assert.That(ExecuteEvents.GetEventHandler<IPointerClickHandler>(hits[0].gameObject),Is.EqualTo(close.gameObject));
+            ExecuteEvents.Execute(close.gameObject,pointer,ExecuteEvents.pointerClickHandler);yield return null;
+            Assert.That(_panel.IsOpen,Is.False);Assert.That(_battle.Paused,Is.False);Assert.That(Time.timeScale,Is.EqualTo(1));
+        }
         [UnityTest] public IEnumerator BlankDrawingDoesNotSendOrConsumeCooldown()
         {
             var fake=new DelayedTestRecognizer();_panel.UseRecognizer(fake);_panel.Open();yield return new WaitForSecondsRealtime(.8f);

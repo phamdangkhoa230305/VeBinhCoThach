@@ -29,7 +29,7 @@ metadata_path=gallery/'delivery.json'
 metadata=json.loads(metadata_path.read_text(encoding='utf-8'))
 metadata.update({'zipBytes':animation_zip.stat().st_size,'zipSha256':hashlib.sha256(animation_zip.read_bytes()).hexdigest(),'releaseId':release['id'],'previewPlaybackOverrides':{'hoatinh_skill':release['preview']['hoatinhSkillSpeed']},'previewEffects':{'archerSkill':release['preview']['archerSkill'],'frostSkill':release['preview'].get('frostSkill')},'sourceClipMetadataChanged':False,'unityPlaybackAndWindIntegrated':release.get('runtimePlaybackAndWindIntegrated',False),'allPreviewChangesInUnity':release['latestPreviewChangesIntegratedInUnity']})
 metadata_path.write_text(json.dumps(metadata,indent=2),encoding='utf-8')
-files=set(root/n for n in ['index.html','tong-hop.css','tong-hop.js','tong-hop-cap-nhat.css','README.md','HUONG-DAN-TONG-HOP.md','Mo-bo-tong-hop.cmd','current-release.json','HUONG-DAN-UNITY.md','map-palette.css','xem-3-ky-nang.html'])
+files=set(root/n for n in ['index.html','tong-hop.css','tong-hop.js','tong-hop-cap-nhat.css','README.md','Mo-bo-tong-hop.cmd','current-release.json','HUONG-DAN-UNITY.md','map-palette.css','xem-3-ky-nang.html'])
 for folder in ['ban-do-va-giao-dien/ban-do','giao-dien-lau-dai','thiet-ke-chon-tuong-v1','tong-hop-animation-da-chot-31-10','xem-thu-gio-bang','giao-dien-unity-hien-hanh','am-thanh','mau-map-diu']:
  for p in (root/folder).rglob('*'):
   if not p.is_file():continue
@@ -39,6 +39,11 @@ for folder in ['ban-do-va-giao-dien/ban-do','giao-dien-lau-dai','thiet-ke-chon-t
   elif folder=='am-thanh' and p.suffix.lower() in ['.wav','.mp3']:files.add(p)
   elif p.suffix.lower() in ['.html','.css','.js','.json','.md','.txt','.cmd'] and p.name not in ['qa.json','browser-review.json','package-checks.json','delivery.json']:files.add(p)
   elif folder=='thiet-ke-chon-tuong-v1' and p.name=='preview-4.png':files.add(p)
+
+# Canonical UI originals shared by the current preview pages.
+files.add(root/'ban-do-va-giao-dien/giao-dien/assets/lau-dai-trang-chu.png')
+files.add(root/'ban-do-va-giao-dien/giao-dien/assets/logo-ve-binh-co-thach-v1.png')
+files.add(root/'ban-do-va-giao-dien/giao-dien/chon-ai/assets/the-gioi-bon-vung.png')
 zip_path=root/'VeBinhCoThach-BoThietKe-HienHanh.zip'
 with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
  for p in sorted(files):z.write(p,p.relative_to(root).as_posix())

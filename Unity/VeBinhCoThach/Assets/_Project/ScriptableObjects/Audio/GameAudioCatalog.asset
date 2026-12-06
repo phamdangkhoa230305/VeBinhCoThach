@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90fa96478e57b7543a40d92b8eb47e14, type: 3}
   m_Name: GameAudioCatalog
   m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Audio.GameAudioCatalog
-  MenuMusic: {fileID: 8300000, guid: 0e1ce26c2acf5824a96389b98cda36e8, type: 3}
-  BattleMusic: {fileID: 8300000, guid: 67933fd316b3f5040bfada50eaa5d633, type: 3}
+  MenuMusic: {fileID: 8300000, guid: a156cc5d0a5a2e2469eb962c7f3eac22, type: 3}
+  BattleMusic: {fileID: 8300000, guid: 2db0ba1b7e93ea442b16efdb86771620, type: 3}
   _campaignMenuMusic: {fileID: 8300000, guid: a156cc5d0a5a2e2469eb962c7f3eac22, type: 3}
   _campaignBattleMusic:
   - {fileID: 8300000, guid: 2db0ba1b7e93ea442b16efdb86771620, type: 3}
@@ -207,5 +207,5 @@ MonoBehaviour:
     MinimumInterval: 0.5
     Priority: 6
     Combat: 0
-  InterfaceFont: {fileID: 12800000, guid: 0d8515b61ad8fdb4980ad61508c67345, type: 3}
+  InterfaceFont: {fileID: 12800000, guid: f233a85f40ae73e46b0c82ec4f23a916, type: 3}
   HeadingFont: {fileID: 12800000, guid: f233a85f40ae73e46b0c82ec4f23a916, type: 3}

@@ -47,7 +47,11 @@ namespace VeBinhCoThach.Gameplay
             var font=art.InterfaceFont;
             BattleDockUi.Text(panel.transform,"Title",new Rect(40,26,540,54),"Vẽ kỹ năng",font,29,BattleDockUi.Cream);
             var close=BattleDockUi.Button(panel.transform,"Close drawing",new Rect(634,27,48,48),null,Close);
-            BattleDockUi.Text(close.transform,"Label",new Rect(0,0,48,48),"×",font,31,BattleDockUi.Gold,TextAnchor.MiddleCenter);
+            var closePlate=BattleCommandHud.Plate(close.transform,"Drawing close frame",new Rect(0,0,48,48));
+            closePlate.Radius=7;closePlate.Stroke=1.25f;closePlate.Border=BattleDockUi.Gold;
+            closePlate.raycastTarget=true;close.targetGraphic=closePlate;
+            var cross=BattleCommandHud.Icon(close.transform,"Drawing close cross",new Rect(11,11,26,26),BattleHudShape.Shape.Close);
+            cross.color=BattleDockUi.Cream;cross.Stroke=2;
             BattleDockUi.Text(panel.transform,"Drawing guidance",new Rect(32,83,656,42),"Tam giác: Thiên Thạch • Zíc zắc: Bão Gió • Tròn: Kết Giới",font,17,BattleDockUi.Muted);
             // Match the 512x336 export aspect so a circle on screen stays circular in the PNG.
             BattleDockUi.Image(panel.transform,"Drawing grid",new Rect(32,132,656,430.5f),art.DrawingGrid);

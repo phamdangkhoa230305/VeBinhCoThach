@@ -21,7 +21,7 @@ namespace VeBinhCoThach.AR
         private ICampaignStore _store;
         private readonly Dictionary<TrackableId,ARTrackedImage> _tracked = new();
         private Transform _target;
-        private bool _starting, _hardwareStarted, _paused, _focusLost;
+        private bool _starting, _hardwareStarted, _paused, _focusLost, _settingsWasOpen;
         public RelicArModel Model { get; private set; }
         public RelicArVisual Visual { get; private set; }
         public CastleUiAssets Assets => _assets;
@@ -148,7 +148,9 @@ namespace VeBinhCoThach.AR
         {
             if(Model==null)return;
             UpdateTarget();
-            if(Keyboard.current!=null && Keyboard.current.escapeKey.wasPressedThisFrame)Return();
+            bool settingsOpen=VeBinhCoThach.Audio.GameAudio.Current!=null && VeBinhCoThach.Audio.GameAudio.Current.SettingsOpen;
+            if(Keyboard.current!=null && Keyboard.current.escapeKey.wasPressedThisFrame && !settingsOpen && !_settingsWasOpen)Return();
+            _settingsWasOpen=settingsOpen;
         }
         private void LateUpdate()=>_ui?.Fit();
         public void Return(){StopAllCoroutines();_starting=false;StopHardware();RelicArNavigation.ReturnToCollection(Model?.Selected ?? -1);}

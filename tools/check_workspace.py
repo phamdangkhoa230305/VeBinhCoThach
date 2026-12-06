@@ -8,8 +8,20 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'evidence/Setup'
 EDITOR = Path('C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor')
 REPORT = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'root': str(ROOT),
-          'scope': 'Development setup and two playable maps with Archer/Cannon skills', 'checks': {},
-          'notCompletedBySetup': ['remaining two playable maps, Frost/Lightning gameplay and active player spells, full game balancing', 'trained model and real dataset', 'phone AR tracking', 'cloud deployment']}
+          'scope': 'Current development workspace checks; device gameplay and AR tracking require separate evidence', 'checks': {},
+          'notCompletedBySetup': ['device gameplay/performance and real AR tracking', 'unknown-drawing rejection evaluation', 'public HTTPS deployment (deferred by user)']}
+
+
+def campaign_presence(project):
+    foundation = project/'Assets/_Project'
+    scenes = ['Bootstrap', 'MainMenu', 'LevelSelect', 'CastleHub', 'HeroSelect', 'ForestBattle', 'IceBattle', 'SwampBattle', 'FortressBattle', 'RelicAR']
+    prefabs = ['ArcherTower', 'ArrowProjectile', 'HeroSelectionUI', 'Selected_hoatinh', 'Selected_frost', 'Selected_lightning'] + ['Enemy_'+kind for kind in ['slime','wolf','tortoise','beetle','bat','serpent']]
+    required = [foundation/'Scenes'/(name+'.unity') for name in scenes]
+    required += [foundation/'Prefabs/Gameplay'/(name+'.prefab') for name in prefabs]
+    required += [foundation/'ScriptableObjects/Gameplay'/(name+'.asset') for name in scenes[5:9]]
+    missing = [path.relative_to(project).as_posix() for path in required if not path.is_file()]
+    return {'ok':not missing, 'scenes':len(scenes), 'requiredGameplayPrefabs':len(prefabs),
+            'visualPrefabs':len(list((foundation/'Prefabs').glob('*.prefab'))), 'missing':missing}
 
 
 def command(name, args, timeout=180):
@@ -46,18 +58,18 @@ def build_checks():
                 'tests': summary.get('total', 0), 'failed': summary.get('failed'), 'via': 'Unity MCP', 'finishedUnixMs': data.get('finished_unix_ms')}
         else:
             xml_result(name, 'unity-'+mode+'.xml')
-    apk = ROOT/'builds/Android/VeBinhCoThach-setup.apk'
-    REPORT['checks']['androidFoundationBuild'] = {'ok': apk.is_file() and apk.stat().st_size > 0,
+    apk = ROOT/'Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk'
+    REPORT['checks']['androidCurrentBuild'] = {'ok': apk.is_file() and apk.stat().st_size > 0,
         'bytes': apk.stat().st_size if apk.exists() else 0, 'phoneTested': False}
     marker = OUT/'android-verified-artifact.json'
     if marker.exists() and apk.exists():
         from record_build_evidence import file_hash, inputs_hash
         verified = json.loads(marker.read_text(encoding='utf-8-sig'))
-        REPORT['checks']['androidFoundationBuild']['ok'] = verified.get('status') == 'pass' and verified.get('sha256') == file_hash(apk) and verified.get('inputSha256') == inputs_hash()
-        REPORT['checks']['androidFoundationBuild']['matchesCurrentInputs'] = REPORT['checks']['androidFoundationBuild']['ok']
+        REPORT['checks']['androidCurrentBuild']['ok'] = verified.get('status') == 'pass' and verified.get('sha256') == file_hash(apk) and verified.get('inputSha256') == inputs_hash()
+        REPORT['checks']['androidCurrentBuild']['matchesCurrentInputs'] = REPORT['checks']['androidCurrentBuild']['ok']
     else:
-        REPORT['checks']['androidFoundationBuild']['ok'] = False
-        REPORT['checks']['androidFoundationBuild']['error'] = 'Verified artifact evidence missing; record the successful current build first.'
+        REPORT['checks']['androidCurrentBuild']['ok'] = False
+        REPORT['checks']['androidCurrentBuild']['error'] = 'Verified artifact evidence missing; record the successful current build first.'
     gradle_log = OUT/'gradle-offline-check.log' 
     REPORT['checks']['androidOfflineBuild'] = {'ok': gradle_log.exists() and 'BUILD SUCCESSFUL' in gradle_log.read_text(encoding='utf-8', errors='replace')}
 
@@ -106,16 +118,15 @@ def main():
     REPORT['checks']['unityResolvedPackages'] = {'ok': required.issubset(lock) and not mismatch,
         'resolved': len(lock), 'archived': len(packages), 'missingOrChanged': mismatch, 'mcpRetained': 'com.coplaydev.unity-mcp' in lock}
     foundation = project/'Assets/_Project'
-    scenes = ['Bootstrap', 'MainMenu', 'LevelSelect', 'ForestBattle', 'IceBattle', 'SwampBattle', 'FortressBattle', 'RelicAR']
+    scenes = ['Bootstrap', 'MainMenu', 'LevelSelect', 'CastleHub', 'HeroSelect', 'ForestBattle', 'IceBattle', 'SwampBattle', 'FortressBattle', 'RelicAR']
     mcp_path = OUT/'unity-mcp-configuration.json'
     if mcp_path.exists():
         mcp = json.loads(mcp_path.read_text(encoding='utf-8-sig'))
-        REPORT['checks']['unityMcpConfiguration'] = {'ok': Path(mcp.get('project', '')).resolve() == (project/'Assets').resolve() and mcp.get('target') == 'Android' and mcp.get('apiUrl') == 'http://127.0.0.1:18801' and mcp.get('scenes') == 8,
+        REPORT['checks']['unityMcpConfiguration'] = {'ok': Path(mcp.get('project', '')).resolve() == (project/'Assets').resolve() and mcp.get('target') == 'Android' and mcp.get('apiUrl') == 'http://127.0.0.1:18801' and all(('Assets/_Project/Scenes/'+name+'.unity') in (project/'ProjectSettings/EditorBuildSettings.asset').read_text(encoding='utf-8-sig') for name in scenes),
             'evidence': mcp_path.name, 'version': mcp.get('mcpVersion'), 'target': mcp.get('target')}
     else:
         REPORT['checks']['unityMcpConfiguration'] = {'ok': False, 'error': 'Current MCP configuration evidence missing'}
-    REPORT['checks']['unityFoundationPresent'] = {'ok': all((foundation/('Scenes/'+name+'.unity')).exists() for name in scenes) and (foundation/'Editor/WorkspacePreparation.cs').exists() and len(list((foundation/'Prefabs').glob('*.prefab'))) == 10,
-        'scenes': len(list((foundation/'Scenes').glob('*.unity'))), 'visualPrefabs': len(list((foundation/'Prefabs').glob('*.prefab'))), 'gameplayPrefabs': len(list((foundation/'Prefabs/Gameplay').glob('*.prefab')))}
+    REPORT['checks']['unityCampaignPresent'] = campaign_presence(project)
     REPORT['checks']['offlineArchives'] = {'ok': not missing, 'files': len(expected['files']),
                                           'bytes': expected['totalBytes'], 'missingOrChanged': missing}
     command('asset-verification', [str(ROOT/'.venv/Scripts/python.exe'), 'tools/validate_assets.py'])
@@ -164,11 +175,11 @@ def main():
         try:
             with urllib.request.urlopen('http://127.0.0.1:18801/health', timeout=10) as response:
                 health = json.load(response)
-            REPORT['checks']['localApiHealth'] = {'ok': health['status'] == 'ok', 'health': health, 'cloud': False}
+            REPORT['checks']['localApiHealth'] = {'ok': health['status'] == 'ok', 'health': health, 'publicDeployment': False}
             try:
                 with urllib.request.urlopen('http://127.0.0.1:18801/ready', timeout=10) as response: code = response.status
             except urllib.error.HTTPError as exc: code = exc.code
-            REPORT['checks']['missingModelIsExplicit'] = {'ok': code == 503, 'httpStatus': code,
+            REPORT['checks']['modelReadinessContract'] = {'ok': code == (200 if health.get('modelReady') else 503), 'httpStatus': code,
                 'trainedModelExists': (ROOT/'backend/models/gesture.keras').exists()}
         except OSError as exc:
             REPORT['checks']['localApiHealth'] = {'ok': False, 'error': type(exc).__name__}

@@ -1,38 +1,10 @@
 {
-  "creator": "Original deterministic score and synthesized Foley generated in-project; no external samples",
+  "creator": "Original deterministic synthesized Foley generated in-project; no external samples",
   "source": "tools/generate_game_audio.py",
   "seed": 1142026,
   "sampleRate": 44100,
-  "musicStyle": "Fantasy chamber score: plucked strings, flute, pads, bass, bells, light percussion",
-  "musicLoops": [
-    "menu-music",
-    "battle-music"
-  ],
+  "musicLoops": [],
   "assets": [
-    {
-      "name": "menu-music",
-      "file": "Music/menu-music.wav",
-      "seconds": 43.636371882086166,
-      "channels": 2,
-      "sampleRate": 44100,
-      "loop": true,
-      "peak": 0.48000001907348633,
-      "rms": 0.10543474555015564,
-      "loopBoundaryDelta": 0.006917565129697323,
-      "sha256": "e4f5c8991810476e02d706a8d8ddcb543ba9957271ae91c9e71b8fac2f74b3ed"
-    },
-    {
-      "name": "battle-music",
-      "file": "Music/battle-music.wav",
-      "seconds": 34.285714285714285,
-      "channels": 2,
-      "sampleRate": 44100,
-      "loop": true,
-      "peak": 0.47999998927116394,
-      "rms": 0.11542514711618423,
-      "loopBoundaryDelta": 0.003840602934360504,
-      "sha256": "8f8bdc8bfba4b2f04417b599f746ab49c87348b44876972f3cd9d56349c637f0"
-    },
     {
       "name": "ui-click",
       "file": "Sfx/ui-click.wav",
@@ -405,5 +377,6 @@
       "loopBoundaryDelta": null,
       "sha256": "edfd3ad8147bcf63b5642bbb3ab1e60bfd3e55603d897e4a05f0301bd274698a"
     }
-  ]
+  ],
+  "musicNote": "Background music uses the five approved tracks in Music/Campaign; this manifest covers effects only"
 }

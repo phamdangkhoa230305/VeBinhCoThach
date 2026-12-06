@@ -19,6 +19,30 @@ namespace VeBinhCoThach.Tests
   [UnityTearDown]public IEnumerator Cleanup(){if(Audio!=null&&Audio.SettingsOpen)UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>().Close();Time.timeScale=1;CampaignLoadout.Reset();yield return SceneManager.LoadSceneAsync("MainMenu");yield return null;if(Audio!=null)Audio.UseSettingsStore(new JsonAudioSettingsStore());}
   private IEnumerator Battle(){yield return SceneManager.LoadSceneAsync("ForestBattle");yield return null;var b=UnityEngine.Object.FindAnyObjectByType<BattleSession>();b.UseProgressStore(new Progress());b.Waves.enabled=false;yield return null;}
   private static Button Button(string name)=>GameObject.Find(name).GetComponent<Button>();
+  [UnityTest] public IEnumerator ReenableRebindsReloadedAudioSourcesWithoutDuplicatesOrLostSettings()
+  {
+   var audio=Audio;var settings=audio.Settings;settings.music=.27f;audio.ApplySettings(settings);
+   var clip=audio.CurrentMusic;
+   audio.enabled=false;
+   var flags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic;
+   // Domain reload discards readonly array contents while retaining scene objects.
+   foreach(string name in new[]{"_music","_voices"})
+   {
+    var sources=(AudioSource[])typeof(GameAudio).GetField(name,flags).GetValue(audio);
+    Array.Clear(sources,0,sources.Length);
+   }
+   typeof(GameAudio).GetField("_definitions",flags).SetValue(audio,null);
+   audio.enabled=true;
+   yield return new WaitForSecondsRealtime(.8f);
+   Assert.That(GameAudio.Current,Is.SameAs(audio));
+   Assert.That(audio.CurrentMusic,Is.SameAs(clip));
+   Assert.That(audio.Settings.music,Is.EqualTo(.27f));
+   Assert.That(audio.GetComponentsInChildren<AudioSource>().Length,Is.EqualTo(GameAudio.VoiceLimit+2));
+   Assert.That(GameAudio.Play(SoundCue.FrostHit,true),Is.True);
+   yield return SceneManager.LoadSceneAsync("ForestBattle");yield return null;
+   var battle=UnityEngine.Object.FindAnyObjectByType<BattleSession>();battle.Waves.enabled=false;
+   Assert.That(audio.CurrentMusic,Is.SameAs(audio.Catalog.MusicForLevel(1)));
+  }
   private static T Control<T>(string name)where T:Component=>GameObject.Find(name).GetComponent<T>();
   private static void SetOption(string name,bool value)
   {

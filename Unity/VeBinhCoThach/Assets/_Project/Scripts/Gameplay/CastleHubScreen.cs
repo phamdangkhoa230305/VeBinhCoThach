@@ -5,6 +5,7 @@ using VeBinhCoThach.Core;
 using VeBinhCoThach.Data;
 using VeBinhCoThach.AR;
 using VeBinhCoThach.Audio;
+using VeBinhCoThach.Integration;
 
 namespace VeBinhCoThach.Gameplay
 {
@@ -18,7 +19,6 @@ namespace VeBinhCoThach.Gameplay
         private CampaignProgress _progress;
         private GameObject _home;
         private GameObject _collection;
-        private Text _count;
         private Text _role;
         private Text _name;
         private Text _skill;
@@ -26,6 +26,7 @@ namespace VeBinhCoThach.Gameplay
         private Text _unlock;
         private Image _background;
         private Image _title;
+        private Text _titleText;
         private Image _infoFrame;
         private RectTransform _profile;
         private RosterIdleImage _heroDisplay;
@@ -39,6 +40,7 @@ namespace VeBinhCoThach.Gameplay
         private int _relicIndex;
         private Button _arButton;
         private Text _arLabel;
+        private HeroHallScreen _heroHall;
 
         private static readonly string[] RelicIds =
         {
@@ -78,6 +80,19 @@ namespace VeBinhCoThach.Gameplay
 
         public void Configure(CastleUiAssets assets) => _assets = assets;
 
+        private void OnEnable()
+        {
+            CloudCampaignSync.ProgressRestored += RefreshCloudProgress;
+            RefreshCloudProgress();
+        }
+        private void OnDisable() => CloudCampaignSync.ProgressRestored -= RefreshCloudProgress;
+        private void RefreshCloudProgress()
+        {
+            if (_store == null) return;
+            _progress = _store.Load();
+            if (_ui != null && Room != CastleRoom.Hall) PopulateCollection();
+        }
+
         private void Start()
         {
             _store ??= new LocalCampaignStore();
@@ -102,6 +117,9 @@ namespace VeBinhCoThach.Gameplay
             var stage = _ui.Stage;
             _background = _ui.Picture(stage, "Hall background", _assets.HallBackground, new Rect(0, 0, 1600, 900), false);
             _title = _ui.Picture(stage, "Castle title", _assets.HallTitle, new Rect(0, 136, 1600, 74));
+            _title.enabled=false;
+            _titleText=_ui.Label(stage,"Castle heading","Thành Cổ Thạch",new Rect(0,136,1600,80),60,CastleUi.Cream,TextAnchor.MiddleCenter);
+            _titleText.font=_assets.CampaignHeadingFont!=null?_assets.CampaignHeadingFont:_assets.InterfaceFont;
             var back = _ui.Button(stage, "Back from castle", new Rect(30, 26, 54, 54), Back);
             back.targetGraphic = BattleCommandHud.Plate(back.transform, "Castle back plate", new Rect(0, 0, 54, 54));
             _ui.Label(back.transform, "Castle back arrow", "←", new Rect(0, 0, 54, 54), 32, BattleDockUi.Gold, TextAnchor.MiddleCenter);
@@ -114,34 +132,39 @@ namespace VeBinhCoThach.Gameplay
 
             _collection = CastleUi.Rect(stage, "Castle collection", new Rect(0, 0, 1600, 900)).gameObject;
             _ui.Frame(_collection.transform, "Collection list frame", _assets.CollectionList, new Rect(140, 195, 257, 455));
-            _count = _ui.Label(_collection.transform, "Collection count", "", new Rect(164, 220, 210, 20), 12, CastleUi.Muted);
             for (int i = 0; i < 4; i++)
             {
                 int index = i;
-                var bounds = new Rect(158, 249 + i * 94, 221, 86);
+                var bounds = new Rect(149, 233 + i * 99, 239, 92);
                 _entryFrames[i] = _ui.Card(_collection.transform, "Collection row frame " + i, bounds, Color.white, false);
                 var button = _ui.Button(_collection.transform, "Inspect castle item " + i, bounds, () => SelectItem(index));
                 _entryHeroes[i] = HeroImage(button.transform, "Hero art", new Rect(9, 7, 62, 70), i);
                 _entryRelics[i] = RelicImage(button.transform, "Relic art", new Rect(9, 7, 62, 70), i);
-                _entryNames[i] = _ui.Label(button.transform, "Item name", "", new Rect(82, 18, 131, 24), 13, CastleUi.Cream);
-                _entryStatus[i] = _ui.Label(button.transform, "Item status", "", new Rect(82, 47, 131, 24), 10, CastleUi.Muted);
+                _entryNames[i] = _ui.Label(button.transform, "Item name", "", new Rect(82, 16, 150, 30), 20, CastleUi.Cream);
+                _entryStatus[i] = _ui.Label(button.transform, "Item status", "", new Rect(82, 52, 150, 28), 16, new Color(.82f,.88f,.87f));
             }
             _ui.Frame(_collection.transform, "Display frame", _assets.HeroDisplay, new Rect(445, 195, 670, 455));
             _heroDisplay = HeroImage(_collection.transform, "Selected hero", new Rect(585, 268, 390, 330), 0);
             _relicDisplay = RelicImage(_collection.transform, "Selected relic", new Rect(620, 280, 320, 300), 0);
             _infoFrame = _ui.Frame(_collection.transform, "Profile frame", _assets.HeroInfo, new Rect(1145, 265, 315, 315));
-            var profile = CastleUi.Rect(_collection.transform, "Castle profile", new Rect(1170, 290, 266, 265));
+            var profile = CastleUi.Rect(_collection.transform, "Castle profile", new Rect(1150, 282, 304, 280));
             _profile = profile;
-            _role = _ui.Label(profile, "Profile role", "", new Rect(0, 0, 266, 29), 12, CastleUi.Gold);
-            _name = _ui.Label(profile, "Profile name", "", new Rect(0, 34, 266, 60), 32, CastleUi.Cream);
+            _role = _ui.Label(profile, "Profile role", "", new Rect(0, 0, 304, 32), 18, CastleUi.Gold);
+            _name = _ui.Label(profile, "Profile name", "", new Rect(0, 40, 304, 58), 34, CastleUi.Cream);
             _skill = _ui.Label(profile, "Profile skill", "", new Rect(0, 101, 266, 39), 14, CastleUi.Gold);
-            _description = _ui.Label(profile, "Profile description", "", new Rect(0, 143, 266, 82), 14, CastleUi.Muted);
-            _unlock = _ui.Label(profile, "Profile unlock", "", new Rect(0, 240, 266, 42), 11, CastleUi.Gold);
+            _description = _ui.Label(profile, "Profile description", "", new Rect(0, 114, 304, 95), 20, new Color(.82f,.88f,.87f));
+            _unlock = _ui.Label(profile, "Profile unlock", "", new Rect(0, 238, 304, 34), 18, CastleUi.Gold);
             _arButton=_ui.Button(_collection.transform,"Open relic AR",new Rect(630,690,300,68),
                 ()=>{if(Room==CastleRoom.Relics && _progress.OwnsRelic(_relicIndex))RelicArNavigation.Open(_relicIndex);});
             var arArt=_ui.Picture(_arButton.transform,"AR action artwork",_assets.PrimaryButton,new Rect(0,0,300,68),false);
             _arButton.targetGraphic=arArt;
-            _arLabel=_ui.Label(_arButton.transform,"AR action label","Xem cổ vật AR",new Rect(0,0,300,68),20,CastleUi.Cream,TextAnchor.MiddleCenter);
+            _arLabel=_ui.Label(_arButton.transform,"AR action label","Xem cổ vật AR",new Rect(0,0,300,68),24,new Color(.09f,.19f,.22f),TextAnchor.MiddleCenter);
+            var heroRoom=CastleUi.Rect(stage,"Approved hero hall",new Rect(0,0,1600,900));
+            _heroHall=heroRoom.gameObject.AddComponent<HeroHallScreen>();
+            _heroHall.Build(_ui,_assets,index=>_heroIndex=index);
+            _heroHall.gameObject.SetActive(false);
+            // The existing navigation remains above the hall's background shade.
+            back.transform.SetAsLastSibling();settings.transform.SetAsLastSibling();
         }
 
         private RosterIdleImage HeroImage(Transform parent, string name, Rect bounds, int index)
@@ -180,7 +203,7 @@ namespace VeBinhCoThach.Gameplay
             _ui.Label(button.transform, "Choice title", relics ? "Cổ vật" : "Nhân vật",
                 new Rect(20, 323, 310, 48), 32, CastleUi.Cream, TextAnchor.MiddleCenter);
             _ui.Label(button.transform, "Choice caption", relics ? "Phần thưởng từ bốn vùng đất" : "Vai trò và kỹ năng của vệ binh",
-                new Rect(15, 374, 320, 24), 11, CastleUi.Muted, TextAnchor.MiddleCenter);
+                new Rect(12, 371, 326, 32), 17, new Color(.82f,.88f,.87f), TextAnchor.MiddleCenter);
         }
 
         public void OpenCollection(CastleRoom room)
@@ -189,31 +212,34 @@ namespace VeBinhCoThach.Gameplay
                 return;
             Room = room;
             _home.SetActive(false);
-            _collection.SetActive(true);
+            bool heroes=room==CastleRoom.Heroes;
+            _collection.SetActive(!heroes);
+            _heroHall.gameObject.SetActive(heroes);
+            _title.gameObject.SetActive(!heroes);
+            _titleText.gameObject.SetActive(!heroes);
             _background.sprite = _assets.CollectionBackground;
             _title.sprite = room == CastleRoom.Heroes ? _assets.HeroesTitle : _assets.RelicsTitle;
             _title.rectTransform.anchoredPosition = new Vector2(800, -135);
+            _titleText.text=room==CastleRoom.Relics?"Kho Cổ Vật":"Sảnh Vệ Binh";
+            _titleText.rectTransform.anchoredPosition=new Vector2(0,-98);
             PopulateCollection();
         }
 
         private void PopulateCollection()
         {
             bool heroes = Room == CastleRoom.Heroes;
-            int count = heroes ? Mathf.Clamp(_progress.highestUnlockedLevel, 1, 4) : 0;
+            if(heroes){_heroHall.SelectHero(_heroIndex);return;}
             for (int i = 0; i < 4; i++)
             {
                 bool available = heroes ? i < _progress.highestUnlockedLevel : _progress.OwnsRelic(i);
-                if (!heroes && available)
-                    count++;
                 _entryHeroes[i].gameObject.SetActive(heroes);
                 _entryRelics[i].gameObject.SetActive(!heroes);
                 _entryNames[i].text = heroes ? DefenderRoster.Name((DefenderKind)i) : RelicNames[i];
                 _entryStatus[i].text = heroes
                     ? (available ? "Đã mở" : "Mở sau ải " + i.ToString("00"))
                     : (available ? "Đã thu thập" : "Phần thưởng ải " + (i + 1).ToString("00"));
-                _entryStatus[i].color = available ? new Color(.70f, .83f, .64f) : CastleUi.Muted;
+                _entryStatus[i].color = available ? new Color(.80f,.90f,.72f) : new Color(.82f,.88f,.87f);
             }
-            _count.text = count + "/4 " + (heroes ? "nhân vật đã mở" : "cổ vật đã thu thập");
             _heroDisplay.gameObject.SetActive(heroes);
             _relicDisplay.gameObject.SetActive(!heroes);
             SelectItem(SelectedIndex);
@@ -223,14 +249,15 @@ namespace VeBinhCoThach.Gameplay
         {
             if (_ui == null || Room == CastleRoom.Hall || index < 0 || index >= 4)
                 return false;
+            if(Room==CastleRoom.Heroes)return _heroHall.SelectHero(index);
             bool heroes = Room == CastleRoom.Heroes;
             _arButton.gameObject.SetActive(!heroes);
             _arButton.interactable=!heroes && _progress.OwnsRelic(index);
             _arLabel.text=_arButton.interactable?"Xem cổ vật AR":"Vượt ải để mở AR";
             _infoFrame.sprite = heroes ? _assets.HeroInfo : _assets.RelicInfo;
-            _infoFrame.rectTransform.sizeDelta = new Vector2(359, heroes ? 359 : 274);
-            _profile.anchoredPosition = new Vector2(1170, heroes ? -290 : -330);
-            _unlock.rectTransform.anchoredPosition = new Vector2(0, heroes ? -240 : -185);
+            _infoFrame.rectTransform.sizeDelta = new Vector2(heroes ? 359 : 395, heroes ? 359 : 390);
+            _profile.anchoredPosition = new Vector2(1154, heroes ? -290 : -300);
+            _unlock.rectTransform.anchoredPosition = new Vector2(0, -228);
             if (heroes)
                 _heroIndex = index;
             else
@@ -243,7 +270,7 @@ namespace VeBinhCoThach.Gameplay
             _skill.gameObject.SetActive(heroes);
             _skill.text = heroes ? DefenderRoster.Skill((DefenderKind)index) : "";
             _description.text = heroes ? Descriptions[index] : "Nhận sau khi chiến thắng " + _assets.Maps[index].Level.DisplayName + ".";
-            _description.rectTransform.anchoredPosition = new Vector2(0, heroes ? -143 : -105);
+            _description.rectTransform.anchoredPosition = new Vector2(0, heroes ? -143 : -114);
             _unlock.text = heroes
                 ? (index < _progress.highestUnlockedLevel ? (index == 0 ? "Nhân vật khởi đầu" : "Đã mở khóa") : "Mở khóa khi vượt " + _assets.Maps[index - 1].Level.DisplayName)
                 : (_progress.OwnsRelic(index) ? "Đã thu thập" : "Chưa thu thập");
@@ -267,6 +294,11 @@ namespace VeBinhCoThach.Gameplay
             Room = CastleRoom.Hall;
             _home.SetActive(true);
             _collection.SetActive(false);
+            _heroHall.gameObject.SetActive(false);
+            _title.gameObject.SetActive(true);
+            _titleText.gameObject.SetActive(true);
+            _titleText.text="Thành Cổ Thạch";
+            _titleText.rectTransform.anchoredPosition=new Vector2(0,-136);
             _background.sprite = _assets.HallBackground;
             _title.sprite = _assets.HallTitle;
             _title.rectTransform.anchoredPosition = new Vector2(800, -173);

@@ -5,6 +5,7 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
+using UnityEngine.UI;
 using VeBinhCoThach.Core;
 using VeBinhCoThach.Gameplay;
 
@@ -96,6 +97,48 @@ namespace VeBinhCoThach.Tests
             Assert.That(spells.Cast(0),Is.False);Assert.That(spells.Cast(1),Is.False);
             Assert.That(spells.Remaining(0),Is.Zero);Assert.That(spells.Remaining(1),Is.Zero);Assert.That(spells.Cast(2),Is.True);
             yield return null;
+        }
+        [UnityTest] public IEnumerator SpellWheelShowsIndependentCooldownsPausesAndClearsWhenReady()
+        {
+            var spells=_battle.GetComponent<SelectedPlayerSpells>();var dock=Object.FindAnyObjectByType<BattleDeploymentDock>();
+            yield return null;
+            for(int i=0;i<3;i++)Assert.That(dock.SpellCooldownLabel(i).transform.parent.gameObject.activeSelf,Is.False);
+            Spawn(0).Freeze(120);
+            for(int i=0;i<3;i++)Assert.That(spells.Cast(i),Is.True);
+            yield return null;
+            int[] expected={35,25,40};
+            for(int i=0;i<3;i++)
+            {
+                var text=dock.SpellCooldownLabel(i);
+                Assert.That(text.text,Is.EqualTo(expected[i]+"s"));
+                Assert.That(text.transform.parent.gameObject.activeSelf,Is.True);
+                Assert.That(text.raycastTarget,Is.False);Assert.That(text.preferredWidth,Is.LessThanOrEqualTo(text.rectTransform.rect.width+1));
+                var badge=(RectTransform)text.transform.parent;var wheel=(RectTransform)badge.parent;var corners=new Vector3[4];badge.GetWorldCorners(corners);
+                foreach(var corner in corners)Assert.That(Vector2.Distance(wheel.rect.center,wheel.InverseTransformPoint(corner)),Is.LessThanOrEqualTo(wheel.rect.width*.5f),"Timer outside wheel");
+            }
+            _battle.TogglePause();float remaining=spells.Remaining(2);string before=dock.SpellCooldownLabel(2).text;
+            yield return new WaitForSecondsRealtime(.3f);
+            Assert.That(spells.Remaining(2),Is.EqualTo(remaining).Within(.01f));Assert.That(dock.SpellCooldownLabel(2).text,Is.EqualTo(before));
+            _battle.TogglePause();_battle.ToggleSpeed();
+            yield return new WaitForSecondsRealtime(.65f);
+            Assert.That(remaining-spells.Remaining(2),Is.GreaterThan(1));
+            // Speed up the test's simulation; this does not change the configured 35/25/40 second cooldowns.
+            Time.timeScale=50;yield return new WaitForSeconds(41);yield return null;
+            for(int i=0;i<3;i++){Assert.That(spells.Remaining(i),Is.Zero);Assert.That(dock.SpellCooldownLabel(i).transform.parent.gameObject.activeSelf,Is.False);}
+            Assert.That(spells.Cast(2),Is.True);yield return null;
+            Assert.That(dock.SpellCooldownLabel(2).transform.parent.gameObject.activeSelf,Is.True,"Cooldown restarts on reuse");
+        }
+        [UnityTest] public IEnumerator SpellCooldownDisplayIsAvailableOnEveryMapWithoutStartingOnFailedCasts()
+        {
+            foreach(string scene in new[]{"ForestBattle","IceBattle","SwampBattle","FortressBattle"})
+            {
+                if(scene!="ForestBattle")yield return Load(scene);yield return null;
+                var spells=_battle.GetComponent<SelectedPlayerSpells>();var dock=Object.FindAnyObjectByType<BattleDeploymentDock>();
+                Assert.That(spells.Cast(0),Is.False);Assert.That(spells.Cast(1),Is.False);Assert.That(spells.Cast(2),Is.True);yield return null;
+                Assert.That(dock.SpellCooldownLabel(0).transform.parent.gameObject.activeSelf,Is.False);
+                Assert.That(dock.SpellCooldownLabel(1).transform.parent.gameObject.activeSelf,Is.False);
+                Assert.That(dock.SpellCooldownLabel(2).text,Is.EqualTo("40s"));
+            }
         }
         [UnityTest] public IEnumerator DeathDuringFlightFallsAndNeverLeavesOffsetOnReuse()
         {

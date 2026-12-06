@@ -26,7 +26,7 @@ namespace VeBinhCoThach.Editor
                 if(EditorSceneManager.GetSceneAt(i).isDirty) throw new InvalidOperationException("Save current scene edits before installing gameplay.");
             Directory.CreateDirectory(Root+"/Prefabs/Gameplay");Directory.CreateDirectory(Root+"/ScriptableObjects/Gameplay");
             AssetDatabase.Refresh();
-            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/DejaVuSans.ttf");
+            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/Campaign/Lora-SemiBold.ttf");
             var material=AssetDatabase.LoadAssetAtPath<Material>(Root+"/Art/SpriteUnlit.mat");
             var slime=EnemyPrefab("slime");var wolf=EnemyPrefab("wolf");
             var archer=ArcherPrefab();var arrow=ArrowPrefab(material);
@@ -97,7 +97,7 @@ namespace VeBinhCoThach.Editor
         private static Text Text(Transform parent,string text,int size=24,TextAnchor align=TextAnchor.MiddleCenter)
         {
             var rect=Rect(text,parent,Vector2.zero,new Vector2(200,60));var label=rect.gameObject.AddComponent<Text>();
-            label.font=_font;label.text=text;label.fontSize=size;label.fontStyle=FontStyle.Bold;label.alignment=align;label.color=new Color(.97f,.94f,.83f);label.raycastTarget=false;
+            label.font=_font;label.text=text;label.fontSize=size;label.fontStyle=FontStyle.Normal;label.alignment=align;label.color=new Color(.97f,.94f,.83f);label.raycastTarget=false;
             label.resizeTextForBestFit=true;label.resizeTextMinSize=14;label.resizeTextMaxSize=size;
             var shadow=rect.gameObject.AddComponent<Shadow>();shadow.effectColor=new Color(0,0,0,.45f);shadow.effectDistance=new Vector2(1,-1);
             return label;
@@ -124,7 +124,7 @@ namespace VeBinhCoThach.Editor
 
         internal static BattleHud CreateHud(BattleSettings settings)
         {
-            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/DejaVuSans.ttf");
+            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/Campaign/Lora-SemiBold.ttf");
             _labels=new Text[Enum.GetValues(typeof(BattleLabel)).Length];_buttons=new Button[Enum.GetValues(typeof(BattleControl)).Length];
             var root=new GameObject("Battle HUD",typeof(RectTransform),typeof(Canvas),typeof(CanvasScaler),typeof(GraphicRaycaster));
             root.GetComponent<Canvas>().renderMode=RenderMode.ScreenSpaceOverlay;

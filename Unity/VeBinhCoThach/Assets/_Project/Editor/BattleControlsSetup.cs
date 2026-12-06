@@ -28,7 +28,7 @@ namespace VeBinhCoThach.Editor
             }
             Directory.CreateDirectory(Path.GetDirectoryName(Config));
             var art=AssetDatabase.LoadAssetAtPath<BattleDockAssets>(Config);if(art==null){art=ScriptableObject.CreateInstance<BattleDockAssets>();AssetDatabase.CreateAsset(art,Config);}
-            art.InterfaceFont=AssetDatabase.LoadAssetAtPath<Font>(AssetDatabase.FindAssets("DejaVuSans t:Font").Select(AssetDatabase.GUIDToAssetPath).First(p=>Path.GetFileName(p)=="DejaVuSans.ttf"));
+            art.InterfaceFont=AssetDatabase.LoadAssetAtPath<Font>(AssetDatabase.FindAssets("Lora-SemiBold t:Font").Select(AssetDatabase.GUIDToAssetPath).First(p=>Path.GetFileName(p)=="Lora-SemiBold.ttf"));
             art.HeadingFont=AssetDatabase.LoadAssetAtPath<Font>("Assets/_Project/Art/Fonts/Campaign/Lora-SemiBold.ttf");
             art.HeroPlate=Sprite("hero-plate");art.GoldPlate=Sprite("gold-plate");art.SpellWheel=Sprite("spell-wheel");art.ActivateDisc=Sprite("activate-disc");art.DrawingPlate=Sprite("drawing-plate");art.DrawingGrid=Sprite("drawing-grid");
             string[] ids={"archer","hoatinh","frost","lightning"};art.Portraits=ids.Select(id=>Sprite(id+"-portrait")).ToArray();art.SelectedPortraits=ids.Select(id=>Sprite(id+"-selected")).ToArray();EditorUtility.SetDirty(art);AssetDatabase.SaveAssets();

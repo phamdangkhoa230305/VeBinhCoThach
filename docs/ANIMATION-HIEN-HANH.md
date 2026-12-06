@@ -24,7 +24,7 @@ Ba phép chủ động: Thiên Thạch, Bão Gió, Kết Giới. Kết Giới gi
 - `Assets/_Project/SourceData/selected-animations.json`: 52 clip đầu vào, 2.621 khung; sau khi thêm clip dùng chung và crop chân dung có 2.940 tham chiếu khung runtime.
 - `docs/selected-animation-import-manifest.json`: hash ảnh và metadata mới.
 - `outputs/tong-hop-animation-da-chot-31-10`: bộ xem hiện hành duy nhất, cùng ZIP để gửi ngoại tuyến. Các bản trước và archive cũ đã xóa theo yêu cầu ngày 31/10/2026.
-- `evidence/AnimationIntegration`: kiểm tra phụ thuộc, import và kết quả Unity tests thực tế.
+- `archive/evidence/AnimationIntegration`: kiểm tra phụ thuộc, import và kết quả Unity tests thực tế.
 
 Không còn giữ archive animation cũ. Không tạo lại các bộ cũ hoặc khôi phục chúng vào Assets. Menu Generate foundation cũ đã có chặn để tránh ghi đè dự án hiện hành. Cập nhật có chủ đích qua `Ve Binh/Animation/Import selected 26-10 and connect game`; kiểm tra qua `Ve Binh/Animation/Validate selected integration` và `Audit active dependencies`.
 
@@ -38,4 +38,4 @@ Trang tổng hợp: `outputs/index.html`; metadata trạng thái: `outputs/curre
 
 ## Runtime mới — 11/11/2026
 
-Đã nối cánh gió `wind-currents-2` vào prefab Cung thủ bằng `ArcherWindWings`; sprite thêm ở `Art/CombatEffects/archer-wind-wing.png`, đứng sau thân, theo độ cao clip và pause. Prefab `Selected_hoatinh` dùng `_skillPlaybackRate=1.4`: kỹ năng 2,21 giây, phát cầu 1,23 giây; các clip nguồn giữ nguyên. Scene `HeroSelect` đã nối vào cả bốn cổng chiến dịch và bước sang ải; đội hình ban đầu trống và giới hạn quân được đặt trong trận. Đã đạt 36 Edit Mode + 40 Play Mode. Xem [chi tiết bản cập nhật](RUNTIME-UPDATE-2026-11-11.md).
+Đã nối cánh gió `wind-currents-2` vào prefab Cung thủ bằng `ArcherWindWings`; sprite thêm ở `Art/CombatEffects/archer-wind-wing.png`, đứng sau thân, theo độ cao clip và pause. Prefab `Selected_hoatinh` dùng `_skillPlaybackRate=1.4`: kỹ năng 2,21 giây, phát cầu 1,23 giây; các clip nguồn giữ nguyên. Scene `HeroSelect` đã nối vào cả bốn cổng chiến dịch và bước sang ải; đội hình ban đầu trống và giới hạn quân được đặt trong trận. Đã đạt 36 Edit Mode + 40 Play Mode. Xem [chi tiết bản cập nhật](../archive/docs/history/RUNTIME-UPDATE-2026-11-11.md).

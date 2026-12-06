@@ -37,7 +37,7 @@ namespace VeBinhCoThach.Editor
             var camera=new GameObject("Main Camera",typeof(Camera),typeof(AudioListener));camera.tag="MainCamera";camera.transform.position=new Vector3(0,0,-10);camera.GetComponent<Camera>().orthographic=true;camera.GetComponent<Camera>().clearFlags=CameraClearFlags.SolidColor;camera.GetComponent<Camera>().backgroundColor=new Color(.03f,.08f,.1f);
             var root=new GameObject("Hero selection UI",typeof(RectTransform),typeof(Canvas),typeof(CanvasScaler),typeof(GraphicRaycaster),typeof(HeroSelectionScreen));root.GetComponent<Canvas>().renderMode=RenderMode.ScreenSpaceOverlay;
             var scaler=root.GetComponent<CanvasScaler>();scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;scaler.referenceResolution=new Vector2(1600,900);scaler.screenMatchMode=CanvasScaler.ScreenMatchMode.Expand;
-            root.GetComponent<HeroSelectionScreen>().Configure(maps,AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/DejaVuSans.ttf"),AssetDatabase.LoadAssetAtPath<Sprite>(Root+"Art/giao-dien/chon-ai/assets/the-gioi-bon-vung.png"));
+            root.GetComponent<HeroSelectionScreen>().Configure(maps,AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/Campaign/Lora-SemiBold.ttf"),AssetDatabase.LoadAssetAtPath<Sprite>(Root+"Art/giao-dien/chon-ai/assets/the-gioi-bon-vung.png"));
             string prefab=Root+"Prefabs/Gameplay/HeroSelectionUI.prefab";PrefabUtility.SaveAsPrefabAssetAndConnect(root,prefab,InteractionMode.AutomatedAction);
             var events=new GameObject("EventSystem",typeof(EventSystem),typeof(InputSystemUIInputModule));events.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
             EditorSceneManager.SaveScene(scene,Root+"Scenes/HeroSelect.unity");
@@ -62,10 +62,58 @@ namespace VeBinhCoThach.Editor
         }
         public static void BuildCurrentAndroid()
         {
-            Validate();Directory.CreateDirectory(Evidence);string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../builds/Android/VeBinhCoThach-current.apk"));Directory.CreateDirectory(Path.GetDirectoryName(path));
+            if(EditorApplication.isPlayingOrWillChangePlaymode)throw new InvalidOperationException("Stop Play Mode before building.");
+            for(int i=0;i<EditorSceneManager.sceneCount;i++)if(EditorSceneManager.GetSceneAt(i).isDirty)throw new InvalidOperationException("Save scene edits before building.");
+            VerifyCurrentProject();
+            string path=CurrentAndroidPath;Directory.CreateDirectory(Path.GetDirectoryName(path));
+            string evidence=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../evidence/Setup"));Directory.CreateDirectory(evidence);
+            string marker=Path.Combine(evidence,"android-build-result.json");
+            // Invalidate an earlier success before starting; failed builds cannot bless an old APK.
+            File.WriteAllText(marker,"{\"status\":\"building\"}");
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).ToArray(),target=BuildTarget.Android,locationPathName=path,options=BuildOptions.Development});
-            var result=new BuildEvidence{result=report.summary.result.ToString(),apk=path,errors=(int)report.summary.totalErrors,warnings=(int)report.summary.totalWarnings,bytes=(long)report.summary.totalSize,seconds=report.summary.totalTime.TotalSeconds};File.WriteAllText(Path.Combine(Evidence,"android-build.json"),JsonUtility.ToJson(result,true));if(report.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Build failed.");
+            bool passed=report.summary.result==BuildResult.Succeeded;
+            var result=new BuildEvidence{status=passed?"pass":"fail",result=report.summary.result.ToString(),apk=path,errors=(int)report.summary.totalErrors,warnings=(int)report.summary.totalWarnings,bytes=(long)report.summary.totalSize,seconds=report.summary.totalTime.TotalSeconds,completedAt=DateTime.UtcNow.ToString("O"),development=true,version=PlayerSettings.bundleVersion,versionCode=PlayerSettings.Android.bundleVersionCode,scenes=EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).ToArray(),sha256=passed?FileHash(path):null,inputSha256=passed?BuildInputHash():null,inputFingerprintScheme="ordinal-v2-xr-transient"};
+            File.WriteAllText(marker,JsonUtility.ToJson(result,true));
+            if(!passed)throw new InvalidOperationException("Build failed. See "+marker);
         }
-        [Serializable]private sealed class BuildEvidence{public string result,apk;public int errors,warnings;public long bytes;public double seconds;}
+        public static string CurrentAndroidPath=>Path.GetFullPath(Path.Combine(Application.dataPath,"../Builds/Android/VeBinhCoThach-current.apk"));
+        public static void VerifyCurrentProject(){ValidateBuildScenes();Validate();}
+        public static void ValidateBuildScenes()
+        {
+            string[] expected={"Bootstrap","MainMenu","LevelSelect","CastleHub","HeroSelect","ForestBattle","IceBattle","SwampBattle","FortressBattle","RelicAR"};
+            var scenes=EditorBuildSettings.scenes.Where(s=>s.enabled).ToArray();
+            if(!scenes.Select(s=>Path.GetFileNameWithoutExtension(s.path)).SequenceEqual(expected))throw new InvalidOperationException("Build scene list must include Bootstrap, menu, castle, roster, all four maps and AR in the approved order.");
+            foreach(var scene in scenes)if(AssetDatabase.LoadAssetAtPath<SceneAsset>(scene.path)==null)throw new InvalidOperationException("Missing build scene: "+scene.path);
+        }
+        private static string FileHash(string path)
+        {using(var sha=System.Security.Cryptography.SHA256.Create())using(var file=File.OpenRead(path))return BitConverter.ToString(sha.ComputeHash(file)).Replace("-","").ToLowerInvariant();}
+        private static string BuildInputHash()
+        {
+            string project=Path.GetFullPath(Path.Combine(Application.dataPath,".."));
+            var files=new[]{"Assets","Packages","ProjectSettings"}.SelectMany(folder=>Directory.GetFiles(Path.Combine(project,folder),"*",SearchOption.AllDirectories)).Select(path=>new{path,key=path.Substring(project.Length+1).Replace('\\','/')}).OrderBy(p=>p.key,StringComparer.Ordinal);
+            var text=new System.Text.StringBuilder();foreach(var file in files){text.Append(file.key);text.Append(InputFileHash(file.key,file.path));}
+            using(var sha=System.Security.Cryptography.SHA256.Create())return BitConverter.ToString(sha.ComputeHash(System.Text.Encoding.UTF8.GetBytes(text.ToString()))).Replace("-","").ToLowerInvariant();
+        }
+        private static readonly string[] GeneratedPreloads={"2bcd2660ca9b64942af0de543d8d7100","29c7c53f85ad03446a764f66348248df","c9f956787b1d945e7b36e0516201fc76","0945859e5a1034c2cb6dce53cb4fb899"};
+        private static string InputFileHash(string key,string path)
+        {
+            if(key!="ProjectSettings/ProjectSettings.asset"&&key!="Assets/_Project/ScriptableObjects/RelicMarkerLibrary.asset")return FileHash(path);
+            string value=File.ReadAllText(path).TrimStart('\uFEFF').Replace("\r\n","\n");
+            if(key=="ProjectSettings/ProjectSettings.asset")
+                value=System.Text.RegularExpressions.Regex.Replace(value,@"(?m)^  preloadedAssets:(?: \[\])?\n(?:  - .*\n)*",match=>
+                {
+                    var kept=match.Value.Split('\n').Where(line=>line.StartsWith("  - ",StringComparison.Ordinal)&&!GeneratedPreloads.Any(guid=>line.Contains("guid: "+guid))).ToArray();
+                    return kept.Length==0?"  preloadedAssets: []\n":"  preloadedAssets:\n"+string.Join("\n",kept)+"\n";
+                });
+            else
+                value=System.Text.RegularExpressions.Regex.Replace(value,@"(?ms)^  m_DataStore:.*?(?=\n  [a-zA-Z_]|\z)",match=>
+                {
+                    var keys=System.Text.RegularExpressions.Regex.Matches(match.Value,@"(?m)^    - key: (.+)$");
+                    return keys.Cast<System.Text.RegularExpressions.Match>().All(item=>item.Groups[1].Value=="com.unity.xr.arcore")?"  m_DataStore:\n    m_Storage: []":match.Value;
+                });
+            // Compare generated XR caches in memory only; keep authored marker/settings data intact.
+            using(var sha=System.Security.Cryptography.SHA256.Create())return BitConverter.ToString(sha.ComputeHash(System.Text.Encoding.UTF8.GetBytes(value))).Replace("-","").ToLowerInvariant();
+        }
+        [Serializable]private sealed class BuildEvidence{public string status,result,apk,completedAt,version,sha256,inputSha256,inputFingerprintScheme;public string[] scenes;public bool development;public int errors,warnings,versionCode;public long bytes;public double seconds;}
     }
 }

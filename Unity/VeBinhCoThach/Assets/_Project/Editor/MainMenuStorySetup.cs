@@ -37,6 +37,7 @@ namespace VeBinhCoThach.Editor
             var content = AssetDatabase.LoadAssetAtPath<MenuStoryContent>(ContentPath);
             if (content == null) { content = ScriptableObject.CreateInstance<MenuStoryContent>(); AssetDatabase.CreateAsset(content, ContentPath); }
             content.CastleAssets = AssetDatabase.LoadAssetAtPath<CastleUiAssets>(CastleHubSetup.AssetsPath);
+            content.GuideArt = AssetDatabase.LoadAssetAtPath<BattleDockAssets>("Assets/_Project/ScriptableObjects/Gameplay/BattleDockArt.asset");
             // Nested Rect values require Unity's version tag before their browser-style fields.
             string layoutJson = File.ReadAllText(Art + "layout-source.json")
                 .Replace("\"x\":", "\"serializedVersion\":\"2\",\"x\":");
@@ -98,10 +99,11 @@ namespace VeBinhCoThach.Editor
             guideBody.text = "1. Bấm Bắt đầu, chọn ải và chuẩn bị đội hình.\n"
                 + "2. Chạm chân dung tướng rồi chạm bệ trống để đặt.\n"
                 + "3. Chạm tướng trên bệ để nâng cấp, bán hoặc xem hồi chiêu.\n"
-                + "4. Tướng tự đánh và dùng kỹ năng riêng khi sẵn sàng.\n"
-                + "5. Nút Kích hoạt mở vùng vẽ. Nhận diện nét vẽ chưa kết nối.\n"
+                + "4. Tướng tự dùng kỹ năng sau ba đòn đánh thường.\n"
+                + "5. Nút Kích hoạt mở vùng vẽ. Vẽ đúng ký hiệu để tự tung phép.\n"
                 + "6. Thắng ải để mở tướng, khu vực và cổ vật.";
             panels.ConfigureGuide(guide, closeGuide, guideCard);
+            panels.ApplyMenuPresentation();
             EditorUtility.SetDirty(panels);
         }
 
@@ -111,6 +113,9 @@ namespace VeBinhCoThach.Editor
             if (existing != null) return existing.GetComponent<Button>();
             var button = UnityEngine.Object.Instantiate(template, root);
             button.name = name;
+            // The controller emblem belongs only to the guide, not buttons cloned from it.
+            var copiedBadge=button.transform.Find("Approved button artwork/Menu icon badge");
+            if(copiedBadge!=null)UnityEngine.Object.DestroyImmediate(copiedBadge.gameObject);
             foreach (var link in button.GetComponents<PanelLink>()) UnityEngine.Object.DestroyImmediate(link);
             button.onClick = new Button.ButtonClickedEvent();
             button.GetComponentInChildren<Text>().text = name;

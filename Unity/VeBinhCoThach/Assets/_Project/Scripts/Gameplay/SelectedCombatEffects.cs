@@ -9,6 +9,9 @@ namespace VeBinhCoThach.Gameplay
     /// <summary>World-space effects and pooled projectiles. They never resize a tower.</summary>
     public sealed class SelectedCombatEffects : MonoBehaviour
     {
+        public const float FireSkillDamageMultiplier=2.2f;
+        public const float FireSkillRadiusMultiplier=1.4f;
+        public const int FrostSkillDamageMultiplier=2;
         private readonly Stack<SelectedCombatEffect> _pool=new Stack<SelectedCombatEffect>();
         private readonly List<PendingHit> _pending=new List<PendingHit>();
         private BattleSession _battle;
@@ -39,7 +42,7 @@ namespace VeBinhCoThach.Gameplay
         {
             string id=DefenderRoster.Id(tower.Kind);
             if(!skill){GameAudio.Play((int)tower.Kind==1?SoundCue.FireShot:(int)tower.Kind==2?SoundCue.FrostShot:SoundCue.LightningShot);Shot(id=="hoatinh"?"vfx_fireball":"vfx_"+id+"_flight",id=="hoatinh"?"vfx_fire-impact_impact":"vfx_"+id+"_impact",tower.Muzzle,target,tower.Stats.Damage,id=="hoatinh"?.42f:.55f,id=="hoatinh"?tower.Stats.BlastRadius:0,tower.Stats.ArmorPenetration,false);return;}
-            if((int)tower.Kind==1){GameAudio.Play(SoundCue.FireShot);Shot("vfx_fireball","vfx_fire-impact_impact",tower.Muzzle,target,Mathf.RoundToInt(tower.Stats.Damage*2.2f),1.2f,tower.Stats.BlastRadius*1.4f,1,true);return;}
+            if((int)tower.Kind==1){GameAudio.Play(SoundCue.FireShot);Shot("vfx_fireball","vfx_fire-impact_impact",tower.Muzzle,target,Mathf.RoundToInt(tower.Stats.Damage*FireSkillDamageMultiplier),1.2f,tower.Stats.BlastRadius*FireSkillRadiusMultiplier,1,true);return;}
             if((int)tower.Kind==2)
             {
                 Vector3 from=tower.transform.position;float radius=tower.Stats.Range;FrostBlizzardEffect.For(tower,_battle).Release(radius);
@@ -47,7 +50,7 @@ namespace VeBinhCoThach.Gameplay
                 {
                     if(!enemy.Alive)continue;Vector3 d=enemy.transform.position-from;
                     if(d.sqrMagnitude>radius*radius)continue;
-                    _pending.Add(new PendingHit{enemy=enemy,version=enemy.SpawnVersion,damage=tower.Stats.Damage*2,at=Time.time+.65f*Mathf.Clamp01(d.magnitude/radius),freeze=true,centre=from,range=radius});
+                    _pending.Add(new PendingHit{enemy=enemy,version=enemy.SpawnVersion,damage=tower.Stats.Damage*FrostSkillDamageMultiplier,at=Time.time+.65f*Mathf.Clamp01(d.magnitude/radius),freeze=true,centre=from,range=radius});
                 }
             }
             else

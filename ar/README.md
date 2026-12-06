@@ -4,7 +4,7 @@
 
 ## Cách dùng trên Android
 
-1. Cài D:/CNM/builds/Android/VeBinhCoThach-current.apk trên điện thoại hỗ trợ ARCore.
+1. Cài D:/CNM/Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk trên điện thoại hỗ trợ ARCore.
 2. Vượt ít nhất một ải để sở hữu cổ vật. Từ chọn ải → lâu đài → Cổ vật → chọn món đã mở → Xem cổ vật AR.
 3. Chấp nhận quyền camera. Nếu thiết bị yêu cầu, cài/cập nhật Google Play Services for AR.
 4. In nguyên ảnh [thẻ lâu đài](markers/castle-marker.png), rộng chính xác 20 cm, cao theo tỷ lệ khoảng 11,26 cm; không crop, không méo. Đặt phẳng, đủ sáng, tránh lóa; đưa toàn bộ thẻ vào camera.
@@ -29,6 +29,6 @@ Mã nằm tại Assets/_Project/Scripts/AR. Menu Editor Ve Binh > AR > Install r
 
 ## Bằng chứng và phần chưa xác minh
 
-Xem D:/CNM/evidence/RelicAR-2026-11-28. Công cụ arcoreimg eval-img chấm marker 80/100; đây là điểm đặc trưng ảnh, không phải accuracy/tracking thành công. Bài kiểm tra presenter dùng pose trong bộ kiểm thử, không phải camera thiết bị.
+Xem D:/CNM/archive/evidence/RelicAR-2026-11-28. Công cụ arcoreimg eval-img chấm marker 80/100; đây là điểm đặc trưng ảnh, không phải accuracy/tracking thành công. Bài kiểm tra presenter dùng pose trong bộ kiểm thử, không phải camera thiết bị.
 
 APK đã build/xác minh; kiểm thử Edit/Play Mode và ảnh native đã ghi. Không có điện thoại ADB được kết nối trong lần này. Chưa xác minh camera permission thực tế, cài dịch vụ AR, tracking/mất tracking, background/resume, hiệu năng hoặc trải nghiệm trên Android thật. Chỉ sau bước đó mới có bằng chứng demo AR hoàn chỉnh theo rubric.

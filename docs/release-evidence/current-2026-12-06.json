@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-06",
+  "scope": "Selected evidence summary; full local logs remain excluded from Git. Checks were performed in separate runs, not one new combined full-suite run.",
+  "unity": {
+    "fullSuiteBeforeFinalCleanup": {
+      "editModePassed": 77,
+      "playModePassed": 146,
+      "failed": 0
+    },
+    "afterFinalCleanup": {
+      "editMode": {
+        "total": 78,
+        "passed": 78,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 2.6196869,
+        "resultState": "Passed"
+      },
+      "playModeSmoke": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 1.1140827,
+        "resultState": "Passed"
+      },
+      "toolTestsPassed": 10
+    }
+  },
+  "assets": {
+    "status": "pass",
+    "maps": 4,
+    "clips": 52,
+    "frames": 2621,
+    "atlases": 147
+  },
+  "preview": {
+    "status": "pass",
+    "htmlPages": 18,
+    "referencesChecked": 220,
+    "rosterAtlases": 18,
+    "maps": 4,
+    "galleryTabs": 51,
+    "missing": []
+  },
+  "javascript": {
+    "status": "pass",
+    "scriptsChecked": 8,
+    "errors": []
+  },
+  "deepLearning": {
+    "notebook": "dl/notebook/03-train-quickdraw-zigzag.ipynb",
+    "executedCodeCells": 14,
+    "errorOutputs": 0,
+    "knownClassTestSamples": 4500,
+    "accuracy": 0.9806666666666667,
+    "unknownDrawingRejectionEvaluated": false
+  },
+  "android": {
+    "sha256": "80e3f62df062bbc4f212cc643b4f21063b7ca467d2f3340a2fcd004a7785abb6",
+    "bytes": 166751628,
+    "arm64Il2cpp": true,
+    "scenes": [
+      "Bootstrap",
+      "MainMenu",
+      "LevelSelect",
+      "CastleHub",
+      "HeroSelect",
+      "ForestBattle",
+      "IceBattle",
+      "SwampBattle",
+      "FortressBattle",
+      "RelicAR"
+    ],
+    "installedAndLaunchedOn": "Samsung SM-A146P",
+    "latestInstall": "2026-12-06",
+    "usbReverseForBackendPort": 18801,
+    "fullDeviceGameplayTested": false,
+    "realArTrackingVerified": false
+  },
+  "windows": {
+    "target": "StandaloneWindows64",
+    "scriptingBackend": "Mono",
+    "development": true,
+    "buildSucceeded": true,
+    "errors": 0,
+    "warnings": 9,
+    "observed": "Main menu and level selection opened in standalone player. Further automated UI testing was stopped by user.",
+    "knownIssue": "URP post-processing shader warnings observed in player log; not resolved in this build."
+  },
+  "cloudAndDocker": {
+    "localContainerHealthyWhenChecked": true,
+    "modelReadyWhenChecked": true,
+    "adafruitConnectedWhenChecked": true,
+    "pendingWhenChecked": 0,
+    "publicInferenceApiDeployed": false,
+    "scope": "Windows host and USB-forwarded local API; no claim of standalone mobile cloud or AR validation."
+  }
+}

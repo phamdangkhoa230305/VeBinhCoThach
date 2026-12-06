@@ -30,6 +30,13 @@ namespace VeBinhCoThach.Gameplay
             NormalAttacksTowardSkill = Mathf.Min(NormalAttacksPerSkill, NormalAttacksTowardSkill + 1);
         }
         protected void ConsumeSkillCharge() => NormalAttacksTowardSkill = 0;
+        internal void PrepareSkillPresentation(int stars)
+        {
+            if(Battle==null || !Battle.IsSkillPresentation)
+                throw new System.InvalidOperationException("Only the hall sandbox may prime a presentation skill.");
+            Tier=Mathf.Clamp(stars-1,0,Tiers.Length-1);
+            NormalAttacksTowardSkill=NormalAttacksPerSkill;
+        }
         protected void InitializeBase(BattleSession battle,int pad)
         {
             Battle=battle;PadIndex=pad;Tier=0;InvestedGold=battle.Price(Kind);

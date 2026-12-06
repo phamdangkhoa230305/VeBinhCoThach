@@ -1,3 +1,5 @@
+> Báo cáo chiến dịch tại mốc 26/10/2026. Cách đặt quân, đợt quái tự động và giao diện hiện hành xem [README](../README.md).
+
 # Chiến dịch bốn màn — 26/10/2026
 
 Project đang sử dụng: `D:/CNM/Unity/VeBinhCoThach`, Unity 6000.6.5f1. Giữ nguyên bốn ảnh map và bộ animation `consolidated-26-10-6.4` đã duyệt.
@@ -40,10 +42,10 @@ Kết quả thực tế ở `evidence/FourMapCampaign`: kiểm thử Edit/Play M
 
 **Kết quả cuối:** 30/30 Edit Mode và 35/35 Play Mode đạt (65 kiểm thử riêng biệt). Đầm Lầy vượt đủ 10 đợt; Pháo Đài vượt đủ 12 đợt và hạ boss. Hai màn đầu cũng qua kiểm tra hồi quy thắng/thua. Hash tiến trình thật giữ nguyên.
 
-**APK mới:** [VeBinhCoThach-four-maps-20261026.apk](../builds/Android/VeBinhCoThach-four-maps-20261026.apk), 113.627.442 byte (khoảng 114 MB), Android ARM64/IL2CPP, minimum Android 8.0 (API 26). Build thành công với 0 lỗi/3 cảnh báo tooling; đã kiểm tra CRC, SHA-256, nguồn hiện hành và đủ bốn scene chiến đấu trong APK. Bằng chứng: `android-build-final.json`, `android-verified-artifact.json`. Có thể kiểm tra lại bằng `.venv/Scripts/python.exe tools/verify_campaign_build.py`; nếu mã nguồn đổi, cần build/ghi nhận bằng chứng mới.
+**APK tại mốc báo cáo:** bản ngày 26/10 đã được dọn. Dùng [APK hiện hành](../Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk); xem [README](../README.md) và `evidence/Setup/android-verified-artifact.json` để xác minh build hiện tại.
 
 APK cũ ngày 24/10 vẫn được giữ để đối chiếu. AR, deep learning, cloud, âm thanh và kiểm thử thiết bị là các phần độc lập chưa được xác nhận hoàn tất trong lần này. Chưa khẳng định APK chạy tốt trên điện thoại vì chưa thử thiết bị thật.
 
 ## Cập nhật sau chiến dịch gốc — 11/11/2026
 
-Luồng chọn ải hiện đi qua `HeroSelect`: xem quái, chọn đội hình trống ban đầu rồi vào trận chỉ với tướng đã chọn. Retry giữ đội hình; sang ải mở lại chọn đội hình. Cung thủ có cánh gió, Hỏa Tinh kỹ năng 1,4×. Kết quả mới 36 Edit + 40 Play; APK hiện hành `builds/Android/VeBinhCoThach-current.apk`. Bản APK 26/10 phía trên là bằng chứng lịch sử. Xem [hướng dẫn cập nhật](RUNTIME-UPDATE-2026-11-11.md).
+Luồng chọn ải hiện đi qua `HeroSelect`: xem quái, chọn đội hình trống ban đầu rồi vào trận chỉ với tướng đã chọn. Retry giữ đội hình; sang ải mở lại chọn đội hình. Cung thủ có cánh gió, Hỏa Tinh kỹ năng 1,4×. Kết quả mới 36 Edit + 40 Play; APK hiện hành `builds/Android/VeBinhCoThach-current.apk`. Bản APK 26/10 phía trên là bằng chứng lịch sử. Xem [hướng dẫn cập nhật](../archive/docs/history/RUNTIME-UPDATE-2026-11-11.md).

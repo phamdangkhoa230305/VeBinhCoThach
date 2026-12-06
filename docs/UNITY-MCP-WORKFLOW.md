@@ -29,18 +29,20 @@ Khi Editor đã đóng:
 ./tools/Verify-AndroidOffline.ps1
 ```
 
-`Generate` dựng lại scenes/prefabs/clips. Không dùng để kiểm tra thông thường: có thể thay nội dung scene đã chỉnh. `Verify` chuẩn hóa metadata sprite và kiểm tra bộ khung hiện có.
+`Generate` dựng lại scenes/prefabs/clips. Không dùng để kiểm tra thông thường: có thể thay nội dung scene đã chỉnh. `Verify` kiểm tra danh sách 10 scene và cấu hình runtime đã chốt, không chỉnh metadata sprite hoặc tái tạo scene. Các bước chuẩn hóa foundation cũ chỉ dùng khi chủ động dựng lại.
 
 ## Cấu hình được giữ và dọn
 
 Giữ package `com.coplaydev.unity-mcp` và hash Git trong `packages-lock.json`. Giữ URP 2D, Sprite/Animation/Tilemap, Input System, UGUI, Timeline và Test Framework. Thêm AR Foundation/ARCore 6.6.2 và XR Management 4.7.0 cho trưng bày cổ vật.
 
-Gỡ các package Unity AI/Inference, Collab Proxy, tutorial, Pipeline, Visual Scripting, bộ tổng 2D Tooling cùng các importer Aseprite/PSD và SpriteShape chưa dùng. Built-in modules cần cho Unity/MCP được giữ. Xóa trang Welcome và SampleScene sau khi sao lưu. Không xóa art đã chốt, history hoặc ZIP animation gốc.
+Gỡ các package Unity AI/Inference, Collab Proxy, tutorial, Pipeline, Visual Scripting, bộ tổng 2D Tooling cùng các importer Aseprite/PSD và SpriteShape chưa dùng. Built-in modules cần cho Unity/MCP được giữ. Xóa trang Welcome và SampleScene sau khi sao lưu. Giữ nguồn/animation hiện hành đã chốt. Không khôi phục các gói animation cũ đã được người dùng yêu cầu xóa; viewer hiện hành là outputs/tong-hop-animation-da-chot-31-10.
 
 Bản sao project template trước setup: `evidence/Setup/mcp-reconfiguration/project-before-setup.zip`. Thay đổi package được ghi tại `evidence/Setup/mcp-reconfiguration/package-changes.json`.
 
-## Phạm vi còn phải phát triển
+## Phạm vi kiểm chứng hiện hành
 
-8 scene, 10 prefab hình ảnh và 41 clip/372 frame là foundation. Gameplay hoàn chỉnh, UI tương tác đầy đủ, AR tracking trên thiết bị, dataset/model thật và cloud HTTPS vẫn thuộc công việc phát triển. Không dùng kiểm tra môi trường hay APK foundation để tuyên bố các phần này đã hoàn thành.
+Dự án có 10 scene trong build, bốn map chiến dịch, bốn vệ binh, phép chủ động ba ký hiệu, lưu tiến trình và Adafruit IO qua backend local. Model CNN thật nằm trong backend/models; kiểm thử model cần .venv-ml hoặc Docker có TensorFlow.
 
-API localhost `127.0.0.1:18801` dành cho máy phát triển; không phải endpoint cloud/Android. Khi thiếu model, readiness/prediction giữ HTTP 503.
+APK hiện hành: Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk. BuildCurrentAndroid ghi evidence/Setup/android-build-result.json; tools/record_build_evidence.py xác minh checksum nguồn và APK cùng danh sách scene. Không coi APK foundation cũ là bản hiện hành.
+
+Các con số foundation trong báo cáo cũ là lịch sử. Kiểm thử Editor và kiểm tra môi trường không chứng minh AR tracking, luồng vẽ trên điện thoại hoặc hiệu năng thực tế. Backend vẫn chỉ bind localhost; HTTPS chưa triển khai theo quyết định của người dùng.

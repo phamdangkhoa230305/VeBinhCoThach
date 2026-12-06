@@ -35,7 +35,7 @@ namespace VeBinhCoThach.Editor
                 assets = ScriptableObject.CreateInstance<CastleUiAssets>();
                 AssetDatabase.CreateAsset(assets, AssetsPath);
             }
-            assets.InterfaceFont = AssetDatabase.LoadAssetAtPath<Font>(Root + "Art/Fonts/DejaVuSans.ttf");
+            assets.InterfaceFont = AssetDatabase.LoadAssetAtPath<Font>(Root + "Art/Fonts/Campaign/Lora-SemiBold.ttf");
             assets.Maps = Enumerable.Range(1, 4)
                 .Select(level => AssetDatabase.LoadAssetAtPath<BattleSettings>(Root + "ScriptableObjects/Gameplay/" + CampaignRules.SceneName(level) + ".asset"))
                 .ToArray();

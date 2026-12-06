@@ -77,7 +77,7 @@ namespace VeBinhCoThach.Tests
                 Assert.That(card.GetComponent<BattleHudShape>().Gradient,Is.True);
                 var resume=Control<Button>("Confirm audio settings");var exit=Control<Button>("Leave battle");
                 Assert.That(resume.targetGraphic,Is.TypeOf<BattleHudShape>());Assert.That(((BattleHudShape)resume.targetGraphic).Gradient,Is.True);
-                Assert.That(resume.transform.Find("Action icon").GetComponent<BattleHudShape>().Kind,Is.EqualTo(BattleHudShape.Shape.Play));
+                Assert.That(resume.transform.Find("Action icon"),Is.Null,"The approved text-only resume button must not regain its removed play icon.");
                 foreach(var button in new[]{resume,exit,Control<Button>("Close audio settings")})
                 {
                     var bounds=InFrame((RectTransform)button.transform,card);Assert.That(card.rect.Contains(bounds.min)&&card.rect.Contains(bounds.max),Is.True,button.name);

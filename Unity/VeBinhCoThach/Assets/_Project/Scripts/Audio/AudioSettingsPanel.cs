@@ -69,11 +69,11 @@ namespace VeBinhCoThach.Audio
             _resume=BattleButton(_card,"Resume battle","Chơi tiếp",34,82,692,60,()=>Close(),true);
             // One set of audio controls serves every screen; only battle actions change with context.
             _controls=Rect(_card,"Shared audio controls",0,88,760,532);
-            Label(_controls,"Volume heading","ÂM LƯỢNG",34,0,692,30,22,Gold,TextAnchor.MiddleCenter).fontStyle=FontStyle.Bold;
+            Label(_controls,"Volume heading","ÂM LƯỢNG",34,0,692,30,22,Gold,TextAnchor.MiddleCenter).fontStyle=FontStyle.Normal;
             _master=VolumeRow("Master volume","Âm lượng tổng",44,v=>Change(s=>s.master=v),out _masterValue);
             _music=VolumeRow("Music volume","Nhạc nền",136,v=>Change(s=>s.music=v),out _musicValue);
             _effects=VolumeRow("Effects volume","Hiệu ứng",228,v=>Change(s=>s.effects=v),out _effectsValue);
-            Label(_controls,"Options heading","TÙY CHỌN",34,324,692,30,22,Gold,TextAnchor.MiddleCenter).fontStyle=FontStyle.Bold;
+            Label(_controls,"Options heading","TÙY CHỌN",34,324,692,30,22,Gold,TextAnchor.MiddleCenter).fontStyle=FontStyle.Normal;
             _musicToggle=Option("Enable music","Nhạc nền",34,368,v=>Change(s=>s.musicEnabled=v));
             _effectsToggle=Option("Enable effects","Hiệu ứng âm thanh",390,368,v=>Change(s=>s.effectsEnabled=v));
             _muteToggle=Option("Mute all","Tắt toàn bộ âm thanh",34,438,v=>Change(s=>s.muted=v));
@@ -138,7 +138,9 @@ namespace VeBinhCoThach.Audio
         private void Change(Action<AudioSettingsData> change){var s=_audio.Settings;change(s);_audio.ApplySettings(s);}
         public void Open()
         {
-            if(_open)return;_open=true;_battle=UnityEngine.Object.FindFirstObjectByType<BattleSession>();_pausedByPanel=_battle!=null&&!_battle.Paused&&(_battle.Phase==BattlePhase.Preparation||_battle.Phase==BattlePhase.Fighting);
+            if(_open)return;_open=true;_battle=UnityEngine.Object.FindFirstObjectByType<BattleSession>();
+            if(_battle!=null&&_battle.IsSkillPresentation)_battle=null;
+            _pausedByPanel=_battle!=null&&!_battle.Paused&&(_battle.Phase==BattlePhase.Preparation||_battle.Phase==BattlePhase.Fighting);
             bool inBattle=_battle!=null;float height=inBattle?808:640;
             _card.name=inBattle?"Battle settings card":"Settings card";_card.sizeDelta=new Vector2(760,height);_card.GetComponent<BattleHudShape>().SetVerticesDirty();
             _bevel.rectTransform.sizeDelta=new Vector2(748,height-12);_bevel.SetVerticesDirty();_controls.anchoredPosition=new Vector2(0,inBattle?-164:-88);

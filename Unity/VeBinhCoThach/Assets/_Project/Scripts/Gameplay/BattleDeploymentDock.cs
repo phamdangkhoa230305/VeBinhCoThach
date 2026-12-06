@@ -28,6 +28,10 @@ namespace VeBinhCoThach.Gameplay
         private Canvas _canvas;
         private LineRenderer[] _pads;
         private Button _activate;
+        private SelectedPlayerSpells _spells;
+        private readonly Text[] _spellTimers=new Text[3];
+        private readonly int[] _spellSeconds={-1,-1,-1};
+        public Text SpellCooldownLabel(int spell)=>_spellTimers[spell];
         public GestureSpellPanel GesturePanel {get;private set;}
         public RectTransform Stage=>_stage;
         public Button HeroButton(DefenderKind kind)=>_heroes[(int)kind];
@@ -62,6 +66,18 @@ namespace VeBinhCoThach.Gameplay
             _spellWheel=(RectTransform)wheel.transform;
             _activate=BattleDockUi.Button(wheel.transform,"Activate drawing",new Rect(37.5f,37.5f,66,66),art.ActivateDisc,()=>GesturePanel.Open());
             BattleDockUi.Text(_activate.transform,"Label",new Rect(9,11,48,44),"KÍCH\nHOẠT",art.InterfaceFont,14,new Color(.12f,.2f,.22f),TextAnchor.MiddleCenter);
+            // Each sector has an independent cooldown. Non-interactive badges stay inside the rim.
+            Rect[] timerBounds={new Rect(50,10,42,24),new Rect(85,99,34,22),new Rect(22,99,34,22)};
+            for(int i=0;i<3;i++)
+            {
+                var badgePlate=BattleCommandHud.Plate(wheel.transform,"Spell cooldown badge "+i,timerBounds[i]);
+                badgePlate.Radius=8;badgePlate.Stroke=1;badgePlate.Border=new Color(.68f,.61f,.40f);
+                badgePlate.color=new Color(.025f,.075f,.095f,.97f);
+                _spellTimers[i]=BattleDockUi.Text(badgePlate.transform,"Spell cooldown seconds "+i,
+                    new Rect(0,0,timerBounds[i].width,timerBounds[i].height),"",art.InterfaceFont,16,
+                    new Color(1,.95f,.81f),TextAnchor.MiddleCenter);
+                badgePlate.gameObject.SetActive(false);
+            }
             var selectionPlate=BattleCommandHud.Plate(_stage,"Selected defender actions",new Rect(24,746,260,132));selectionPlate.Radius=8;selectionPlate.Border=new Color(.76f,.67f,.45f);selectionPlate.color=new Color(.16f,.28f,.32f);selectionPlate.raycastTarget=true;
             _selection=selectionPlate.gameObject;_selectionRect=selectionPlate.rectTransform;
             _selectedPortrait=BattleDockUi.Image(_selection.transform,"Selected portrait",new Rect(9,7,43,46),art.Portraits[0]);_selectedPortrait.preserveAspect=true;
@@ -89,8 +105,10 @@ namespace VeBinhCoThach.Gameplay
         }
         private static void Money(Text text,BattleHudShape icon,int amount,Rect region)
         {
-            text.text=amount.ToString();float width=Mathf.Min(text.preferredWidth,region.width-24),start=region.x+(region.width-width-23)*.5f;
-            BattleDockUi.Place(text.rectTransform,text.transform.parent,new Rect(start+23,region.y,width+1,region.height));
+            // Dynamic fonts round glyph advances differently at each canvas
+            // scale. Keep breathing room for the final digit after a resize.
+            text.text=amount.ToString();float width=Mathf.Min(Mathf.Ceil(text.preferredWidth)+8,region.width-24),start=region.x+(region.width-width-23)*.5f;
+            BattleDockUi.Place(text.rectTransform,text.transform.parent,new Rect(start+23,region.y,width,region.height));
             BattleDockUi.Place(icon.rectTransform,icon.transform.parent,new Rect(start,region.y+(region.height-11)*.5f,15,11));
         }
         private void CreateRankBadges()
@@ -149,7 +167,20 @@ namespace VeBinhCoThach.Gameplay
         {
             if(_stage==null)return;float scale=Mathf.Min(_safe.rect.width/1600,_safe.rect.height/900);_stage.localScale=Vector3.one*scale;
         }
-        private void LateUpdate(){RefreshLayout();FitRankBadges();}
+        private void Start()=>_spells=_battle.GetComponent<SelectedPlayerSpells>();
+        private void LateUpdate(){RefreshLayout();FitRankBadges();RefreshSpellCooldowns();}
+        private void RefreshSpellCooldowns()
+        {
+            if(_spells==null)return;
+            for(int i=0;i<_spellTimers.Length;i++)
+            {
+                int seconds=Mathf.CeilToInt(_spells.Remaining(i));
+                if(seconds==_spellSeconds[i])continue;
+                _spellSeconds[i]=seconds;
+                _spellTimers[i].text=seconds>0?seconds.ToString()+"s":"";
+                _spellTimers[i].transform.parent.gameObject.SetActive(seconds>0);
+            }
+        }
         private void RefreshRosterLayout(int mask)
         {
             if(_visibleMask==mask)return;
@@ -198,6 +229,7 @@ namespace VeBinhCoThach.Gameplay
             }
             RefreshRanks(!over);
             _activate.interactable=_battle.CanManage;
+            RefreshSpellCooldowns();
             for(int i=0;i<_pads.Length;i++)_pads[i].enabled=_battle.CanManage&&_battle.PlacementArmed&&_battle.TowerAt(i)==null;
         }
     }

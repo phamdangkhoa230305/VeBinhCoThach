@@ -4,6 +4,7 @@
   "references": [
     "UnityEngine.UI",
     "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime",
     "Unity.XR.ARFoundation",
     "Unity.XR.ARSubsystems",
     "Unity.XR.CoreUtils"

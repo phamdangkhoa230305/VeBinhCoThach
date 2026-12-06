@@ -24,10 +24,6 @@
 !/backend/data/.gitkeep
 /backend/models/*
 !/backend/models/.gitkeep
-/ml/data/raw/*
-!/ml/data/raw/.gitkeep
-/ml/models/*
-!/ml/models/.gitkeep
 *.sqlite3*
 *.keystore
 *.jks
@@ -48,9 +44,11 @@
 /Unity/**/Assets/Screenshots/
 /Unity/**/Assets/Screenshots.meta
 /evidence/
-/ml/experiments/
-/ml/kaggle/*.zip
-/ml/kaggle/QuickDraw-Zigzag-Notebook/
+/Unity/**/evidence/
+/dl/experiments/
+/dl/notebook/*.zip
+/dl/notebook/QuickDraw-Zigzag-Notebook/
+**/.ipynb_checkpoints/
 *.npy
 *.npz
 **/.env
@@ -61,3 +59,6 @@
 # The selected inference model is small and required to run the backend.
 !/backend/models/gesture.keras
 !/backend/models/metadata.json
+
+# Local shortcut with an absolute workspace path.
+/Choi-Game.lnk

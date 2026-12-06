@@ -5,19 +5,23 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 ## Tính năng hiện hành
 
 - Bốn ải: Rừng Cổ Thạch, Thung Lũng Băng, Đầm Lầy U Ám và Pháo Đài Hắc Ám.
-- Bản đồ chọn ải tràn nền, số/tên ải căn giữa, chữ sáng có viền tối; bốn ô ải và nhãn thành dùng nền trong với viền vàng riêng. Bấm trực tiếp ải đã mở để chọn đội hình. Nút mũi tên trở về và cài đặt dùng chung mẫu khung nhỏ ở cả bản đồ và lâu đài; font Lora/Be Vietnam Pro có đủ dấu được nhúng riêng cho màn chọn ải.
+- Bản đồ chọn ải tràn nền, số/tên ải căn giữa, chữ sáng có viền tối; bốn ô ải và nhãn thành dùng nền trong với viền vàng riêng. Bấm trực tiếp ải đã mở để chọn đội hình. Nút mũi tên trở về và cài đặt dùng chung mẫu khung nhỏ ở cả bản đồ và lâu đài; font Lora có dấu tiếng Việt, kèm font fallback cho ký hiệu.
 - Bốn vệ binh: Cung thủ Gió, Hỏa Tinh, Băng Lam và Lôi Vũ; sáu loại quái và boss.
 - Lôi Vũ dùng Lôi Vân Phân Nhánh: mây trên đầu pháp sư, một đợt sét tới mọi quái trong tầm, mỗi mục tiêu trúng một lần.
 - Đặt, nâng cấp, bán quân; chiến dịch, phần thưởng, lưu tiến trình cục bộ, nhạc và cài đặt âm thanh.
 - Thanh đặt quân chỉ hiện các tướng trong đội hình đã chọn và đã mở khóa; tự thu gọn, căn giữa cùng vòng phép. Thiếu vàng hoặc pause chỉ khóa thao tác, giữ nguyên bố cục.
 - HUD trong trận: tên ải ở giữa, cờ đợt quái bên trái và huy hiệu HP thành bên phải; tốc độ bên trái, cài đặt bên phải. Quái tự ra đợt, không có nút bắt đầu hoặc đồng hồ đếm ngược.
-- Cài đặt trong trận: Chơi tiếp → nhạc nền/hiệu ứng → Thoát trận có xác nhận, lưu âm lượng và khôi phục đúng tốc độ trước khi mở bảng.
-- Cả bốn map có khung xanh viền vàng thay phần nền đen; ×1/×2 và Cài đặt sát hai góc trên. Font DejaVu Sans được nhúng, tiêu đề chuẩn hóa NFC và chừa đủ chiều cao cho dấu tiếng Việt.
+- Cài đặt ở mọi màn dùng chung âm lượng tổng, nhạc nền, hiệu ứng và tùy chọn bật/tắt; trong trận thêm Chơi tiếp và Thoát trận có xác nhận, lưu âm lượng và khôi phục đúng tốc độ trước khi mở bảng.
+- Cả bốn map có khung xanh viền vàng thay phần nền đen; ×1/×2 và Cài đặt sát hai góc trên. Font giao diện Lora kèm fallback ký hiệu, tiêu đề chuẩn hóa NFC và chừa đủ chiều cao cho dấu tiếng Việt.
 - AR trưng bày bốn cổ vật bằng animation 2D trên một thẻ ảnh chung, rộng 20 cm.
 - Nhận diện nét vẽ bằng CNN ba lớp: tam giác → Thiên Thạch; zíc zắc → Bão Gió; vòng tròn → Kết Giới.
 - Thiên Thạch và Bão Gió tác động lên toàn bộ quái đang có trên mọi tuyến; Bão Gió hất tung rồi làm chậm. Kết Giới bảo vệ thành. Xem [bằng chứng kiểm thử phép toàn bản đồ](docs/release-evidence/global-spells.json).
 
 ![Vùng vẽ nhận diện trong Unity](docs/images/gesture-drawing.png)
+
+## Chơi trên laptop Windows
+
+Bấm đúp `Choi-Game.lnk` ở gốc workspace để mở game và dịch vụ vẽ phép. File game nằm tại `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Xem [hướng dẫn Windows](docs/CHOI-TREN-WINDOWS.md).
 
 ## Mở project Unity
 
@@ -57,18 +61,18 @@ Dockerfile/Compose dùng wheelhouse offline tại dependencies/python/linux-cp31
 
 ## Model và dữ liệu
 
-- Notebook hiện hành: [03-train-quickdraw-zigzag.ipynb](ml/kaggle/03-train-quickdraw-zigzag.ipynb).
-- Nguồn model Kaggle lần 2: **ml/approved/gesture.keras**, metadata và báo cáo trong **ml/approved/reports/**.
+- Notebook đã chạy lần 2: [03-train-quickdraw-zigzag.ipynb](dl/notebook/03-train-quickdraw-zigzag.ipynb).
+- Nguồn model Kaggle lần 2: **dl/approved/gesture.keras**, metadata và báo cáo trong **dl/approved/reports/**.
 - Model runtime: **backend/models/gesture.keras**; đã xử lý ba trường default cấu hình không tương thích giữa Keras 3.13 và 3.12. Mọi byte trọng số giữ nguyên, không retrain.
 - Trên 4.500 ảnh test Quick Draw: accuracy **98,07%**, macro F1 **98,07%**. Ngưỡng 0,55 được chọn trên validation; 57/4.436 dự đoán được chấp nhận trên test là sai (1,28%).
 - Kết quả chỉ cho ba lớp đã biết; chưa chứng minh nhận diện nét Android hoặc từ chối mọi nét lạ. Không có lớp invalid.
 
-Dataset không đưa vào Git. Tải ba tệp NPY [triangle](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/triangle.npy), [zigzag](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/zigzag.npy), [circle](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/circle.npy). Nguồn: [Google Quick, Draw! Dataset](https://github.com/googlecreativelab/quickdraw-dataset), CC BY 4.0; xem [SOURCES.txt](ml/approved/SOURCES.txt). Notebook tự tìm ba tệp dưới /kaggle/input, xử lý và chia train/validation/test.
+Dataset không đưa vào Git. Tải ba tệp NPY [triangle](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/triangle.npy), [zigzag](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/zigzag.npy), [circle](https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/circle.npy). Nguồn: [Google Quick, Draw! Dataset](https://github.com/googlecreativelab/quickdraw-dataset), CC BY 4.0; xem [SOURCES.txt](dl/approved/SOURCES.txt). Notebook tự tìm ba tệp dưới /kaggle/input, xử lý và chia train/validation/test.
 
 Tái tạo model runtime sau khi đổi môi trường:
 
 ```powershell
-.\.venv-ml\Scripts\python.exe ml/tools/prepare_inference_model.py --source ml/approved --destination backend/models
+.\.venv-ml\Scripts\python.exe dl/tools/prepare_inference_model.py --source dl/approved --destination backend/models
 ```
 
 ## Đồng bộ Adafruit IO
@@ -89,11 +93,26 @@ Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh
 
 Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
 
-**Phạm vi đã thử:** Unity trên Windows, backend Docker, ghi/đọc cloud thật và dashboard. API vẫn bind `127.0.0.1:18801`; chưa có API HTTPS công khai và chưa xác minh luồng này trên Android. Không coi địa chỉ localhost là endpoint cloud có thể gọi từ điện thoại. Chưa build APK cho thay đổi Adafruit này. Xem [bằng chứng Adafruit](docs/release-evidence/adafruit-io.json).
+**Phạm vi đã thử:** Unity trên Windows, backend Docker, ghi/đọc cloud thật và dashboard. API vẫn bind `127.0.0.1:18801`; chưa có API HTTPS công khai và chưa xác minh luồng này trên Android. Không coi địa chỉ localhost là endpoint cloud có thể gọi từ điện thoại. APK Development đã build/cài và khởi động trên Samsung A14 ngày 06/12/2026; chưa xác minh đồng bộ cloud khi chơi trên điện thoại độc lập. Xem [bằng chứng Adafruit](docs/release-evidence/adafruit-io.json).
+
+## Build APK hiện hành
+
+Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk`. Không dùng các APK setup hoặc bản cũ trong thư mục `builds/Android` ở gốc workspace.
+
+- Khi Editor mở: gọi `VeBinhCoThach.Editor.SelectedRuntimeUpdate.BuildCurrentAndroid` qua Unity MCP.
+- Khi Editor đóng: chạy `tools/Unity.ps1 -Task BuildAndroid`. Lệnh này gọi cùng phương thức build, không tái tạo scene/prefab.
+- Báo cáo build chuẩn: `evidence/Setup/android-build-result.json`. Sau build chạy `.venv/Scripts/python.exe tools/record_build_evidence.py`; công cụ xác minh checksum APK, checksum nguồn hiện tại, ARM64/IL2CPP và đủ 10 scene. Nguồn thay đổi sau build thì phải build lại. Fingerprint dùng thứ tự tên tệp thống nhất giữa C#/Python, chỉ chuẩn hóa dữ liệu ARCore/preload tự sinh trong bộ nhớ; nội dung marker và preload thủ công vẫn được bảo vệ.
+- Đây là APK Development để kiểm thử USB. Chưa coi là bản phát hành hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật.
+- `tools/Unity.ps1 -Task Verify` kiểm tra danh sách scene mà không chạy các bước cấu hình/gán lại sprite của foundation. `Generate` và các menu setup cũ là thao tác tái tạo, không dùng để kiểm tra thông thường.
 
 ## Kiểm thử và phạm vi xác minh
 
-Giao diện chọn ải/lâu đài đã kiểm tra font tiếng Việt, căn giữa, viền khung và nút điều hướng. Phạm vi kiểm thử và ảnh Unity được ghi trong [bằng chứng giao diện chọn ải](docs/release-evidence/campaign-map.json). APK trên máy được build trước các chỉnh sửa nút mũi tên và bỏ khung ngoài cuối cùng, cần build lại để có giao diện mới nhất trên Android; APK và các gói thiết kế không đưa lên Git.
+Mốc sửa lỗi ngày 06/12/2026: **77/77 Edit Mode, 146/146 Play Mode**, 19 kiểm thử backend/model (11 trong .venv, 8 model thật trong .venv-ml) và 10 kiểm thử công cụ xác minh APK đều đạt. Đã kiểm tra domain reload thật khi chạy MainMenu: audio giữ nguyên bài nhạc, 14 nguồn và cài đặt; console không có lỗi. UI cập nhật sau khôi phục cloud, bảo toàn đội hình đã chọn. Bằng chứng tại `Unity/VeBinhCoThach/evidence/Fixes-2026-12-06/`.
+
+Các mốc có ngày trước đó bên dưới là lịch sử, không phải kết quả kiểm thử của mã nguồn/APK hiện tại.
+
+
+Giao diện chọn ải/lâu đài đã kiểm tra font tiếng Việt, căn giữa, viền khung và nút điều hướng. Phạm vi kiểm thử và ảnh Unity được ghi trong [bằng chứng giao diện chọn ải](docs/release-evidence/campaign-map.json). APK và các gói thiết kế không đưa lên Git. Các báo cáo có ngày bên dưới là mốc lịch sử; không thay thế việc xác minh APK với mã nguồn hiện tại.
 
 Khung map đã chốt ngày 01/12 đạt **74 Edit Mode + 21 Play Mode liên quan**, không thất bại hoặc bỏ qua; có ảnh Unity cả bốn map, kiểm tra ký tự tiếng Việt và đối chiếu pixel chứng minh khung không đổi phần trong map. Xem [bằng chứng khung và font](docs/release-evidence/battle-frame.json). APK đã xuất lại; chưa thử trên điện thoại.
 
@@ -117,15 +136,18 @@ APK AR trước đây đã được cài và khởi chạy trên Samsung A14 5G.
 
 ## Cấu trúc và tệp giữ ngoài Git
 
+Xem [sơ đồ thư mục và quy tắc lưu trữ](docs/FOLDER-SCOPE.md); các báo cáo triển khai cũ đã được gom vào `archive/docs/history/`.
+
 | Đường dẫn | Nội dung |
 |---|---|
 | Unity/VeBinhCoThach | Assets, Packages, ProjectSettings của game |
 | backend | FastAPI, model runtime, tiền xử lý, tests, Dockerfile |
-| ml | Notebook, công cụ, model gốc và báo cáo lần 2 |
+| dl | Notebook Quick Draw 3 lớp, model gốc và báo cáo lần 2; phần nghiên cứu cũ ở archive/dl |
 | ar | Thẻ quét và hướng dẫn |
+| archive | Nghiên cứu, checkpoint phụ, tài liệu và bằng chứng cũ; không dùng khi chạy game |
 | docs | Kế hoạch, kiến trúc, hướng dẫn, bằng chứng đã chọn |
 | tools | Script setup, chạy, kiểm tra và build |
 
 Unity Library/Temp/Logs/UserSettings, .utmp, venv/cache, dataset, save cá nhân/SQLite, credential, APK/build, wheelhouse, outputs và evidence đầy đủ giữ trên máy. Thư mục outputs là nguồn thiết kế/preview tùy chọn; các tài nguyên runtime đã import đầy đủ vào Assets. Một số công cụ kiểm tra nguồn thiết kế cần outputs gốc và không chạy độc lập chỉ từ clone Git.
 
-Repository hiện được giữ Private. Tài nguyên thiết kế/âm thanh do tác giả cung cấp; không tự gán giấy phép mã nguồn mở cho toàn bộ dự án.
+Repository hiện được giữ Public theo lựa chọn của tác giả. Tài nguyên thiết kế/âm thanh do tác giả cung cấp; không tự gán giấy phép mã nguồn mở cho toàn bộ dự án.

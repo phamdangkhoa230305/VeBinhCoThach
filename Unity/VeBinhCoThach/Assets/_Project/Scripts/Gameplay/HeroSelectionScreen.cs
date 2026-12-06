@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 using VeBinhCoThach.Core;
 using VeBinhCoThach.Data;
 using VeBinhCoThach.Audio;
+using VeBinhCoThach.Integration;
 namespace VeBinhCoThach.Gameplay
 {
     public sealed class HeroSelectionScreen : MonoBehaviour
@@ -52,6 +53,19 @@ namespace VeBinhCoThach.Gameplay
         public int FocusedEnemy=>_enemyFocus;
         public bool EnemyDetailsVisible=>_modal!=null&&_modal.activeSelf;
         public void Configure(BattleSettings[] maps,Font font,Sprite world){_maps=maps;_font=font;_world=world;}
+        private void OnEnable(){CloudCampaignSync.ProgressRestored+=RefreshCloudProgress;RefreshCloudProgress();}
+        private void OnDisable()=>CloudCampaignSync.ProgressRestored-=RefreshCloudProgress;
+        private void RefreshCloudProgress()
+        {
+            if(_store==null)return;
+            _progress=_store.Load();
+            if(!_built||_model==null)return;
+            // Cloud merge must reveal new guardians without resetting the current squad/order.
+            _model.RefreshProgress(_progress);
+            if(_heroFocus>=0&&!_model.Unlocked(_heroFocus))_heroFocus=-1;
+            RefreshHeroes();
+            if(EnemyDetailsVisible)OpenEnemyInfo();
+        }
         private void Start()
         {
             _store=_store??new LocalCampaignStore();_progress=_store.Load();BuildView();

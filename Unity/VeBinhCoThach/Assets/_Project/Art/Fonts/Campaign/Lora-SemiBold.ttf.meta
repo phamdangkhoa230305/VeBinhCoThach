@@ -10,7 +10,8 @@ TrueTypeFontImporter:
   includeFontData: 1
   fontNames:
   - Lora
-  fallbackFontReferences: []
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0d8515b61ad8fdb4980ad61508c67345, type: 3}
   customCharacters: 
   fontRenderingMode: 0
   ascentCalculationMode: 1

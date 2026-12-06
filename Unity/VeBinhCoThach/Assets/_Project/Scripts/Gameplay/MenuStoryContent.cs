@@ -32,6 +32,7 @@ namespace VeBinhCoThach.Gameplay
     public sealed class MenuStoryContent : ScriptableObject
     {
         public CastleUiAssets CastleAssets;
+        public BattleDockAssets GuideArt;
         public MenuStoryLayout Layout;
         public Sprite Backdrop, ReaderFrame, ReaderClose, LandShade;
         public Sprite SelectedChapter, NormalChapter;

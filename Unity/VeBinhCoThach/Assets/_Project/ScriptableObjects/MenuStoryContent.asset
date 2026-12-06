@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: MenuStoryContent
   m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.MenuStoryContent
   CastleAssets: {fileID: 11400000, guid: 9fa1b6d83777bd945891e48963010d07, type: 2}
+  GuideArt: {fileID: 11400000, guid: ce8474d8074308f4799e20b7ce5762e8, type: 2}
   Layout:
     menu:
       logo:

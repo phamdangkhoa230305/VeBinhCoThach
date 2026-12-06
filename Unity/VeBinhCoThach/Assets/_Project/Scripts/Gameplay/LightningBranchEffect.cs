@@ -10,6 +10,7 @@ namespace VeBinhCoThach.Gameplay
     [DisallowMultipleComponent]
     public sealed class LightningBranchEffect : MonoBehaviour
     {
+        public const int SkillDamageMultiplier=2;
         private sealed class Layer
         {
             public readonly Mesh Mesh;
@@ -105,7 +106,7 @@ namespace VeBinhCoThach.Gameplay
         public void Release()
         {
             if(!_playing||Released||!_battle.CanSimulate)return;
-            _elapsed=_tower.SkillElapsed;_releaseAt=_elapsed;_damage=_tower.Stats.Damage*2;_radius=_tower.Stats.Range;BurstCount++;
+            _elapsed=_tower.SkillElapsed;_releaseAt=_elapsed;_damage=_tower.Stats.Damage*SkillDamageMultiplier;_radius=_tower.Stats.Range;BurstCount++;
             foreach(var enemy in _battle.Spawner.ActiveEnemies)
             {
                 if(!InRange(enemy))continue;

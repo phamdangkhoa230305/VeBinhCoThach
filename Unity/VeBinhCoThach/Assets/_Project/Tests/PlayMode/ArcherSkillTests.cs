@@ -153,8 +153,9 @@ namespace VeBinhCoThach.Tests
             yield return new WaitForSeconds(.28f);
             Assert.That(target.Health,Is.EqualTo(health-_battle.Settings.ArcherSkill.ReleaseTimes.Length*originalDamage),"Upgrading mid-cast must not change damage half way through a volley.");
             Assert.That(second.NormalShotsFired,Is.Zero);Assert.That(_tower.NormalShotsFired,Is.EqualTo(3));
-            var status=UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Single(t=>t.name=="Archer skill status");
-            Assert.That(status.text,Does.Contain("đòn thường"));
+            var dock=UnityEngine.Object.FindAnyObjectByType<BattleDeploymentDock>();
+            Assert.That(dock.SelectionPanel.activeSelf,Is.True);
+            Assert.That(dock.SelectionPanel.GetComponentsInChildren<Text>().Any(t=>t.text==_tower.DisplayName),Is.True);
             int charge=_tower.NormalAttacksTowardSkill;
             Assert.That(_battle.TrySellSelected(),Is.True);yield return null;
             Assert.That(second,Is.Not.Null);Assert.That(second.NormalAttacksTowardSkill,Is.Zero);

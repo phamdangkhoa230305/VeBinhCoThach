@@ -1,11 +1,11 @@
-"""Original score and synthetic Foley for Ve Binh Co Thach. No sampled/licensed audio.
-Deterministic seed; source WAVs at 44.1 kHz. Music notes/tails wrap across the loop.
+"""Deterministic synthesized Foley for Ve Binh Co Thach at 44.1 kHz.
+Background music uses the five approved tracks in Audio/Music/Campaign.
 """
 from pathlib import Path
-import json,wave,hashlib
+import json,wave,hashlib,argparse
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'Unity/VeBinhCoThach/Assets/_Project/Audio'
+parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'Unity/VeBinhCoThach/Assets/_Project/Audio');OUT=parser.parse_args().output
 SR=44100
 rng=np.random.default_rng(1142026)
 manifest=[]
@@ -53,33 +53,9 @@ def save(name,x,folder,loop=False,peak=.68):
  manifest.append({'name':name,'file':path.relative_to(OUT).as_posix(),'seconds':len(x)/SR,'channels':2 if x.ndim==2 else 1,'sampleRate':SR,'loop':loop,'peak':float(np.max(np.abs(x))),'rms':float(np.sqrt(np.mean(x*x))),'loopBoundaryDelta':float(np.max(np.abs(x[-1]-x[0]))) if loop else None,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
  return x
 
-def music(battle):
- tempo=112 if battle else 88;beat=60/tempo;bars=16;duration=bars*4*beat;buf=np.zeros((round(duration*SR),2),np.float32)
- chords=[(50,[0,3,7]),(46,[0,4,7]),(53,[0,4,7]),(48,[0,4,7]),(50,[0,3,7]),(43,[0,3,7]),(46,[0,4,7]),(45,[0,4,7])]
- melody=[[74,77,76,72],[74,77,81,77],[76,77,81,79],[76,72,69,72],[74,77,79,81],[79,77,74,70],[77,74,70,72],[73,76,69,73]]
- for bar in range(bars):
-  root,steps=chords[bar%8];start=bar*4*beat
-  for j,k in enumerate(steps):put(buf,tone(root+12+k,4.8*beat,'pad'),start,.09 if battle else .10,[-.5,.05,.5][j],True)
-  arp=[0,2,1,2,0,1,2,1]
-  for i,a in enumerate(arp):put(buf,tone(root+steps[a]+(12 if i%4==3 else 0),.9*beat,'lute'),start+i*.5*beat,.12 if battle else .15,.32*np.sin(i*1.7),True)
-  for b in [0,2]:put(buf,tone(root-12,1.7*beat,'bass'),start+b*beat,.16 if battle else .12,0,True)
-  for i,note in enumerate(melody[bar%8]):
-   if not battle and i==3 and bar%2:continue
-   put(buf,tone(note+(12 if bar>=8 and bar%4==2 else 0),(.66 if battle else .88)*beat,'flute'),start+([0,1.4,2.3,3.15][i])*beat,.12 if battle else .135,.12,True)
-  if bar%4==3:put(buf,tone(root+24+steps[1],1.5*beat,'bell'),start+3.5*beat,.07,-.35,True)
-  if battle:
-   for b in [0,2,2.75]:
-    d=.24;t=np.arange(round(d*SR))/SR;drum=np.sin(2*np.pi*(58*t+18*.035*(1-np.exp(-t/.035))))*np.exp(-t*17)+noise(d,0,180)*np.exp(-t*35)*.13;put(buf,drum,start+b*beat,.12,0,True)
-   for b in [1,3]:
-    d=.18;t=np.arange(round(d*SR))/SR;put(buf,(noise(d,300,8500)*.22+np.sin(2*np.pi*180*t)*.2)*np.exp(-t*28),start+b*beat,.1,-.1,True)
-   for b in np.arange(0,4,.5):
-    d=.08;t=np.arange(round(d*SR))/SR;put(buf,noise(d,5000,15000)*np.exp(-t*65),start+b*beat,.015,.4,True)
-  else:
-   for b in [0,2]:
-    d=.20;t=np.arange(round(d*SR))/SR;put(buf,np.sin(2*np.pi*100*t)*np.exp(-t*25),start+b*beat,.025,0,True)
- return save('battle-music' if battle else 'menu-music',room(buf,True),'Music',True,.48)
-
-menu=music(False);music(True)
+# Keep the approved Foley noise stream byte-identical after removing legacy scores.
+# Their percussion consumed this many standard-normal samples before the first effect.
+rng.standard_normal(16*(3*round(.24*SR)+2*round(.18*SR)+8*round(.08*SR)))
 # All effects are newly synthesized Foley; noise is band-limited and fades to zero.
 durations={'UiClick':.12,'UiDeny':.22,'UiBack':.18,'Build':.36,'Upgrade':.8,'Sell':.45,'ArrowShot':.25,'ArrowHit':.18,'ArcherSkill':1.10,'FireShot':.38,'FireCharge':1.05,'FireHit':.70,'FrostShot':.32,'FrostHit':.34,'FrostSkill':2.65,'LightningShot':.20,'LightningHit':.24,'LightningCharge':1.0,'LightningBolt':.65,'EnemyDeath':.30,'BossArrival':1.8,'BossDeath':1.4,'CastleHit':.65,'WaveStart':.8,'Meteor':1.08,'MeteorHit':1.05,'Wind':1.8,'Barrier':1.1,'BarrierBlock':.45,'Victory':3.4,'Defeat':2.8}
 for cue,d in durations.items():
@@ -119,7 +95,7 @@ for cue,d in durations.items():
  else:raise ValueError(cue)
  import re
  name=re.sub(r'(?<!^)([A-Z])',r'-\1',cue).lower();save(name,room(x),'Sfx',False,.68)
-manifest_path=OUT/'audio-assets.json';manifest_path.write_text(json.dumps({'creator':'Original deterministic score and synthesized Foley generated in-project; no external samples','source':'tools/generate_game_audio.py','seed':1142026,'sampleRate':SR,'musicStyle':'Fantasy chamber score: plucked strings, flute, pads, bass, bells, light percussion','musicLoops':['menu-music','battle-music'],'assets':manifest},indent=2),encoding='utf-8')
-assert len(manifest)==33
+manifest_path=OUT/'audio-assets.json';manifest_path.write_text(json.dumps({'creator':'Original deterministic synthesized Foley generated in-project; no external samples','source':'tools/generate_game_audio.py','seed':1142026,'sampleRate':SR,'musicNote':'Background music uses the five approved tracks in Music/Campaign; this manifest covers effects only','musicLoops':[],'assets':manifest},indent=2),encoding='utf-8')
+assert len(manifest)==31
 assert all(m['rms']>.005 and m['peak']<=.681 for m in manifest)
-print(json.dumps({'assets':len(manifest),'musicLoops':2,'effects':31,'sourceBytes':sum((OUT/m['file']).stat().st_size for m in manifest),'maxMusicLoopBoundaryDelta':max(m['loopBoundaryDelta'] for m in manifest if m['loop'])}))
+print(json.dumps({'assets':len(manifest),'effects':31,'sourceBytes':sum((OUT/m['file']).stat().st_size for m in manifest)}))

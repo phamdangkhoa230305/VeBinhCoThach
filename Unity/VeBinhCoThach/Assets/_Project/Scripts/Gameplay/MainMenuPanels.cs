@@ -20,6 +20,7 @@ namespace VeBinhCoThach.Gameplay
         private readonly Image[] _tabs = new Image[4];
         private readonly Sprite[] _mapCrops = new Sprite[4];
         private Button _nextChapter, _quitCancel;
+        private HowToPlayGuide _guide;
         private Action _quitAction = ExitApplication;
 
         public bool StoryVisible => _reader != null && _reader.activeSelf;
@@ -63,15 +64,20 @@ namespace VeBinhCoThach.Gameplay
             BuildStory(); BuildExit();
             _reader.SetActive(false); _quit.SetActive(false);
             if (_guideCard != null) BuildGuide();
-            BuildMenuIcon(_guideButton, BattleHudShape.Shape.Gamepad);
+            ApplyMenuPresentation();
         }
+
+        // Used by both the scene installer and runtime so the saved Game View matches Play.
+        public void ApplyMenuPresentation() => BuildMenuIcon(_guideButton, BattleHudShape.Shape.Gamepad);
 
         private static void BuildMenuIcon(Button button, BattleHudShape.Shape shape)
         {
             if(button==null)return;
             var art=button.transform.Find("Approved button artwork");
             if(art==null)return;
-            var badge=BattleCommandHud.Plate(art,"Menu icon badge",new Rect());
+            var savedBadge=art.Find("Menu icon badge");
+            var badge=savedBadge==null?null:savedBadge.GetComponent<BattleHudShape>();
+            if(badge==null)badge=BattleCommandHud.Plate(art,"Menu icon badge",new Rect());
             var rect=badge.rectTransform;
             // Replace the book emblem inside the approved raster button frame.
             rect.anchorMin=new Vector2(50f/376,1-104f/148);
@@ -80,41 +86,40 @@ namespace VeBinhCoThach.Gameplay
             badge.Radius=100;badge.Stroke=1.7f;
             badge.Border=new Color(.63f,.60f,.43f);
             badge.color=new Color(.10f,.22f,.26f);
-            var icon=BattleCommandHud.Icon(badge.transform,"Menu "+shape+" icon",new Rect(),shape);
+            string iconName="Menu "+shape+" icon";
+            var savedIcon=badge.transform.Find(iconName);
+            var icon=savedIcon==null?null:savedIcon.GetComponent<BattleHudShape>();
+            if(icon==null)icon=BattleCommandHud.Icon(badge.transform,iconName,new Rect(),shape);
+            icon.Kind=shape;
             icon.rectTransform.anchorMin=new Vector2(.19f,.19f);
             icon.rectTransform.anchorMax=new Vector2(.81f,.81f);
             icon.rectTransform.offsetMin=icon.rectTransform.offsetMax=Vector2.zero;
             icon.color=new Color(.94f,.84f,.61f);
             icon.Stroke=1.8f;
+            badge.SetVerticesDirty();icon.SetVerticesDirty();
         }
 
         private void BuildGuide()
         {
-            var overlay = new GameObject("Guide overlay", typeof(RectTransform), typeof(Image));
-            overlay.SetActive(false);
-            var rect = (RectTransform)overlay.transform;
-            rect.SetParent(transform, false);
-            rect.anchorMin = Vector2.zero;
-            rect.anchorMax = Vector2.one;
-            rect.offsetMin = rect.offsetMax = Vector2.zero;
-            var background = overlay.GetComponent<Image>();
-            background.sprite = _content.Backdrop;
-            background.color = new Color(.42f, .49f, .54f);
-            background.raycastTarget = true;
-
-            _guideCard.SetParent(rect, false);
-            _guideCard.gameObject.SetActive(true);
-            _guideCard.GetComponent<Image>().color = new Color(.035f, .09f, .12f, .98f);
-            _guideClose.navigation = new Navigation { mode = Navigation.Mode.None };
-            _guideOverlay = overlay;
+            // Keep serialized legacy references for scene compatibility, but never show the old text panel.
+            _guideCard.gameObject.SetActive(false);
+            _guideOverlay=Overlay("Guide overlay",null,new Rect());
+            _guideOverlay.SetActive(false);
         }
 
         private void OpenGuide()
         {
             if (_guideOverlay == null || StoryVisible || ExitVisible || QuitRequested) return;
+            _guideOverlay.SetActive(true);
+            if(_guide==null)
+            {
+                _guide=_guideOverlay.AddComponent<HowToPlayGuide>();
+                _guide.Initialize(_ui,_content,CloseGuide);
+            }
             _guideOverlay.transform.SetAsLastSibling();
             _guideOverlay.SetActive(true);
-            Focus(_guideClose);
+            _guide.Begin();
+            Focus(_guide.CloseButton);
         }
 
         private void CloseGuide()
@@ -289,17 +294,13 @@ namespace VeBinhCoThach.Gameplay
         private void Update()
         {
             if (Keyboard.current == null || !Keyboard.current.escapeKey.wasPressedThisFrame) return;
-            if (GuideVisible) CloseGuide();
+            if (GuideVisible) { if(_guide==null||!_guide.HandleBack()) CloseGuide(); }
             else if (StoryVisible) CloseStory();
             else if (ExitVisible) CancelExit();
         }
         private void LateUpdate()
         {
             _ui?.Fit();
-            if (!GuideVisible) return;
-            Vector2 available = ((RectTransform)_guideOverlay.transform).rect.size;
-            Vector2 card = _guideCard.rect.size;
-            _guideCard.localScale = Vector3.one * Mathf.Min(1f, Mathf.Min(available.x / (card.x + 80f), available.y / (card.y + 80f)));
         }
         private void OnDestroy() { _ui?.Dispose(); foreach (var sprite in _mapCrops) if (sprite != null) Destroy(sprite); }
     }

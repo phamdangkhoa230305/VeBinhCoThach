@@ -116,8 +116,8 @@ namespace VeBinhCoThach.Editor
             var border=obj.AddComponent<Outline>();border.effectColor=new Color(.74f,.64f,.4f);border.effectDistance=new Vector2(1,-1);
             var label=new GameObject("Label",typeof(RectTransform),typeof(Text));label.transform.SetParent(obj.transform,false);
             var rect=(RectTransform)label.transform;rect.anchorMin=Vector2.zero;rect.anchorMax=Vector2.one;rect.offsetMin=new Vector2(7,3);rect.offsetMax=new Vector2(-7,-3);
-            var text=label.GetComponent<Text>();text.font=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/DejaVuSans.ttf");text.text=title;
-            text.fontSize=21;text.fontStyle=FontStyle.Bold;text.alignment=TextAnchor.MiddleCenter;text.color=new Color(.96f,.9f,.74f);text.raycastTarget=false;
+            var text=label.GetComponent<Text>();text.font=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/Campaign/Lora-SemiBold.ttf");text.text=title;
+            text.fontSize=21;text.fontStyle=FontStyle.Normal;text.alignment=TextAnchor.MiddleCenter;text.color=new Color(.96f,.9f,.74f);text.raycastTarget=false;
             text.resizeTextForBestFit=true;text.resizeTextMinSize=16;text.resizeTextMaxSize=21;
             return obj.GetComponent<Button>();
         }

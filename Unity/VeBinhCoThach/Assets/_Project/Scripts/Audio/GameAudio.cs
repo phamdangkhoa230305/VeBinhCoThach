@@ -10,7 +10,9 @@ namespace VeBinhCoThach.Audio
     {
         public const int VoiceLimit=12;
         public static GameAudio Current {get;private set;}
-        private GameAudioCatalog _catalog;private IAudioSettingsStore _store;private AudioSettingsData _settings;
+        [SerializeField] private GameAudioCatalog _catalog;
+        private IAudioSettingsStore _store;
+        [SerializeField] private AudioSettingsData _settings;
         private readonly AudioSource[] _music=new AudioSource[2],_voices=new AudioSource[VoiceLimit];
         private SoundDefinition[] _definitions;private double[] _lastCue;private int[] _played;
         private readonly double[] _voiceEnds=new double[VoiceLimit];private readonly int[] _voicePriority=new int[VoiceLimit];private readonly float[] _voiceGain=new float[VoiceLimit];private readonly bool[] _voiceCombat=new bool[VoiceLimit];
@@ -20,7 +22,7 @@ namespace VeBinhCoThach.Audio
         public AudioSettingsData Settings=>_settings.Copy();
         public GameAudioCatalog Catalog=>_catalog;
         public string PersistenceError {get;private set;}
-        public AudioClip CurrentMusic=>_activeMusic<0?null:_music[_activeMusic].clip;
+        public AudioClip CurrentMusic=>_activeMusic<0||_activeMusic>=_music.Length||_music[_activeMusic]==null?null:_music[_activeMusic].clip;
         public int MusicTransitions {get;private set;}
         public bool BattlePaused=>_battlePaused;
         public bool SettingsOpen=>_panel!=null&&_panel.IsOpen;
@@ -34,16 +36,41 @@ namespace VeBinhCoThach.Audio
             if(Current!=null)return Current;
             var root=new GameObject("Game audio");var service=root.AddComponent<GameAudio>();service.Configure(catalog,new JsonAudioSettingsStore());return service;
         }
-        private void Awake(){if(Current!=null&&Current!=this){Destroy(gameObject);return;}Current=this;DontDestroyOnLoad(gameObject);SceneManager.sceneLoaded+=SceneLoaded;}
-        private void Configure(GameAudioCatalog catalog,IAudioSettingsStore store)
+        private void Awake(){if(Current!=null&&Current!=this){Destroy(gameObject);return;}Current=this;DontDestroyOnLoad(gameObject);}
+        private void OnEnable()
         {
-            _catalog=catalog;_store=store;_settings=store.Load().Normalized();int count=Enum.GetValues(typeof(SoundCue)).Length;_definitions=new SoundDefinition[count];_lastCue=new double[count];_played=new int[count];for(int i=0;i<count;i++)_lastCue[i]=-100;
-            foreach(var entry in catalog.Effects)_definitions[(int)entry.Cue]=entry;
-            for(int i=0;i<2;i++){_music[i]=Source("Music "+i);_music[i].loop=true;_music[i].priority=0;}
-            for(int i=0;i<VoiceLimit;i++)_voices[i]=Source("Effect voice "+i);
+            if(Current!=null&&Current!=this)return;
+            Current=this;
+            SceneManager.sceneLoaded-=SceneLoaded;
+            SceneManager.sceneLoaded+=SceneLoaded;
+            if(_catalog==null)return;
+            InitializeRuntime();
             SceneLoaded(SceneManager.GetActiveScene(),LoadSceneMode.Single);
         }
-        private AudioSource Source(string name){var child=new GameObject(name,typeof(AudioSource));child.transform.SetParent(transform,false);var s=child.GetComponent<AudioSource>();s.playOnAwake=false;s.spatialBlend=0;s.dopplerLevel=0;s.pitch=1;s.volume=0;return s;}
+        private void OnDisable()
+        {
+            SceneManager.sceneLoaded-=SceneLoaded;
+            if(Current==this&&_store!=null)SaveNow();
+        }
+        private void Configure(GameAudioCatalog catalog,IAudioSettingsStore store)
+        {
+            _catalog=catalog;_store=store;_settings=store.Load().Normalized();InitializeRuntime();
+            SceneLoaded(SceneManager.GetActiveScene(),LoadSceneMode.Single);
+        }
+        private void InitializeRuntime()
+        {
+            // Readonly runtime arrays and interface stores are not restored by a script reload.
+            // Reuse the existing child sources so music/settings survive without duplicate voices.
+            _store??=new JsonAudioSettingsStore();_settings??=_store.Load().Normalized();
+            int count=Enum.GetValues(typeof(SoundCue)).Length;
+            _definitions=new SoundDefinition[count];
+            if(_lastCue==null||_lastCue.Length!=count){_lastCue=new double[count];for(int i=0;i<count;i++)_lastCue[i]=-100;}
+            if(_played==null||_played.Length!=count)_played=new int[count];
+            foreach(var entry in _catalog.Effects)_definitions[(int)entry.Cue]=entry;
+            for(int i=0;i<2;i++){_music[i]=Source("Music "+i);_music[i].loop=true;_music[i].priority=0;}
+            for(int i=0;i<VoiceLimit;i++){_voices[i]=Source("Effect voice "+i);_voices[i].Stop();_voiceEnds[i]=0;}
+        }
+        private AudioSource Source(string name){var child=transform.Find(name);if(child==null){child=new GameObject(name).transform;child.SetParent(transform,false);}var s=child.GetComponent<AudioSource>();if(s==null)s=child.gameObject.AddComponent<AudioSource>();s.playOnAwake=false;s.spatialBlend=0;s.dopplerLevel=0;s.pitch=1;return s;}
         public void UseSettingsStore(IAudioSettingsStore store){_store=store??throw new ArgumentNullException(nameof(store));_settings=store.Load().Normalized();_dirty=false;PersistenceError=null;ApplyBackgroundState();ApplyVolumes();Changed?.Invoke();}
         public void ApplySettings(AudioSettingsData data)
         {
@@ -69,7 +96,7 @@ namespace VeBinhCoThach.Audio
         }
         public void SetBattlePaused(bool paused){_battlePaused=paused;if(paused)StopEffects(true);ApplyVolumes();}
         public void SetBattleResult(bool won){_result=true;_battlePaused=false;StopEffects(true);ApplyVolumes();Play(won?SoundCue.Victory:SoundCue.Defeat);}
-        private void StopEffects(bool combatOnly){for(int i=0;i<VoiceLimit;i++)if(!combatOnly||_voiceCombat[i]){_voices[i].Stop();_voiceEnds[i]=0;}}
+        private void StopEffects(bool combatOnly){for(int i=0;i<VoiceLimit;i++)if(!combatOnly||_voiceCombat[i]){if(_voices[i]!=null)_voices[i].Stop();_voiceEnds[i]=0;}}
         private void RequestMusic(int level)
         {
             var clip=_catalog.MusicForLevel(level);if(CurrentMusic==clip)return;
@@ -91,7 +118,7 @@ namespace VeBinhCoThach.Audio
             if(Current==null)return;if(Current._panel==null){var root=new GameObject("Audio settings",typeof(RectTransform));root.transform.SetParent(Current.transform,false);Current._panel=root.AddComponent<AudioSettingsPanel>();Current._panel.Configure(Current);}
             Current._panel.Open();
         }
-        private void Update(){if(_catalog==null)return;_fade=Mathf.Min(1,_fade+Time.unscaledDeltaTime/.65f);ApplyVolumes();if(_dirty&&Time.unscaledTime>=_saveAt)SaveNow();if(_fade>=1&&_activeMusic>=0){var other=_music[1-_activeMusic];if(other.isPlaying)other.Stop();}}
+        private void Update(){if(_catalog==null)return;_fade=Mathf.Min(1,_fade+Time.unscaledDeltaTime/.65f);ApplyVolumes();if(_dirty&&Time.unscaledTime>=_saveAt)SaveNow();if(_fade>=1&&_activeMusic>=0){var other=_music[1-_activeMusic];if(other!=null&&other.isPlaying)other.Stop();}}
         private void ApplyVolumes()
         {
             if(_catalog==null)return;float music=MusicGain;

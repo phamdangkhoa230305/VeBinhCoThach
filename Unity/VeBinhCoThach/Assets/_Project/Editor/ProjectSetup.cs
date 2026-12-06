@@ -81,7 +81,7 @@ namespace VeBinhCoThach.Editor
             var catalog=AssetDatabase.LoadAssetAtPath<ProjectCatalog>(Root+"/ScriptableObjects/ProjectCatalog.asset");
             if(catalog==null){catalog=ScriptableObject.CreateInstance<ProjectCatalog>();AssetDatabase.CreateAsset(catalog,Root+"/ScriptableObjects/ProjectCatalog.asset");}
             catalog.Configure(units.ToArray(),_levels.ToArray(),_clips.Values.ToArray());EditorUtility.SetDirty(catalog);
-            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/DejaVuSans.ttf");
+            _font=AssetDatabase.LoadAssetAtPath<Font>(Root+"/Art/Fonts/Campaign/Lora-SemiBold.ttf");
             if(_font==null)_font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             NewScene();new GameObject("Bootstrap",typeof(Bootstrap));SaveScene("Bootstrap");
             CreateMainMenu();CreateLevelSelect();

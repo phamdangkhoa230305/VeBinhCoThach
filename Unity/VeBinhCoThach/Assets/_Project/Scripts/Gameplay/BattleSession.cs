@@ -37,6 +37,7 @@ namespace VeBinhCoThach.Gameplay
         public bool PlacementArmed { get; private set; }
         public int Speed { get; private set; }=1;
         public bool ProgressSaved { get; private set; }
+        public bool IsSkillPresentation { get; private set; }
         public string Message { get; private set; }="Chọn một bệ trống để đặt Cung thủ.";
         public string SaveError { get; private set; }
         public bool CanSimulate=>Phase==BattlePhase.Fighting && !Paused;
@@ -44,6 +45,18 @@ namespace VeBinhCoThach.Gameplay
         public DefenderTower SelectedTower=>TowerAt(_inspectedPad);
         public void Configure(BattleSettings settings,BattleSpawner spawner,WaveDirector waves,BattleHud hud,BattleSelection selection)
         { _settings=settings;_spawner=spawner;_waves=waves;_hud=hud;_selection=selection; }
+        // An isolated hall sandbox uses the real combat actors without starting
+        // waves, attaching player spells, loading saves or changing game speed.
+        internal void InitializeSkillPresentation(BattleSettings settings,BattleSpawner spawner)
+        {
+            enabled=false;IsSkillPresentation=true;_settings=settings;_spawner=spawner;
+            Routes=BattleRoute.FromLevel(settings.Level);Phase=BattlePhase.Preparation;
+            _spawner.Initialize(this);
+        }
+        internal void RunSkillPresentation(bool running)
+        {if(IsSkillPresentation)Phase=running?BattlePhase.Fighting:BattlePhase.Preparation;}
+        internal void PauseSkillPresentation(bool paused)
+        {if(IsSkillPresentation)Paused=paused;}
         public void UseProgressStore(ICampaignStore store)
         { _progress=store;_loadedProgress=store.Load();if(Wallet!=null){SelectFirstAvailable();NotifyChanged();} }
         public bool IsInLoadout(DefenderKind kind)=>(int)kind>=0&&(int)kind<4&&(_loadoutMask&(1<<(int)kind))!=0;
@@ -165,7 +178,7 @@ namespace VeBinhCoThach.Gameplay
         }
         public void SaveVictory()
         {
-            if(Phase!=BattlePhase.Victory) return;
+            if(IsSkillPresentation || Phase!=BattlePhase.Victory) return;
             try { var progress=_progress.Load();LocalCampaignStore.ApplyVictory(progress,_settings.CampaignLevel);_progress.Save(progress);_loadedProgress=progress;ProgressSaved=true;SaveError=null; }
             catch(Exception e) when(e is System.IO.IOException || e is UnauthorizedAccessException || e is NotSupportedException)
             {ProgressSaved=false;SaveError="Chưa lưu được tiến trình. Bấm Lưu lại để thử lại.";Debug.LogWarning("Campaign save failed: "+e.GetType().Name);}
@@ -189,7 +202,7 @@ namespace VeBinhCoThach.Gameplay
         }
         private void RefreshSelection()
         {
-            if(_towers==null)return;
+            if(_towers==null || _selection==null)return;
             var inspected=SelectedTower;
             int pad=inspected!=null?inspected.PadIndex:SelectedPad;
             _selection.Show(pad<0?null:(Vector3?)LevelDefinition.MapToWorld(_settings.Level.Pads[pad]),inspected!=null?inspected.Stats.Range:Tiers(SelectedKind)[0].Range);
@@ -201,6 +214,6 @@ namespace VeBinhCoThach.Gameplay
             Time.timeScale=1;CampaignLoadout.Open(_settings.CampaignLevel+1);return true;
         }
         public void BackToMap() { Time.timeScale=1;SceneManager.LoadScene("LevelSelect"); }
-        private void OnDestroy() { Time.timeScale=1; }
+        private void OnDestroy() { if(!IsSkillPresentation)Time.timeScale=1; }
     }
 }

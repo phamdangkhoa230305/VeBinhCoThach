@@ -15,6 +15,12 @@ namespace VeBinhCoThach.Gameplay
         public HeroSelectionModel(int level,CampaignProgress progress)
         {Progress=progress??throw new ArgumentNullException(nameof(progress));if(level<1||level>4)throw new ArgumentOutOfRangeException(nameof(level));Level=level;SelectionOrder=_order.AsReadOnly();}
         public bool Unlocked(int hero)=>hero>=0&&hero<4&&hero<Progress.highestUnlockedLevel;
+        public void RefreshProgress(CampaignProgress progress)
+        {
+            Progress=progress??throw new ArgumentNullException(nameof(progress));
+            _order.RemoveAll(hero=>!Unlocked(hero));
+            Mask=0;foreach(int hero in _order)Mask|=1<<hero;
+        }
         public bool Selected(int hero)=>hero>=0&&hero<4&&(Mask&(1<<hero))!=0;
         public bool Toggle(int hero){if(!Unlocked(hero)||Level>Progress.highestUnlockedLevel)return false;if(Selected(hero))_order.Remove(hero);else _order.Add(hero);Mask^=1<<hero;return true;}
     }

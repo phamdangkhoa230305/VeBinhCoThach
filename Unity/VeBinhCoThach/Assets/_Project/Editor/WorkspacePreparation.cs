@@ -12,7 +12,7 @@ namespace VeBinhCoThach.Editor
         public static void ConfigureWorkspace()
         {
             ProjectSetup.ConfigureProject();
-            var names = new[] {"Bootstrap", "MainMenu", "LevelSelect", "ForestBattle", "IceBattle", "SwampBattle", "FortressBattle", "RelicAR"};
+            var names = new[] {"Bootstrap", "MainMenu", "LevelSelect", "CastleHub", "HeroSelect", "ForestBattle", "IceBattle", "SwampBattle", "FortressBattle", "RelicAR"};
             EditorBuildSettings.scenes = names.Select(name => new EditorBuildSettingsScene("Assets/_Project/Scenes/" + name + ".unity", true)).ToArray();
             Prepare();
         }

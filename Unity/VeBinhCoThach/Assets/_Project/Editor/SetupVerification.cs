@@ -69,7 +69,7 @@ namespace VeBinhCoThach.Editor
                     if(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(go)>0)throw new InvalidOperationException("Missing script in "+scene.path+" / "+go.name);
             }
             EditorSceneManager.OpenScene(Root+"/Scenes/MainMenu.unity");
-            Debug.Log("VE_BINH_FOUNDATION_VALIDATED: no missing scripts in eight scenes; all selected sprites, durations and map counts verified.");
+            Debug.Log("VE_BINH_FOUNDATION_VALIDATED: no missing scripts in configured scenes; selected sprites, durations and map counts verified.");
         }
 
         public static void ConfigureAndValidate(){ConfigureAR();Validate();}
@@ -77,10 +77,7 @@ namespace VeBinhCoThach.Editor
         [MenuItem("Ve Binh/Build/Android development APK")]
         public static void BuildAndroid()
         {
-            Validate();Directory.CreateDirectory("../../builds/Android");
-            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).ToArray(),target=BuildTarget.Android,locationPathName="../../builds/Android/VeBinhCoThach-setup.apk",options=BuildOptions.Development});
-            if(report.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Android build failed: "+report.summary.result);
-            File.WriteAllText("../../evidence/Setup/android-build-result.json","{\"status\":\"pass\",\"scope\":\"foundation build, gameplay not implemented\",\"apkBytes\":"+new FileInfo("../../builds/Android/VeBinhCoThach-setup.apk").Length+",\"reportedBuildBytes\":"+report.summary.totalSize+"}");
+            SelectedRuntimeUpdate.BuildCurrentAndroid();
         }
 
         [MenuItem("Ve Binh/Verify/Capture setup menu")]

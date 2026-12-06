@@ -1,11 +1,13 @@
-# Tài liệu workspace D:/CNM
+# Tài liệu dự án
 
-- [Trạng thái thiết lập thực tế](SETUP-STATUS.md)
-- [Kế hoạch 14 ngày, một người](KE-HOACH-14-NGAY.md)
-- [Phạm vi folder](FOLDER-SCOPE.md)
-- [Bộ gói offline và khôi phục](DEPENDENCIES.md)
-- [Danh sách triển khai](BACKLOG.md)
-- [API](API.md), [kiểm thử](TEST-PLAN.md), [quyết định cần chốt](DECISIONS.md)
-- Danh mục ảnh: `asset-import-manifest.json`; gói: `dependency-download-inventory.json`.
+Bắt đầu từ [README hiện hành](../README.md) và [cấu trúc thư mục](FOLDER-SCOPE.md).
 
-Bằng chứng của riêng workspace này nằm tại `../evidence/Setup`. Không dùng kết quả của D:/CNM_CK để tuyên bố các bước trong D:/CNM đã chạy.
+- [Unity MCP](UNITY-MCP-WORKFLOW.md), [khôi phục dependency](DEPENDENCIES.md).
+- [API](API.md), [Deep Learning hiện hành](../dl/README.md).
+- [Chiến dịch bốn map](FOUR-MAP-CAMPAIGN.md), [animation đã chốt](ANIMATION-HIEN-HANH.md).
+- [Kế hoạch](KE-HOACH-14-NGAY.md), [backlog](BACKLOG.md), [kiểm thử](TEST-PLAN.md), [quyết định](DECISIONS.md).
+- `release-evidence/`: bằng chứng gọn đi kèm mã nguồn.
+- `../archive/docs/history/`: báo cáo triển khai/kiểm tra theo thời điểm; không dùng các trạng thái cũ làm mô tả hiện tại.
+- Các tệp `*-manifest.json` và `*-inventory.json`: nguồn asset, hash và danh mục dependency phục vụ kiểm tra/khôi phục.
+
+Kết quả chạy thực tế nằm tại `../evidence/`. Ảnh/log MCP của bản cập nhật hiện tại ở `Unity/VeBinhCoThach/evidence/`; các đợt cũ đã chuyển vào `../archive/unity-evidence/`.

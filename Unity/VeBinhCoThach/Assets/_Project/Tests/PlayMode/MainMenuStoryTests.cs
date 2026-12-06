@@ -23,6 +23,21 @@ namespace VeBinhCoThach.Tests
             yield return SceneManager.LoadSceneAsync("MainMenu"); yield return null;
         }
         private static void Click(string name) => GameObject.Find(name).GetComponent<Button>().onClick.Invoke();
+        [UnityTest] public IEnumerator GuideControllerIconIsVisibleAndDoesNotDuplicateAfterRefresh()
+        {
+            var panels=UnityEngine.Object.FindAnyObjectByType<MainMenuPanels>();
+            var guide=GameObject.Find("Cách chơi").GetComponent<Button>();
+            var story=GameObject.Find("Cốt truyện").GetComponent<Button>();
+            panels.ApplyMenuPresentation();panels.ApplyMenuPresentation();
+            var icons=guide.GetComponentsInChildren<BattleHudShape>();
+            int controllers=0;foreach(var icon in icons)if(icon.Kind==BattleHudShape.Shape.Gamepad)controllers++;
+            Assert.That(controllers,Is.EqualTo(1));
+            Assert.That(icons.Length,Is.EqualTo(2),"One cover plate and one controller; no stacked duplicate emblems.");
+            foreach(var icon in story.GetComponentsInChildren<BattleHudShape>())Assert.That(icon.Kind,Is.Not.EqualTo(BattleHudShape.Shape.Gamepad));
+            ClickPointer("Cách chơi");yield return null;
+            Assert.That(panels.GuideVisible,Is.True);
+            Assert.That(GameObject.Find("Close detailed guide"),Is.Not.Null);
+        }
         private static void ClickPointer(string name)
         {
             Canvas.ForceUpdateCanvases();var button=GameObject.Find(name).GetComponent<Button>();var rect=(RectTransform)button.transform;

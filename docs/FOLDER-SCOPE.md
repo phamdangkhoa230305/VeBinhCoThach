@@ -1,15 +1,32 @@
-# Phạm vi setup: D:/CNM
+# Cấu trúc workspace D:/CNM
 
-Chỉ tạo/sửa source, môi trường dự án và cấu hình riêng trong **D:/CNM**. Không thay PATH User/Machine, Python global, Git global, Docker Desktop storage hoặc project khác.
+| Vị trí | Vai trò |
+| --- | --- |
+| `Unity/VeBinhCoThach/Assets/_Project/` | Source C#, scene, prefab, cấu hình và tài nguyên game hiện hành |
+| `Unity/VeBinhCoThach/Packages/`, `ProjectSettings/` | Package và cấu hình Unity |
+| `Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk` | APK hiện hành duy nhất |
+| `backend/app/`, `backend/tests/` | API nhận diện, đồng bộ Adafruit và kiểm thử |
+| `backend/models/` | Model runtime và metadata |
+| `backend/data/` | Dữ liệu cục bộ, hàng đợi đồng bộ; không xóa khi dọn cache |
+| `dl/` | Notebook/model/báo cáo đã chốt; xem `dl/README.md` |
+| `archive/dl/research/baseline-4class/` | Bộ thử nghiệm trước đây cùng dữ liệu nguồn; tách khỏi pipeline hiện hành |
+| `ar/` | Thẻ ảnh AR để in và hướng dẫn kiểm thử thiết bị |
+| `docs/` | Tài liệu hiện hành, manifest và inventory |
+| `archive/` | Một nơi lưu chung nghiên cứu cũ, checkpoint phụ, tài liệu lịch sử và các đợt kiểm thử cũ |
+| `tools/` | Lệnh mở/chạy/build/kiểm tra và khôi phục workspace |
+| `evidence/` | Báo cáo build/setup và các log đang được công cụ sử dụng |
+| `outputs/` | Bộ thiết kế, animation đã chốt và gói chia sẻ; Git bỏ qua |
+| `dependencies/` | Bộ gói khôi phục offline Python/Unity/Docker; cần cho quy trình setup/build hiện tại |
+| `.venv/` | Python dành cho API và công cụ kiểm tra |
+| `.venv-ml/` | TensorFlow/Keras để train và inference; giữ tên vì venv chứa đường dẫn nội bộ |
+| `.cache/` | Cache dùng theo process do `tools/Project-Environment.ps1` quản lý |
 
-- Unity: `Unity/VeBinhCoThach`.
-- Python: `.venv` cho API; `.venv-ml` cho TensorFlow/Keras và train/evaluate.
-- Bộ gói khôi phục: `dependencies/python`, `dependencies/unity`, `dependencies/docker`.
-- Dữ liệu: `backend/data`, `backend/models`, `ml/data`, `ml/models`, `ml/reports`.
-- Cache và temp theo process: `.cache/`, do `tools/Project-Environment.ps1` cấu hình.
-- Log/APK: `evidence/`, `builds/`.
-- API: `127.0.0.1:18801`; Compose `ve-binh-co-thach-cnm` dùng bind mount của chính folder này.
+`.env` và `.env.adafruit` là cấu hình riêng, Git bỏ qua; không đưa khóa vào mã nguồn hoặc log. `.git` là lịch sử và cấu hình repository.
 
-Unity 6000.6.5f1, Python 3.10, Docker và Android SDK/NDK/JDK được gọi từ bản cài sẵn. Các ứng dụng có licensing/log/kho Engine riêng, không phải bản portable đặt trong folder. Không đổi vị trí của chúng để gây ảnh hưởng toàn máy.
+Unity đang mở cần `Library/`, `Temp/` và các tệp trạng thái của Editor. Không xóa chúng trong lúc Editor chạy. Gradle/UPM và `dependencies/` được giữ để không làm hỏng build/khôi phục offline. Các bản staging cũ `.utmp/` và preview cũ trong Unity đã được dọn; thiết kế chuẩn tiếp tục nằm ở `outputs/`.
 
-D:/CNM_CK được dùng làm nguồn chỉ đọc khi tạo workspace mới. Không sao chép venv cũ, Git cũ, database tiến trình cũ hoặc bằng chứng test cũ. ZIP animation do bạn đặt ở gốc D:/CNM được giữ nguyên.
+Chỉ thay đổi trong **D:/CNM**; không thay PATH, Git/Python global, Docker Desktop storage hay project khác. Unity 6000.6.5f1, Python, Docker và Android SDK/NDK/JDK là phần mềm cài sẵn bên ngoài workspace.
+
+API Docker bind `127.0.0.1:18801`. Adafruit IO là nền tảng đồng bộ, không thay thế máy chủ inference; địa chỉ này không mặc nhiên dùng được từ Android.
+
+Chỉ các phần đang dùng để chơi/phát triển ở ngoài `archive/`. Nội dung lưu trữ có danh mục tại `archive/README.md`; không tạo bản sao và không đổi đường dẫn Unity/backend đang chạy.

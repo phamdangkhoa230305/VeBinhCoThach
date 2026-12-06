@@ -42,9 +42,9 @@ if ($Task -in @('Tests','PlayTests')) {
 } else {
     $methods = @{
         Generate='VeBinhCoThach.Editor.ProjectSetup.Generate'
-        Verify='VeBinhCoThach.Editor.WorkspacePreparation.Prepare'
+        Verify='VeBinhCoThach.Editor.SelectedRuntimeUpdate.VerifyCurrentProject'
         Capture='VeBinhCoThach.Editor.SetupVerification.CaptureMenu'
-        BuildAndroid='VeBinhCoThach.Editor.SetupVerification.BuildAndroid'
+        BuildAndroid='VeBinhCoThach.Editor.SelectedRuntimeUpdate.BuildCurrentAndroid'
     }
     $unityArgs += @('-quit','-executeMethod',$methods[$Task])
     if ($Task -eq 'BuildAndroid') { $unityArgs += @('-buildTarget','Android') }

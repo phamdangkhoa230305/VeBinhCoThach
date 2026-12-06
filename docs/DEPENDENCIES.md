@@ -9,7 +9,7 @@ cd D:/CNM
 ./tools/Setup-Python.ps1 -IncludeML -Offline
 ```
 
-`.venv` phục vụ API/tests. `.venv-ml` có TensorFlow 2.19.0, Keras và API đầy đủ. Các bản package được khóa trong `backend/requirements*.txt` và `ml/requirements.lock.txt`.
+`.venv` phục vụ API/tests. `.venv-ml` có TensorFlow 2.19.0, Keras và API đầy đủ. Các bản package được khóa trong `backend/requirements*.txt` và `dl/requirements.lock.txt`.
 
 Nếu thiếu gói, dùng `./tools/Fetch-Dependencies.ps1 -PythonOnly` để tải vào wheelhouse Windows. Không cài thư viện global. Linux wheelhouse được Docker build đọc bằng `--no-index`.
 

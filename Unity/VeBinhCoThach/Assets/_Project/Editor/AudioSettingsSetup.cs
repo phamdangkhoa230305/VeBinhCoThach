@@ -28,7 +28,10 @@ namespace VeBinhCoThach.Editor
     settings.preloadAudioData=!music;importer.defaultSampleSettings=settings;importer.forceToMono=!music;importer.loadInBackground=music;importer.SaveAndReimport();
    }
    var catalog=AssetDatabase.LoadAssetAtPath<GameAudioCatalog>(CatalogPath);if(catalog==null){catalog=ScriptableObject.CreateInstance<GameAudioCatalog>();AssetDatabase.CreateAsset(catalog,CatalogPath);}
-   catalog.MenuMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/menu-music.wav");catalog.BattleMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/battle-music.wav");catalog.InterfaceFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/DejaVuSans.ttf");
+   var menu=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/Campaign/01-menu.mp3");
+   var tracks=new[]{"02-forest","03-ice","04-swamp","05-fortress"}.Select(name=>AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/Campaign/"+name+".mp3")).ToArray();
+   catalog.ConfigureCampaignMusic(menu,tracks);
+   catalog.MenuMusic=menu;catalog.BattleMusic=tracks[0];catalog.InterfaceFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/Campaign/Lora-SemiBold.ttf");
    catalog.HeadingFont=AssetDatabase.LoadAssetAtPath<Font>(Root+"Art/Fonts/Campaign/Lora-SemiBold.ttf");
    catalog.Effects=Enum.GetValues(typeof(SoundCue)).Cast<SoundCue>().Select(c=>
    {
@@ -49,7 +52,7 @@ namespace VeBinhCoThach.Editor
     }
     EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);
    }
-   EditorSceneManager.OpenScene(Root+"Scenes/MainMenu.unity");Validate();Debug.Log("AUDIO_SETTINGS_INSTALLED: 2 music loops, 31 effects, 9 scenes.");
+   EditorSceneManager.OpenScene(Root+"Scenes/MainMenu.unity");Validate();Debug.Log("AUDIO_SETTINGS_INSTALLED: 5 approved campaign tracks, 31 effects, configured scenes.");
   }
   public static void Validate()
   {

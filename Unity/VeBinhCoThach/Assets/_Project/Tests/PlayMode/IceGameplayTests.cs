@@ -80,7 +80,10 @@ namespace VeBinhCoThach.Tests
             Assert.That(_battle.TryUpgradeSelected(),Is.True);Assert.That(_battle.Wallet.Gold,Is.EqualTo(190));
             Assert.That(_battle.TryUpgradeSelected(),Is.False);Assert.That(_battle.SelectedSellValue,Is.EqualTo(203));
             Assert.That(_battle.TrySellSelected(),Is.True);Assert.That(_battle.Wallet.Gold,Is.EqualTo(393));
-            Assert.That(_battle.ChooseDefender(DefenderKind.Archer),Is.True);Assert.That(_battle.TryBuildSelected(),Is.True);
+            Assert.That(_battle.BeginPlacement(DefenderKind.Archer),Is.True);
+            Assert.That(_battle.SelectedPad,Is.EqualTo(-1),"Selling the last tower clears its pad selection.");
+            _battle.SelectPad(3);
+            Assert.That(_battle.TowerAt(3),Is.TypeOf<ArcherTower>(),"Portrait then pad places the new guardian.");
             Assert.That(_battle.SelectedTower,Is.TypeOf<ArcherTower>());Assert.That(_battle.Wallet.Gold,Is.EqualTo(303));
             yield return null;
         }
@@ -142,8 +145,9 @@ namespace VeBinhCoThach.Tests
             Assert.That(target.Health,Is.EqualTo(health-88));Assert.That(tower.NormalShotsFired,Is.EqualTo(normal));
             Assert.That(tower.SkillCasts,Is.EqualTo(1));Assert.That(tower.SkillShotsFired,Is.EqualTo(1));
             Assert.That(tower.NormalAttacksTowardSkill,Is.Zero);
-            var label=UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Single(t=>t.name=="Archer skill status");
-            Assert.That(label.text,Does.Contain("Hỏa Tâm Bộc Phá"));
+            var dock=UnityEngine.Object.FindAnyObjectByType<BattleDeploymentDock>();
+            Assert.That(dock.SelectionPanel.activeSelf,Is.True);
+            Assert.That(dock.SelectionPanel.GetComponentsInChildren<Text>().Any(t=>t.text==tower.DisplayName),Is.True);
         }
         [UnityTest] public IEnumerator ShellDoesNotFollowARecycledTargetToANewPosition()
         {
@@ -184,10 +188,13 @@ namespace VeBinhCoThach.Tests
                     if(observedWave!=_battle.Waves.WaveNumber){observedWave=_battle.Waves.WaveNumber;trace+=" | wave "+observedWave+" hp "+_battle.CastleHealth+" gold "+_battle.Wallet.Gold+" towers "+string.Join(",",_battle.GetComponentsInChildren<DefenderTower>().Select(t=>t.Kind+"@"+t.PadIndex+"L"+t.Tier));}
                     foreach(int pad in order)
                     {
-                        _battle.SelectPad(pad);if(_battle.SelectedTower!=null)continue;
+                        if(_battle.TowerAt(pad)!=null)continue;
                         var kind=cannonPads.Contains(pad)?DefenderKind.Cannon:DefenderKind.Archer;
-                        _battle.ChooseDefender(kind);
-                        if(_battle.Wallet.Gold>=_battle.Price(kind))_battle.TryBuildSelected();
+                        if(_battle.Wallet.Gold>=_battle.Price(kind))
+                        {
+                            _battle.BeginPlacement(kind);_battle.SelectPad(pad);
+                            Assert.That(_battle.TowerAt(pad),Is.Not.Null,"Portrait then pad must build at strategic position "+pad);
+                        }
                         else break; // Save for the next strategic position; do not drain funds on cheaper later pads.
                     }
                     if(_battle.GetComponentsInChildren<DefenderTower>().Length==order.Length)
