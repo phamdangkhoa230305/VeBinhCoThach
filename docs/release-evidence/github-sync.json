@@ -1,107 +1,42 @@
 {
-  "date": "2026-12-07",
-  "checkedAt": "2026-12-06T18:50:28.746985+00:00",
-  "remoteBaseCommit": "ed0f1e01ce5549d874827d3af727511fa49d330f",
-  "remoteFilesReviewed": 1288,
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-07T22:47:59.813401+00:00",
+  "repository": "https://github.com/phamdangkhoa230305/VeBinhCoThach",
+  "branch": "main",
+  "verifiedImplementationCommit": "9ad2dd30a3b446615da84b394b753b3337fcc869",
+  "verifiedImplementationTree": "9ad2dd30a3b446615da84b394b753b3337fcc869",
+  "scope": "All files in the implementation snapshot on GitHub were compared with the local Git tree before publishing this verification record.",
+  "remoteFilesReviewed": 1303,
+  "differentFiles": [],
   "remoteBranches": [
     "main"
   ],
-  "remoteReleases": [],
-  "runtime": {
-    "buildScenes": [
-      "Bootstrap",
-      "MainMenu",
-      "LevelSelect",
-      "CastleHub",
-      "HeroSelect",
-      "ForestBattle",
-      "IceBattle",
-      "SwampBattle",
-      "FortressBattle",
-      "RelicAR"
-    ],
-    "projectMetaGuids": 597,
-    "duplicateUnityGuids": 0,
-    "previouslyUnresolvedReferences": 7,
-    "unresolvedReferencesAfterCleanup": 0,
-    "rendererCleanup": {
-      "asset": "Unity/VeBinhCoThach/Assets/Settings/Renderer2D.asset",
-      "removed": "Six unused legacy probe debug references and one removed falloff texture field.",
-      "installedPackageEvidence": "URP Runtime/Deprecated.cs marks probeVolumeResources obsolete; package source has no consumers outside that declaration and no m_FallOffLookup field.",
-      "expectedVisualBehaviorChange": false
-    },
-    "otherRuntimeSourceMatchedLatestLocalAtAudit": true,
-    "missingUntrackedRuntimeSource": []
-  },
-  "model": {
-    "version": "gesture-quickdraw-zigzag-3class-v1",
-    "labels": [
-      "meteor",
-      "wind",
-      "barrier"
-    ],
-    "threshold": 0.55,
-    "modelAndPreprocessingChecksums": "pass"
-  },
-  "notebook": {
-    "executedCodeCells": 14,
-    "errorOutputs": 0,
-    "originalExecutedNotebookUnchanged": true
-  },
+  "remoteReleaseTags": [],
+  "oldRootAliasesPresent": [],
+  "privateOrLocalBuildFilesPresent": [],
+  "newSourceModelNotebookAndUiPathsVerified": [
+    "Unity/VeBinhCoThach/Assets/_Project/Scripts/Audio/AudioSettingsPanel.cs",
+    "Unity/VeBinhCoThach/Assets/_Project/Scripts/Gameplay/EnemyAgent.cs",
+    "Unity/VeBinhCoThach/Assets/_Project/Tests/PlayMode/EnemyLocomotionGameplayTests.cs",
+    "backend/models/gesture.keras",
+    "backend/models/metadata.json",
+    "dl/notebook/03-train-quickdraw-zigzag.ipynb",
+    "tools/android_connection.py",
+    "docs/release-evidence/current-2026-12-08.json",
+    "docs/images/retry-confirmation.png"
+  ],
   "verification": {
-    "python": {
-      "passed": 39,
-      "failed": 0
-    },
-    "unityEditMode": {
-      "passed": 78,
-      "failed": 0,
-      "result": "Passed"
-    },
-    "approvedAssets": {
-      "maps": 4,
-      "sourceClips": 52,
-      "atlases": 147,
-      "frames": 2621,
-      "status": "pass"
-    },
-    "liveLocalApi": {
-      "version": "0.3.1-adafruit-dashboard",
-      "modelReady": true,
-      "readinessVerified": true,
-      "containerRestarted": false,
-      "progressWritten": false
-    },
-    "credentialsFoundInReviewedSource": 0,
-    "repositoryMarkdownLinks": {
-      "checked": 81,
-      "broken": 0
-    }
+    "pythonRealModelAndToolsPassed": 47,
+    "unityEditModeAfterCleanupPassed": 78,
+    "lastFullPlayModePassed": 153,
+    "lastFullPlayModeAfterCleanupRerun": false,
+    "authoredRuntimeUnchangedByCleanup": true,
+    "currentApkFingerprintAfterCleanup": "pass"
   },
-  "updatedDescriptions": [
-    "Current state/index and selected Unity screenshots",
-    "Backlog and decisions",
-    "Four-map campaign, automatic waves, squad selection, skills after three normal attacks",
-    "Global player spells, zigzag symbol and three-class trained model",
-    "Animation runtime effects and skill gallery",
-    "Adafruit IO, local API port 18801 and deferred public inference hosting",
-    "AR scan/back button and device-test scope",
-    "Executed-notebook instructions, offline dependencies and current testing commands"
-  ],
-  "historicalReports": "Dated evidence/model outputs remain unchanged; current documentation distinguishes their run scope.",
-  "screenshots": {
-    "date": "2026-12-06",
-    "source": "Recorded Unity runtime images; not newly captured device tests.",
-    "files": {
-      "docs/images/hero-selection.png": "Typography-2026-12-06/font-05-HeroSelect-roster.png",
-      "docs/images/relic-collection.png": "Typography-2026-12-06/readable-relic-collection.png"
-    }
-  },
+  "currentEvidence": "current-2026-12-08.json",
   "limits": [
-    "No new APK/Windows build or Play Mode/device/AR tracking run during this sync.",
-    "Renderer asset cleanup changes the exact Unity input fingerprint; rebuild APK before claiming it matches cleaned source exactly.",
-    "Only main exists; no old published releases were found. Git commit history is preserved."
-  ],
-  "fullLocalEvidence": "evidence/GitHubSync-2026-12-07",
-  "updatedTrackedFileCount": 1292
+    "No new physical Android gameplay or AR tracking test in this cleanup/push.",
+    "APK/Windows packages and raw NPY files intentionally remain local and ignored.",
+    "Historical commits and dated verification evidence are preserved."
+  ]
 }
