@@ -84,5 +84,29 @@
     "evidence/Cleanup-2026-12-07",
     "evidence/FinalAudit-2026-12-07",
     "evidence/Data-2026-12-07"
-  ]
+  ],
+  "followUpCleanup": {
+    "date": "2026-12-07",
+    "checkedAt": "2026-12-07T12:46:40.948717+00:00",
+    "removedFiles": 245,
+    "removedBytes": 34025532,
+    "categories": [
+      "Completed isolated pytest fixtures",
+      "Old generated Unity compiler warmup artifacts",
+      "Rotated previous-session Unity logs",
+      "Identical stale temporary browser-extension downloads",
+      "Intermediate report fully superseded by the versioned summary"
+    ],
+    "protectedFilesChecked": 1639,
+    "unexpectedProtectedChanges": 0,
+    "savedProgressUnchanged": true,
+    "runtimeSourceChanged": false,
+    "scope": "Temporary/cache-only cleanup. No new Unity/Python test suite or device run; preserved runtime has the 39 Python / 78 Edit Mode results recorded in github-sync.json.",
+    "retained": "A unique untracked document preview of unconfirmed origin was left local and excluded from the game commit.",
+    "fullLocalEvidence": "evidence/FinalAudit-2026-12-07/post-tests-result.json"
+  },
+  "totalsAcrossRecordedCleanups": {
+    "removedFiles": 1197,
+    "removedBytes": 758579075
+  }
 }

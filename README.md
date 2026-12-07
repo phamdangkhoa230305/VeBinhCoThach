@@ -15,6 +15,8 @@ Dữ liệu train gốc hiện nằm tại `dl/data` trên workspace: ba tệp N
 
 Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ](docs/release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
 
+Đợt dọn tệp phát sinh sau kiểm thử đã gỡ thêm **245 tệp tạm (~32,5 MiB)**, đối chiếu 1.639 tệp quan trọng và tiến trình không thay đổi. Mã game/model/animation đã chốt giữ nguyên; xem [báo cáo dọn cập nhật](docs/release-evidence/workspace-cleanup.json).
+
 ## Tính năng hiện hành
 
 - Bốn ải: Rừng Cổ Thạch, Thung Lũng Băng, Đầm Lầy U Ám và Pháo Đài Hắc Ám.

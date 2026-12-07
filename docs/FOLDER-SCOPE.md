@@ -31,3 +31,5 @@ Chỉ thay đổi trong **D:/CNM**; không thay PATH, Git/Python global, Docker 
 API Docker bind `127.0.0.1:18801`. Adafruit IO là nền tảng đồng bộ, không thay thế máy chủ inference; địa chỉ này không mặc nhiên dùng được từ Android.
 
 Chỉ các phần đang dùng để chơi/phát triển ở ngoài `archive/`. Nội dung lưu trữ có danh mục tại `archive/README.md`; không tạo bản sao và không đổi đường dẫn Unity/backend đang chạy.
+
+`.cache/tmp` chứa tệp tạm do công cụ sinh ra; các lượt pytest và warmup Unity đã kết thúc có thể dọn sau khi xác nhận tiến trình đã dừng. Không áp dụng việc dọn này cho `.cache/game`, `backend/data`, model hoặc dữ liệu train.
