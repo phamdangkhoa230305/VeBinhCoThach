@@ -1,4 +1,4 @@
-# Kiểm thử bản hiện hành — 07/12/2026
+# Kiểm thử bản hiện hành — 08/12/2026
 
 Chạy từ gốc repository. Trên workspace D:/CNM, nạp `tools/Project-Environment.ps1` trước công cụ Python để dùng cache cục bộ.
 
@@ -19,12 +19,15 @@ Không chạy batch Unity khi Editor của cùng project đang mở; dùng MCP v
 
 ## Các kết quả đã ghi
 
+Ngày 08/12 sau dọn archive/cache: **47/47 Python có model thật và 78/78 Edit Mode** đạt. Lượt đầy đủ **153/153 Play Mode** cùng ngày đã đạt trước bước dọn; mã runtime không đổi qua bước dọn. APK/Windows đã build lại, đều 0 lỗi build; APK khớp fingerprint nguồn sau dọn. [Báo cáo hiện hành](release-evidence/current-2026-12-08.json) ghi rõ lượt kiểm tra và giới hạn thiết bị.
+
+
 Ngày 07/12 sau dọn mã: 35 bài Python và 78 Unity Edit Mode đạt; kiểm tra nguồn animation/map đạt. Đợt dọn ảnh lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không đổi. Xem [workspace-cleanup.json](release-evidence/workspace-cleanup.json).
 
 Bản 06/12 có kết quả 77 Edit Mode + 146 Play Mode trước đợt dọn cuối; sau đó có lượt 78 Edit Mode và một Play Mode smoke riêng. Các lượt không được cộng thành một lần chạy chung. Xem [current-2026-12-06.json](release-evidence/current-2026-12-06.json). Bằng chứng có ngày giữ nguyên; kiểm tra mới được lưu thành báo cáo mới.
 
 
-Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ](release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
+Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ 07/12](https://github.com/phamdangkhoa230305/VeBinhCoThach/blob/c63d42c34da981a5522d956d61dbd383e53c8946/docs/release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
 
 ## Kiểm thử hành vi và thiết bị
 

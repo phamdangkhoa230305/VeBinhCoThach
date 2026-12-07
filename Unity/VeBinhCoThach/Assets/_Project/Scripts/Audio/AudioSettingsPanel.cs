@@ -13,9 +13,11 @@ namespace VeBinhCoThach.Audio
         private Text _masterValue,_musicValue,_effectsValue,_status;private Button _close;
         private BattleSession _battle;private bool _pausedByPanel,_open;private GameObject _previousFocus;
         private RectTransform _controls;private BattleHudShape _bevel;private GameObject _exitConfirmation;
-        private Button _resume,_leave;
+        private Button _resume,_retry,_leave;
         private RectTransform _confirmationCard;
-        private Button _cancelExit;
+        private Button _cancelExit,_confirmAction;
+        private Text _confirmationTitle;
+        private bool _retryRequested;
         private readonly System.Collections.Generic.List<OptionView> _options=new();
         private sealed class OptionView
         {
@@ -79,7 +81,8 @@ namespace VeBinhCoThach.Audio
             _muteToggle=Option("Mute all","Tắt toàn bộ âm thanh",34,438,v=>Change(s=>s.muted=v));
             BattleButton(_controls,"Reset audio defaults","Mặc định",390,438,336,56,()=>_audio.RestoreDefaults());
             _status=Label(_controls,"Settings status","",34,506,692,26,16,Muted,TextAnchor.MiddleCenter);
-            _leave=BattleButton(_card,"Leave battle","Thoát trận",34,724,692,60,()=>ShowExitConfirmation(true));
+            _retry=BattleButton(_card,"Retry battle","Chơi lại",34,724,336,60,()=>ShowExitConfirmation(true,true));
+            _leave=BattleButton(_card,"Leave battle","Thoát trận",390,724,336,60,()=>ShowExitConfirmation(true));
             BuildExitConfirmation();
         }
         private void BuildExitConfirmation()
@@ -97,16 +100,24 @@ namespace VeBinhCoThach.Audio
             _confirmationCard.anchoredPosition=Vector2.zero;
             RoyalDialogFrame.Decorate(frame,"Battle exit","Thoát trận?",
                 _audio.Catalog.HeadingFont!=null?_audio.Catalog.HeadingFont:_audio.Catalog.InterfaceFont,40);
+            _confirmationTitle=frame.transform.Find("Battle exit ribbon/Battle exit title").GetComponent<Text>();
 
             _cancelExit=BattleButton(frame.transform,"Stay in battle","Hủy",34,204,257,60,()=>ShowExitConfirmation(false),true);
-            BattleButton(frame.transform,"Confirm leave battle","Xác nhận",309,204,257,60,LeaveBattle);
+            _confirmAction=BattleButton(frame.transform,"Confirm leave battle","Xác nhận",309,204,257,60,ConfirmBattleAction);
             _exitConfirmation.SetActive(false);
         }
-        private void ShowExitConfirmation(bool visible)
+        private void ShowExitConfirmation(bool visible,bool retry=false)
         {
+            if(visible)
+            {
+                _retryRequested=retry;
+                _confirmationTitle.text=retry?"Chơi lại?":"Thoát trận?";
+                _cancelExit.name=retry?"Cancel retry battle":"Stay in battle";
+                _confirmAction.name=retry?"Confirm retry battle":"Confirm leave battle";
+            }
             _card.gameObject.SetActive(!visible);
             _exitConfirmation.SetActive(visible);
-            if(visible)_cancelExit.Select();else _leave.Select();
+            if(visible)_cancelExit.Select();else if(_retryRequested)_retry.Select();else _leave.Select();
         }
         private Slider VolumeRow(string name,string title,float y,Action<float> changed,out Text value)
         {
@@ -135,6 +146,12 @@ namespace VeBinhCoThach.Audio
             plate.gameObject.AddComponent<UiAudioFeedback>();return button;
         }
         private void LeaveBattle(){var battle=_battle;Close(false);if(battle!=null)battle.BackToMap();}
+        private void RetryBattle(){var battle=_battle;Close(false);if(battle!=null)battle.Retry();}
+        private void ConfirmBattleAction()
+        {
+            if(!_open||!_exitConfirmation.activeSelf||_battle==null)return;
+            if(_retryRequested)RetryBattle();else LeaveBattle();
+        }
         private void Change(Action<AudioSettingsData> change){var s=_audio.Settings;change(s);_audio.ApplySettings(s);}
         public void Open()
         {
@@ -145,8 +162,8 @@ namespace VeBinhCoThach.Audio
             _card.name=inBattle?"Battle settings card":"Settings card";_card.sizeDelta=new Vector2(760,height);_card.GetComponent<BattleHudShape>().SetVerticesDirty();
             _bevel.rectTransform.sizeDelta=new Vector2(748,height-12);_bevel.SetVerticesDirty();_controls.anchoredPosition=new Vector2(0,inBattle?-164:-88);
             _resume.gameObject.SetActive(inBattle);_card.Find("Resume battle shadow").gameObject.SetActive(inBattle);
-            _leave.gameObject.SetActive(inBattle);_resume.name=inBattle?"Confirm audio settings":"Resume battle";
-            _fit=Vector2.zero;ShowExitConfirmation(false);
+            _retry.gameObject.SetActive(inBattle);_leave.gameObject.SetActive(inBattle);_resume.name=inBattle?"Confirm audio settings":"Resume battle";
+            _fit=Vector2.zero;_retryRequested=false;ShowExitConfirmation(false);
             _content.GetComponent<Image>().color=new Color(.01f,.04f,.055f,_battle==null?.95f:.69f);
             if(_pausedByPanel)_battle.TogglePause();_previousFocus=EventSystem.current==null?null:EventSystem.current.currentSelectedGameObject;_content.SetActive(true);_audio.Changed+=Refresh;Refresh();if(_battle!=null)_resume.Select();else _close.Select();
         }

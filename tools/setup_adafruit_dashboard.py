@@ -14,10 +14,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'backend'))
 from app.adafruit import AdafruitCloud, CloudError
-from app.dashboard import (CONFIDENCE_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED,
+from app.dashboard import (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED,
                            DISPLAY_FEEDS, recognition_values, campaign_text)
 
 KEY = 've-binh-co-thach'
+CONFIDENCE_CHART_NAME = 'Độ tin cậy nhận diện · Ngưỡng chấp nhận ≥ 55%'
 
 
 def block_specs():
@@ -29,11 +30,11 @@ def block_specs():
         return {'name': name, 'visual_type': kind, 'column': x, 'row': y, 'size_x': w, 'size_y': h,
                 'block_feeds': [{'feed_id': feed, 'group_id': 'default'}] if feed else [],
                 'properties': {**common, **properties}}
-    return [
+    specs = [
         block('Trung tâm phân tích', 'text', 0, 0, 12, 1,
               showName=False, static=True, value='TRUNG TÂM PHÂN TÍCH', text='TRUNG TÂM PHÂN TÍCH',
               label='Vệ Binh Cổ Thạch', fontSize='32', fontColor='#18313c'),
-        block('Độ tin cậy nhận diện', 'line_chart', 0, 1, 8, 4, CONFIDENCE_FEED,
+        block(CONFIDENCE_CHART_NAME, 'line_chart', 0, 1, 8, 4, CONFIDENCE_FEED,
               xAxisLabel='Thời gian', yAxisLabel='Độ tin cậy (%)', yAxisMin='0', yAxisMax='100',
               historyHours='1', rawDataOnly='yes', gridLines='yes', decimalPlaces='2', feedKeyLegend=False),
         block('Độ tin cậy mới nhất', 'gauge', 8, 1, 4, 4, CONFIDENCE_FEED,
@@ -50,6 +51,11 @@ def block_specs():
               value='Ngưỡng chấp nhận: 55% · Confidence là độ tin cậy từng dự đoán, không phải accuracy của model.',
               text='Ngưỡng chấp nhận: 55% · Confidence là độ tin cậy từng dự đoán, không phải accuracy của model.'),
     ]
+
+    chart = specs[1]
+    chart['block_feeds'].append({'feed_id': THRESHOLD_FEED, 'group_id': 'default'})
+    chart['properties'].update(feedColor0='#006bd6', feedColor1='#d97706')
+    return specs
 
 
 def layouts(blocks):
@@ -146,19 +152,21 @@ def install(cloud, seed=False):
     missing = set(DISPLAY_FEEDS) - {f['key'] for f in feeds}
     if len(feeds) + len(missing) > 10:
         raise CloudError('not-enough-free-feed-slots-no-feeds-deleted')
-    names = {CONFIDENCE_FEED: 'Độ tin cậy (%)', RECOGNITION_TEXT_FEED: 'Kết quả nhận diện',
+    names = {CONFIDENCE_FEED: 'Độ tin cậy (%)', THRESHOLD_FEED: 'Ngưỡng chấp nhận (%)', RECOGNITION_TEXT_FEED: 'Kết quả nhận diện',
              CAMPAIGN_TEXT_FEED: 'Tiến trình 4 ải'}
     for feed in DISPLAY_FEEDS:
         cloud._ensure_feed(feed, create=True)
         cloud._request('PUT', f'{cloud.username}/feeds/{feed}', json={'feed': {
             'name': names[feed], 'description': 'Vệ Binh Cổ Thạch · Dữ liệu hiển thị từ snapshot thật',
-            'unit_symbol': '%' if feed == CONFIDENCE_FEED else None}})
+            'unit_symbol': '%' if feed in (CONFIDENCE_FEED, THRESHOLD_FEED) else None}})
     cloud._request('PUT', prefix, json={'dashboard': {
         'name': 'Vệ Binh Cổ Thạch', 'description': 'Trung tâm phân tích · Nhận diện phép và tiến trình chiến dịch',
         'color_mode': 'light', 'block_borders': True, 'allow_overlap': False, 'show_header': False}})
     blocks = []
     for spec in block_specs():
         aliases = {spec['name']}
+        if spec['name'] == CONFIDENCE_CHART_NAME:
+            aliases.add('Độ tin cậy nhận diện')
         if spec['name'] == 'Nhận diện gần đây':
             aliases.add('Nhận diện phép')
         matches = [b for b in original_blocks if b.get('name') in aliases]

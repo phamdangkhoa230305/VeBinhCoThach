@@ -3,9 +3,11 @@ import math
 from datetime import datetime, timedelta, timezone
 
 CONFIDENCE_FEED = 'vbc-confidence'
+THRESHOLD_FEED = 'vbc-confidence-threshold'
+DEFAULT_CONFIDENCE_THRESHOLD = .55
 RECOGNITION_TEXT_FEED = 'vbc-recognition-display'
 CAMPAIGN_TEXT_FEED = 'vbc-campaign-display'
-DISPLAY_FEEDS = (CONFIDENCE_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED)
+DISPLAY_FEEDS = (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED)
 SPELLS = {
     'meteor': ('Thiên Thạch', 'Tam giác'),
     'wind': ('Bão Gió', 'Zíc zắc'),
@@ -24,6 +26,10 @@ def recognition_values(value):
             or isinstance(confidence, bool) or not isinstance(confidence, (int, float))
             or not math.isfinite(confidence) or not 0 <= confidence <= 1):
         raise ValueError('Invalid recognition snapshot for monitoring.')
+    threshold = value.get('confidenceThreshold', DEFAULT_CONFIDENCE_THRESHOLD)
+    if (isinstance(threshold, bool) or not isinstance(threshold, (int, float))
+            or not math.isfinite(threshold) or not 0 <= threshold <= 1.01):
+        raise ValueError('Invalid recognition confidence threshold.')
     when = datetime.fromisoformat(value['at'].replace('Z', '+00:00'))
     if when.tzinfo is None:
         raise ValueError('Recognition timestamp must have a timezone.')
@@ -34,7 +40,8 @@ def recognition_values(value):
     text = (f'{name} · {decision}\n'
             f'{symbol}  |  Độ tin cậy: {shown}%\n'
             f'{when.astimezone(SAIGON):%d/%m/%Y · %H:%M:%S} (GMT+7)')
-    return {CONFIDENCE_FEED: percent, RECOGNITION_TEXT_FEED: text}
+    return {CONFIDENCE_FEED: percent, THRESHOLD_FEED: round(threshold * 100, 3),
+            RECOGNITION_TEXT_FEED: text}
 
 
 def campaign_text(value):

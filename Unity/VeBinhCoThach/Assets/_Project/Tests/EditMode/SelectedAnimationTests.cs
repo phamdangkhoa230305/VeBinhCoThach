@@ -33,7 +33,8 @@ namespace VeBinhCoThach.Tests
   {
    foreach(string guid in AssetDatabase.FindAssets("t:BattleSettings")){
     var settings=AssetDatabase.LoadAssetAtPath<BattleSettings>(AssetDatabase.GUIDToAssetPath(guid));Assert.That(settings.SelectedDefenderPrefabs,Has.Length.EqualTo(4));
-    for(int i=0;i<4;i++){var prefab=settings.SelectedDefenderPrefabs[i];Assert.That(prefab,Is.Not.Null);Assert.That((int)prefab.Kind,Is.EqualTo(i));var actor=prefab.GetComponent<ActorVisual>();Assert.That(actor.Animator.runtimeAnimatorController,Is.Null);Assert.That(actor.Animator.enabled,Is.False);Assert.That(actor.Renderer.sortingLayerName,Is.EqualTo("Characters"));Assert.That(prefab.GetComponent<BattleActorView>().UsesSelectedAnimation,Is.True);}
+    for(int i=0;i<4;i++){var prefab=settings.SelectedDefenderPrefabs[i];Assert.That(prefab,Is.Not.Null);Assert.That((int)prefab.Kind,Is.EqualTo(i));var actor=prefab.GetComponent<ActorVisual>();Assert.That(actor.Animator.runtimeAnimatorController,Is.Null);Assert.That(actor.Animator.enabled,Is.False);Assert.That(actor.Renderer.sortingLayerName,Is.EqualTo("Characters"));Assert.That(prefab.GetComponent<BattleActorView>().UsesSelectedAnimation,Is.True);Assert.That(prefab.GetComponents<BattleActorView>().Length,Is.EqualTo(1),prefab.name);Assert.That(prefab.GetComponent<BattleActorView>().SelectedPlayer.enabled,Is.True,prefab.name);}
+    foreach(var enemy in settings.Enemies){var prefab=enemy.Prefab;Assert.That(prefab.GetComponents<BattleActorView>().Length,Is.EqualTo(1),enemy.Id);Assert.That(prefab.GetComponentsInChildren<SpriteAnimationPlayer>(true).Length,Is.EqualTo(1),enemy.Id);Assert.That(prefab.GetComponent<BattleActorView>().SelectedPlayer.enabled,Is.True,enemy.Id);}
     Assert.That(settings.CannonPrefab,Is.Null);Assert.That(settings.CannonballPrefab,Is.Null);
    }
   }

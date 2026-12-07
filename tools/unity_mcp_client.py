@@ -13,9 +13,12 @@ def send(payload,session=None):
         raw=response.read().decode();new_session=response.headers.get('Mcp-Session-Id')
     if not raw:return {},new_session
     if raw.lstrip().startswith('{'):return json.loads(raw),new_session
-    for line in raw.splitlines():
-        if line.startswith('data: '):return json.loads(line[6:]),new_session
-    raise RuntimeError('Unexpected MCP response format')
+    messages=[json.loads(line[6:]) for line in raw.splitlines() if line.startswith('data: ')]
+    for message in messages:
+        if message.get('id')==payload.get('id') and ('result' in message or 'error' in message):
+            return message,new_session
+    if 'id' not in payload:return {},new_session
+    raise RuntimeError('MCP stream did not contain the requested response id')
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('method');parser.add_argument('--params',default='{}');parser.add_argument('--params-file',type=Path)

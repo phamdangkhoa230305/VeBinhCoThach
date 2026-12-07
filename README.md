@@ -2,20 +2,17 @@
 
 Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP 2D**. Repository chứa project Unity, tài nguyên đang dùng, backend Python, model CNN do tác giả huấn luyện, notebook và tài liệu.
 
-## Cập nhật ngày 07/12/2026
+## Cập nhật ngày 08/12/2026
 
-[Bản đã chốt hiện hành và hình Unity](docs/CURRENT-STATE.md) là mục lục chức năng đang dùng. Tài liệu kế hoạch/backlog/kiểm thử đã được đồng bộ; báo cáo có ngày trong `docs/release-evidence` là bằng chứng theo từng lượt, không phải chỉ dẫn dùng phiên bản cũ.
+[Bản đã chốt hiện hành](docs/CURRENT-STATE.md) mô tả đúng giao diện và gameplay đang dùng. Cài đặt trong trận đã có **Chơi lại** và **Thoát trận**, đều có hộp thoại Hủy/Xác nhận; các mũi tên trở về được căn giữa. Animation di chuyển của quái, AR cổ vật, đường ngưỡng 55% trên Adafruit và kết nối vẽ phép qua USB đã được cập nhật.
 
-Đã kết nối dashboard phân tích ngay trên Adafruit IO; xem [bằng chứng dashboard](docs/release-evidence/adafruit-dashboard.json). Đợt dọn workspace đã gỡ script Editor không dùng, import thừa, tệp tạm sau build và các bản lưu trữ trùng không được tham chiếu. Mã/tài nguyên runtime, model và tiến trình được giữ nguyên.
+Kiểm tra sau dọn đạt **47 bài Python có model thật và 78 Unity Edit Mode**. Lượt đầy đủ **153 Play Mode** ngày 08/12 đã đạt trước bước dọn archive/cache; mã runtime tự thiết kế được đối chiếu không đổi. Nguồn đã chốt vẫn đủ 4 map, 52 clip/147 atlas/2.621 khung. Xem [kết quả và phạm vi xác minh](docs/release-evidence/current-2026-12-08.json).
 
-Kiểm tra sau dọn mã đạt **35 bài Python và 78 Unity Edit Mode**; kiểm tra tài nguyên đạt với 4 map và 52 clip animation. Đợt dọn lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không thay đổi. Xem [phạm vi và bằng chứng dọn workspace](docs/release-evidence/workspace-cleanup.json). Đây không phải một lượt build APK hoặc kiểm thử thiết bị mới; nguồn Unity đã thay đổi do bỏ script Editor, cần build lại trước khi phân phối APK khớp chính xác nguồn hiện tại.
+APK và Windows đã được build lại ngày 08/12, đều không có lỗi build. APK đã kiểm tra chữ ký, ARM64/IL2CPP, checksum nguồn và 10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Các bản build cũ đã được thay. Bản cài, dữ liệu NPY và cấu hình riêng vẫn lưu trên máy theo `.gitignore`, không nằm trong repository.
 
-Dữ liệu train gốc hiện nằm tại `dl/data` trên workspace: ba tệp NPY, 366.118 ảnh, đã khớp checksum lần train đã chốt. Git lưu [hướng dẫn dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo; dữ liệu NPY lớn vẫn được bỏ qua theo `.gitignore`.
+Đợt dọn hiện tại gỡ **422 tệp lưu trữ trùng byte (~41,3 MiB)** cùng tệp kiểm thử tạm đã kết thúc; giữ nguyên nguồn game, model, notebook đã chạy, dữ liệu train và bản lưu lịch sử độc nhất. Các bản ảnh nguồn/import/viewer giữ riêng vì phục vụ những bước khác nhau.
 
-
-Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit Mode đạt**, đã đối chiếu 1.288 tệp trên nhánh main, model/notebook và các tham chiếu asset. Xem [báo cáo đồng bộ](docs/release-evidence/github-sync.json). Không có lượt build APK hoặc kiểm thử thiết bị mới.
-
-Đợt dọn tệp phát sinh sau kiểm thử đã gỡ thêm **245 tệp tạm (~32,5 MiB)**, đối chiếu 1.639 tệp quan trọng và tiến trình không thay đổi. Mã game/model/animation đã chốt giữ nguyên; xem [báo cáo dọn cập nhật](docs/release-evidence/workspace-cleanup.json).
+Dữ liệu train gốc lưu cục bộ tại `dl/data`: ba tệp NPY, 366.118 ảnh. Git giữ [hướng dẫn tải dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo.
 
 ## Tính năng hiện hành
 
@@ -26,15 +23,19 @@ Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit M
 - Đặt, nâng cấp, bán quân; chiến dịch, phần thưởng, lưu tiến trình cục bộ, nhạc và cài đặt âm thanh.
 - Thanh đặt quân chỉ hiện các tướng trong đội hình đã chọn và đã mở khóa; tự thu gọn, căn giữa cùng vòng phép. Thiếu vàng hoặc pause chỉ khóa thao tác, giữ nguyên bố cục.
 - HUD trong trận: tên ải ở giữa, cờ đợt quái bên trái và huy hiệu HP thành bên phải; tốc độ bên trái, cài đặt bên phải. Quái tự ra đợt, không có nút bắt đầu hoặc đồng hồ đếm ngược.
-- Cài đặt ở mọi màn dùng chung âm lượng tổng, nhạc nền, hiệu ứng và tùy chọn bật/tắt; trong trận thêm Chơi tiếp và Thoát trận có xác nhận, lưu âm lượng và khôi phục đúng tốc độ trước khi mở bảng.
+- Cài đặt ở mọi màn dùng chung âm lượng tổng, nhạc nền, hiệu ứng và tùy chọn bật/tắt; trong trận có Chơi tiếp, Chơi lại và Thoát trận. Chơi lại/Thoát trận đều cần xác nhận; Hủy giữ nguyên trận và trạng thái tạm dừng, âm lượng được lưu khi đóng bảng.
 - Cả bốn map có khung xanh viền vàng thay phần nền đen; ×1/×2 và Cài đặt sát hai góc trên. Font giao diện Lora kèm fallback ký hiệu, tiêu đề chuẩn hóa NFC và chừa đủ chiều cao cho dấu tiếng Việt.
 - AR trưng bày bốn cổ vật bằng animation 2D trên một thẻ ảnh chung, rộng 20 cm.
 - Nhận diện nét vẽ bằng CNN ba lớp: tam giác → Thiên Thạch; zíc zắc → Bão Gió; vòng tròn → Kết Giới.
 - Thiên Thạch và Bão Gió tác động lên toàn bộ quái đang có trên mọi tuyến; Bão Gió hất tung rồi làm chậm. Kết Giới bảo vệ thành. Xem [bằng chứng kiểm thử phép toàn bản đồ](docs/release-evidence/global-spells.json).
 
+![Menu chính hiện hành](docs/images/main-menu.png)
+
+![Bản đồ chọn ải với mũi tên trở về căn giữa](docs/images/campaign-map.png)
+
 ![Giao diện chọn đội hình hiện hành trong Unity](docs/images/hero-selection.png)
 
-Ảnh Unity ngày 06/12 dùng profile đã mở bốn vệ binh để xem bố cục; người chơi mới vẫn chỉ thấy tướng đã mở theo tiến trình.
+Ảnh Unity ngày 08/12 dùng profile đã mở bốn vệ binh để xem bố cục; người chơi mới vẫn chỉ thấy tướng đã mở theo tiến trình.
 
 ## Chơi trên laptop Windows
 
@@ -106,7 +107,7 @@ D:/CNM/.venv/Scripts/python.exe D:/CNM/tools/check_adafruit.py
 
 `D:/CNM/.env.adafruit` chứa cấu hình riêng và được Git bỏ qua; `.env.adafruit.example` chỉ có mẫu trống. `/cloud/status` phân biệt chưa cấu hình, lỗi kết nối, lần đồng bộ thành công và số mục còn chờ. Một feed riêng cho mỗi mã cài đặt (`vbc-progress-…`), một feed chung `vbc-recognition`; tất cả private. Chỉ gửi tiến trình, nhãn/confidence/modelVersion và request ID; không gửi ảnh nét vẽ, AIO Key hoặc token cài đặt lên feeds.
 
-Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Từ ngày 07/12/2026, dashboard có biểu đồ/gauge confidence, kết quả nhận diện dễ đọc và tiến trình bốn ải; dùng thêm ba feed hiển thị, còn snapshot JSON gốc được giữ nguyên. Xem [cấu hình dashboard](docs/API.md#dashboard-phân-tích-adafruit--07122026) và [bằng chứng cập nhật](docs/release-evidence/adafruit-dashboard.json). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
+Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Từ ngày 07/12/2026, dashboard có biểu đồ/gauge confidence, kết quả nhận diện dễ đọc và tiến trình bốn ải; dùng thêm bốn feed hiển thị, còn snapshot JSON gốc được giữ nguyên. Xem [cấu hình dashboard](docs/API.md#dashboard-phân-tích-adafruit--08122026) và [bằng chứng cập nhật](docs/release-evidence/adafruit-dashboard.json). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
 
 Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
 
@@ -124,7 +125,7 @@ Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/An
 
 ## Kiểm thử và phạm vi xác minh
 
-Lượt dọn mã ngày 07/12 đạt 35 bài Python và 78 Unity Edit Mode; tài nguyên bốn map/52 clip hợp lệ. Đợt dọn archive/cache sau đó chỉ dùng kiểm tra checksum và tài nguyên, không phải lượt Play Mode/thiết bị mới. Xem [bằng chứng dọn workspace](docs/release-evidence/workspace-cleanup.json).
+Sau dọn ngày 08/12: 47/47 kiểm thử Python có model thật và 78/78 Edit Mode đạt. Lượt đầy đủ 153/153 Play Mode cùng ngày đã đạt trước dọn archive/cache, mã runtime không thay đổi. APK/Windows đã build lại và xác minh; xem [phạm vi và bằng chứng hiện hành](docs/release-evidence/current-2026-12-08.json).
 
 Lượt đầy đủ trước đó ngày 06/12 đạt 77 Edit Mode và 146 Play Mode; sau dọn cuối có 78 Edit Mode và một Play Mode smoke riêng. Không cộng các lượt này thành một lần chạy. Xem [báo cáo 06/12](docs/release-evidence/current-2026-12-06.json) và [hướng dẫn kiểm thử hiện hành](docs/TEST-PLAN.md).
 

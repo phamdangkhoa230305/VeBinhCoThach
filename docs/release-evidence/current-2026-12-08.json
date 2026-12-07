@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T05:43:54.671162+07:00",
+  "scope": "Approved game runtime, current documentation and post-build workspace cleanup. Raw test logs and build packages remain local.",
+  "features": [
+    "Retry and exit require confirmation; cancel preserves the paused battle",
+    "Back arrows centered by glyph geometry on four screens",
+    "Enemy movement uses a continuous animation clock and route direction",
+    "AR relic gallery omits the former circular halo/plinth decoration",
+    "Adafruit native chart includes the 55 percent threshold line; legend omits the repeated numeric value",
+    "Project launcher maintains Android USB reverse forwarding without passing cloud keys to the helper"
+  ],
+  "verification": {
+    "postCleanupPython": {
+      "passed": 47,
+      "failed": 0,
+      "skipped": 0,
+      "includesRealModel": true
+    },
+    "postCleanupUnityEditMode": {
+      "passed": 78,
+      "failed": 0
+    },
+    "lastFullUnityPlayMode": {
+      "passed": 153,
+      "failed": 0,
+      "date": "2026-12-08",
+      "rerunAfterArchiveAndCacheCleanup": false,
+      "authoredRuntimePreservedByCleanup": true
+    },
+    "assets": {
+      "maps": 4,
+      "sourceClips": 52,
+      "atlases": 147,
+      "frames": 2621,
+      "status": "pass"
+    },
+    "unityConsoleErrorsAfterCapture": 0
+  },
+  "builds": {
+    "android": {
+      "path": "Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk",
+      "sha256": "d0652e9b82d48285548371a4b8b56e78882741abf1081da92311f31ccac07e37",
+      "bytes": 166751628,
+      "sourceFingerprintVerified": true,
+      "inputSha256": "0687ff89a4437bf2e5dcf82f458eb1c6065f79ac289576c6375421494b4f31dc",
+      "signatureVerified": true,
+      "zipCrcVerified": true,
+      "arm64Il2cpp": true,
+      "buildErrors": 0,
+      "buildWarnings": 13,
+      "latestUiAndLocomotionIncluded": true,
+      "installedOnPhoneDuringThisTask": false,
+      "fingerprintStillMatchesAfterCleanup": true
+    },
+    "windows": {
+      "path": "Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe",
+      "folder": "Unity/VeBinhCoThach/Builds/Windows",
+      "bytes": 755940320,
+      "runtimeDllSha256": "422ac7fec5d1e850bbf577a7f2cdc342fdbfb5235b9f3dda77708ce71e891251",
+      "inputSha256AtBuild": "687b985587a2feb4b3c3230d1069100c986851c6eeb492639b91957fc8fc5a88",
+      "buildErrors": 0,
+      "buildWarnings": 9,
+      "filesVerifiedAfterDeployment": 363,
+      "latestUiAndLocomotionIncluded": true,
+      "startupSmokeSeconds": 20,
+      "fullBuiltPlayerGameplayRetested": false
+    }
+  },
+  "cleanup": {
+    "exactArchiveDuplicateFilesRemoved": 422,
+    "exactArchiveDuplicateBytesRemoved": 43312188,
+    "completedTestAndRetiredViewerTemporaryFilesRemoved": 262,
+    "temporaryBytesRemoved": 7223727.0,
+    "generatedBuildFieldsCleaned": [
+      {
+        "file": "Unity/VeBinhCoThach/ProjectSettings/ProjectSettings.asset",
+        "removed": "Three build-generated preloaded asset references",
+        "normalizedInputHashUnchanged": true
+      },
+      {
+        "file": "Unity/VeBinhCoThach/Assets/_Project/ScriptableObjects/RelicMarkerLibrary.asset",
+        "removed": "ARCore build datastore cache; marker image GUID and 20cm settings preserved",
+        "normalizedInputHashUnchanged": true
+      }
+    ],
+    "deletedRuntimeSourceFiles": [],
+    "retainedUnityEditorMenuEntryPoints": [
+      "BattleControlsSetup",
+      "CampaignMusicSetup",
+      "FourMapCampaignSetup",
+      "IceBattleSetup"
+    ],
+    "retainedSeparateRoles": [
+      "Approved source artwork, Unity imports and current viewer",
+      "Approved training model and adapted inference model",
+      "Executed notebook, raw training data, unique historical evidence and dependency environments"
+    ]
+  },
+  "limitations": [
+    "Current APK was rebuilt and verified, not reinstalled on the phone during this pass.",
+    "Windows startup smoke lasted 20 seconds; full built-player gameplay was not retested.",
+    "Real Android AR tracking and device performance were not retested.",
+    "Three-class prediction tests do not establish rejection of every unknown drawing.",
+    "Build packages, raw NPY data, outputs, cache, private configuration and local evidence are ignored by Git."
+  ]
+}

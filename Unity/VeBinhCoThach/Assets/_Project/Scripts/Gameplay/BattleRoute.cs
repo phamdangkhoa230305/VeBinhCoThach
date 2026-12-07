@@ -64,5 +64,12 @@ namespace VeBinhCoThach.Gameplay
             float t=Mathf.InverseLerp(_distances[index-1],_distances[index],distance);
             return Vector3.Lerp(_samples[index-1],_samples[index],t);
         }
+        public Vector3 DirectionAt(float distance)
+        {
+            int index=Array.BinarySearch(_distances,Mathf.Clamp(distance,0,Length));
+            if(index<0)index=~index;
+            index=Mathf.Clamp(index,1,_samples.Length-1);
+            return (_samples[index]-_samples[index-1]).normalized;
+        }
     }
 }

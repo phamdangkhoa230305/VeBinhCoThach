@@ -43,20 +43,14 @@ namespace VeBinhCoThach.AR
             shade.color=new Color(.02f,.055f,.075f,.82f);
 
             var back=Control(stage,"Return from relic AR",new Rect(30,26,54,54),screen.Return);
-            Label(back.transform,"AR back arrow","←",new Rect(0,0,54,54),32,CastleUi.Gold,TextAnchor.MiddleCenter);
+            Label(back.transform,"AR back arrow","←",new Rect(0,0,54,54),32,CastleUi.Gold,TextAnchor.MiddleCenter).alignByGeometry=true;
             var settings=Control(stage,"Open audio settings",new Rect(1516,26,54,54),GameAudio.ShowSettings);
             BattleCommandHud.Icon(settings.transform,"Settings gear",new Rect(12,12,30,30),BattleHudShape.Shape.Gear);
             var heading=Plate(stage,"AR heading",new Rect(575,28,450,86),Panel,Edge,7);
             Label(heading.transform,"AR heading label","Cổ vật AR",new Rect(12,0,426,86),38,Cream,TextAnchor.MiddleCenter,true);
 
-            var ornament=CastleUi.Rect(stage,"AR display ornament",new Rect(590,139,420,420));
-            var halo=BattleCommandHud.Icon(ornament,"AR gold halo",new Rect(0,0,420,420),BattleHudShape.Shape.Ring);
-            halo.color=new Color(Edge.r,Edge.g,Edge.b,.32f);halo.Border=Color.clear;halo.Stroke=1;
-            BattleCommandHud.Icon(ornament,"AR halo top diamond",new Rect(202,1,16,16),BattleHudShape.Shape.Diamond);
-            BattleCommandHud.Icon(ornament,"AR halo bottom diamond",new Rect(202,403,16,16),BattleHudShape.Shape.Diamond);
-            var plinth=BattleCommandHud.Icon(ornament,"AR display plinth",new Rect(30,383,360,57),BattleHudShape.Shape.EllipseRing);
-            plinth.color=new Color(Edge.r,Edge.g,Edge.b,.75f);plinth.Stroke=1.4f;
-            _gallery=CastleUi.Rect(ornament,"AR gallery fallback",new Rect(32,20,356,356)).gameObject;
+            var display=CastleUi.Rect(stage,"AR relic display",new Rect(590,139,420,420));
+            _gallery=CastleUi.Rect(display,"AR gallery fallback",new Rect(32,20,356,356)).gameObject;
             var portrait=_ui.Picture(_gallery.transform,"AR selected relic portrait",null,new Rect(0,0,356,356));
             _portrait=portrait.gameObject.AddComponent<AnimatedGalleryItem>();
 

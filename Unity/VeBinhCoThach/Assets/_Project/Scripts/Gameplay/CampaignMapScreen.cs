@@ -98,6 +98,7 @@ namespace VeBinhCoThach.Gameplay
             var back = SmallControl(stage, "Back to campaign home", new Rect(30, 26, 54, 54), BackToHome);
             var arrow = _ui.Label(back.transform, "Campaign back arrow", "←", new Rect(0, 0, 54, 54), 32, BattleDockUi.Gold, TextAnchor.MiddleCenter);
             arrow.font = _assets.InterfaceFont;
+            arrow.alignByGeometry = true;
             var settings = SmallControl(stage, "Open audio settings", new Rect(1516, 26, 54, 54), GameAudio.ShowSettings);
             BattleCommandHud.Icon(settings.transform, "Settings gear", new Rect(12, 12, 30, 30), BattleHudShape.Shape.Gear);
             BuildMapPreview();

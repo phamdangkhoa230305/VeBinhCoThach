@@ -13,9 +13,12 @@ namespace VeBinhCoThach.Gameplay
         private Vector3 _visualRest;
         private float _airElapsed,_airDuration,_airPeak,_deathHeight;
         private const float Windup=.22f;
+        private const float HitReaction=.16f,HitReactionInterval=.32f;
         public bool Airborne=>_airDuration>0;
         public float AirborneHeight {get;private set;}
         private float _distance,_deathTimer,_hitTimer,_freezeTimer,_slowTimer,_slowFactor=1;
+        private float _moveTime,_moveDuration,_hitCooldown,_hitFlashTimer;
+        private float MovePlaybackRate=>Mathf.Clamp(_stats.Speed/1.5f,.65f,1.8f)*_slowFactor;
         public bool Frozen=>_freezeTimer>0;
         private int _maximum,_health;
         private bool _resolved,_returned;
@@ -37,8 +40,11 @@ namespace VeBinhCoThach.Gameplay
             _maximum=Mathf.Max(1,Mathf.RoundToInt(stats.Health*multiplier)); _health=_maximum;
             _freezeTimer=_slowTimer=0;_slowFactor=1;_view.ResetSelected();
             _distance=0; _resolved=false; _returned=false; _deathTimer=0; _hitTimer=0;
+            _moveTime=_moveDuration=_hitCooldown=_hitFlashTimer=0;
             transform.position=route.PositionAt(0); transform.localScale=Vector3.one*Mathf.Max(.5f,stats.VisualScale);
-            _view.Play("move",1,true); _view.Tint(Color.white); _view.Depth(transform.position.y);
+            _view.Play("move",MovePlaybackRate,true);
+            if(_view.UsesSelectedAnimation)_moveDuration=_view.SelectedPlayer.Clip.Duration;
+            _view.Face(route.DirectionAt(0).x);_view.Tint(Color.white); _view.Depth(transform.position.y);
             if(_healthBack==null)
             {
                 _healthBack=BattleGeometry.Line(transform,"Health background",battle.Settings.SpriteMaterial,new Color(.03f,.08f,.08f,.95f),.09f,3000);
@@ -60,7 +66,9 @@ namespace VeBinhCoThach.Gameplay
                 return;
             }
             if(!_battle.CanSimulate)return;
-            if(_freezeTimer>0){_freezeTimer-=Time.deltaTime;_view.SetSelectedSpeed(0);if(_freezeTimer<=0){_view.SetFrozen(false);_view.Play("move",Airborne?0:1,true);}}
+            _hitCooldown=Mathf.Max(0,_hitCooldown-Time.deltaTime);
+            if(_hitFlashTimer>0){_hitFlashTimer-=Time.deltaTime;if(_hitFlashTimer<=0)_view.Tint(Color.white);}
+            if(_freezeTimer>0){_freezeTimer-=Time.deltaTime;_view.SetSelectedSpeed(0);if(_freezeTimer<=0){_view.SetFrozen(false);ResumeMove();}}
             if(_slowTimer>0){_slowTimer-=Time.deltaTime;if(_slowTimer<=0)_slowFactor=1;}
             if(Airborne)
             {
@@ -68,19 +76,22 @@ namespace VeBinhCoThach.Gameplay
                 float t=Mathf.Clamp01((_airElapsed-Windup)/_airDuration);
                 SetHeight(_airPeak*16*t*t*(1-t)*(1-t));
                 _view.SetSelectedSpeed(0);
-                if(_airElapsed>=_airDuration+Windup){ResetAirborne();if(!Frozen)_view.Play("move",1,true);}
+                if(_airElapsed>=_airDuration+Windup){ResetAirborne();if(!Frozen)ResumeMove();}
                 return;
             }
             if(Frozen)return;
+            // Keep the gait clock moving during a short hit reaction, rather than
+            // restarting the first walking pose after every projectile.
+            if(_moveDuration>0)_moveTime=Mathf.Repeat(_moveTime+Time.deltaTime*MovePlaybackRate,_moveDuration);
             if(_hitTimer>0)
             {
                 _hitTimer-=Time.deltaTime;
-                if(_hitTimer<=0) { _view.Tint(Color.white); _view.Play("move"); }
+                if(_hitTimer<=0)ResumeMove();
             }
-            Vector3 before=transform.position;
+            else _view.SetSelectedSpeed(MovePlaybackRate);
             _distance+=_stats.Speed*_slowFactor*Time.deltaTime;
             transform.position=_route.PositionAt(_distance);
-            _view.Face(transform.position.x-before.x); _view.Depth(transform.position.y);
+            _view.Face(_route.DirectionAt(_distance).x); _view.Depth(transform.position.y);
             if(_distance>=_route.Length)
             {
                 // The barrier blocks ordinary units. A boss must remain in the
@@ -110,7 +121,18 @@ namespace VeBinhCoThach.Gameplay
             }
             else
             {
-                if(!Frozen&&!Airborne){_hitTimer=.3334f; _view.Play("hit",1,true); _view.Tint(new Color(1,.85f,.8f));}
+                if(!Frozen&&!Airborne)
+                {
+                    _hitFlashTimer=.08f;_view.Tint(new Color(1,.85f,.8f));
+                    // Consecutive hits still deal full damage and flash, but must
+                    // not pin the sprite to frame zero of its hit animation.
+                    if(_hitTimer<=0&&_hitCooldown<=0)
+                    {
+                        _hitTimer=HitReaction;_hitCooldown=HitReactionInterval;
+                        _view.Play("hit",1,true);
+                        if(_view.UsesSelectedAnimation)_view.SetSelectedSpeed(_view.SelectedPlayer.Clip.Duration/HitReaction);
+                    }
+                }
                 _healthBack.enabled=_healthFill.enabled=true;
                 _healthFill.SetPosition(0,new Vector3(-.4f,1.65f));
                 _healthFill.SetPosition(1,new Vector3(Mathf.Lerp(-.4f,.4f,(float)_health/_maximum),1.65f));
@@ -118,7 +140,7 @@ namespace VeBinhCoThach.Gameplay
             return true;
         }
         public void Freeze(float seconds)
-        {if(!Alive)return;_freezeTimer=Mathf.Max(_freezeTimer,seconds);_hitTimer=0;_view.Tint(Color.white);_view.SetFrozen(true);}
+        {if(!Alive)return;_freezeTimer=Mathf.Max(_freezeTimer,seconds);_hitTimer=_hitFlashTimer=0;_view.Tint(Color.white);_view.SetFrozen(true);}
         public void Slow(float factor,float seconds)
         {if(!Alive)return;_slowFactor=Mathf.Clamp(factor,.1f,1);_slowTimer=Mathf.Max(_slowTimer,seconds);}
         public void KnockUp(float seconds,float height)
@@ -136,6 +158,11 @@ namespace VeBinhCoThach.Gameplay
             if(_healthFill!=null)_healthFill.transform.localPosition=Vector3.up*offset;
         }
         private void ResetAirborne(){_airElapsed=_airDuration=_airPeak=_deathHeight=0;SetHeight(0);}
+        private void ResumeMove()
+        {
+            _view.Play("move",Frozen||Airborne?0:MovePlaybackRate);
+            if(_view.UsesSelectedAnimation&&_moveDuration>0)_view.SeekSelected(_moveTime);
+        }
         public void DespawnSilently() { _resolved=true; Return(); }
         private void Return()
         {

@@ -40,5 +40,36 @@
     "appearanceLimitation": "Chrome was minimized or receiving user input; no final screenshot after static-text/light-theme changes."
   },
   "androidRebuildRequired": false,
-  "fullLocalEvidence": "evidence/AdafruitDashboard-2026-12-07"
+  "fullLocalEvidence": "evidence/AdafruitDashboard-2026-12-07",
+  "thresholdCaption": {
+    "dateLocal": "2026-12-08",
+    "blockId": 3309141,
+    "newName": "Độ tin cậy nhận diện · Ngưỡng chấp nhận ≥ 55%",
+    "threshold": 0.55,
+    "mode": "caption-only-user-selected",
+    "feedCount": 10,
+    "feedsPreserved": true,
+    "chartDataAndPropertiesPreserved": true,
+    "noPointsPublished": true,
+    "noNewBlock": true,
+    "androidRebuildRequired": false
+  },
+  "thresholdLine": {
+    "dateLocal": "2026-12-08",
+    "referenceValuePercent": 55,
+    "referencePointCount": 5,
+    "chartId": 3309141,
+    "connections": [
+      "vbc-confidence-threshold",
+      "vbc-confidence"
+    ],
+    "feedCount": 10,
+    "thresholdColor": "#d97706",
+    "currentEditorAndWindowsFeedsPreserved": true,
+    "noNewPredictionsGenerated": true,
+    "browserAppearanceVerified": true,
+    "pythonTestsPassed": 41,
+    "androidRebuildRequired": false,
+    "retiredTestFeed": "vbc-progress-ac00d8c31209ac0d"
+  }
 }

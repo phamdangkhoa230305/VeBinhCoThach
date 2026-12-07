@@ -122,7 +122,7 @@ namespace VeBinhCoThach.Gameplay
             _titleText.font=_assets.CampaignHeadingFont!=null?_assets.CampaignHeadingFont:_assets.InterfaceFont;
             var back = _ui.Button(stage, "Back from castle", new Rect(30, 26, 54, 54), Back);
             back.targetGraphic = BattleCommandHud.Plate(back.transform, "Castle back plate", new Rect(0, 0, 54, 54));
-            _ui.Label(back.transform, "Castle back arrow", "←", new Rect(0, 0, 54, 54), 32, BattleDockUi.Gold, TextAnchor.MiddleCenter);
+            _ui.Label(back.transform, "Castle back arrow", "←", new Rect(0, 0, 54, 54), 32, BattleDockUi.Gold, TextAnchor.MiddleCenter).alignByGeometry = true;
             var settings = _ui.Button(stage, "Open audio settings", new Rect(1516, 26, 54, 54), GameAudio.ShowSettings);
             settings.targetGraphic = BattleCommandHud.Plate(settings.transform, "Castle settings plate", new Rect(0, 0, 54, 54));
             BattleCommandHud.Icon(settings.transform, "Settings gear", new Rect(12, 12, 30, 30), BattleHudShape.Shape.Gear);

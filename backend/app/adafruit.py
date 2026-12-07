@@ -12,7 +12,7 @@ import time
 from datetime import datetime, timezone
 
 import httpx
-from .dashboard import recognition_values, campaign_text, CAMPAIGN_TEXT_FEED
+from .dashboard import recognition_values, campaign_text, CAMPAIGN_TEXT_FEED, DEFAULT_CONFIDENCE_THRESHOLD
 
 LEVELS = ['forest', 'ice', 'swamp', 'fortress']
 
@@ -95,6 +95,7 @@ class AdafruitCloud:
                 'schema': 1, 'requestId': result['requestId'], 'label': result['label'],
                 'confidence': round(result['confidence'], 5), 'accepted': result['accepted'],
                 'modelVersion': result['modelVersion'],
+                'confidenceThreshold': result.get('confidenceThreshold', DEFAULT_CONFIDENCE_THRESHOLD),
                 'at': datetime.now(timezone.utc).isoformat(),
             })
 

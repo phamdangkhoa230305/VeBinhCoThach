@@ -4,7 +4,7 @@ using VeBinhCoThach.Data;
 
 namespace VeBinhCoThach.Gameplay
 {
-    [RequireComponent(typeof(ActorVisual))]
+    [DisallowMultipleComponent, RequireComponent(typeof(ActorVisual))]
     public sealed class BattleActorView : MonoBehaviour
     {
         [SerializeField] private SelectedAnimationLibrary _selectedLibrary;

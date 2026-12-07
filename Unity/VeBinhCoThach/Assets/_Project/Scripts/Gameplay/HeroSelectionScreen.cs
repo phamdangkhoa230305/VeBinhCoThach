@@ -182,7 +182,7 @@ namespace VeBinhCoThach.Gameplay
             _safe=Rect(transform,"Safe area",R(0,0,1600,900));_safe.anchorMin=Vector2.zero;_safe.anchorMax=Vector2.one;_safe.offsetMin=_safe.offsetMax=Vector2.zero;_safe.gameObject.AddComponent<BattleSafeArea>();
             _frame=Rect(_safe,"Selection stage",R(0,0,1600,900));_frame.anchorMin=_frame.anchorMax=_frame.pivot=new Vector2(.5f,.5f);_frame.anchoredPosition=Vector2.zero;
             var back = SmallControl("Back to campaign", R(30,26,54,54), Back);
-            TextAt(back.transform,"Roster back arrow","←",R(0,0,54,54),32,BattleDockUi.Gold,TextAnchor.MiddleCenter);
+            TextAt(back.transform,"Roster back arrow","←",R(0,0,54,54),32,BattleDockUi.Gold,TextAnchor.MiddleCenter).alignByGeometry=true;
             var settings = SmallControl("Open audio settings", R(1516,26,54,54), GameAudio.ShowSettings);
             BattleCommandHud.Icon(settings.transform,"Settings gear",R(12,12,30,30),BattleHudShape.Shape.Gear);
             var steps = Box(_frame, "Selection steps", R(440,24,720,60), Panel, true).transform;

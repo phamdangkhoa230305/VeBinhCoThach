@@ -129,7 +129,10 @@ namespace VeBinhCoThach.Tests
         }
         [UnityTest]public IEnumerator ExitConfirmationCanCancelThenReturnToLevelSelection()
         {
-            Click(_hud.SettingsButton);yield return null;Click(Control<Button>("Leave battle"));yield return null;Assert.That(_battle.Paused,Is.True);
+            Click(_hud.SettingsButton);yield return null;
+            Click(Control<Button>("Retry battle"));yield return null;
+            Click(Control<Button>("Cancel retry battle"));yield return null;
+            Click(Control<Button>("Leave battle"));yield return null;Assert.That(_battle.Paused,Is.True);
             Click(Control<Button>("Stay in battle"));yield return null;Assert.That(GameAudio.Current.SettingsOpen,Is.True);
             Click(Control<Button>("Leave battle"));yield return null;Click(Control<Button>("Confirm leave battle"));yield return null;yield return null;
             Assert.That(SceneManager.GetActiveScene().name,Is.EqualTo("LevelSelect"));Assert.That(Time.timeScale,Is.EqualTo(1));Assert.That(GameAudio.Current.SettingsOpen,Is.False);

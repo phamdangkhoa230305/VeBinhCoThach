@@ -40,8 +40,12 @@ namespace VeBinhCoThach.Tests
             Time.timeScale=1;Assert.That(JsonUtility.ToJson(_battle.Settings),Is.EqualTo(_settingsBefore),"Runtime state must not mutate the shared battle configuration.");
             yield return SceneManager.LoadSceneAsync("MainMenu");yield return null;
         }
-        private static string EvidencePath(string name) =>
-            System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../evidence/Gameplay/ice-cannon/"+name));
+        private static string EvidencePath(string name)
+        {
+            string directory=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../evidence/Gameplay/ice-cannon"));
+            System.IO.Directory.CreateDirectory(directory);
+            return System.IO.Path.Combine(directory,name);
+        }
         private IEnumerator Until(Func<bool> predicate,float timeout=10)
         {
             float end=Time.realtimeSinceStartup+timeout;

@@ -29,4 +29,29 @@ if($Android){
     & $gestureAdb -s $Serial reverse tcp:18801 tcp:18801
     if($LASTEXITCODE -ne 0){throw 'Không tạo được kết nối USB tới API cục bộ.'}
 }
+# Remember only the explicitly registered device, within this workspace.
+$gestureConnectionConfig = Join-Path $gestureRoot '.cache/android/gesture-device.json'
+if ($Android) {
+    [IO.File]::WriteAllText($gestureConnectionConfig, (@{serial=$Serial} | ConvertTo-Json -Compress), [Text.UTF8Encoding]::new($false))
+}
+$gestureWatchSerial = $Serial
+if (-not $gestureWatchSerial -and (Test-Path -LiteralPath $gestureConnectionConfig)) {
+    try { $gestureWatchSerial = (Get-Content -LiteralPath $gestureConnectionConfig -Raw | ConvertFrom-Json).serial } catch {}
+}
+if ($gestureWatchSerial -match '^[A-Za-z0-9_-]{1,64}$') {
+    # Only the backend receives cloud credentials. The USB helper gets none.
+    $gestureSavedCloudEnvironment = @{}
+    try {
+        foreach ($gestureName in @('ADAFRUIT_IO_USERNAME','ADAFRUIT_IO_KEY','ADAFRUIT_DASHBOARD_PROFILE')) {
+            $gestureSavedCloudEnvironment[$gestureName] = [Environment]::GetEnvironmentVariable($gestureName,'Process')
+            [Environment]::SetEnvironmentVariable($gestureName,$null,'Process')
+        }
+        $gestureWatcher = Start-Process -FilePath (Join-Path $gestureRoot '.venv/Scripts/python.exe') -ArgumentList @((Join-Path $PSScriptRoot 'android_connection.py'),'--watch','--serial',$gestureWatchSerial) -WorkingDirectory $gestureRoot -WindowStyle Hidden -PassThru
+    } finally {
+        foreach ($gestureName in $gestureSavedCloudEnvironment.Keys) {
+            [Environment]::SetEnvironmentVariable($gestureName,$gestureSavedCloudEnvironment[$gestureName],'Process')
+        }
+    }
+}
+
 Write-Output 'Model ba lớp sẵn sàng tại http://127.0.0.1:18801. Mở Play trong Unity, vào trận, bấm Kích hoạt, vẽ rồi nhấc tay để tự dùng phép.'

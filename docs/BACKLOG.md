@@ -1,4 +1,4 @@
-# Công việc hiện hành — 07/12/2026
+# Công việc hiện hành — 08/12/2026
 
 Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã chốt](CURRENT-STATE.md), [kiểm thử](TEST-PLAN.md) và bằng chứng có ngày; checklist triển khai không tự chứng minh kiểm thử thiết bị.
 
@@ -12,7 +12,7 @@ Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã
 - [x] Chọn đội hình ban đầu trống, chỉ hiện vệ binh đã mở; trinh sát quái và gợi ý tướng.
 - [x] Menu, cốt truyện chương 01–04, hướng dẫn tương tác, sảnh xem kỹ năng với thông số 1–3 sao, kho cổ vật.
 - [x] Font Lora có dấu và fallback ký hiệu; logo giữ riêng; popup thống nhất khung và nút.
-- [x] Nhạc menu/bốn map, hiệu ứng và bảng cài đặt âm thanh dùng chung; trong trận có Chơi tiếp/Thoát trận.
+- [x] Nhạc menu/bốn map, hiệu ứng và bảng cài đặt âm thanh dùng chung; trong trận có Chơi tiếp/Chơi lại/Thoát trận, Chơi lại và Thoát cần xác nhận.
 - [x] CNN Quick Draw ba lớp, notebook đã chạy lần 2, model gốc/runtime và báo cáo; data NPY lưu cục bộ tại `dl/data`.
 - [x] Unity gọi model thật qua backend; vẽ đúng tự thi triển/đóng bảng, lỗi giữ bảng để vẽ lại, hủy phản hồi muộn.
 - [x] Thiên Thạch/Bão Gió tác động toàn bộ quái đang sống; gió hất tung và làm chậm; Kết Giới bảo vệ thành.
@@ -30,7 +30,7 @@ Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã
 - [ ] Kiểm tra lại cảnh báo shader URP của bản Windows bằng build/log mới; chưa ghi nhận đã sửa.
 - [ ] Xác nhận hình ảnh dashboard Adafruit sau lần sửa native text/light theme; API/bố cục đã đối chiếu nhưng chưa có ảnh xác nhận cuối.
 - [ ] Đánh giá nét ngoài ba lớp nếu tiếp tục cải thiện khả năng từ chối; hiện giữ model ba lớp/ngưỡng 0,55 theo quyết định người dùng.
-- [ ] Build lại APK nếu cần phân phối bản khớp chính xác fingerprint nguồn sau đợt bỏ script Editor.
+- [x] Build lại APK và Windows ngày 08/12; xác minh checksum nguồn/chữ ký/nội dung, thay bản build cũ và dọn thư mục debug phụ. Chưa cài lại APK trên điện thoại trong lượt này.
 - [ ] Hoàn thiện video demo và bảng đối chiếu rubric; xác nhận yêu cầu riêng về Unity 3D với giảng viên.
 
 API HTTPS công khai đang tạm hoãn theo yêu cầu người dùng. Backend local/ADB reverse không được mô tả là triển khai cloud inference. Cổ vật hiện để trưng bày, chưa có hệ thống trang bị/tăng chỉ số được chốt.

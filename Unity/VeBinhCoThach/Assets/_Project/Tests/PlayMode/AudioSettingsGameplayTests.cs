@@ -116,7 +116,7 @@ namespace VeBinhCoThach.Tests
     Button("Reset audio defaults").onClick.Invoke();Assert.That(Control<Slider>("Music volume").value,Is.EqualTo(.45f));Audio.ApplySettings(settings);
     Assert.That(panel.GetComponentsInChildren<Text>().Any(t=>t.text=="Xong"),Is.False);
     if(battle!=null)Assert.That(Button("Confirm audio settings").GetComponentInChildren<Text>().text,Is.EqualTo("Chơi tiếp"));else Assert.That(GameObject.Find("Confirm audio settings"),Is.Null);
-    Assert.That(GameObject.Find("Leave battle")!=null,Is.EqualTo(battle!=null));if(battle!=null)Assert.That(battle.Paused,Is.True);
+    Assert.That(GameObject.Find("Leave battle")!=null,Is.EqualTo(battle!=null));Assert.That(GameObject.Find("Retry battle")!=null,Is.EqualTo(battle!=null));if(battle!=null)Assert.That(battle.Paused,Is.True);
     foreach(var label in panel.GetComponentsInChildren<Text>())Assert.That(label.preferredHeight,Is.LessThanOrEqualTo(label.rectTransform.rect.height+1),scene+": "+label.text);
     if((scene=="MainMenu"||scene=="ForestBattle")&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
     {
@@ -132,6 +132,57 @@ namespace VeBinhCoThach.Tests
   {var instance=Audio;GameAudio.ShowSettings();UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>().Close();int changes=Audio.MusicTransitions;yield return SceneManager.LoadSceneAsync("LevelSelect");yield return null;yield return null;AssertGearBelongsToActiveScene();yield return SceneManager.LoadSceneAsync("HeroSelect");yield return null;yield return null;AssertGearBelongsToActiveScene();Capture("settings-entry-roster");Assert.That(Audio,Is.SameAs(instance));Assert.That(Audio.MusicTransitions,Is.EqualTo(changes));yield return Battle();Assert.That(Audio.CurrentMusic,Is.EqualTo(Audio.Catalog.MusicForLevel(1)));Assert.That(Audio.MusicTransitions,Is.EqualTo(changes+1));var b=UnityEngine.Object.FindAnyObjectByType<BattleSession>();b.ToggleSpeed();yield return null;Assert.That(Audio.GetComponentsInChildren<AudioSource>().All(s=>s.pitch==1),Is.True);Assert.That(UnityEngine.Object.FindObjectsByType<GameAudio>(FindObjectsSortMode.None).Length,Is.EqualTo(1));}
   [UnityTest]public IEnumerator BattleSettingsPauseAndRestoreExactSpeedWhilePreviouslyPausedStaysPaused()
   {yield return Battle();var b=UnityEngine.Object.FindAnyObjectByType<BattleSession>();b.ToggleSpeed();b.StartNextWave();Button("Open audio settings").onClick.Invoke();yield return null;Assert.That(b.Paused,Is.True);Assert.That(Time.timeScale,Is.Zero);Assert.That(Audio.BattlePaused,Is.True);Assert.That(GameAudio.Play(SoundCue.FireShot),Is.False);Assert.That(GameAudio.Play(SoundCue.FrostHit,true),Is.True);Capture("settings-battle");Button("Close audio settings").onClick.Invoke();Assert.That(b.Paused,Is.False);Assert.That(Time.timeScale,Is.EqualTo(2));b.TogglePause();GameAudio.ShowSettings();yield return null;Button("Confirm audio settings").onClick.Invoke();Assert.That(b.Paused,Is.True);Assert.That(Time.timeScale,Is.Zero);}
+  [UnityTest]public IEnumerator RetrySettingsTouchResetsEachMapAndKeepsAudioPreferences()
+  {
+   var settings=Audio.Settings;settings.music=.28f;settings.effects=.64f;Audio.ApplySettings(settings);
+   foreach(string scene in new[]{"ForestBattle","IceBattle","SwampBattle","FortressBattle"})
+   {
+    yield return SceneManager.LoadSceneAsync(scene);yield return null;yield return null;
+    var battle=UnityEngine.Object.FindAnyObjectByType<BattleSession>();battle.UseProgressStore(new Progress());battle.Waves.enabled=false;
+    battle.SelectPad(0);Assert.That(battle.TryBuildSelected(),Is.True);battle.StartNextWave();
+    battle.EnemyEscaped(battle.Spawner.Spawn(battle.Settings.Enemies[0],1));battle.ToggleSpeed();
+    Assert.That(battle.CastleHealth,Is.LessThan(battle.Settings.CastleHealth));Assert.That(battle.Wallet.Gold,Is.LessThan(battle.Settings.StartingGold));
+    GameAudio.ShowSettings();yield return null;Canvas.ForceUpdateCanvases();
+    var retry=Button("Retry battle");var leave=Button("Leave battle");
+    Assert.That(retry.GetComponentInChildren<Text>().text,Is.EqualTo("Chơi lại"));
+    Assert.That(retry.transform.localPosition.x,Is.LessThan(leave.transform.localPosition.x));
+    Assert.That(retry.transform.localPosition.y,Is.EqualTo(leave.transform.localPosition.y));
+    Assert.That(battle.Paused,Is.True);
+    int health=battle.CastleHealth,gold=battle.Wallet.Gold;var tower=battle.SelectedTower;
+    var rect=(RectTransform)retry.transform;
+    var pointer=new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current){button=UnityEngine.EventSystems.PointerEventData.InputButton.Left,position=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(rect.rect.center))};
+    var hits=new System.Collections.Generic.List<UnityEngine.EventSystems.RaycastResult>();UnityEngine.EventSystems.EventSystem.current.RaycastAll(pointer,hits);
+    Assert.That(hits.Count,Is.GreaterThan(0));
+    Assert.That(UnityEngine.EventSystems.ExecuteEvents.GetEventHandler<UnityEngine.EventSystems.IPointerClickHandler>(hits[0].gameObject),Is.EqualTo(retry.gameObject));
+    UnityEngine.EventSystems.ExecuteEvents.Execute(retry.gameObject,pointer,UnityEngine.EventSystems.ExecuteEvents.pointerClickHandler);
+    yield return null;
+    Assert.That(UnityEngine.Object.FindAnyObjectByType<BattleSession>(),Is.SameAs(battle));
+    Assert.That(GameObject.Find("Battle settings card"),Is.Null);
+    var panel=UnityEngine.Object.FindAnyObjectByType<AudioSettingsPanel>();
+    Assert.That(panel.GetComponentsInChildren<Text>().Any(t=>t.text=="Chơi lại?"),Is.True);
+    Assert.That(Button("Cancel retry battle").GetComponentInChildren<Text>().text,Is.EqualTo("Hủy"));
+    Assert.That(Button("Confirm retry battle").GetComponentInChildren<Text>().text,Is.EqualTo("Xác nhận"));
+    if(scene=="ForestBattle")Capture("settings-retry-confirmation");
+    Button("Cancel retry battle").onClick.Invoke();yield return null;
+    Assert.That(Audio.SettingsOpen,Is.True);Assert.That(battle.Paused,Is.True);Assert.That(Time.timeScale,Is.Zero);
+    Assert.That(battle.CastleHealth,Is.EqualTo(health));Assert.That(battle.Wallet.Gold,Is.EqualTo(gold));Assert.That(battle.SelectedTower,Is.SameAs(tower));
+    Assert.That(UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject,Is.EqualTo(retry.gameObject));
+    Button("Retry battle").onClick.Invoke();yield return null;Canvas.ForceUpdateCanvases();
+    var confirm=Button("Confirm retry battle");rect=(RectTransform)confirm.transform;
+    pointer.position=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(rect.rect.center));hits.Clear();
+    UnityEngine.EventSystems.EventSystem.current.RaycastAll(pointer,hits);
+    Assert.That(hits.Count,Is.GreaterThan(0));
+    Assert.That(UnityEngine.EventSystems.ExecuteEvents.GetEventHandler<UnityEngine.EventSystems.IPointerClickHandler>(hits[0].gameObject),Is.EqualTo(confirm.gameObject));
+    UnityEngine.EventSystems.ExecuteEvents.Execute(confirm.gameObject,pointer,UnityEngine.EventSystems.ExecuteEvents.pointerClickHandler);
+    yield return null;yield return null;
+    var restarted=UnityEngine.Object.FindAnyObjectByType<BattleSession>();restarted.Waves.enabled=false;
+    Assert.That(restarted,Is.Not.SameAs(battle));Assert.That(SceneManager.GetActiveScene().name,Is.EqualTo(scene));
+    Assert.That(restarted.CastleHealth,Is.EqualTo(restarted.Settings.CastleHealth));Assert.That(restarted.Wallet.Gold,Is.EqualTo(restarted.Settings.StartingGold));
+    Assert.That(restarted.Waves.WaveNumber,Is.Zero);Assert.That(restarted.SelectedTower,Is.Null);Assert.That(restarted.Paused,Is.False);Assert.That(Time.timeScale,Is.EqualTo(1));
+    Assert.That(Audio.SettingsOpen,Is.False);Assert.That(Audio.Settings.music,Is.EqualTo(.28f));Assert.That(Audio.Settings.effects,Is.EqualTo(.64f));
+    Assert.That(_store.Data.music,Is.EqualTo(.28f));Assert.That(_store.Data.effects,Is.EqualTo(.64f));
+   }
+  }
   [UnityTest]public IEnumerator MuteTogglesBackgroundAndVoiceLimitsRespectUserVolumes()
   {var d=Audio.Settings;d.musicEnabled=false;Audio.ApplySettings(d);Assert.That(Audio.MusicGain,Is.Zero);Assert.That(Audio.EffectsGain,Is.GreaterThan(0));d.musicEnabled=true;d.effectsEnabled=false;Audio.ApplySettings(d);Assert.That(GameAudio.Play(SoundCue.UiClick),Is.False);d.effectsEnabled=true;d.quietInBackground=true;Audio.ApplySettings(d);Audio.SetApplicationSuspended(true,false);Assert.That(Audio.MusicGain,Is.Zero);Assert.That(GameAudio.Play(SoundCue.UiClick),Is.False);Audio.SetApplicationSuspended(false,false);Assert.That(Audio.MusicGain,Is.GreaterThan(0));foreach(SoundCue cue in Enum.GetValues(typeof(SoundCue)))GameAudio.Play(cue,true);Assert.That(Audio.ActiveVoices,Is.LessThanOrEqualTo(GameAudio.VoiceLimit));d.muted=true;Audio.ApplySettings(d);Assert.That(Audio.ActiveVoices,Is.Zero);Assert.That(d.music,Is.EqualTo(.45f));yield return null;}
   [UnityTest]public IEnumerator ConstructionCombatAndSpellsProduceTheirOwnAudioCues()

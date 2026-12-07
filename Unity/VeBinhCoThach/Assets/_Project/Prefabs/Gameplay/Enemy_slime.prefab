@@ -86,39 +86,13 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6919608438930331885, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8395952508579187298}
-    - targetCorrespondingSourceObject: {fileID: 6919608438930331885, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 8936910038986903536}
-    - targetCorrespondingSourceObject: {fileID: 4638178802463585443, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6376587194047123947}
   m_SourcePrefab: {fileID: 100100000, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
---- !u!212 &502174240633446592 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 4191904738832235372, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
-  m_PrefabInstance: {fileID: 4383330552285092780}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &6688923927918216001 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6919608438930331885, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
   m_PrefabInstance: {fileID: 4383330552285092780}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &8395952508579187298
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6688923927918216001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 634a44d81d36baf4cad20ca052e05fe0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.BattleActorView
-  _selectedLibrary: {fileID: 11400000, guid: 8bc38a11ff20c30428d481b349980877, type: 2}
-  _selectedOwner: slime
-  _selectedPlayer: {fileID: 6376587194047123947}
 --- !u!114 &8936910038986903536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -131,22 +105,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3f7caea74de0ff4dbc714b73a7b8b05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.EnemyAgent
---- !u!1 &8974170896701288207 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4638178802463585443, guid: 8d1c0afdcb2ce304e94360a0e703ab17, type: 3}
-  m_PrefabInstance: {fileID: 4383330552285092780}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &6376587194047123947
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8974170896701288207}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9bfd46e00bcc94d48884b18f99c46241, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Core.SpriteAnimationPlayer
-  _initial: {fileID: 11400000, guid: f8158ef78e35c9b4ca24daadfd1d2544, type: 2}
-  _renderer: {fileID: 502174240633446592}

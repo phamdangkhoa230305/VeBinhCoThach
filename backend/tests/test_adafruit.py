@@ -193,14 +193,15 @@ def test_monitoring_confidence_and_readable_result_share_source_snapshot(tmp_pat
         before = time.monotonic()
         assert cloud.flush_one()
         points = dict(fake.posts)
-        assert set(points) == {'vbc-recognition', 'vbc-confidence', 'vbc-recognition-display'}
+        assert set(points) == {'vbc-recognition', 'vbc-confidence', 'vbc-confidence-threshold', 'vbc-recognition-display'}
         assert points['vbc-recognition']['requestId'] == source['requestId']
         assert points['vbc-confidence'] == 99.889
+        assert points['vbc-confidence-threshold'] == 55
         assert 'Thiên Thạch · Chấp nhận' in points['vbc-recognition-display']
         assert '99,89%' in points['vbc-recognition-display']
         assert 'GMT+7' in points['vbc-recognition-display']
         assert not points['vbc-recognition-display'].startswith('"')
-        assert cloud._next_attempt >= before + 15
+        assert cloud._next_attempt >= before + 20
         assert not cloud.flush_one()
         assert 'c' * 64 not in json.dumps(fake.posts)
 
@@ -284,3 +285,24 @@ def test_display_formats_only_real_valid_values_and_does_not_expose_identity():
     assert IDENTITY not in shown
     assert '01  Rừng Cổ Thạch  —  Sẵn sàng' in shown
     assert '04  Pháo Đài Hắc Ám  —  Chưa mở' in shown
+
+
+def test_threshold_line_uses_the_actual_prediction_contract(tmp_path):
+    fake, cloud, app = monitored_fixture(tmp_path)
+    with TestClient(app):
+        source = {**recognition('wind', .81), 'confidenceThreshold': .73}
+        cloud.queue_recognition(source)
+        assert cloud.flush_one()
+        points = dict(fake.posts)
+        assert points['vbc-confidence'] == 81
+        assert points['vbc-confidence-threshold'] == 73
+        assert points['vbc-recognition']['confidenceThreshold'] == .73
+
+
+def test_threshold_line_rejects_invalid_threshold_metadata():
+    import pytest
+    from app.dashboard import recognition_values
+    value = {**recognition(), 'at': '2026-12-08T00:00:00+00:00'}
+    for threshold in [True, float('nan'), float('inf'), -1, 1.1]:
+        with pytest.raises(ValueError):
+            recognition_values({**value, 'confidenceThreshold': threshold})

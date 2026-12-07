@@ -75,7 +75,9 @@ namespace VeBinhCoThach.Editor
         private static T Variant<T>(string source,string name) where T:Component
         {
             var instance=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"Prefabs/"+source+".prefab"));
-            instance.name=name;instance.AddComponent<BattleActorView>();instance.AddComponent<T>();
+            instance.name=name;
+            if(instance.GetComponent<BattleActorView>()==null)instance.AddComponent<BattleActorView>();
+            instance.AddComponent<T>();
             var asset=PrefabUtility.SaveAsPrefabAsset(instance,Root+"Prefabs/Gameplay/"+name+".prefab");
             UnityEngine.Object.DestroyImmediate(instance);return asset.GetComponent<T>();
         }

@@ -68,14 +68,17 @@ namespace VeBinhCoThach.Editor
         {
             var source=AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/Prefabs/"+id+".prefab");
             var instance=(GameObject)PrefabUtility.InstantiatePrefab(source);instance.name="Enemy_"+id;
-            instance.AddComponent<BattleActorView>();instance.AddComponent<EnemyAgent>();
+            if(instance.GetComponent<BattleActorView>()==null)instance.AddComponent<BattleActorView>();
+            instance.AddComponent<EnemyAgent>();
             var asset=PrefabUtility.SaveAsPrefabAsset(instance,Root+"/Prefabs/Gameplay/Enemy_"+id+".prefab");
             UnityEngine.Object.DestroyImmediate(instance);return asset.GetComponent<EnemyAgent>();
         }
         private static ArcherTower ArcherPrefab()
         {
             var instance=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/Prefabs/archer.prefab"));
-            instance.name="ArcherTower";instance.AddComponent<BattleActorView>();instance.AddComponent<ArcherTower>();
+            instance.name="ArcherTower";
+            if(instance.GetComponent<BattleActorView>()==null)instance.AddComponent<BattleActorView>();
+            instance.AddComponent<ArcherTower>();
             var asset=PrefabUtility.SaveAsPrefabAsset(instance,Root+"/Prefabs/Gameplay/ArcherTower.prefab");
             UnityEngine.Object.DestroyImmediate(instance);return asset.GetComponent<ArcherTower>();
         }

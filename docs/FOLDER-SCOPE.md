@@ -5,6 +5,7 @@
 | `Unity/VeBinhCoThach/Assets/_Project/` | Source C#, scene, prefab, cấu hình và tài nguyên game hiện hành |
 | `Unity/VeBinhCoThach/Packages/`, `ProjectSettings/` | Package và cấu hình Unity |
 | `Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk` | APK hiện hành duy nhất |
+| `Unity/VeBinhCoThach/Builds/Windows/` | Bản Windows hiện hành, luôn giữ EXE cùng thư mục dữ liệu/DLL |
 | `backend/app/`, `backend/tests/` | API nhận diện, đồng bộ Adafruit và kiểm thử |
 | `backend/models/` | Model runtime và metadata |
 | `backend/data/` | Dữ liệu cục bộ, hàng đợi đồng bộ; không xóa khi dọn cache |
@@ -33,3 +34,5 @@ API Docker bind `127.0.0.1:18801`. Adafruit IO là nền tảng đồng bộ, kh
 Chỉ các phần đang dùng để chơi/phát triển ở ngoài `archive/`. Nội dung lưu trữ có danh mục tại `archive/README.md`; không tạo bản sao và không đổi đường dẫn Unity/backend đang chạy.
 
 `.cache/tmp` chứa tệp tạm do công cụ sinh ra; các lượt pytest và warmup Unity đã kết thúc có thể dọn sau khi xác nhận tiến trình đã dừng. Không áp dụng việc dọn này cho `.cache/game`, `backend/data`, model hoặc dữ liệu train.
+
+Dọn ngày 08/12 loại bỏ bản lưu trữ trùng SHA-256 và thư mục pytest đã ngừng sử dụng, gỡ cache AR sinh từ build khỏi cấu hình nguồn; không gỡ những script được gọi từ menu Unity. `tmp/` là vùng scratch riêng, được Git bỏ qua và không nằm trong nguồn game. Báo cáo/tệp lịch sử độc nhất trong archive vẫn được giữ.

@@ -40,18 +40,23 @@ Adafruit IO đã kết nối thật ngày 01/12/2026: Unity Windows → backend 
 Bằng chứng: evidence/DeepLearning-2026-11-30. Kết quả test Quick Draw là accuracy 98,0667%, macro F1 98,0679% trên 4.500 ảnh ba lớp; 57/4.436 dự đoán được chấp nhận là sai (1,2849%), 64 ảnh bị từ chối. Không phải kết quả nét vẽ tự do Android. Chỉ số test không dùng để chỉnh ngưỡng. Kiểm thử transport/lifecycle dùng test double được tách khỏi kiểm thử RealModel dùng HTTP tới model thật.
 
 
-## Dashboard phân tích Adafruit — 07/12/2026
+## Dashboard phân tích Adafruit — 08/12/2026
 
-Dashboard tiếp tục nằm trực tiếp trên Adafruit IO, ở chế độ private. Ba feed hiển thị bổ sung:
+Dashboard tiếp tục nằm trực tiếp trên Adafruit IO, ở chế độ private. Bốn feed hiển thị bổ sung:
 
 - `vbc-confidence`: phần trăm confidence từ cùng snapshot nhận diện, dùng cho biểu đồ và gauge.
+- `vbc-confidence-threshold`: điểm ngưỡng 55% để Adafruit vẽ đường ngang trên cùng biểu đồ; chú giải là “Ngưỡng chấp nhận (%)”, không lặp lại số 55. Feed được giữ để đường native tiếp tục hiển thị.
 - `vbc-recognition-display`: tên phép, quyết định chấp nhận/từ chối, confidence và thời gian GMT+7 dạng dễ đọc.
 - `vbc-campaign-display`: trạng thái bốn ải của đúng profile được cấu hình bằng `ADAFRUIT_DASHBOARD_PROFILE` (hash, không phải installation token).
 
-Giữ nguyên các feed JSON gốc để khôi phục tiến trình và đối chiếu request ID. Cập nhật nhận diện gửi chung snapshot gốc và hai feed hiển thị qua group API; chỉ xóa mục trong outbox khi xác nhận đủ các feed đã được ghi. Không thay model/ngưỡng, không gửi ảnh PNG hoặc AIO Key lên feed. Confidence và quyết định chấp nhận không chứng minh một phép đã được tung trong trận.
+Giữ nguyên các feed JSON gốc để khôi phục tiến trình và đối chiếu request ID. Cập nhật nhận diện gửi chung snapshot gốc, confidence, ngưỡng và nội dung hiển thị nhận diện qua group API; chỉ xóa mục trong outbox khi xác nhận đủ các feed đã được ghi. Không thay model/ngưỡng, không gửi ảnh PNG hoặc AIO Key lên feed. Confidence và quyết định chấp nhận không chứng minh một phép đã được tung trong trận.
 
 Chạy `tools/setup_adafruit_dashboard.py` để cập nhật bố cục và ghi profile theo dõi vào cấu hình riêng; sau đó khởi động lại backend bằng `tools/Start-Backend.ps1 -Docker`. Thêm `--seed-history` chỉ khi cần chuyển tối đa tám bản ghi nhận diện thật đã có sang các feed hiển thị, giữ thời gian gốc và bỏ qua điểm đã chuyển. Script không xóa feed/dữ liệu và dừng nếu không đủ chỗ trong giới hạn 10 feed miễn phí.
 
-Dùng khối native `text`/`multiline_text` cho tiêu đề và ghi chú. `rich_text` được API nhận nhưng giao diện web thực tế đã hiện JSON dự phòng; không dùng lại trong bộ cài hiện hành. Bố cục nền sáng đã cập nhật qua API; chưa xác nhận hình ảnh sau sửa vì cửa sổ Chrome đang thu nhỏ. Bằng chứng tóm tắt: [adafruit-dashboard.json](release-evidence/adafruit-dashboard.json).
+Dùng khối native `text`/`multiline_text` cho tiêu đề và ghi chú. `rich_text` được API nhận nhưng giao diện web thực tế đã hiện JSON dự phòng; không dùng lại trong bộ cài hiện hành. Biểu đồ dùng hai chuỗi confidence/ngưỡng trên nền sáng. Cấu hình feed/block được đối chiếu bằng API; khi đổi bố cục cần kiểm tra trực tiếp trên Adafruit, không suy ra trạng thái giao diện chỉ từ HTTP 200. Bằng chứng tóm tắt: [adafruit-dashboard.json](release-evidence/adafruit-dashboard.json).
 
 Thay đổi chỉ ở backend/dashboard và launcher, không cần build lại APK để nhận dữ liệu hiển thị mới.
+
+## Kết nối Android qua USB — 08/12/2026
+
+Chạy `tools/Start-Gesture-Demo.ps1 -Android` khi chuẩn bị điện thoại. Sau khi thiết bị được ghi nhớ, launcher tiếp tục giữ ADB reverse cổng 18801 bằng `tools/android_connection.py`; khi USB được cắm lại và đã cho phép gỡ lỗi, helper thử nối lại. Helper chỉ quản lý đúng thiết bị/cổng của game, không nhận AIO Key và không thay ADB server hay cổng của dự án khác. Kết nối USB không biến API localhost thành dịch vụ HTTPS công khai.

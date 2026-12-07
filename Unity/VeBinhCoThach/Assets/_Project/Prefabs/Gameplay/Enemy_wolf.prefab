@@ -86,34 +86,13 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8774811150055391921, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6810584585109674558}
-    - targetCorrespondingSourceObject: {fileID: 8774811150055391921, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 204833206093718926}
-    - targetCorrespondingSourceObject: {fileID: 5083068993231912802, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 3272967355973617371}
   m_SourcePrefab: {fileID: 100100000, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
 --- !u!1 &5819084075889137098 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8774811150055391921, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
   m_PrefabInstance: {fileID: 2956593788819167099}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6810584585109674558
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5819084075889137098}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 634a44d81d36baf4cad20ca052e05fe0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.BattleActorView
-  _selectedLibrary: {fileID: 11400000, guid: 8bc38a11ff20c30428d481b349980877, type: 2}
-  _selectedOwner: wolf
-  _selectedPlayer: {fileID: 3272967355973617371}
 --- !u!114 &204833206093718926
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -126,27 +105,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3f7caea74de0ff4dbc714b73a7b8b05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Gameplay.EnemyAgent
---- !u!1 &8038184486045919257 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5083068993231912802, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
-  m_PrefabInstance: {fileID: 2956593788819167099}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &3272967355973617371
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8038184486045919257}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9bfd46e00bcc94d48884b18f99c46241, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: VeBinhCoThach.Runtime::VeBinhCoThach.Core.SpriteAnimationPlayer
-  _initial: {fileID: 11400000, guid: 608869d218d8abc4ca268ea516569eb1, type: 2}
-  _renderer: {fileID: 8897252474912945959}
---- !u!212 &8897252474912945959 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 5944344270664622172, guid: 7a215850d1cad5c44b5a5804904a430b, type: 3}
-  m_PrefabInstance: {fileID: 2956593788819167099}
-  m_PrefabAsset: {fileID: 0}
