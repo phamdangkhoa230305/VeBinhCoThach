@@ -21,9 +21,12 @@ Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã
 - [x] AR cổ vật bằng sprite/animation 2D trên một thẻ ảnh rộng 20 cm; UI đã có nút Quét dưới danh sách cổ vật.
 - [x] Build Windows và APK Development; APK đã cài/khởi chạy trên Samsung SM-A146P ngày 06/12.
 - [x] Dọn mã không dùng và bản lưu trữ trùng; xác minh tài nguyên, model và tiến trình không đổi.
+- [x] Cung cấp APK Development hiện hành qua GitHub Releases; đối chiếu checksum asset và thử tải không đăng nhập.
+- [x] Dọn thêm 30 ảnh kiểm thử trùng và ba tệp cache/tạm; giữ nguyên nguồn và hai bản build, sửa bảng tra ảnh lịch sử.
 
 ## Còn cần bằng chứng hoặc cải thiện
 
+- [ ] Hoàn thiện và kiểm thử setup Docker trên máy clone sạch: tự chuẩn bị wheel Linux theo lock hoặc quy trình tải dependency tương đương; `Setup-Workspace.ps1 -Online` hiện chỉ tải wheel Windows.
 - [ ] Quay và ghi log một lượt chơi Android đầy đủ: cảm ứng, nhận diện, cooldown, cloud, background/resume.
 - [ ] Kiểm thử AR tracking thật, mất thẻ, camera permission và khôi phục trên thiết bị hỗ trợ ARCore.
 - [ ] Đo FPS/bộ nhớ/thời gian tải, cân bằng wave và mức âm trên điện thoại.

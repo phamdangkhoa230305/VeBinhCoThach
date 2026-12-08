@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-08",
+  "scope": "APK download publication and a subsequent exact-duplicate evidence/cache cleanup; no gameplay source changes or new build.",
+  "verifiedSourceSnapshot": "dfb4ec3832335e82a9afcdd9e19522dfeefda09c",
+  "githubBeforeDocumentationUpdate": {
+    "branch": "main",
+    "localCommit": "dfb4ec3832335e82a9afcdd9e19522dfeefda09c",
+    "remoteCommit": "dfb4ec3832335e82a9afcdd9e19522dfeefda09c",
+    "filesCompared": 1303,
+    "differentFiles": 0,
+    "branches": ["main"],
+    "privateConfigurationInTree": false
+  },
+  "androidRelease": {
+    "tag": "android-2026-12-08",
+    "url": "https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08",
+    "download": "https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-08/VeBinhCoThach.apk",
+    "asset": "VeBinhCoThach.apk",
+    "bytes": 166751628,
+    "sha256": "d0652e9b82d48285548371a4b8b56e78882741abf1081da92311f31ccac07e37",
+    "githubAssetDigestMatchesLocal": true,
+    "anonymousDownloadStatus": 206,
+    "anonymousDownloadRange": "bytes 0-3/166751628",
+    "apkHeaderVerified": true,
+    "developmentBuild": true,
+    "newBuildDuringPublication": false,
+    "sourceCommitAtBuildPublication": "dfb4ec3832335e82a9afcdd9e19522dfeefda09c"
+  },
+  "additionalCleanup": {
+    "filesRemoved": 33,
+    "bytesRemoved": 56313438,
+    "exactDuplicateEvidenceImagesRemoved": 30,
+    "orphanedBytecodeRemoved": 1,
+    "oldTemporaryFilesRemoved": 2,
+    "archiveLookupTargetsUpdated": 6,
+    "archiveLookupRowsVerified": 474,
+    "newEvidenceLookupRowsVerified": 30,
+    "trackedFilesUnchanged": 1303,
+    "additionalProtectedFilesUnchanged": 388,
+    "approvedSourceImportAndViewerCopiesPreserved": true,
+    "uniqueHistoricalImageContentPreserved": true,
+    "androidAndWindowsBuildsUnchanged": true,
+    "gameplaySourceChanges": false
+  },
+  "followUpChecks": {
+    "backendTestsPassed": 27,
+    "backendTestsFailed": 0,
+    "backendTestsSkipped": 0,
+    "assetValidation": "pass",
+    "maps": 4,
+    "animationClips": 52,
+    "atlases": 147,
+    "frames": 2621,
+    "unityTestsRerun": false,
+    "toolsTestsRerun": false,
+    "physicalDeviceRetested": false
+  },
+  "setupDocumentation": {
+    "pythonRuntime": "Python 3.10 64-bit in local venvs",
+    "dockerRequiredForDirectPythonInference": false,
+    "dockerLinuxWheelsDownloadedByCurrentOnlineSetup": false,
+    "adafruitCredentialsIncludedInGitOrApk": false,
+    "cleanNewMachineSetupRetestedInThisPass": false
+  },
+  "limits": [
+    "A published APK link does not establish production readiness or physical AR tracking.",
+    "Gesture inference still requires a reachable backend; the model is not embedded in the APK.",
+    "The 27 backend tests are a separate follow-up run, not a replacement for or addition to the earlier 47 Python, 78 Edit Mode and 153 Play Mode results.",
+    "Final post-push full-tree verification is recorded in local evidence/GitHubPublish-2026-12-08/after.json under the Unity project."
+  ]
+}

@@ -46,7 +46,13 @@ Các tên tệp/ID nội bộ như `cannon`, alias enum và mốc `26-10` có th
 - Cài/khởi chạy APK trên Samsung SM-A146P và bản Windows đã có bằng chứng. Chưa coi đó là kiểm thử Android/AR/cloud toàn luồng hoặc đo hiệu năng hoàn chỉnh.
 - Model đạt 98,0667% accuracy trên 4.500 ảnh Quick Draw ba lớp; không phải kết quả mọi nét lạ. Chưa thêm lớp invalid theo quyết định người dùng.
 - Ảnh xác nhận cuối của dashboard sau sửa, AR tracking thật, hiệu năng Android và cảnh báo shader Windows vẫn cần theo dõi trong [BACKLOG](BACKLOG.md).
-- Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential chỉ nằm trên máy theo [quy tắc thư mục](FOLDER-SCOPE.md).
+- Cây mã nguồn Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential được bỏ qua theo [quy tắc thư mục](FOLDER-SCOPE.md). Riêng APK Development hiện có [link tải GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-08/VeBinhCoThach.apk), khoảng 167 MB, không cần đăng nhập; Windows vẫn cần nhận nguyên bộ build hoặc tự build.
 - APK và Windows đã build lại ngày 08/12, đều 0 lỗi build. APK đã xác minh chữ ký/checksum/ARM64/IL2CPP/10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Fingerprint APK vẫn khớp sau dọn cache AR. Chưa cài lại APK hoặc kiểm thử AR thật trong lượt này.
 
 Các báo cáo có ngày trước được giữ trong lịch sử Git và `release-evidence`; không dùng chúng để suy ra bản cài hiện tại. Mã nguồn, model, tài nguyên và ảnh giao diện hiện hành phải được đối chiếu cùng commit trên nhánh `main`.
+
+## Bổ sung sau phát hành APK và dọn tệp trùng
+
+APK trong release `android-2026-12-08` có checksum giống bản build đã kiểm tra; không có build mới khi tạo link tải. Lượt dọn bổ sung gỡ 33 tệp / 56.313.438 byte, chỉ gồm ảnh kiểm thử trùng, bytecode mồ côi và tệp tạm. 1.303 tệp Git cùng 388 tệp bảo vệ bổ sung không đổi; 27 kiểm thử backend và kiểm tra tài nguyên đạt. Không chạy lại Unity trong lượt này. Xem [publication-2026-12-08.json](release-evidence/publication-2026-12-08.json).
+
+Hướng dẫn máy mới trong README phân biệt Python trực tiếp và Docker, kiểm tra Python 3.10 64-bit, kết nối điện thoại qua ADB reverse và nhập khóa Adafruit tại máy. `Setup-Workspace.ps1 -Online` hiện chưa tải wheel Linux cho Docker; việc hoàn thiện setup Docker từ clone sạch chưa được triển khai chỉ từ prompt trao đổi trong chat.

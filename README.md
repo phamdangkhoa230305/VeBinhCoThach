@@ -4,13 +4,17 @@ Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP
 
 ## Cập nhật ngày 08/12/2026
 
+[Tải APK Android hiện hành — khoảng 167 MB](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-08/VeBinhCoThach.apk) · [Trang phát hành và hướng dẫn cài](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08). Link tải công khai không cần đăng nhập GitHub. Đây là APK Development để kiểm thử; vẽ phép cần kết nối tới backend đang chạy, AR cần thiết bị hỗ trợ ARCore. Xem [bằng chứng phát hành và đợt dọn bổ sung](docs/release-evidence/publication-2026-12-08.json).
+
 [Bản đã chốt hiện hành](docs/CURRENT-STATE.md) mô tả đúng giao diện và gameplay đang dùng. Cài đặt trong trận đã có **Chơi lại** và **Thoát trận**, đều có hộp thoại Hủy/Xác nhận; các mũi tên trở về được căn giữa. Animation di chuyển của quái, AR cổ vật, đường ngưỡng 55% trên Adafruit và kết nối vẽ phép qua USB đã được cập nhật.
 
 Kiểm tra sau dọn đạt **47 bài Python có model thật và 78 Unity Edit Mode**. Lượt đầy đủ **153 Play Mode** ngày 08/12 đã đạt trước bước dọn archive/cache; mã runtime tự thiết kế được đối chiếu không đổi. Nguồn đã chốt vẫn đủ 4 map, 52 clip/147 atlas/2.621 khung. Xem [kết quả và phạm vi xác minh](docs/release-evidence/current-2026-12-08.json).
 
-APK và Windows đã được build lại ngày 08/12, đều không có lỗi build. APK đã kiểm tra chữ ký, ARM64/IL2CPP, checksum nguồn và 10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Các bản build cũ đã được thay. Bản cài, dữ liệu NPY và cấu hình riêng vẫn lưu trên máy theo `.gitignore`, không nằm trong repository.
+APK và Windows đã được build lại ngày 08/12, đều không có lỗi build. APK đã kiểm tra chữ ký, ARM64/IL2CPP, checksum nguồn và 10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Các bản build cũ đã được thay. APK được tải riêng qua GitHub Releases; APK/EXE không đưa vào cây mã nguồn Git. Dữ liệu NPY và cấu hình riêng vẫn chỉ lưu trên máy theo `.gitignore`.
 
 Đợt dọn hiện tại gỡ **422 tệp lưu trữ trùng byte (~41,3 MiB)** cùng tệp kiểm thử tạm đã kết thúc; giữ nguyên nguồn game, model, notebook đã chạy, dữ liệu train và bản lưu lịch sử độc nhất. Các bản ảnh nguồn/import/viewer giữ riêng vì phục vụ những bước khác nhau.
+
+Đợt dọn bổ sung cùng ngày gỡ thêm **33 tệp / 56.313.438 byte**: 30 ảnh kiểm thử trùng, một bytecode của mã train đã chuyển chỗ và hai tệp tạm cũ. Đã sửa sáu mục trong bảng tra ảnh lịch sử; giữ nguyên 1.303 tệp trong Git và 388 tệp được bảo vệ bổ sung, gồm dữ liệu train/model/build. Kiểm tra riêng sau lượt này đạt **27/27 bài backend** và kiểm tra tài nguyên; không chạy lại Unity hoặc build vì nguồn game không đổi. Không cộng lượt này vào các kết quả kiểm thử trước.
 
 Dữ liệu train gốc lưu cục bộ tại `dl/data`: ba tệp NPY, 366.118 ảnh. Git giữ [hướng dẫn tải dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo.
 
@@ -41,6 +45,8 @@ Dữ liệu train gốc lưu cục bộ tại `dl/data`: ba tệp NPY, 366.118 �
 
 Bấm đúp `Choi-Game.lnk` ở gốc workspace để mở game và dịch vụ vẽ phép. File game nằm tại `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Xem [hướng dẫn Windows](docs/CHOI-TREN-WINDOWS.md).
 
+Shortcut và bộ Windows là tệp cục bộ, không có trong bản Download ZIP/clone GitHub. Máy mới cần mở project bằng Unity hoặc nhận nguyên thư mục build Windows; không chỉ chép riêng EXE.
+
 ## Mở project Unity
 
 1. Clone repository rồi mở Unity Hub → Add project from disk → chọn **Unity/VeBinhCoThach**.
@@ -53,7 +59,7 @@ Các asset, scene, prefab và file .meta cần để chạy game đều được
 
 ## Chạy nhận diện nét vẽ
 
-Inference hiện chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; model tiếp tục chạy trong backend Docker. Adafruit IO không chạy model hoặc thay thế máy chủ API.
+Inference chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. Có hai cách chạy cùng API/model: Python trực tiếp trong `.venv-ml`, hoặc Python/TensorFlow bên trong Docker. Chỉ dùng một cách trên cổng 18801. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; Adafruit không chạy model hoặc thay thế máy chủ API.
 
 Trên workspace gốc D:/CNM đã setup:
 
@@ -63,19 +69,33 @@ powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Gesture-Demo.ps1
 
 Trong Unity: vào trận → chờ quái tự xuất hiện → Kích hoạt → vẽ rồi nhấc tay. Game tự nhận diện sau khoảng 0,65 giây ngừng vẽ; nhận đúng và đủ điều kiện sẽ tự dùng phép, đóng bảng. Confidence thấp/lỗi dịch vụ hiện thông báo, giữ bảng vẽ và không tiêu hao cooldown. Nét mới tự thay lượt bị từ chối để vẽ lại. Vẽ tiếp, xóa nét, đóng bảng, rời ứng dụng hoặc kết thúc trận sẽ hủy yêu cầu cũ. Không còn nút Nhận diện trong bảng vẽ.
 
-Trên máy clone mới, dùng Python 3.10 với venv trong thư mục repository, cài dependency theo lock phù hợp Windows/Linux. Ví dụ Windows:
+Trên máy Windows mới, giải nén/clone sao cho `D:/CNM` chứa ngay `tools`, `backend`, `dl` và `Unity`. Cần Git cho các Unity package lấy từ Git, Unity 6000.6.5f1 và Python **3.10 64-bit** kèm Python Launcher. Mở một phiên PowerShell với quyền chạy script chỉ trong phiên hiện tại:
 
 ```powershell
-python -m venv .venv-ml
-.\.venv-ml\Scripts\python.exe -m pip install -r backend/requirements-full-windows.lock.txt
-.\.venv-ml\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 18801
+powershell -NoProfile -ExecutionPolicy Bypass
 ```
+
+Sau đó chạy lần lượt trong phiên vừa mở:
+
+```powershell
+cd D:/CNM
+. .\tools\Project-Environment.ps1
+py -3.10 -m venv .venv
+py -3.10 -m venv .venv-ml
+.\tools\Setup-Python.ps1 -IncludeML
+.\tools\Start-Gesture-Demo.ps1
+Invoke-RestMethod http://127.0.0.1:18801/health
+```
+
+Chỉ tiếp tục khi cài thư viện thành công và `modelReady` là `true`. Model đã nằm trong Git; không cần train lại hoặc tải NPY để chơi. Nếu `.venv`/`.venv-ml` đã tồn tại, tạo venv lần nữa không chuyển chắc chắn sang Python 3.10: kiểm tra bằng `.\.venv\Scripts\python.exe -c "import sys, struct; print(sys.version); print(struct.calcsize('P') * 8)"` và kiểm tra tương tự `.venv-ml` trước khi sửa môi trường. Lỗi NumPy `metadata-generation-failed` cần xem phiên bản/kiến trúc Python và log, không tự đổi dependency lock hoặc cài compiler chỉ để bỏ qua lỗi.
+
+Khi cần vẽ phép trên Android qua USB, bật và cho phép USB debugging, sau đó chạy `.\tools\Start-Gesture-Demo.ps1 -Android`. Script tạo `adb reverse tcp:18801 tcp:18801`; cắm dây đơn thuần chưa tạo đường truyền tới API. Khi đã có backend Docker đang chạy đúng model, script dùng lại dịch vụ đó và chỉ thiết lập kết nối cần thiết. Các bước trên là hướng dẫn đối chiếu theo script; chưa được kiểm thử lại trên một máy mới hoàn toàn trong lượt cập nhật tài liệu này.
 
 Trong workspace gốc, các script tools/Project-Environment.ps1 quản lý cache bằng biến môi trường ở mức process; không thay PATH hay Git/Python global. Các bản Python/Unity/Docker/Android SDK bên ngoài vẫn là prerequisite, không được đóng gói trong Git.
 
 API health: http://127.0.0.1:18801/health; docs: http://127.0.0.1:18801/docs. Khi thiếu/sai model, /ready và /predict trả 503. Backend hiện hành có sẵn model tương thích nhỏ hơn 1 MB tại backend/models.
 
-Dockerfile/Compose dùng wheelhouse offline tại dependencies/python/linux-cp310. Thư mục dependency/cache không đưa lên Git; cần khôi phục theo tools/Setup-Workspace.ps1 -Online trước khi dùng cấu hình Docker này. Không suy ra container/cloud đã chạy chỉ từ Dockerfile.
+Dockerfile/Compose dùng wheelhouse offline tại `dependencies/python/linux-cp310`, theo `backend/requirements-full-linux.lock.txt`. Thư mục dependency/cache không đưa lên Git. `tools/Setup-Workspace.ps1 -Online` và `tools/Fetch-Dependencies.ps1` hiện tải wheel **Windows**, chưa tự khôi phục wheel Linux; clone GitHub đơn thuần chưa đủ để build Docker offline. Cần chuẩn bị wheel Linux hoặc nhận bộ dependency offline đã kiểm tra trước khi gọi `tools/Start-Backend.ps1 -Docker`. Xem [phạm vi bộ gói offline](docs/DEPENDENCIES.md). Không suy ra container/cloud đã chạy chỉ từ Dockerfile.
 
 ## Model và dữ liệu
 
@@ -95,7 +115,7 @@ Tái tạo model runtime sau khi đổi môi trường:
 
 ## Đồng bộ Adafruit IO
 
-Luồng hiện hành: Unity → API trong Docker → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, dành tối thiểu 5 giây cho mỗi điểm dữ liệu, kể cả các điểm gửi chung thành nhóm, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
+Luồng đồng bộ: Unity → backend Python (chạy trực tiếp hoặc trong Docker) → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, dành tối thiểu 5 giây cho mỗi điểm dữ liệu, kể cả các điểm gửi chung thành nhóm, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
 
 Trên workspace D:/CNM, nhập khóa tại chỗ bằng PowerShell, không đưa khóa vào Unity hoặc Git:
 
@@ -104,6 +124,8 @@ powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Setup-Adafruit.ps1
 powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -Docker
 D:/CNM/.venv/Scripts/python.exe D:/CNM/tools/check_adafruit.py
 ```
+
+Nếu dùng Python trực tiếp, thay lệnh khởi động bằng `powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -WithModel`; lệnh này nạp `.env.adafruit` rồi chạy API trong cửa sổ hiện tại. Dừng đúng dịch vụ cũ trước khi đổi cách chạy hoặc nạp lại cấu hình, tránh trùng cổng. `Start-Gesture-Demo.ps1` tự mở backend nhận diện khi cần nhưng không tự đọc `.env.adafruit` cho tiến trình mới; không suy ra Adafruit đã kết nối chỉ vì vẽ phép hoạt động. Kiểm tra riêng `/cloud/status` và dữ liệu thật trên dashboard. Máy mới cần nhập khóa cục bộ; GitHub không cung cấp khóa hoặc token cài đặt của máy cũ.
 
 `D:/CNM/.env.adafruit` chứa cấu hình riêng và được Git bỏ qua; `.env.adafruit.example` chỉ có mẫu trống. `/cloud/status` phân biệt chưa cấu hình, lỗi kết nối, lần đồng bộ thành công và số mục còn chờ. Một feed riêng cho mỗi mã cài đặt (`vbc-progress-…`), một feed chung `vbc-recognition`; tất cả private. Chỉ gửi tiến trình, nhãn/confidence/modelVersion và request ID; không gửi ảnh nét vẽ, AIO Key hoặc token cài đặt lên feeds.
 
@@ -120,7 +142,7 @@ Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/An
 - Khi Editor mở: gọi `VeBinhCoThach.Editor.SelectedRuntimeUpdate.BuildCurrentAndroid` qua Unity MCP.
 - Khi Editor đóng: chạy `tools/Unity.ps1 -Task BuildAndroid`. Lệnh này gọi cùng phương thức build, không tái tạo scene/prefab.
 - Báo cáo build chuẩn: `evidence/Setup/android-build-result.json`. Sau build chạy `.venv/Scripts/python.exe tools/record_build_evidence.py`; công cụ xác minh checksum APK, checksum nguồn hiện tại, ARM64/IL2CPP và đủ 10 scene. Nguồn thay đổi sau build thì phải build lại. Fingerprint dùng thứ tự tên tệp thống nhất giữa C#/Python, chỉ chuẩn hóa dữ liệu ARCore/preload tự sinh trong bộ nhớ; nội dung marker và preload thủ công vẫn được bảo vệ.
-- Đây là APK Development để kiểm thử USB. Chưa coi là bản phát hành hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật.
+- APK Development hiện được phân phối qua [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08) để cài thử. Có link tải không đồng nghĩa đã có bản production hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật. SHA-256: `d0652e9b82d48285548371a4b8b56e78882741abf1081da92311f31ccac07e37`.
 - `tools/Unity.ps1 -Task Verify` kiểm tra danh sách scene mà không chạy các bước cấu hình/gán lại sprite của foundation. `Generate` và các menu setup cũ là thao tác tái tạo, không dùng để kiểm tra thông thường.
 
 ## Kiểm thử và phạm vi xác minh

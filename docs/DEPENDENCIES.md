@@ -2,6 +2,8 @@
 
 Có wheelhouse Windows CPython 3.10 x64, wheelhouse Linux CPython 3.10 x64, 70 mục dependency Unity theo inventory và archive Docker API CPU + Python base. Danh mục dung lượng và SHA-256: `dependency-download-inventory.json`.
 
+Các bộ gói này là dữ liệu cục bộ của workspace gốc, không được tải xuống cùng repository GitHub. Một máy clone mới không mặc nhiên có wheelhouse hoặc archive Docker. Cần nhận bộ offline tương ứng hoặc chuẩn bị dependency trước khi chạy các lệnh khôi phục dưới đây.
+
 ## Khôi phục Python
 
 ```powershell
@@ -12,6 +14,8 @@ cd D:/CNM
 `.venv` phục vụ API/tests. `.venv-ml` có TensorFlow 2.19.0, Keras và API đầy đủ. Các bản package được khóa trong `backend/requirements*.txt` và `dl/requirements.lock.txt`.
 
 Nếu thiếu gói, dùng `./tools/Fetch-Dependencies.ps1 -PythonOnly` để tải vào wheelhouse Windows. Không cài thư viện global. Linux wheelhouse được Docker build đọc bằng `--no-index`.
+
+`Setup-Workspace.ps1 -Online` gọi cùng bước tải wheel Windows; hiện chưa có bước tự tải wheel Linux cho Docker. Không dùng thành công của bước Windows để kết luận Docker đã đủ dependency. Hướng dẫn chạy Python trực tiếp trên máy mới nằm trong [README](../README.md#chạy-nhận-diện-nét-vẽ).
 
 ## Khôi phục Docker
 

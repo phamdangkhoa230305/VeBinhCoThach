@@ -21,6 +21,8 @@ Không chạy batch Unity khi Editor của cùng project đang mở; dùng MCP v
 
 Ngày 08/12 sau dọn archive/cache: **47/47 Python có model thật và 78/78 Edit Mode** đạt. Lượt đầy đủ **153/153 Play Mode** cùng ngày đã đạt trước bước dọn; mã runtime không đổi qua bước dọn. APK/Windows đã build lại, đều 0 lỗi build; APK khớp fingerprint nguồn sau dọn. [Báo cáo hiện hành](release-evidence/current-2026-12-08.json) ghi rõ lượt kiểm tra và giới hạn thiết bị.
 
+Lượt dọn bổ sung sau đó chỉ xóa 33 tệp ảnh kiểm thử trùng/cache/tạm. **27/27 bài trong `backend/tests`** đạt, không bỏ qua bài nào; kiểm tra tài nguyên đạt bốn map, 52 clip/147 atlas/2.621 khung. Đối chiếu SHA-256 giữ nguyên 1.303 tệp Git và 388 tệp bảo vệ bổ sung. Không chạy `tools/tests`, Unity hoặc build lại ở lượt này; không cộng số test vào lượt 47 bài trước. Cảnh báo gồm `cache_dir` do lượt này chủ động tắt pytest cache và cảnh báo deprecation Starlette/httpx hiện có. Xem [báo cáo bổ sung](release-evidence/publication-2026-12-08.json).
+
 
 Ngày 07/12 sau dọn mã: 35 bài Python và 78 Unity Edit Mode đạt; kiểm tra nguồn animation/map đạt. Đợt dọn ảnh lưu trữ sau đó đối chiếu 2.110 tệp quan trọng không đổi. Xem [workspace-cleanup.json](release-evidence/workspace-cleanup.json).
 

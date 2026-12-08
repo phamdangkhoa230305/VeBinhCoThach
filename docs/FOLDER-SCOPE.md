@@ -36,3 +36,7 @@ Chỉ các phần đang dùng để chơi/phát triển ở ngoài `archive/`. N
 `.cache/tmp` chứa tệp tạm do công cụ sinh ra; các lượt pytest và warmup Unity đã kết thúc có thể dọn sau khi xác nhận tiến trình đã dừng. Không áp dụng việc dọn này cho `.cache/game`, `backend/data`, model hoặc dữ liệu train.
 
 Dọn ngày 08/12 loại bỏ bản lưu trữ trùng SHA-256 và thư mục pytest đã ngừng sử dụng, gỡ cache AR sinh từ build khỏi cấu hình nguồn; không gỡ những script được gọi từ menu Unity. `tmp/` là vùng scratch riêng, được Git bỏ qua và không nằm trong nguồn game. Báo cáo/tệp lịch sử độc nhất trong archive vẫn được giữ.
+
+Lượt dọn bổ sung cùng ngày loại bỏ 30 ảnh kiểm thử trùng byte, một bytecode của mã train đã chuyển vị trí và hai tệp tạm cũ: tổng 33 tệp / 56.313.438 byte. Bảng tra `evidence/duplicate-locations.json` ghi vị trí ảnh giữ lại; sáu đích trong `archive/duplicate-locations.json` đã được sửa, kể cả một liên kết ảnh tài liệu cũ chuyển sang bản giống hệt trong preview hiện hành. Mã/tài nguyên/model/notebook/data/build không đổi. Không xóa ảnh nguồn, ảnh import và ảnh viewer chỉ vì chúng có cùng checksum.
+
+APK vẫn được Git bỏ qua trong workspace, nhưng bản Development hiện được cung cấp riêng trên [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08). Các bộ cache/dependency, cấu hình riêng và dữ liệu train không nằm trong release này.
