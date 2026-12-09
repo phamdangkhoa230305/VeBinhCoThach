@@ -1,0 +1,17 @@
+# Hosted HTTPS platforms terminate TLS and set PORT. No local wheelhouse required.
+FROM python:3.10-slim
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 \
+    TF_CPP_MIN_LOG_LEVEL=2 TF_ENABLE_ONEDNN_OPTS=0 \
+    OMP_NUM_THREADS=1 TF_NUM_INTRAOP_THREADS=1 TF_NUM_INTEROP_THREADS=1 \
+    DATA_PATH=/tmp/vbc/progress.sqlite3 MODEL_DIR=/service/models
+WORKDIR /service
+COPY requirements-full-linux.lock.txt ./requirements-full-linux.lock.txt
+RUN pip install --no-cache-dir -r requirements-full-linux.lock.txt
+RUN groupadd -g 10001 game && useradd -u 10001 -g game -m game
+COPY --chown=game:game app ./app
+COPY --chown=game:game models/gesture.keras models/metadata.json ./models/
+USER game
+EXPOSE 8000
+HEALTHCHECK --interval=30s --timeout=5s --start-period=120s \
+    CMD python -c "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.getenv('PORT','8000')+'/ready',timeout=3)"
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port \"${PORT:-8000}\" --workers 1 --limit-concurrency 8 --timeout-keep-alive 5"]

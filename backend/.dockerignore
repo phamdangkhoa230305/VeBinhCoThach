@@ -2,6 +2,8 @@ __pycache__/
 .pytest_cache/
 tests/
 data/
-models/
+models/*
+!models/gesture.keras
+!models/metadata.json
 *.sqlite3*
 .env*

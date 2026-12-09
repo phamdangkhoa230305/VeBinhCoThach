@@ -1,0 +1,22 @@
+# Deploy only the free service. Secret values are entered privately on Render.
+services:
+  - type: web
+    name: ve-binh-co-thach-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile.hosted
+    dockerContext: ./backend
+    healthCheckPath: /ready
+    autoDeployTrigger: off
+    envVars:
+      - key: DATA_PATH
+        value: /tmp/vbc/progress.sqlite3
+      - key: MODEL_DIR
+        value: /service/models
+      - key: ADAFRUIT_IO_USERNAME
+        sync: false
+      - key: ADAFRUIT_IO_KEY
+        sync: false
+      - key: ADAFRUIT_DASHBOARD_PROFILE
+        sync: false
