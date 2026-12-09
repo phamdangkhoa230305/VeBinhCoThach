@@ -12,9 +12,7 @@ import time
 from datetime import datetime, timezone
 
 import httpx
-from .dashboard import recognition_values, campaign_text, CAMPAIGN_TEXT_FEED, DEFAULT_CONFIDENCE_THRESHOLD
-
-LEVELS = ['forest', 'ice', 'swamp', 'fortress']
+from .dashboard import recognition_values, DEFAULT_CONFIDENCE_THRESHOLD
 
 
 class CloudError(Exception):
@@ -22,10 +20,9 @@ class CloudError(Exception):
 
 
 class AdafruitCloud:
-    def __init__(self, username='', key='', transport=None, dashboard_profile=''):
+    def __init__(self, username='', key='', transport=None):
         self.configured = bool(re.fullmatch(r'[a-zA-Z0-9_-]+', username) and key)
         self.username = username
-        self.dashboard_profile = dashboard_profile if re.fullmatch(r'[a-f0-9]{64}', dashboard_profile) else ''
         self.client = httpx.Client(
             base_url='https://io.adafruit.com/api/v2/', timeout=5,
             headers={'X-AIO-Key': key}, follow_redirects=False, transport=transport,
@@ -41,21 +38,14 @@ class AdafruitCloud:
 
     @classmethod
     def from_env(cls):
-        return cls(os.getenv('ADAFRUIT_IO_USERNAME', '').strip(), os.getenv('ADAFRUIT_IO_KEY', '').strip(),
-                   dashboard_profile=os.getenv('ADAFRUIT_DASHBOARD_PROFILE', '').strip())
-
-    @staticmethod
-    def progress_feed(identity):
-        # Full identity is checked in the value too; a prefix collision cannot restore another profile.
-        return 'vbc-progress-' + identity[:16]
+        return cls(os.getenv('ADAFRUIT_IO_USERNAME', '').strip(), os.getenv('ADAFRUIT_IO_KEY', '').strip())
 
     def start(self, connect, background=True):
         self._connect = connect
         with connect() as db:
             db.execute('CREATE TABLE IF NOT EXISTS cloud_outbox (feed TEXT PRIMARY KEY, value TEXT NOT NULL, queued_at REAL NOT NULL)')
-            if self.configured:
-                for row in db.execute('SELECT * FROM progress').fetchall():
-                    self.queue_progress(db, row['profile'], row['revision'], json.loads(row['levels']))
+            # Retire queued campaign snapshots left by older versions without touching device saves.
+            db.execute("DELETE FROM cloud_outbox WHERE feed != 'vbc-recognition'")
         if self.configured and background:
             self._thread = threading.Thread(target=self._run, name='adafruit-outbox', daemon=True)
             self._thread.start()
@@ -83,10 +73,6 @@ class AdafruitCloud:
         db.execute('INSERT INTO cloud_outbox VALUES (?,?,?) ON CONFLICT(feed) DO UPDATE SET value=excluded.value',
                    (feed, encoded, time.time()))
 
-    def queue_progress(self, db, identity, revision, levels):
-        self.queue(db, self.progress_feed(identity),
-                   {'schema': 1, 'profile': identity, 'revision': revision, 'completedLevels': levels})
-
     def queue_recognition(self, result):
         if not self.configured:
             return
@@ -107,7 +93,7 @@ class AdafruitCloud:
         return {'provider': 'adafruit-io', 'configured': self.configured,
                 'connected': bool(self._last_success and not self._last_error),
                 'lastSuccess': self._last_success, 'lastError': self._last_error,
-                'pending': pending}
+                'pending': pending, 'progressSyncEnabled': False}
 
     def _request(self, method, path, **kwargs):
         try:
@@ -156,33 +142,6 @@ class AdafruitCloud:
         self._last_success = datetime.now(timezone.utc).isoformat()
         self._last_error = None
 
-    @staticmethod
-    def validate_progress(value, identity):
-        if (not isinstance(value, dict) or value.get('schema') != 1 or value.get('profile') != identity
-                or type(value.get('revision')) is not int or value['revision'] < 0
-                or not isinstance(value.get('completedLevels'), list)
-                or value['completedLevels'] != LEVELS[:len(value['completedLevels'])]):
-            raise CloudError('invalid-cloud-progress')
-        return value
-
-    def read_progress(self, identity):
-        if not self.configured or time.monotonic() < self._next_attempt:
-            return None
-        with self._lock:
-            feed = self.progress_feed(identity)
-            if not self._ensure_feed(feed, create=False):
-                self._success()
-                return None
-            value = self._last(feed)
-            if value is not None:
-                try:
-                    value = self.validate_progress(value, identity)
-                except CloudError:
-                    self._last_error = 'invalid-cloud-progress'
-                    raise
-            self._success()
-            return value
-
     def publish_points(self, points, created_at=None):
         """Publish one logical snapshot together; never acknowledge skipped group feeds."""
         for feed in points:
@@ -218,20 +177,8 @@ class AdafruitCloud:
             try:
                 self._ensure_feed(row['feed'], create=True)
                 value = json.loads(row['value'])
-                if row['feed'].startswith('vbc-progress-'):
-                    remote = self._last(row['feed'])
-                    if remote is not None:
-                        self.validate_progress(remote, value['profile'])
-                        # An offline client must never overwrite a more advanced save.
-                        if len(remote['completedLevels']) > len(value['completedLevels']):
-                            value = remote
                 points = {row['feed']: json.dumps(value, separators=(',', ':'))}
-                if self.dashboard_profile:
-                    if row['feed'] == 'vbc-recognition':
-                        points.update(recognition_values(value))
-                    elif (row['feed'].startswith('vbc-progress-')
-                          and value.get('profile') == self.dashboard_profile):
-                        points[CAMPAIGN_TEXT_FEED] = campaign_text(value)
+                points.update(recognition_values(value))
                 self.publish_points(points)
                 with self._connect() as db:
                     # A concurrent save may have replaced the queued value during the request.

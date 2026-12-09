@@ -5,7 +5,6 @@ using VeBinhCoThach.Core;
 using VeBinhCoThach.Data;
 using VeBinhCoThach.AR;
 using VeBinhCoThach.Audio;
-using VeBinhCoThach.Integration;
 
 namespace VeBinhCoThach.Gameplay
 {
@@ -82,11 +81,9 @@ namespace VeBinhCoThach.Gameplay
 
         private void OnEnable()
         {
-            CloudCampaignSync.ProgressRestored += RefreshCloudProgress;
-            RefreshCloudProgress();
+            RefreshLocalProgress();
         }
-        private void OnDisable() => CloudCampaignSync.ProgressRestored -= RefreshCloudProgress;
-        private void RefreshCloudProgress()
+        private void RefreshLocalProgress()
         {
             if (_store == null) return;
             _progress = _store.Load();

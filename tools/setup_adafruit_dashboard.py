@@ -4,9 +4,7 @@ No feeds or data are deleted. Old stream blocks are updated in place. Historical
 confidence is derived from stored recognition snapshots, never sample/mock values.
 """
 import argparse
-import hashlib
 import json
-import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,8 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'backend'))
 from app.adafruit import AdafruitCloud, CloudError
-from app.dashboard import (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED,
-                           DISPLAY_FEEDS, recognition_values, campaign_text)
+from app.dashboard import (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED,
+                           DISPLAY_FEEDS, recognition_values)
 
 KEY = 've-binh-co-thach'
 CONFIDENCE_CHART_NAME = 'Độ tin cậy nhận diện · Ngưỡng chấp nhận ≥ 55%'
@@ -40,13 +38,11 @@ def block_specs():
         block('Độ tin cậy mới nhất', 'gauge', 8, 1, 4, 4, CONFIDENCE_FEED,
               minValue='0', maxValue='100', minWarning='55', maxWarning='101', ringWidth='12',
               label='Độ tin cậy (%)', decimalPlaces='2', showIcon=False, fillColor='#75cbb9'),
-        block('Tiến trình chiến dịch', 'multiline_text', 0, 5, 8, 3, CAMPAIGN_TEXT_FEED,
+        block('Kết quả mới nhất', 'multiline_text', 0, 5, 4, 3, RECOGNITION_TEXT_FEED,
               fontSize='20', showTimestamp=True, preformatted=False, static=False),
-        block('Kết quả mới nhất', 'multiline_text', 8, 5, 4, 3, RECOGNITION_TEXT_FEED,
-              fontSize='20', showTimestamp=True, preformatted=False, static=False),
-        block('Nhận diện gần đây', 'stream', 0, 8, 12, 3, RECOGNITION_TEXT_FEED,
+        block('Nhận diện gần đây', 'stream', 4, 5, 8, 3, RECOGNITION_TEXT_FEED,
               fontSize='16', showTimestamp=True, errors='no', showLocation='no'),
-        block('Ghi chú dữ liệu', 'multiline_text', 0, 11, 12, 1, showName=False,
+        block('Ghi chú dữ liệu', 'multiline_text', 0, 8, 12, 1, showName=False,
               static=True, preformatted=False, fontSize='14',
               value='Ngưỡng chấp nhận: 55% · Confidence là độ tin cậy từng dự đoán, không phải accuracy của model.',
               text='Ngưỡng chấp nhận: 55% · Confidence là độ tin cậy từng dự đoán, không phải accuracy của model.'),
@@ -76,42 +72,11 @@ def feed_list(cloud):
     return result.get('feeds', []) if isinstance(result, dict) else result
 
 
-def choose_profile(cloud, blocks):
-    # Keep monitoring the same campaign as the existing dashboard, even when the
-    # currently open Editor/device has a different installation identity.
-    candidates = []
-    for b in blocks:
-        for connection in b.get('block_feeds', []):
-            key = connection.get('feed', {}).get('key', '')
-            if key.startswith('vbc-progress-'):
-                candidates.append(key)
-    for key in candidates:
-        snapshot = cloud._last(key)
-        identity = snapshot.get('profile', '') if isinstance(snapshot, dict) else ''
-        if re.fullmatch(r'[a-f0-9]{64}', identity):
-            cloud.validate_progress(snapshot, identity)
-            return identity
-    if cloud.dashboard_profile:
-        return cloud.dashboard_profile
-    token_path = ROOT / '.cache/game/cloud-installation.token'
-    if not token_path.exists():
-        raise CloudError('start-game-sync-before-dashboard')
-    return hashlib.sha256(token_path.read_text().strip().encode()).hexdigest()
-
-
-def persist_profile(identity):
-    path = ROOT / '.env.adafruit'
-    lines = path.read_text(encoding='utf-8-sig').splitlines()
-    lines = [line for line in lines if not line.startswith('ADAFRUIT_DASHBOARD_PROFILE=')]
-    lines.append('ADAFRUIT_DASHBOARD_PROFILE=' + identity)
-    path.write_text('\n'.join(lines) + '\n', encoding='utf-8')
-
-
 def stamp(value):
     return datetime.fromisoformat(value.replace('Z', '+00:00')).astimezone(timezone.utc).replace(microsecond=0).isoformat()
 
 
-def seed_history(cloud, identity, limit=8):
+def seed_history(cloud, limit=8):
     # Only project feed values are transformed; existing original records stay untouched.
     records = cloud._request('GET', f'{cloud.username}/feeds/vbc-recognition/data', params={'limit': limit}).json()
     existing = cloud._request('GET', f'{cloud.username}/feeds/{CONFIDENCE_FEED}/data', params={'limit': 100}).json()
@@ -126,12 +91,6 @@ def seed_history(cloud, identity, limit=8):
             cloud.publish_points(display, created_at=when)
             seeded += 1
             seen.add(signature)
-    snapshot = cloud.read_progress(identity)
-    if snapshot:
-        current = cloud._request('GET', f'{cloud.username}/feeds/{CAMPAIGN_TEXT_FEED}/data/last')
-        text = campaign_text(snapshot)
-        if current.status_code == 404 or current.json().get('value') != text:
-            cloud.publish_points({CAMPAIGN_TEXT_FEED: text})
     return seeded
 
 
@@ -146,14 +105,11 @@ def install(cloud, seed=False):
     if dashboard.get('visibility') != 'private' or dashboard.get('key') != KEY:
         raise CloudError('dashboard-must-be-private')
     original_blocks = cloud._request('GET', prefix + '/blocks').json()
-    identity = choose_profile(cloud, original_blocks)
-    cloud.dashboard_profile = identity
     feeds = feed_list(cloud)
     missing = set(DISPLAY_FEEDS) - {f['key'] for f in feeds}
     if len(feeds) + len(missing) > 10:
         raise CloudError('not-enough-free-feed-slots-no-feeds-deleted')
-    names = {CONFIDENCE_FEED: 'Độ tin cậy (%)', THRESHOLD_FEED: 'Ngưỡng chấp nhận (%)', RECOGNITION_TEXT_FEED: 'Kết quả nhận diện',
-             CAMPAIGN_TEXT_FEED: 'Tiến trình 4 ải'}
+    names = {CONFIDENCE_FEED: 'Độ tin cậy (%)', THRESHOLD_FEED: 'Ngưỡng chấp nhận (%)', RECOGNITION_TEXT_FEED: 'Kết quả nhận diện'}
     for feed in DISPLAY_FEEDS:
         cloud._ensure_feed(feed, create=True)
         cloud._request('PUT', f'{cloud.username}/feeds/{feed}', json={'feed': {
@@ -178,14 +134,17 @@ def install(cloud, seed=False):
             raise CloudError('block-update-failed')
         installed = result.json()
         blocks.append({**spec, 'id': installed['id']})
+    retired = [b for b in original_blocks if b.get('name') == 'Tiến trình chiến dịch' and any(f.get('feed', {}).get('key') == 'vbc-campaign-display' for f in b.get('block_feeds', []))]
+    for b in retired:
+        cloud._request('DELETE', prefix + '/blocks/' + str(b['id']))
+    retired_ids = {b['id'] for b in retired}
     known = {b['id'] for b in blocks}
     # Preserve unrelated blocks rather than silently removing them from the layout.
-    extras = [b for b in original_blocks if b['id'] not in known]
+    extras = [b for b in original_blocks if b['id'] not in known and b['id'] not in retired_ids]
     for index, b in enumerate(extras):
         blocks.append({**b, 'column': 0, 'row': 12 + index * 4, 'size_x': 12, 'size_y': b.get('size_y') or 4})
     cloud._request('POST', prefix + '/update_layouts', json={'layouts': layouts(blocks)})
-    persist_profile(identity)
-    seeded = seed_history(cloud, identity) if seed else 0
+    seeded = seed_history(cloud) if seed else 0
     verified = cloud._request('GET', prefix).json()
     verified_blocks = cloud._request('GET', prefix + '/blocks').json()
     if verified.get('visibility') != 'private':
@@ -201,7 +160,7 @@ def install(cloud, seed=False):
         if expected_feeds != actual_feeds:
             raise CloudError('dashboard-feed-links-mismatch')
     return {'private': True, 'url': f'https://io.adafruit.com/{cloud.username}/dashboards/{KEY}',
-            'profilePrefix': identity[:16], 'feedCount': len(feed_list(cloud)),
+            'campaignProgressRemoved': True, 'feedCount': len(feed_list(cloud)),
             'historicalRealRecognitionRecordsSeeded': seeded,
             'blocks': [{'id': b['id'], 'name': b['name'], 'type': b['visual_type']} for b in verified_blocks],
             'layouts': verified.get('layouts'), 'noOriginalFeedsOrDataDeleted': True}
@@ -212,9 +171,8 @@ def main():
     parser.add_argument('--seed-history', action='store_true', help='Transform up to 8 existing real snapshots, preserving timestamps.')
     args = parser.parse_args()
     config = dict(line.split('=', 1) for line in (ROOT / '.env.adafruit').read_text(encoding='utf-8-sig').splitlines()
-                  if line.startswith(('ADAFRUIT_IO_USERNAME=', 'ADAFRUIT_IO_KEY=', 'ADAFRUIT_DASHBOARD_PROFILE=')))
-    cloud = AdafruitCloud(config['ADAFRUIT_IO_USERNAME'], config['ADAFRUIT_IO_KEY'],
-                          dashboard_profile=config.get('ADAFRUIT_DASHBOARD_PROFILE', ''))
+                  if line.startswith(('ADAFRUIT_IO_USERNAME=', 'ADAFRUIT_IO_KEY=')))
+    cloud = AdafruitCloud(config['ADAFRUIT_IO_USERNAME'], config['ADAFRUIT_IO_KEY'])
     try:
         report = install(cloud, seed=args.seed_history)
         evidence = ROOT / 'evidence/AdafruitDashboard-2026-12-07'

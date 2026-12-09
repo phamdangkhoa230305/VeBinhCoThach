@@ -3,39 +3,20 @@ import json
 import logging
 import math
 import os
-import re
 import sqlite3
 import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Literal
 from uuid import UUID
 
 import numpy as np
-from fastapi import FastAPI, File, Header, HTTPException, UploadFile
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from fastapi import FastAPI, File, HTTPException, UploadFile
 from .preprocessing import preprocess_png
-from .adafruit import AdafruitCloud, CloudError
+from .adafruit import AdafruitCloud
 
-VERSION = '0.3.1-adafruit-dashboard'
+VERSION = '0.4.0-recognition-only'
 LABELS = ['meteor', 'wind', 'barrier']
-LEVELS = ['forest', 'ice', 'swamp', 'fortress']
-HEROES = ['archer', 'cannon', 'frost', 'lightning']
-RELICS = ['forest-wind-seal', 'siege-ember-core', 'frost-blossom', 'thunder-citadel-heart']
 log = logging.getLogger('uvicorn.error')
-
-class ProgressWrite(BaseModel):
-    model_config = ConfigDict(extra='forbid')
-    requestId: UUID
-    expectedRevision: int = Field(ge=0)
-    completedLevels: list[Literal['forest', 'ice', 'swamp', 'fortress']] = Field(default_factory=list, max_length=4)
-
-    @field_validator('completedLevels')
-    @classmethod
-    def sequential(cls, value):
-        if value != LEVELS[:len(value)]:
-            raise ValueError('Completed levels must be a unique sequential prefix of the campaign.')
-        return value
 
 def create_app(database_path: str | None = None, model_dir: str | None = None,
                cloud: AdafruitCloud | None = None, cloud_background: bool = True) -> FastAPI:
@@ -53,9 +34,6 @@ def create_app(database_path: str | None = None, model_dir: str | None = None,
     @asynccontextmanager
     async def lifespan(_):
         db_path.parent.mkdir(parents=True, exist_ok=True)
-        with connect() as db:
-            db.execute('CREATE TABLE IF NOT EXISTS progress (profile TEXT PRIMARY KEY, revision INTEGER NOT NULL, levels TEXT NOT NULL)')
-            db.execute('CREATE TABLE IF NOT EXISTS requests (profile TEXT, request_id TEXT, payload TEXT, response TEXT, PRIMARY KEY(profile,request_id))')
         cloud.start(connect, background=cloud_background)
         model_file = models/'gesture.keras'
         metadata_file = models/'metadata.json'
@@ -132,59 +110,11 @@ def create_app(database_path: str | None = None, model_dir: str | None = None,
         cloud.queue_recognition(result)
         return result
 
-    def profile(authorization):
-        if not authorization or not re.fullmatch(r'Bearer [a-fA-F0-9]{64}', authorization):
-            raise HTTPException(401, 'Use a locally generated 32-byte random installation token in Bearer format.')
-        return hashlib.sha256(authorization[7:].encode()).hexdigest()
+    # Old APKs receive an explicit retirement response; they cannot upload or restore progress.
+    @api.api_route('/progress', methods=['GET', 'PUT'], include_in_schema=False)
+    def retired_progress():
+        raise HTTPException(410, 'Cloud campaign progress has been removed. Progress remains on each device.')
 
-    def response(revision, completed):
-        return {'revision':revision,'completedLevels':completed,'unlockedHeroes':HEROES[:min(4,len(completed)+1)],'ownedRelics':RELICS[:len(completed)],'unlockedLevels':LEVELS[:min(4,len(completed)+1)]}
-
-    @api.get('/progress')
-    def get_progress(authorization: str | None = Header(default=None)):
-        identity = profile(authorization)
-        try:
-            remote = cloud.read_progress(identity)
-        except CloudError:
-            remote = None
-        with connect() as db:
-            db.execute('BEGIN IMMEDIATE')
-            row = db.execute('SELECT * FROM progress WHERE profile=?',(identity,)).fetchone()
-            local_levels = json.loads(row['levels']) if row else []
-            if remote and len(remote['completedLevels']) > len(local_levels):
-                revision = max(row['revision'] if row else 0, remote['revision']) + 1
-                db.execute('INSERT INTO progress VALUES (?,?,?) ON CONFLICT(profile) DO UPDATE SET revision=excluded.revision,levels=excluded.levels',
-                           (identity, revision, json.dumps(remote['completedLevels'])))
-                row = db.execute('SELECT * FROM progress WHERE profile=?',(identity,)).fetchone()
-            if row and (remote is None or len(json.loads(row['levels'])) > len(remote['completedLevels'])):
-                # Recreate an expired/missing cloud snapshot and retry after outages.
-                cloud.queue_progress(db, identity, row['revision'], json.loads(row['levels']))
-        return response(row['revision'], json.loads(row['levels'])) if row else response(0, [])
-
-    @api.put('/progress')
-    def put_progress(body: ProgressWrite, authorization: str | None = Header(default=None)):
-        identity=profile(authorization); request_id=str(body.requestId)
-        payload=json.dumps(body.model_dump(mode='json'),sort_keys=True)
-        with connect() as db:
-            db.execute('BEGIN IMMEDIATE')
-            prior=db.execute('SELECT payload,response FROM requests WHERE profile=? AND request_id=?',(identity,request_id)).fetchone()
-            if prior:
-                if prior['payload'] != payload:
-                    raise HTTPException(409,'This request ID was already used for a different payload.')
-                return json.loads(prior['response'])
-            old=db.execute('SELECT * FROM progress WHERE profile=?',(identity,)).fetchone()
-            revision=old['revision'] if old else 0
-            if body.expectedRevision != revision:
-                raise HTTPException(409,'Stale revision. Reload progress before saving.')
-            previous=json.loads(old['levels']) if old else []
-            if body.completedLevels[:len(previous)] != previous:
-                raise HTTPException(409,'This update would remove existing campaign progress.')
-            result=response(revision+1,body.completedLevels)
-            db.execute('INSERT INTO progress VALUES (?,?,?) ON CONFLICT(profile) DO UPDATE SET revision=excluded.revision,levels=excluded.levels',(identity,revision+1,json.dumps(body.completedLevels)))
-            db.execute('INSERT INTO requests VALUES (?,?,?,?)',(identity,request_id,payload,json.dumps(result)))
-            cloud.queue_progress(db,identity,result['revision'],body.completedLevels)
-        log.info('progress request_id=%s revision=%s',request_id,result['revision'])
-        return result
     return api
 
 app=create_app()

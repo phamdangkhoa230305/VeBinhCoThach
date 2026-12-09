@@ -1,4 +1,4 @@
-﻿param([switch]$Docker,[switch]$WithModel)
+param([switch]$Docker,[switch]$WithModel)
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
 . (Join-Path $PSScriptRoot 'Project-Environment.ps1')
@@ -9,7 +9,7 @@ try {
         $cloudConfig = Join-Path $projectRoot '.env.adafruit'
         if (Test-Path -LiteralPath $cloudConfig) {
             foreach ($line in [IO.File]::ReadAllLines($cloudConfig)) {
-                if ($line -match '^(ADAFRUIT_IO_USERNAME|ADAFRUIT_IO_KEY|ADAFRUIT_DASHBOARD_PROFILE)=(.*)$') {
+                if ($line -match '^(ADAFRUIT_IO_USERNAME|ADAFRUIT_IO_KEY)=(.*)$') {
                     [Environment]::SetEnvironmentVariable($Matches[1], $Matches[2], 'Process')
                 }
             }

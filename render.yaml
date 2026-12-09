@@ -18,5 +18,3 @@ services:
         sync: false
       - key: ADAFRUIT_IO_KEY
         sync: false
-      - key: ADAFRUIT_DASHBOARD_PROFILE
-        sync: false

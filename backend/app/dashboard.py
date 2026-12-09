@@ -6,17 +6,12 @@ CONFIDENCE_FEED = 'vbc-confidence'
 THRESHOLD_FEED = 'vbc-confidence-threshold'
 DEFAULT_CONFIDENCE_THRESHOLD = .55
 RECOGNITION_TEXT_FEED = 'vbc-recognition-display'
-CAMPAIGN_TEXT_FEED = 'vbc-campaign-display'
-DISPLAY_FEEDS = (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED, CAMPAIGN_TEXT_FEED)
+DISPLAY_FEEDS = (CONFIDENCE_FEED, THRESHOLD_FEED, RECOGNITION_TEXT_FEED)
 SPELLS = {
     'meteor': ('Thiên Thạch', 'Tam giác'),
     'wind': ('Bão Gió', 'Zíc zắc'),
     'barrier': ('Kết Giới', 'Hình tròn'),
 }
-LEVEL_NAMES = (
-    ('forest', 'Rừng Cổ Thạch'), ('ice', 'Thung Lũng Băng'),
-    ('swamp', 'Đầm Lầy U Ám'), ('fortress', 'Pháo Đài Hắc Ám'),
-)
 SAIGON = timezone(timedelta(hours=7))
 
 
@@ -42,15 +37,3 @@ def recognition_values(value):
             f'{when.astimezone(SAIGON):%d/%m/%Y · %H:%M:%S} (GMT+7)')
     return {CONFIDENCE_FEED: percent, THRESHOLD_FEED: round(threshold * 100, 3),
             RECOGNITION_TEXT_FEED: text}
-
-
-def campaign_text(value):
-    completed = value.get('completedLevels')
-    if not isinstance(completed, list) or completed != [key for key, _ in LEVEL_NAMES][:len(completed)]:
-        raise ValueError('Invalid sequential campaign snapshot for monitoring.')
-    lines = [f'Đã chinh phục {len(completed)} / 4 ải', '']
-    for index, (key, name) in enumerate(LEVEL_NAMES):
-        status = ('Đã chinh phục' if key in completed else
-                  'Sẵn sàng' if index == len(completed) else 'Chưa mở')
-        lines.append(f'{index + 1:02d}  {name}  —  {status}')
-    return '\n'.join(lines)

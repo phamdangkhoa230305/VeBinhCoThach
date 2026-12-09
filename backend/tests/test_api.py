@@ -14,23 +14,6 @@ def test_model_is_explicitly_unavailable(tmp_path):
         assert client.get('/ready').status_code==503
         assert client.post('/predict',params={'request_id':str(uuid4())},files={'image':('x.png',b'not png','image/png')}).status_code==503
 
-def test_progress_roundtrip_idempotency_and_conflict(tmp_path):
-    database=str(tmp_path/'db')
-    with TestClient(create_app(database,str(tmp_path/'models'))) as client:
-        assert client.get('/progress').status_code==401
-        assert client.get('/progress',headers=TOKEN).json()['unlockedHeroes']==['archer']
-        payload={'requestId':str(uuid4()),'expectedRevision':0,'completedLevels':['forest']}
-        saved=client.put('/progress',headers=TOKEN,json=payload)
-        assert saved.status_code==200
-        assert saved.json()['unlockedHeroes']==['archer','cannon']
-        assert client.put('/progress',headers=TOKEN,json=payload).json()==saved.json()
-        assert client.put('/progress',headers=TOKEN,json={**payload,'completedLevels':['forest','ice']}).status_code==409
-        assert client.put('/progress',headers=TOKEN,json={**payload,'requestId':str(uuid4())}).status_code==409
-        assert client.get('/progress',headers={'Authorization':'Bearer '+'b'*64}).json()['revision']==0
-        assert client.put('/progress',headers=TOKEN,json={'requestId':str(uuid4()),'expectedRevision':1,'completedLevels':['ice']}).status_code==422
-    with TestClient(create_app(database,str(tmp_path/'models'))) as restarted:
-        assert restarted.get('/progress',headers=TOKEN).json()==saved.json()
-        assert restarted.put('/progress',headers=TOKEN,json={'requestId':str(uuid4()),'expectedRevision':1,'completedLevels':[]}).status_code==409
 
 def test_preprocessing_shared_contract():
     image=Image.new('RGBA',(200,100),'white')
@@ -46,3 +29,29 @@ def test_empty_and_non_image_rejected():
     blank=BytesIO();Image.new('RGB',(64,64),'white').save(blank,format='PNG')
     for content in [blank.getvalue(),b'broken']:
         with pytest.raises(ValueError):preprocess_png(content)
+
+
+def test_old_clients_cannot_read_or_write_cloud_campaign_progress(tmp_path):
+    import sqlite3
+    database=str(tmp_path/'db')
+    with TestClient(create_app(database,str(tmp_path/'models'))) as client:
+        for headers in [{},TOKEN]:
+            assert client.get('/progress',headers=headers).status_code==410
+            response=client.put('/progress',headers=headers,json={'completedLevels':['forest']})
+            assert response.status_code==410
+        assert client.get('/cloud/status').json()['progressSyncEnabled'] is False
+    with sqlite3.connect(database) as db:
+        tables={row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    assert 'progress' not in tables and 'requests' not in tables
+
+
+def test_old_pending_campaign_snapshots_are_not_published(tmp_path):
+    import sqlite3
+    import json
+    from app.adafruit import AdafruitCloud
+    database=str(tmp_path/'db')
+    with sqlite3.connect(database) as db:
+        db.execute('CREATE TABLE cloud_outbox (feed TEXT PRIMARY KEY, value TEXT NOT NULL, queued_at REAL NOT NULL)')
+        db.execute('INSERT INTO cloud_outbox VALUES (?,?,?)',('vbc-progress-old',json.dumps({'completedLevels':['forest']}),0))
+    with TestClient(create_app(database,str(tmp_path/'models'),AdafruitCloud(),False)) as client:
+        assert client.get('/cloud/status').json()['pending']==0

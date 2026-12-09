@@ -39,38 +39,6 @@ namespace VeBinhCoThach.Tests
         }
 
         private static void Click(string name) => GameObject.Find(name).GetComponent<Button>().onClick.Invoke();
-        private static void NotifyCloudRestore()
-        {
-            var field=typeof(VeBinhCoThach.Integration.CloudCampaignSync).GetField("ProgressRestored",System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.NonPublic);
-            ((Action)field.GetValue(null))?.Invoke();
-        }
-
-        [UnityTest] public IEnumerator CloudRestoreRefreshesOpenCollectionsAndPreservesSquadOrder()
-        {
-            var store=new Store();
-            yield return SceneManager.LoadSceneAsync("CastleHub");yield return null;
-            var hub=UnityEngine.Object.FindAnyObjectByType<CastleHubScreen>();hub.UseProgressStore(store);
-            hub.OpenCollection(CastleRoom.Relics);hub.SelectItem(1);
-            Assert.That(Text("Profile unlock"),Is.EqualTo("Chưa thu thập"));
-            store.Data=new CampaignProgress{highestUnlockedLevel=3,forestCompleted=true,iceCompleted=true,forestRelic=true,iceRelic=true};
-            NotifyCloudRestore();
-            Assert.That(hub.SelectedIndex,Is.EqualTo(1));
-            Assert.That(Text("Profile unlock"),Is.EqualTo("Đã thu thập"));
-            Assert.That(GameObject.Find("Open relic AR").GetComponent<Button>().interactable,Is.True);
-
-            yield return SceneManager.LoadSceneAsync("HeroSelect");yield return null;
-            var roster=UnityEngine.Object.FindAnyObjectByType<HeroSelectionScreen>();roster.UseProgressStore(store);
-            roster.ToggleHero(1);roster.ToggleHero(0);roster.FocusEnemy(1);
-            var model=roster.Model;
-            Assert.That(model.Unlocked(3),Is.False);
-            store.Data=new CampaignProgress{highestUnlockedLevel=4};NotifyCloudRestore();
-            Assert.That(roster.Model,Is.SameAs(model));
-            Assert.That(model.SelectionOrder,Is.EqualTo(new[]{1,0}));
-            Assert.That(model.Unlocked(3),Is.True);
-            Assert.That(GameObject.Find("Hero lightning"),Is.Not.Null);
-            Assert.That(roster.FocusedEnemy,Is.EqualTo(1));
-            Assert.That(store.Saves,Is.Zero,"Refreshing a view must not write progress.");
-        }
         private static string Text(string name) => GameObject.Find(name).GetComponent<Text>().text;
         private static void Capture(string name)
         {

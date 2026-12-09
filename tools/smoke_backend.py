@@ -1,17 +1,15 @@
 """Check the current local model API; container restart is explicitly opt-in."""
 import argparse
 import json
-import secrets
 import subprocess
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
-from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'http://127.0.0.1:18801'
-HEADERS = {'Authorization': 'Bearer '+secrets.token_hex(32), 'Content-Type': 'application/json'}
+HEADERS = {'Content-Type': 'application/json'}
 
 
 def call(path, method='GET', body=None):
@@ -29,17 +27,10 @@ def run_smoke(restart=False):
         raise RuntimeError('The readiness endpoint did not confirm the installed model.')
     result = {'status': 'pass', 'scope': 'Local API readiness; not device gameplay, inference accuracy or public cloud deployment.',
         'health': health, 'modelReadinessVerified': True, 'endpoint': BASE,
-        'containerRestarted': False, 'progressRoundTrip': 'not-run'}
+        'containerRestarted': False}
     if not restart:
         return result
 
-    initial = call('/progress')
-    if initial['revision'] != 0:
-        raise RuntimeError('The disposable test profile unexpectedly already has progress.')
-    payload = {'requestId': str(uuid4()), 'expectedRevision': 0, 'completedLevels': ['forest']}
-    saved = call('/progress', 'PUT', payload)
-    if saved['revision'] != 1 or call('/progress', 'PUT', payload) != saved:
-        raise RuntimeError('Disposable progress write or request idempotency failed.')
     subprocess.run(['docker', 'compose', 'restart', 'api'], cwd=ROOT, check=True, capture_output=True)
     for _ in range(30):
         try:
@@ -50,17 +41,13 @@ def run_smoke(restart=False):
         time.sleep(1)
     else:
         raise RuntimeError('API/model did not become ready after container restart.')
-    if call('/progress') != saved:
-        raise RuntimeError('Progress did not persist after container restart.')
-    result.update(scope='Local Docker restart and disposable-profile persistence; not real campaign completion.',
-        containerRestarted=True, progressRoundTrip='pass', idempotentWrite=True,
-        progressPersistedAfterContainerRestart=True)
+    result.update(scope='Local Docker restart and model readiness; campaign progress is device-local.',containerRestarted=True)
     return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--restart', action='store_true', help='Write a disposable profile and restart the api container; run only in a maintenance/test window.')
+    parser.add_argument('--restart', action='store_true', help='Restart the api container and check real model readiness; run only in a maintenance/test window.')
     args = parser.parse_args()
     result = run_smoke(restart=args.restart)
     destination = ROOT/'evidence/Setup'

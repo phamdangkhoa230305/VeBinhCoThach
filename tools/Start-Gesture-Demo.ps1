@@ -42,7 +42,7 @@ if ($gestureWatchSerial -match '^[A-Za-z0-9_-]{1,64}$') {
     # Only the backend receives cloud credentials. The USB helper gets none.
     $gestureSavedCloudEnvironment = @{}
     try {
-        foreach ($gestureName in @('ADAFRUIT_IO_USERNAME','ADAFRUIT_IO_KEY','ADAFRUIT_DASHBOARD_PROFILE')) {
+        foreach ($gestureName in @('ADAFRUIT_IO_USERNAME','ADAFRUIT_IO_KEY')) {
             $gestureSavedCloudEnvironment[$gestureName] = [Environment]::GetEnvironmentVariable($gestureName,'Process')
             [Environment]::SetEnvironmentVariable($gestureName,$null,'Process')
         }
