@@ -1,4 +1,4 @@
-# Bản đã chốt hiện hành — 08/12/2026
+# Bản đã chốt hiện hành — 09/12/2026
 
 Đây là mục lục trạng thái hiện tại của repository. Tên revision nguồn animation và các báo cáo có ngày cũ được giữ đúng nguồn gốc; chúng không phải chỉ dẫn quay về bản giao diện/gameplay cũ.
 
@@ -17,7 +17,7 @@
 | Tác dụng phép | Thiên Thạch/Bão Gió toàn map; gió hất tung/chậm; Kết Giới tại thành | `SelectedPlayerSpells.cs` |
 | Animation | `consolidated-26-10-6.4`: 52 clip nguồn/147 atlas/2.621 khung, cộng VFX runtime đã chốt | [Animation hiện hành](ANIMATION-HIEN-HANH.md), manifest import |
 | Deep Learning | CNN ba lớp, ngưỡng 0,55; notebook lần 2 có output; model gốc và runtime giữ nguyên trọng số | [dl](../dl/README.md), [notebook](../dl/notebook/README.md), [data](../dl/data/README.md) |
-| Cloud/Docker | Backend local 18801; Adafruit IO private feeds/dashboard phân tích; không có API inference HTTPS công khai | [API](API.md), [bằng chứng dashboard](release-evidence/adafruit-dashboard.json) |
+| Cloud/Docker | Render Free HTTPS nhận diện thật, ghi nhận diện lên Adafruit; Docker local 18801 vẫn dùng riêng cho phát triển | [HTTPS Render](HTTPS-RENDER.md), [API](API.md) |
 | Cổ vật/AR | Bốn món theo tiến trình, gallery mới; AR chọn món đã sở hữu, Quét ở dưới, đã bỏ vòng/bệ trang trí, thẻ lâu đài 20 cm | [AR](../ar/README.md), `Scripts/AR/` |
 
 Các tên tệp/ID nội bộ như `cannon`, alias enum và mốc `26-10` có thể được giữ để tương thích serialization, model/save và manifest đã duyệt. Tên hiển thị của quân là Hỏa Tinh; không đổi ID bằng tìm-thay toàn cục hoặc tái import animation chỉ để làm mới tên.
@@ -46,10 +46,12 @@ Các tên tệp/ID nội bộ như `cannon`, alias enum và mốc `26-10` có th
 - Cài/khởi chạy APK trên Samsung SM-A146P và bản Windows đã có bằng chứng. Chưa coi đó là kiểm thử Android/AR/cloud toàn luồng hoặc đo hiệu năng hoàn chỉnh.
 - Model đạt 98,0667% accuracy trên 4.500 ảnh Quick Draw ba lớp; không phải kết quả mọi nét lạ. Chưa thêm lớp invalid theo quyết định người dùng.
 - Ảnh xác nhận cuối của dashboard sau sửa, AR tracking thật, hiệu năng Android và cảnh báo shader Windows vẫn cần theo dõi trong [BACKLOG](BACKLOG.md).
-- Cây mã nguồn Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential được bỏ qua theo [quy tắc thư mục](FOLDER-SCOPE.md). Riêng APK Development hiện có [link tải GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-08/VeBinhCoThach.apk), khoảng 167 MB, không cần đăng nhập; Windows vẫn cần nhận nguyên bộ build hoặc tự build.
+- Cây mã nguồn Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential được bỏ qua theo [quy tắc thư mục](FOLDER-SCOPE.md). APK HTTPS 09/12 có [link tải GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-09-https/VeBinhCoThach.apk), khoảng 167 MB, không cần đăng nhập; Windows vẫn là bộ build 08/12 dùng localhost.
 - APK và Windows đã build lại ngày 08/12, đều 0 lỗi build. APK đã xác minh chữ ký/checksum/ARM64/IL2CPP/10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Fingerprint APK vẫn khớp sau dọn cache AR. Chưa cài lại APK hoặc kiểm thử AR thật trong lượt này.
 
 Các báo cáo có ngày trước được giữ trong lịch sử Git và `release-evidence`; không dùng chúng để suy ra bản cài hiện tại. Mã nguồn, model, tài nguyên và ảnh giao diện hiện hành phải được đối chiếu cùng commit trên nhánh `main`.
+
+Ngày 09/12 đã build APK HTTPS mới: 0 lỗi, 15 cảnh báo; xác minh chữ ký v2, fingerprint nguồn, ARM64/IL2CPP, 10 scene và URL Render bên trong APK. Đã kiểm thử model/Adafruit thật qua HTTPS và hai bài Play Mode trên bốn map. Người dùng chọn cài APK sau; chưa có lượt điện thoại không dây hoặc AR mới. Xem [báo cáo HTTPS](release-evidence/https-2026-12-09.json).
 
 ## Bổ sung sau phát hành APK và dọn tệp trùng
 

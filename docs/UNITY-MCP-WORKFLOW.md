@@ -45,4 +45,4 @@ Dự án có 10 scene trong build, bốn map chiến dịch, bốn vệ binh, ph
 
 APK hiện hành: Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk. BuildCurrentAndroid ghi evidence/Setup/android-build-result.json; tools/record_build_evidence.py xác minh checksum nguồn và APK cùng danh sách scene. Không coi APK foundation cũ là bản hiện hành.
 
-Các con số foundation trong báo cáo cũ là lịch sử. Kiểm thử Editor và kiểm tra môi trường không chứng minh AR tracking, luồng vẽ trên điện thoại hoặc hiệu năng thực tế. Backend vẫn chỉ bind localhost; HTTPS chưa triển khai theo quyết định của người dùng.
+Các con số foundation trong báo cáo cũ là lịch sử. Kiểm thử Editor và kiểm tra môi trường không chứng minh AR tracking, luồng vẽ trên điện thoại hoặc hiệu năng thực tế. Từ 09/12, ProjectCatalog dùng Render HTTPS đã kiểm thử với model/Adafruit thật; Docker localhost là môi trường phát triển riêng. Xem [HTTPS Render](HTTPS-RENDER.md).

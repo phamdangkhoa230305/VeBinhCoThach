@@ -19,6 +19,8 @@ Không chạy batch Unity khi Editor của cùng project đang mở; dùng MCP v
 
 ## Các kết quả đã ghi
 
+Ngày 09/12, triển khai HTTPS Render: **63/63 Python**, **84/84 Edit Mode** đạt. Lượt 15 bài nhận diện Play Mode local có 13 đạt/2 bị gián đoạn focus; chạy lại riêng hai bài đó với Game View focus đạt 2/2. Sau khi đổi ProjectCatalog sang HTTPS thật, hai bài RealModel riêng đạt: tung cả ba phép/khôi phục tốc độ, và Kết Giới trên ba map còn lại. Đã đọc lại request cuối của Unity trên private feed Adafruit. Không gộp các lượt thành một lần chạy toàn bộ Play Mode; chưa kiểm thử APK không dây trên điện thoại. Xem [HTTPS Render](HTTPS-RENDER.md) và [báo cáo HTTPS](release-evidence/https-2026-12-09.json).
+
 Ngày 08/12 sau dọn archive/cache: **47/47 Python có model thật và 78/78 Edit Mode** đạt. Lượt đầy đủ **153/153 Play Mode** cùng ngày đã đạt trước bước dọn; mã runtime không đổi qua bước dọn. APK/Windows đã build lại, đều 0 lỗi build; APK khớp fingerprint nguồn sau dọn. [Báo cáo hiện hành](release-evidence/current-2026-12-08.json) ghi rõ lượt kiểm tra và giới hạn thiết bị.
 
 Lượt dọn bổ sung sau đó chỉ xóa 33 tệp ảnh kiểm thử trùng/cache/tạm. **27/27 bài trong `backend/tests`** đạt, không bỏ qua bài nào; kiểm tra tài nguyên đạt bốn map, 52 clip/147 atlas/2.621 khung. Đối chiếu SHA-256 giữ nguyên 1.303 tệp Git và 388 tệp bảo vệ bổ sung. Không chạy `tools/tests`, Unity hoặc build lại ở lượt này; không cộng số test vào lượt 47 bài trước. Cảnh báo gồm `cache_dir` do lượt này chủ động tắt pytest cache và cảnh báo deprecation Starlette/httpx hiện có. Xem [báo cáo bổ sung](release-evidence/publication-2026-12-08.json).

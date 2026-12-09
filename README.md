@@ -2,11 +2,13 @@
 
 Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP 2D**. Repository chứa project Unity, tài nguyên đang dùng, backend Python, model CNN do tác giả huấn luyện, notebook và tài liệu.
 
-## Cập nhật ngày 08/12/2026
+## Cập nhật ngày 09/12/2026 — vẽ phép không dây
 
-[Tải APK Android hiện hành — khoảng 167 MB](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-08/VeBinhCoThach.apk) · [Trang phát hành và hướng dẫn cài](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08). Link tải công khai không cần đăng nhập GitHub. Đây là APK Development để kiểm thử; vẽ phép cần kết nối tới backend đang chạy, AR cần thiết bị hỗ trợ ARCore. Xem [bằng chứng phát hành và đợt dọn bổ sung](docs/release-evidence/publication-2026-12-08.json).
+[Tải APK HTTPS mới — khoảng 167 MB](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-09-https/VeBinhCoThach.apk) · [Trang phát hành và hướng dẫn cài](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-09-https). Link công khai không cần đăng nhập GitHub. APK Development dùng Internet để vẽ phép qua Render HTTPS, không cần dây USB hoặc laptop; kết quả được gửi lên Adafruit IO. Render Free có thể cần khoảng một phút khi thức dậy. Đã kiểm thử model/cloud và tung phép trong Unity; chưa cài thử APK này trên điện thoại vì người dùng chọn cài sau. AR vẫn cần thiết bị hỗ trợ ARCore. Xem [hướng dẫn HTTPS](docs/HTTPS-RENDER.md) và [bằng chứng mới](docs/release-evidence/https-2026-12-09.json).
 
-[Bản đã chốt hiện hành](docs/CURRENT-STATE.md) mô tả đúng giao diện và gameplay đang dùng. Cài đặt trong trận đã có **Chơi lại** và **Thoát trận**, đều có hộp thoại Hủy/Xác nhận; các mũi tên trở về được căn giữa. Animation di chuyển của quái, AR cổ vật, đường ngưỡng 55% trên Adafruit và kết nối vẽ phép qua USB đã được cập nhật.
+[Bản đã chốt hiện hành](docs/CURRENT-STATE.md) mô tả đúng giao diện và gameplay đang dùng. Cài đặt trong trận có **Chơi lại** và **Thoát trận**, đều có hộp thoại Hủy/Xác nhận; mũi tên trở về căn giữa. Animation, AR cổ vật và đường ngưỡng 55% trên Adafruit giữ nguyên. Bản APK 09/12 dùng HTTPS; cách USB chỉ dành cho bản development cấu hình localhost.
+
+Đợt HTTPS mới đạt 63 kiểm thử Python và 84 Edit Mode; hai Play Mode RealModel qua Render xác minh ba phép và cả bốn map. Đã đối chiếu request cuối của Unity trên Adafruit. APK mới build 0 lỗi, 15 cảnh báo, xác minh chữ ký v2, checksum nguồn, ARM64/IL2CPP, đủ 10 scene và đúng URL HTTPS bên trong APK. Windows hiện vẫn là bản 08/12 dùng localhost; lượt này chỉ build APK Android mới.
 
 Kiểm tra sau dọn đạt **47 bài Python có model thật và 78 Unity Edit Mode**. Lượt đầy đủ **153 Play Mode** ngày 08/12 đã đạt trước bước dọn archive/cache; mã runtime tự thiết kế được đối chiếu không đổi. Nguồn đã chốt vẫn đủ 4 map, 52 clip/147 atlas/2.621 khung. Xem [kết quả và phạm vi xác minh](docs/release-evidence/current-2026-12-08.json).
 
@@ -59,7 +61,9 @@ Các asset, scene, prefab và file .meta cần để chạy game đều được
 
 ## Chạy nhận diện nét vẽ
 
-Inference chạy bằng **backend Python cục bộ**, không phải model chạy offline trong APK. Có hai cách chạy cùng API/model: Python trực tiếp trong `.venv-ml`, hoặc Python/TensorFlow bên trong Docker. Chỉ dùng một cách trên cổng 18801. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; Adafruit không chạy model hoặc thay thế máy chủ API.
+Từ ngày 09/12, cấu hình game dùng **backend HTTPS trên Render Free** tại `https://ve-binh-co-thach-api.onrender.com`; kết quả nhận diện được gửi tiếp lên Adafruit IO. Điện thoại dùng APK HTTPS mới chỉ cần Internet, không cần dây USB/máy tính. Model không chạy offline trong APK. Xem [hướng dẫn HTTPS và giới hạn gói Free](docs/HTTPS-RENDER.md).
+
+Phần lệnh bên dưới dành cho phát triển backend local: Python trực tiếp trong `.venv-ml`, hoặc Python/TensorFlow bên trong Docker. Chỉ dùng một cách trên cổng 18801; localhost không phải URL Render. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; Adafruit không chạy model hoặc thay thế máy chủ API.
 
 Trên workspace gốc D:/CNM đã setup:
 
@@ -89,7 +93,7 @@ Invoke-RestMethod http://127.0.0.1:18801/health
 
 Chỉ tiếp tục khi cài thư viện thành công và `modelReady` là `true`. Model đã nằm trong Git; không cần train lại hoặc tải NPY để chơi. Nếu `.venv`/`.venv-ml` đã tồn tại, tạo venv lần nữa không chuyển chắc chắn sang Python 3.10: kiểm tra bằng `.\.venv\Scripts\python.exe -c "import sys, struct; print(sys.version); print(struct.calcsize('P') * 8)"` và kiểm tra tương tự `.venv-ml` trước khi sửa môi trường. Lỗi NumPy `metadata-generation-failed` cần xem phiên bản/kiến trúc Python và log, không tự đổi dependency lock hoặc cài compiler chỉ để bỏ qua lỗi.
 
-Khi cần vẽ phép trên Android qua USB, bật và cho phép USB debugging, sau đó chạy `.\tools\Start-Gesture-Demo.ps1 -Android`. Script tạo `adb reverse tcp:18801 tcp:18801`; cắm dây đơn thuần chưa tạo đường truyền tới API. Khi đã có backend Docker đang chạy đúng model, script dùng lại dịch vụ đó và chỉ thiết lập kết nối cần thiết. Các bước trên là hướng dẫn đối chiếu theo script; chưa được kiểm thử lại trên một máy mới hoàn toàn trong lượt cập nhật tài liệu này.
+Chỉ khi chủ động cấu hình một bản development dùng localhost mới cần USB/ADB reverse: bật USB debugging rồi chạy `.\tools\Start-Gesture-Demo.ps1 -Android`. Script tạo `adb reverse tcp:18801 tcp:18801`; cắm dây đơn thuần chưa tạo đường truyền tới API. Script này không đổi endpoint HTTPS trong APK mới. Các bước local trên chưa được kiểm thử lại trên một máy mới hoàn toàn trong lượt cập nhật tài liệu này.
 
 Trong workspace gốc, các script tools/Project-Environment.ps1 quản lý cache bằng biến môi trường ở mức process; không thay PATH hay Git/Python global. Các bản Python/Unity/Docker/Android SDK bên ngoài vẫn là prerequisite, không được đóng gói trong Git.
 
@@ -133,7 +137,7 @@ Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh
 
 Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
 
-**Phạm vi đã thử:** Unity trên Windows, backend Docker, ghi/đọc cloud thật và dashboard. API vẫn bind `127.0.0.1:18801`; chưa có API HTTPS công khai và chưa xác minh luồng này trên Android. Không coi địa chỉ localhost là endpoint cloud có thể gọi từ điện thoại. APK Development đã build/cài và khởi động trên Samsung A14 ngày 06/12/2026; chưa xác minh đồng bộ cloud khi chơi trên điện thoại độc lập. Xem [bằng chứng Adafruit](docs/release-evidence/adafruit-io.json).
+**Phạm vi đã thử:** HTTPS Render đã Live ngày 09/12; đã gửi ba ký hiệu tới model thật, đối chiếu đúng request ID trên Adafruit và tung phép trong Unity trên cả bốn map. Đây chưa phải kiểm thử APK không dây trên điện thoại; người dùng chọn cài sau. Docker local vẫn bind `127.0.0.1:18801` và không tự trở thành endpoint cloud. APK cũ đã cài/khởi động trên Samsung A14 ngày 06/12. Xem [hướng dẫn/bằng chứng HTTPS mới](docs/HTTPS-RENDER.md) và [bằng chứng Adafruit trước đó](docs/release-evidence/adafruit-io.json).
 
 ## Build APK hiện hành
 
@@ -142,7 +146,7 @@ Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/An
 - Khi Editor mở: gọi `VeBinhCoThach.Editor.SelectedRuntimeUpdate.BuildCurrentAndroid` qua Unity MCP.
 - Khi Editor đóng: chạy `tools/Unity.ps1 -Task BuildAndroid`. Lệnh này gọi cùng phương thức build, không tái tạo scene/prefab.
 - Báo cáo build chuẩn: `evidence/Setup/android-build-result.json`. Sau build chạy `.venv/Scripts/python.exe tools/record_build_evidence.py`; công cụ xác minh checksum APK, checksum nguồn hiện tại, ARM64/IL2CPP và đủ 10 scene. Nguồn thay đổi sau build thì phải build lại. Fingerprint dùng thứ tự tên tệp thống nhất giữa C#/Python, chỉ chuẩn hóa dữ liệu ARCore/preload tự sinh trong bộ nhớ; nội dung marker và preload thủ công vẫn được bảo vệ.
-- APK Development hiện được phân phối qua [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08) để cài thử. Có link tải không đồng nghĩa đã có bản production hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật. SHA-256: `d0652e9b82d48285548371a4b8b56e78882741abf1081da92311f31ccac07e37`.
+- APK Development HTTPS hiện được phân phối qua [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-09-https) để cài thử. Có link tải không đồng nghĩa đã có bản production hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật. SHA-256: `503c224627690db1f64ad624a2e3ce8bfa94bf91b140462e43084d91cd3bff86`.
 - `tools/Unity.ps1 -Task Verify` kiểm tra danh sách scene mà không chạy các bước cấu hình/gán lại sprite của foundation. `Generate` và các menu setup cũ là thao tác tái tạo, không dùng để kiểm tra thông thường.
 
 ## Kiểm thử và phạm vi xác minh

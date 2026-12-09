@@ -1,6 +1,6 @@
 # API local v0.3.1-adafruit-dashboard
 
-Chạy Docker hoặc Python từ README gốc; dùng một cách tại một thời điểm để tránh trùng cổng 18801.
+Endpoint game hiện hành từ 09/12: **https://ve-binh-co-thach-api.onrender.com**. Render Free chạy model thật và chuyển kết quả tới Adafruit IO; APK HTTPS mới cần Internet, không cần USB hoặc backend trên laptop. Xem [hướng dẫn HTTPS](HTTPS-RENDER.md). Các lệnh localhost bên dưới chỉ dành cho phát triển: chạy Docker hoặc Python từ README gốc, dùng một cách tại một thời điểm để tránh trùng cổng 18801.
 
 | Phương thức | Đường dẫn | Yêu cầu |
 |---|---|---|
@@ -19,7 +19,7 @@ Khi Adafruit được cấu hình, GET /progress đọc snapshot private đúng 
 
 Nhận dạng trả requestId, label, confidence, accepted, modelVersion và confidenceThreshold. Không có model hợp lệ thì 503. Nhãn/thứ tự hiện hành: meteor (tam giác), wind (zíc zắc), barrier (vòng tròn); không có lớp invalid. Ngưỡng đã chốt trên validation là 0,55, giữ nguyên sau test. Unity kiểm tra request ID, modelVersion, threshold, dữ liệu hữu hạn, trạng thái trận, mục tiêu và cooldown trước khi thi triển. Confidence thấp yêu cầu vẽ lại; không trừ cooldown. Nét lạ confidence cao vẫn có thể nhận nhầm: chưa có đánh giá từ chối nét ngoài ba lớp.
 
-Compose mặc định chỉ bind 127.0.0.1 trên máy. Điện thoại không thể dùng localhost này để gọi máy phát triển. Khi triển khai, cấu hình endpoint HTTPS thật trong ProjectCatalog; không mở public hay nhúng credential cloud vào APK ở bước setup. Nền tảng đã chốt là Adafruit IO ngày 30/11/2026; kết nối thực tế đã được xác minh ngày 01/12/2026, xem bằng chứng ở cuối tài liệu. Adafruit IO dùng cho feeds/dashboard và trao đổi dữ liệu; backend/model vẫn là dịch vụ riêng.
+Compose mặc định chỉ bind 127.0.0.1 trên máy. Điện thoại không thể dùng localhost này để gọi máy phát triển. ProjectCatalog hiện đã dùng HTTPS Render, còn khóa Adafruit chỉ ở biến môi trường backend. Nền tảng đã chốt là Adafruit IO ngày 30/11/2026; kết nối thực tế đã được xác minh ngày 01/12 và HTTPS ngày 09/12. Adafruit IO dùng cho feeds/dashboard và trao đổi dữ liệu; backend/model vẫn là dịch vụ riêng.
 
 Model nằm trong backend/models/gesture.keras và metadata.json. Image hiện hành mặc định WITH_MODEL=1 và đã có TensorFlow CPU; sau khi cung cấp model thật cần restart API để nạp. Dữ liệu SQLite nằm tại `backend/data/progress.sqlite3` trên máy, được bind mount vào `/data` trong container. Không xóa tệp/thư mục dữ liệu nếu muốn giữ tiến trình. Container chỉ chạy khi khởi động từ dự án, không đặt chính sách tự khởi động theo Docker Desktop.
 
@@ -37,7 +37,7 @@ Thiếu TensorFlow, sai nhãn/shape/checksum/preprocessing/ngưỡng hoặc khô
 
 Để dùng Android phát triển qua USB, chạy cùng script với -Android (hoặc -Android -Serial mã_máy); script dùng adb reverse tcp:18801 tcp:18801. Đây là kết nối phát triển tới máy tính, không phải cloud và không phải inference offline trên điện thoại. APK đã cài/khởi chạy và có ADB reverse ngày 06/12; chưa có lượt log/video kiểm chứng đầy đủ nhận diện/cloud trên Android. Báo cáo 30/11 chỉ chứng minh lượt Unity khi tích hợp ban đầu. Backend/model cần đang chạy để nhận diện; gameplay/các phần khác vẫn chạy khi dịch vụ tắt và bảng vẽ báo lỗi rõ ràng.
 
-Adafruit IO đã kết nối thật ngày 01/12/2026: Unity Windows → backend Docker → private feeds/dashboard, đã đối chiếu tiến trình ba phía và ghi/đọc cùng request ID nhận diện. AIO Key chỉ ở `.env.adafruit` được Git bỏ qua, Compose đọc vào backend; không nằm trong Unity hoặc mã nguồn. Model/API vẫn chạy cục bộ, chưa có endpoint HTTPS công khai hay kiểm thử cloud trên Android. Xem `docs/release-evidence/adafruit-io.json`; bằng chứng đầy đủ ở `evidence/AdafruitIO-2026-12-01` trên workspace.
+Bằng chứng ngày 01/12/2026: Unity Windows → backend Docker → private feeds/dashboard, đã đối chiếu tiến trình ba phía và ghi/đọc cùng request ID. Lượt đó chỉ dùng API local. Từ 09/12, API HTTPS Render đã được kiểm thử với model/Adafruit thật và cấu hình trong game; chưa chơi APK không dây trên điện thoại ở lượt này. AIO Key chỉ ở `.env.adafruit` cục bộ hoặc biến môi trường Render, không nằm trong Unity/mã nguồn. Xem `docs/release-evidence/adafruit-io.json` cho lượt cũ và [HTTPS Render](HTTPS-RENDER.md) cho trạng thái mới.
 
 Bằng chứng: evidence/DeepLearning-2026-11-30. Kết quả test Quick Draw là accuracy 98,0667%, macro F1 98,0679% trên 4.500 ảnh ba lớp; 57/4.436 dự đoán được chấp nhận là sai (1,2849%), 64 ảnh bị từ chối. Không phải kết quả nét vẽ tự do Android. Chỉ số test không dùng để chỉnh ngưỡng. Kiểm thử transport/lifecycle dùng test double được tách khỏi kiểm thử RealModel dùng HTTP tới model thật.
 
@@ -59,6 +59,6 @@ Dùng khối native `text`/`multiline_text` cho tiêu đề và ghi chú. `rich_
 
 Thay đổi chỉ ở backend/dashboard và launcher, không cần build lại APK để nhận dữ liệu hiển thị mới.
 
-## Kết nối Android qua USB — 08/12/2026
+## Kết nối Android qua USB — môi trường local cũ, 08/12/2026
 
 Chạy `tools/Start-Gesture-Demo.ps1 -Android` khi chuẩn bị điện thoại. Sau khi thiết bị được ghi nhớ, launcher tiếp tục giữ ADB reverse cổng 18801 bằng `tools/android_connection.py`; khi USB được cắm lại và đã cho phép gỡ lỗi, helper thử nối lại. Helper chỉ quản lý đúng thiết bị/cổng của game, không nhận AIO Key và không thay ADB server hay cổng của dự án khác. Kết nối USB không biến API localhost thành dịch vụ HTTPS công khai.

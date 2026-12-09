@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "status": "pass",
+  "scope": "Render HTTPS recognition, Adafruit readback, Unity integration and verified Android APK; phone installation deferred.",
+  "render": {
+    "serviceId": "srv-dccnbmk9v7es73dd3vog",
+    "deployId": "dep-dccnbnk9v7es73dd47og",
+    "sourceCommit": "57006d2a942a13ef79c13dff90bb592275aa8e72",
+    "plan": "free",
+    "region": "singapore",
+    "healthCheckPath": "/ready",
+    "verifiedStatus": "live",
+    "url": "https://ve-binh-co-thach-api.onrender.com"
+  },
+  "model": {
+    "version": "gesture-quickdraw-zigzag-3class-v1",
+    "labels": [
+      "meteor",
+      "wind",
+      "barrier"
+    ],
+    "confidenceThreshold": 0.55,
+    "weightsChanged": false
+  },
+  "tests": {
+    "python": {
+      "passed": 63,
+      "failed": 0,
+      "skipped": 0
+    },
+    "unityEditMode": {
+      "total": 84,
+      "passed": 84,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 4.1551915,
+      "resultState": "Passed"
+    },
+    "localPlayModeFocusedRetest": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 5.8613888,
+      "resultState": "Passed"
+    },
+    "httpsRealModelPlayMode": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 7.562984,
+      "resultState": "Passed"
+    },
+    "playModeScope": "Initial local gesture group: 13 passed, 2 interrupted by focus; those 2 passed separately. Two further real HTTPS tests cover three spell casts and barrier on the remaining maps. This is not a new full Play Mode suite run."
+  },
+  "adafruit": {
+    "privateFeedReadbackVerified": true,
+    "finalUnityRequestId": "d0a97f6b-84c3-4cc3-b285-da037a052c74",
+    "finalUnityLabel": "barrier",
+    "newFeedsCreated": false,
+    "credentialsInSourceOrApk": false,
+    "recognitionQueue": "Latest snapshot coalesced; not a complete history of every cast."
+  },
+  "android": {
+    "status": "pass",
+    "checkedAt": "2026-12-09T15:49:21.954339+00:00",
+    "scope": "Current four-map campaign APK; artifact verification does not establish device gameplay or AR tracking.",
+    "apk": "D:\\CNM\\Unity\\VeBinhCoThach\\Builds\\Android\\VeBinhCoThach-current.apk",
+    "apkBytes": 166751628,
+    "sha256": "503c224627690db1f64ad624a2e3ce8bfa94bf91b140462e43084d91cd3bff86",
+    "inputSha256": "2b8721979241f90c0b67787ca25ba23561c0070b4909b1e42be05f6268056b36",
+    "inputFingerprintScheme": "ordinal-v2-xr-transient",
+    "arm64Il2cpp": true,
+    "zipCrcVerified": true,
+    "scenes": [
+      "Bootstrap",
+      "MainMenu",
+      "LevelSelect",
+      "CastleHub",
+      "HeroSelect",
+      "ForestBattle",
+      "IceBattle",
+      "SwampBattle",
+      "FortressBattle",
+      "RelicAR"
+    ],
+    "development": true,
+    "version": "0.1.0",
+    "versionCode": 1,
+    "phoneTested": false,
+    "buildReport": "D:\\CNM\\evidence\\Setup\\android-build-result.json",
+    "sourceCommit": "931f804b486bc5e0bd36296ad3aad39258dea258",
+    "endpoint": "https://ve-binh-co-thach-api.onrender.com",
+    "endpointFoundInApk": [
+      "assets/bin/Data/sharedassets0.assets.split207"
+    ],
+    "coldStartHandlingIncluded": true,
+    "phoneInstallationDeferredByUser": true,
+    "buildErrors": 0,
+    "buildWarnings": 15,
+    "signatureV2Verified": true
+  },
+  "publication": {
+    "status": "pass",
+    "release": "https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-09-https",
+    "download": "https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-09-https/VeBinhCoThach.apk",
+    "bytes": 166751628,
+    "sha256": "503c224627690db1f64ad624a2e3ce8bfa94bf91b140462e43084d91cd3bff86",
+    "sourceCommit": "931f804b486bc5e0bd36296ad3aad39258dea258",
+    "anonymousDownloadStatus": 206,
+    "draft": false,
+    "phoneInstallationDeferredByUser": true
+  },
+  "windowsRebuilt": false,
+  "physicalPhoneTested": false,
+  "installationDeferredByUser": true,
+  "limitations": [
+    "Render Free sleeps while idle; first connection may take about a minute.",
+    "Render Free SQLite/outbox is ephemeral; unsent records can be lost on instance restart. Device saves and snapshots already sent to Adafruit remain separate.",
+    "Existing AR/obsolete API/diagnostic/MCP build warnings remain; 15 warnings and zero build errors.",
+    "No new physical Android, AR tracking, offline inference or performance benchmark is claimed."
+  ],
+  "rawEvidence": "Unity/VeBinhCoThach/evidence/HttpsDeploy-2026-12-09 (local, ignored by Git)"
+}

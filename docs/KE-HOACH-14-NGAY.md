@@ -21,7 +21,7 @@ Base score là tối đa 100. Ảnh yêu cầu hồ sơ kèm **planning, testing
 ### Hai điểm cần hỏi giảng viên ngay ngày 1
 
 1. “Unity 2D and 3D” có bắt buộc hai phần triển khai riêng không? Game hiện được chọn thuần 2D. Không mặc định đặt sprite trong không gian AR là đã đáp ứng phần 3D. Nếu giảng viên yêu cầu có nội dung 3D riêng, ghi lại yêu cầu và thống nhất phần bổ sung trước khi thay đổi phạm vi; một phương án để thảo luận là mô hình cổ vật trưng bày, nhưng chưa đưa vào phạm vi đã chốt.
-2. Cloud đã chốt là Adafruit IO; cần đối chiếu bằng chứng ghi/đọc tiến trình và nhận diện với rubric. Model vẫn chạy trong backend local, không suy ra Adafruit chạy CNN hoặc đã có API inference HTTPS công khai.
+2. Cloud đã chốt là Adafruit IO; model chạy ở backend riêng. Ngày 09/12 đã triển khai Render Free HTTPS và xác minh model/Adafruit thật trong Unity; chưa thay thế kiểm thử APK không dây trên thiết bị. Không suy ra Adafruit chạy CNN. Xem [HTTPS Render](HTTPS-RENDER.md).
 
 Những việc rõ yêu cầu vẫn tiếp tục trong khi chờ trả lời. Không có cam kết chắc chắn 20/20 khi chưa có tiêu chí chi tiết và đánh giá thực tế.
 
@@ -98,12 +98,12 @@ Có hồi chiêu và hiển thị thời gian còn lại. Nút Kích hoạt mở
 
 ```mermaid
 flowchart LR
-    U[Unity Windows hoặc Android qua USB] -->|PNG ký hiệu + request ID| A[API local trong Docker hoặc Python]
+    U[Unity Android HTTPS / Windows local] -->|PNG ký hiệu + request ID| A[Render HTTPS / API local phát triển]
     A --> M[CNN đã huấn luyện]
     M -->|Nhãn + độ tin cậy| A
     A -->|Kết quả dự đoán| U
     U -->|Lưu / tải tiến trình| A
-    A --> D[(SQLite bền vững)]
+    A --> D[(SQLite local / tạm trên Render Free)]
     A -->|HTTPS ghi/đọc tiến trình và nhận diện| IO[Adafruit IO: feeds và dashboard]
     C[Camera + thẻ ảnh] --> R[AR cổ vật trong Unity]
     R --> U
@@ -126,7 +126,7 @@ flowchart LR
 | GET /progress | Token/profile hiện tại | Ải, quân, cổ vật đã mở và phiên bản save |
 | PUT /progress | Tiến trình, phiên bản, thông tin lượt hoàn thành | Save được xác nhận; không cấp thưởng lại khi gửi trùng |
 
-Cloud Adafruit IO đã được ghi/đọc thật qua backend trên Windows. Android phát triển dùng ADB reverse cổng 18801; đây không phải endpoint cloud inference. API HTTPS công khai đang tạm hoãn theo yêu cầu người dùng. Luồng điện thoại/cloud và AR cần bằng chứng thiết bị riêng; không tự tạo dịch vụ tính phí.
+Cloud Adafruit IO đã được ghi/đọc thật qua backend trên Windows. Từ 09/12, game dùng API HTTPS Render Free, đã xác minh model và ghi nhận diện lên Adafruit. ADB reverse cổng 18801 chỉ dành cho bản development dùng localhost. Luồng APK không dây và AR cần bằng chứng thiết bị riêng; không tự tạo dịch vụ tính phí.
 
 ## 4. Deep learning có thể đánh giá được
 

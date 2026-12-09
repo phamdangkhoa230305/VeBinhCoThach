@@ -11,7 +11,7 @@
 | Tự thi triển | Nhấc tay/ngừng vẽ 0,65 giây → nhận diện; đủ điều kiện thì cast và đóng bảng; lỗi giữ bảng để vẽ lại |
 | Phạm vi phép | Thiên Thạch/Bão Gió tác động quái đang sống trên toàn map; Kết Giới neo tại thành |
 | Cloud | Adafruit IO; backend giữ khóa riêng, đồng bộ private feeds và dashboard native |
-| Inference | Backend Python/Docker ở `127.0.0.1:18801`; không chạy model trong APK; HTTPS công khai tạm hoãn |
+| Inference | Render Free HTTPS tại `https://ve-binh-co-thach-api.onrender.com`; model Python/TensorFlow ở server, Adafruit lưu dữ liệu; localhost 18801 vẫn dùng cho phát triển riêng |
 | AR | Trưng bày sprite/animation cổ vật trên một thẻ lâu đài chung rộng 20 cm; chỉ chọn cổ vật đã sở hữu |
 | UI | Font Lora và fallback ký hiệu, logo riêng; các popup/nút theo thiết kế đã duyệt |
 | Dữ liệu | `dl/notebook` giữ notebook đã chạy; `dl/approved` model gốc; `backend/models` model runtime; `dl/data` NPY cục bộ |

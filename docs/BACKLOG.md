@@ -36,4 +36,4 @@ Trạng thái này thay thế backlog foundation cũ. Đối chiếu [bản đã
 - [x] Build lại APK và Windows ngày 08/12; xác minh checksum nguồn/chữ ký/nội dung, thay bản build cũ và dọn thư mục debug phụ. Chưa cài lại APK trên điện thoại trong lượt này.
 - [ ] Hoàn thiện video demo và bảng đối chiếu rubric; xác nhận yêu cầu riêng về Unity 3D với giảng viên.
 
-API HTTPS công khai đang tạm hoãn theo yêu cầu người dùng. Backend local/ADB reverse không được mô tả là triển khai cloud inference. Cổ vật hiện để trưng bày, chưa có hệ thống trang bị/tăng chỉ số được chốt.
+API HTTPS trên Render Free đã triển khai và kiểm thử model/Adafruit thật ngày 09/12; cần tiếp tục kiểm thử APK không dây trên thiết bị. Xem [HTTPS Render](HTTPS-RENDER.md). Backend local/ADB reverse vẫn là môi trường phát triển riêng. Cổ vật hiện để trưng bày, chưa có hệ thống trang bị/tăng chỉ số được chốt.
