@@ -1,0 +1,77 @@
+{
+  "dateLocal": "2026-12-10",
+  "timezone": "Asia/Saigon",
+  "scope": "Rubric review; user clarified Unity 2D alone is sufficient. No game changes, build, deployment or Git push.",
+  "freshChecks": {
+    "python": {
+      "passed": 61,
+      "failed": 0,
+      "warnings": 1,
+      "durationSeconds": 13.1,
+      "scope": "backend/tests and tools/tests"
+    },
+    "assets": {
+      "status": "pass",
+      "maps": 4,
+      "sourceClips": 52,
+      "atlasesVerified": 147,
+      "sourceFrames": 2621
+    },
+    "docker": {
+      "container": "ve-binh-co-thach-cnm-api-1",
+      "healthy": true,
+      "modelReady": true,
+      "confidenceThreshold": 0.55
+    },
+    "hostedApi": {
+      "endpoint": "https://ve-binh-co-thach-api.onrender.com",
+      "firstHealthRequest": "45-second timeout",
+      "healthRetry": "pass",
+      "serviceVersion": "0.4.0-recognition-only",
+      "modelReady": true
+    },
+    "hostedCloudStatus": {
+      "configured": true,
+      "connected": true,
+      "pending": 1,
+      "progressSyncEnabled": false,
+      "note": "Status read only; no new prediction or feed readback in this review."
+    },
+    "localCloudStatus": {
+      "configured": true,
+      "connected": false,
+      "pending": 0,
+      "note": "Separate Docker local process; not the HTTPS endpoint used by the current APK."
+    }
+  },
+  "priorEvidenceReviewed": {
+    "latestBuildAndTests": "D:/CNM/docs/release-evidence/project-update-2026-12-09.json",
+    "cloudReadback": "D:/CNM/docs/release-evidence/recognition-only-2026-12-09.json",
+    "unityEditModePassed": 81,
+    "relatedPlayModePassed": 19,
+    "unityTestsRerunInThisReview": false,
+    "androidBuildErrors": 0,
+    "androidBuildWarnings": 4,
+    "latestApkSha256": "8f67430a8d784565a24c35593c8227140fd16ca7fd28544e309d520a4a6b183f",
+    "latestApkDeviceTestDocumented": false,
+    "previousDeviceInstall": "Samsung SM-A146P, 2026-12-06",
+    "modelTestSamples": 4500,
+    "modelAccuracy": 0.9806666666666667,
+    "unknownDrawingRejectionEvaluated": false
+  },
+  "rubric": {
+    "unity2d20": "Implemented with gameplay and test evidence; no additional 3D required under user clarification.",
+    "arAndDeepLearning20": "DL trained and integrated; AR sprite presentation implemented, physical camera tracking still lacks recorded verification.",
+    "mobile20": "APK built; prior installed build documented; full current Android gameplay, HTTPS drawing, AR and lifecycle demo not documented.",
+    "ioCloud20": "Adafruit recognition integration demonstrated previously; current hosted service reports connected. Campaign cloud sync intentionally removed.",
+    "docker20": "Dockerfiles/Compose and prior clean build with real inference verified; current local container healthy with loaded model.",
+    "supportingWork": "Planning, testing and documentation present; complete demo video and final rubric submission mapping still pending. Rubric specifies a single 20-point deduction if required supporting work is missing."
+  },
+  "remainingPriorities": [
+    "Record actual AR tracking, marker loss/recovery, camera permission and app background/resume on a supported Android device.",
+    "Record a complete run on the latest APK including touch, spells over HTTPS, cooldown, win/loss and Adafruit result readback.",
+    "Assemble the submission demo and evidence-to-rubric mapping with current source/build versions.",
+    "Measure Android FPS, memory and load time; improve evidence of mobile stability."
+  ],
+  "conclusion": "Core features largely implemented; insufficient physical AR/current Android demonstration evidence to certify full rubric completion or assign a guaranteed score."
+}

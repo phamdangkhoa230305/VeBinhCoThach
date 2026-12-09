@@ -1,4 +1,4 @@
-param()
+﻿param()
 $ErrorActionPreference = 'Stop'
 $windowsRoot = Split-Path $PSScriptRoot -Parent
 . (Join-Path $PSScriptRoot 'Project-Environment.ps1')
@@ -15,9 +15,18 @@ try {
     if (-not (Test-Path -LiteralPath (Join-Path $windowsBuild 'VeBinhCoThach_Data'))) { throw 'Thiếu thư mục dữ liệu đi kèm game. Không tách riêng file EXE.' }
     $alreadyRunning = @(Get-Process -Name VeBinhCoThach -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $windowsExe })
     if ($alreadyRunning.Count -gt 0) { Write-GameLauncherLog 'Game is already running.'; return }
+    $windowsBuildInfo = Join-Path $windowsBuild 'build-info.json'
+    $windowsHosted = $false
+    if (Test-Path -LiteralPath $windowsBuildInfo) {
+        $windowsEndpoint = (Get-Content -LiteralPath $windowsBuildInfo -Raw | ConvertFrom-Json).apiBaseUrl
+        $windowsHosted = $windowsEndpoint -like 'https://*'
+    }
     Push-Location $windowsRoot
     try {
-        try {
+        if ($windowsHosted) {
+            Write-GameLauncherLog 'This build uses hosted HTTPS recognition; no local backend is needed.'
+        } else {
+          try {
             # Only the backend child process receives local cloud credentials; never print them.
             $localCloudConfig = Join-Path $windowsRoot '.env.adafruit'
             if (Test-Path -LiteralPath $localCloudConfig) {
@@ -33,6 +42,7 @@ try {
             Write-GameLauncherLog ('Gesture backend unavailable: ' + $_.Exception.Message)
             Add-Type -AssemblyName System.Windows.Forms
             [void][System.Windows.Forms.MessageBox]::Show('Chưa mở được dịch vụ nhận diện. Bạn vẫn có thể chơi; vẽ phép cần dịch vụ hoạt động.', 'Vệ Binh Cổ Thạch', 'OK', 'Warning')
+          }
         }
     } finally {
         Pop-Location

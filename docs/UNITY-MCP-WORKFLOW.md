@@ -41,7 +41,7 @@ Các báo cáo setup ban đầu là lịch sử cục bộ; không hướng dẫ
 
 ## Phạm vi kiểm chứng hiện hành
 
-Dự án có 10 scene trong build, bốn map chiến dịch, bốn vệ binh, phép chủ động ba ký hiệu, lưu tiến trình và Adafruit IO qua backend local. Model CNN thật nằm trong backend/models; kiểm thử model cần .venv-ml hoặc Docker có TensorFlow.
+Dự án có 10 scene trong build, bốn map chiến dịch, bốn vệ binh, phép chủ động ba ký hiệu. Tiến trình lưu riêng trên từng máy. Model CNN trên Render HTTPS gửi kết quả nhận diện lên Adafruit; đã bỏ cloud tiến trình. Model local nằm trong backend/models; kiểm thử local cần .venv-ml hoặc Docker có TensorFlow.
 
 APK hiện hành: Unity/VeBinhCoThach/Builds/Android/VeBinhCoThach-current.apk. BuildCurrentAndroid ghi evidence/Setup/android-build-result.json; tools/record_build_evidence.py xác minh checksum nguồn và APK cùng danh sách scene. Không coi APK foundation cũ là bản hiện hành.
 

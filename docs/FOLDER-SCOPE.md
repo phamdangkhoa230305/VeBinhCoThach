@@ -39,4 +39,6 @@ Dọn ngày 08/12 loại bỏ bản lưu trữ trùng SHA-256 và thư mục pyt
 
 Lượt dọn bổ sung cùng ngày loại bỏ 30 ảnh kiểm thử trùng byte, một bytecode của mã train đã chuyển vị trí và hai tệp tạm cũ: tổng 33 tệp / 56.313.438 byte. Bảng tra `evidence/duplicate-locations.json` ghi vị trí ảnh giữ lại; sáu đích trong `archive/duplicate-locations.json` đã được sửa, kể cả một liên kết ảnh tài liệu cũ chuyển sang bản giống hệt trong preview hiện hành. Mã/tài nguyên/model/notebook/data/build không đổi. Không xóa ảnh nguồn, ảnh import và ảnh viewer chỉ vì chúng có cùng checksum.
 
-APK vẫn được Git bỏ qua trong workspace, nhưng bản Development hiện được cung cấp riêng trên [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08). Các bộ cache/dependency, cấu hình riêng và dữ liệu train không nằm trong release này.
+APK vẫn được Git bỏ qua trong workspace, nhưng bản Development hiện được cung cấp riêng trên [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/game-2026-12-10). Các bộ cache/dependency, cấu hình riêng và dữ liệu train không nằm trong release này.
+
+Dọn 10/12: gỡ staging `.utmp`, log staging `build/outputs`, bản C++/symbol Android `BackUpThisFolder_ButDontShipItWithYourGame`, dữ liệu pytest đã kết thúc và sáu ảnh trùng đã có bảng tra. Đây là tệp sinh lại được; không xóa Library/Temp khi Editor đang mở. Báo cáo: [cleanup-2026-12-10.json](release-evidence/cleanup-2026-12-10.json).

@@ -1,0 +1,132 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-09T16:31:46.716059+00:00",
+  "sourceCommit": "911dd0e0369bc14d7b7d10a67a102e7c8f72f6be",
+  "scope": "Remove campaign progress sync/display on Adafruit; preserve per-device campaign saves and unlocks.",
+  "localSaveCodeAndModelWeightsUnchanged": true,
+  "tests": {
+    "python": {
+      "passed": 60
+    },
+    "unityEditMode": {
+      "passed": 81
+    },
+    "unityRelatedPlayMode": {
+      "passed": 20,
+      "fullSuiteRerun": false
+    },
+    "dashboardAfterDescriptionChange": {
+      "passed": 2
+    }
+  },
+  "render": {
+    "endpoint": "https://ve-binh-co-thach-api.onrender.com",
+    "deploy": "dep-dcco072vcj2c73cb6pr0",
+    "version": "0.4.0-recognition-only",
+    "liveObservedInDashboard": true,
+    "legacyProgressHttpStatus": 410,
+    "progressSyncEnabled": false
+  },
+  "recognition": {
+    "status": "pass",
+    "endpoint": "https://ve-binh-co-thach-api.onrender.com",
+    "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+    "inputSource": "Programmatically drawn triangle/zigzag/circle sent to the real model; not phone gameplay.",
+    "predictions": [
+      {
+        "requestId": "a62e4f0d-fb80-4bad-b6a8-03d850a2cbd3",
+        "label": "meteor",
+        "confidence": 1.0,
+        "accepted": true,
+        "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+        "confidenceThreshold": 0.55
+      },
+      {
+        "requestId": "97cd8e89-ab42-42b5-ba63-3eae2d188812",
+        "label": "wind",
+        "confidence": 0.9999849796295166,
+        "accepted": true,
+        "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+        "confidenceThreshold": 0.55
+      },
+      {
+        "requestId": "15514354-113a-4357-9c86-b954e1cd333b",
+        "label": "barrier",
+        "confidence": 1.0,
+        "accepted": true,
+        "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+        "confidenceThreshold": 0.55
+      }
+    ],
+    "adafruit": {
+      "configured": true,
+      "connected": true,
+      "pending": 0,
+      "privateFeedReadbackVerified": true
+    },
+    "physicalPhoneTested": false
+  },
+  "dashboard": {
+    "status": "pass",
+    "checkedAt": "2026-12-09T16:30:51.924108+00:00",
+    "private": true,
+    "blockCount": 6,
+    "feedCount": 10,
+    "historicalProgressFeedsPreserved": 6,
+    "historicalProgressValuesAndTimestampsUnchanged": true,
+    "campaignWidgetsRemoved": true,
+    "confidenceAndThresholdChartPreserved": true,
+    "activeFeedKeys": [
+      "vbc-confidence",
+      "vbc-confidence-threshold",
+      "vbc-recognition",
+      "vbc-recognition-display"
+    ],
+    "noFeedsDeleted": true
+  },
+  "android": {
+    "status": "pass",
+    "checkedAt": "2026-12-09T16:30:04.088436+00:00",
+    "scope": "Current four-map campaign APK; artifact verification does not establish device gameplay or AR tracking.",
+    "apk": "D:\\CNM\\Unity\\VeBinhCoThach\\Builds\\Android\\VeBinhCoThach-current.apk",
+    "apkBytes": 149981119,
+    "sha256": "0a52973e05f4b22416b9780d0a1af066d41338f7fdf2a4cba1478b16df0ad11f",
+    "inputSha256": "48e35aa9a011168d921771682dd654a8629316bbf2c1e3e100f286743d6861bb",
+    "inputFingerprintScheme": "ordinal-v2-xr-transient",
+    "arm64Il2cpp": true,
+    "zipCrcVerified": true,
+    "scenes": [
+      "Bootstrap",
+      "MainMenu",
+      "LevelSelect",
+      "CastleHub",
+      "HeroSelect",
+      "ForestBattle",
+      "IceBattle",
+      "SwampBattle",
+      "FortressBattle",
+      "RelicAR"
+    ],
+    "development": true,
+    "version": "0.1.0",
+    "versionCode": 1,
+    "phoneTested": false,
+    "buildReport": "D:\\CNM\\evidence\\Setup\\android-build-result.json",
+    "sourceCommit": "911dd0e0369bc14d7b7d10a67a102e7c8f72f6be",
+    "endpoint": "https://ve-binh-co-thach-api.onrender.com",
+    "endpointFoundInApk": [
+      "assets/bin/Data/sharedassets1.assets.split305"
+    ],
+    "coldStartHandlingIncluded": true,
+    "phoneInstallationDeferredByUser": true
+  },
+  "apkSignatureV2Verified": true,
+  "newApkInstalledOnPhone": false,
+  "newApkPublished": false,
+  "windowsRebuilt": false,
+  "limitations": [
+    "Related Play Mode tests only, not a new complete suite run.",
+    "Programmatic symbols tested against real model and private cloud readback; no new physical phone or AR tracking test.",
+    "Historical progress feeds/data retained; no further sync or dashboard binding."
+  ]
+}

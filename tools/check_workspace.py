@@ -9,7 +9,7 @@ OUT = ROOT / 'evidence/Setup'
 EDITOR = Path('C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor')
 REPORT = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'root': str(ROOT),
           'scope': 'Current development workspace checks; device gameplay and AR tracking require separate evidence', 'checks': {},
-          'notCompletedBySetup': ['device gameplay/performance and real AR tracking', 'unknown-drawing rejection evaluation', 'public HTTPS deployment (deferred by user)']}
+          'notCompletedBySetup': ['device gameplay/performance and real AR tracking', 'unknown-drawing rejection evaluation', 'live HTTPS/model/cloud verification (run tools/check_https_backend.py separately)']}
 
 
 def campaign_presence(project):

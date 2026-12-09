@@ -1,0 +1,166 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-09T16:58:37.787789+00:00",
+  "baseCommit": "911dd0e0369bc14d7b7d10a67a102e7c8f72f6be",
+  "workingTreeChangesIncluded": true,
+  "committedOrPushedInThisUpdate": false,
+  "changes": [
+    "Fetch Linux/Python 3.10 wheels from pinned lock inside Docker before online workspace setup.",
+    "Check/use Python 3.10 x64 without changing global Python/PATH.",
+    "Replace deprecated runtime audio lookup APIs and Android camera permission callback.",
+    "Windows HTTPS build receipt lets launcher skip starting a local backend.",
+    "Refresh current documentation: recognition-only cloud, per-device campaign saves."
+  ],
+  "tests": {
+    "python": {
+      "passed": 61,
+      "failed": 0
+    },
+    "unityEditMode": {
+      "passed": 81,
+      "failed": 0
+    },
+    "unityRelatedPlayMode": {
+      "passed": 19,
+      "failed": 0,
+      "groups": [
+        "AudioSettingsGameplayTests",
+        "RelicArGameplayTests"
+      ]
+    },
+    "priorFullAudit": {
+      "passedPlayMode": 152,
+      "beforeThisRuntimeApiUpdate": true
+    }
+  },
+  "testRunnerInfrastructure": {
+    "firstRelatedAttemptAbortedBeforeAnyTests": true,
+    "jobId": "92ef9e4224944e08aae3fb19e6bf9b0d",
+    "cause": "Unity Test Framework PlayModeRunTask NullReferenceException",
+    "retrySucceeded": true
+  },
+  "powershell": {
+    "status": "pass",
+    "powerShellVersion": "5.1.26100.10068",
+    "scriptsParsed": 5,
+    "python310x64EnvironmentsVerified": 2
+  },
+  "docker": {
+    "linuxWheelDownload": "pass",
+    "fullLinuxLock": "backend/requirements-full-linux.lock.txt",
+    "buildWithoutCache": "pass",
+    "realModelCheck": {
+      "status": "pass",
+      "endpoint": "http://127.0.0.1:18805",
+      "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+      "inputSource": "Programmatically drawn triangle/zigzag/circle sent to the real model; not phone gameplay.",
+      "predictions": [
+        {
+          "requestId": "efa4f2bf-bb35-4867-823f-b2862a89c5eb",
+          "label": "meteor",
+          "confidence": 1.0,
+          "accepted": true,
+          "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+          "confidenceThreshold": 0.55
+        },
+        {
+          "requestId": "7549a25b-89ee-4afd-b036-5c44f0aaecd9",
+          "label": "wind",
+          "confidence": 0.9999849796295166,
+          "accepted": true,
+          "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+          "confidenceThreshold": 0.55
+        },
+        {
+          "requestId": "30862fbd-2c8c-4334-b777-726b02fb23b5",
+          "label": "barrier",
+          "confidence": 1.0,
+          "accepted": true,
+          "modelVersion": "gesture-quickdraw-zigzag-3class-v1",
+          "confidenceThreshold": 0.55
+        }
+      ],
+      "adafruit": {
+        "checked": false
+      },
+      "physicalPhoneTested": false
+    },
+    "temporaryContainerAndImageRemoved": true,
+    "fullSetupOnAnotherPhysicalMachineTested": false
+  },
+  "android": {
+    "verification": {
+      "status": "pass",
+      "checkedAt": "2026-12-09T16:58:36.350815+00:00",
+      "scope": "Current four-map campaign APK; artifact verification does not establish device gameplay or AR tracking.",
+      "apk": "D:\\CNM\\Unity\\VeBinhCoThach\\Builds\\Android\\VeBinhCoThach-current.apk",
+      "apkBytes": 166473256,
+      "sha256": "8f67430a8d784565a24c35593c8227140fd16ca7fd28544e309d520a4a6b183f",
+      "inputSha256": "b83ea6ff7b16643408c0401b30af021e47af28d112adaf1c366059c2bb3ff71a",
+      "inputFingerprintScheme": "ordinal-v2-xr-transient",
+      "arm64Il2cpp": true,
+      "zipCrcVerified": true,
+      "scenes": [
+        "Bootstrap",
+        "MainMenu",
+        "LevelSelect",
+        "CastleHub",
+        "HeroSelect",
+        "ForestBattle",
+        "IceBattle",
+        "SwampBattle",
+        "FortressBattle",
+        "RelicAR"
+      ],
+      "development": true,
+      "version": "0.1.0",
+      "versionCode": 1,
+      "phoneTested": false,
+      "buildReport": "D:\\CNM\\evidence\\Setup\\android-build-result.json"
+    },
+    "errors": 0,
+    "warnings": 4,
+    "completedAt": "2026-12-09T16:56:04.4437435Z",
+    "signatureV2Verified": true,
+    "newApkInstalledOnPhone": false,
+    "published": false
+  },
+  "windows": {
+    "path": "D:\\CNM\\Unity\\VeBinhCoThach\\Builds\\Windows\\VeBinhCoThach.exe",
+    "build": {
+      "job_id": "build-e504e70754",
+      "result": "succeeded",
+      "platform": "StandaloneWindows64",
+      "output_path": "D:/CNM/Unity/VeBinhCoThach/Builds/Windows-next/VeBinhCoThach.exe",
+      "started_at": "2026-12-09T16:48:01.9164621Z",
+      "duration_seconds": 83.15873549999999,
+      "completed_at": "2026-12-09T16:49:25.0751976Z",
+      "total_size_mb": 720.91,
+      "errors": 0,
+      "warnings": 1
+    },
+    "verifiedFiles": 364,
+    "inputSha256": "b83ea6ff7b16643408c0401b30af021e47af28d112adaf1c366059c2bb3ff71a",
+    "apiBaseUrl": "https://ve-binh-co-thach-api.onrender.com",
+    "endpointFoundInAssets": [
+      "sharedassets1.assets"
+    ],
+    "scenes": 10,
+    "oldBuildRemoved": true,
+    "startup": {
+      "status": "pass",
+      "pid": 35120,
+      "responding": true,
+      "startupSeconds": 18,
+      "fullGameplayTest": false,
+      "log": "D:\\CNM\\Unity\\VeBinhCoThach\\evidence\\ProjectUpdate-2026-12-09\\windows-player.log"
+    },
+    "fullGameplayOnExeTested": false,
+    "startupNotes": "Initial hidden startup ran under tool sandbox; Unity diagnostics/analytics requests were blocked by the sandbox proxy. No game exceptions were observed."
+  },
+  "limitations": [
+    "No new physical Android/AR tracking session.",
+    "Development builds; remaining warnings are recorded, not treated as zero warnings.",
+    "Source updates are local; existing public APK Release has not been replaced."
+  ]
+}

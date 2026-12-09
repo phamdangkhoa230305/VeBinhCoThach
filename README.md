@@ -2,23 +2,21 @@
 
 Game tower defense 2D cho Android, phát triển bằng Unity **6000.6.5f1 / URP 2D**. Repository chứa project Unity, tài nguyên đang dùng, backend Python, model CNN do tác giả huấn luyện, notebook và tài liệu.
 
-## Cập nhật ngày 09/12/2026 — vẽ phép không dây
+## Bản hiện hành — 10/12/2026
 
-[Tải APK HTTPS mới — khoảng 167 MB](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-09-https/VeBinhCoThach.apk) · [Trang phát hành và hướng dẫn cài](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-09-https). Link công khai không cần đăng nhập GitHub. APK Development dùng Internet để vẽ phép qua Render HTTPS, không cần dây USB hoặc laptop; kết quả được gửi lên Adafruit IO. Render Free có thể cần khoảng một phút khi thức dậy. Đã kiểm thử model/cloud và tung phép trong Unity; chưa cài thử APK này trên điện thoại vì người dùng chọn cài sau. AR vẫn cần thiết bị hỗ trợ ARCore. Xem [hướng dẫn HTTPS](docs/HTTPS-RENDER.md) và [bằng chứng mới](docs/release-evidence/https-2026-12-09.json).
+[Tải APK Android — khoảng 166,5 MB](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/game-2026-12-10/VeBinhCoThach.apk) · [Tải game Windows (ZIP)](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/game-2026-12-10/VeBinhCoThach-Windows.zip) · [Trang phát hành](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/game-2026-12-10)
 
-[Bản đã chốt hiện hành](docs/CURRENT-STATE.md) mô tả đúng giao diện và gameplay đang dùng. Cài đặt trong trận có **Chơi lại** và **Thoát trận**, đều có hộp thoại Hủy/Xác nhận; mũi tên trở về căn giữa. Animation, AR cổ vật và đường ngưỡng 55% trên Adafruit giữ nguyên. Bản APK 09/12 dùng HTTPS; cách USB chỉ dành cho bản development cấu hình localhost.
+Đây là các bản build ngày 09/12 đã được xác minh và phát hành lại ngày 10/12 cùng mã nguồn hiện hành. Cả Android và Windows nhận diện vẽ phép qua Render HTTPS, gửi kết quả lên Adafruit IO; không cần Docker local hoặc dây USB để chơi. Tiến trình, tướng và cổ vật chỉ lưu trên từng thiết bị. Launcher Windows đọc `build-info.json` và không mở backend local cho bản HTTPS.
 
-Đợt HTTPS mới đạt 63 kiểm thử Python và 84 Edit Mode; hai Play Mode RealModel qua Render xác minh ba phép và cả bốn map. Đã đối chiếu request cuối của Unity trên Adafruit. APK mới build 0 lỗi, 15 cảnh báo, xác minh chữ ký v2, checksum nguồn, ARM64/IL2CPP, đủ 10 scene và đúng URL HTTPS bên trong APK. Windows hiện vẫn là bản 08/12 dùng localhost; lượt này chỉ build APK Android mới.
+Mã hiện hành đã cập nhật API âm thanh/quyền camera Unity, setup Python **3.10 x64**, tải wheel Linux theo lock trước khi build Docker và hướng dẫn máy mới. Notebook đã chạy/model lần 2 được giữ nguyên; AR tiếp tục dùng animation cổ vật **2D** trên thẻ. Bản xem trước cổ vật 3D đã bỏ qua, không tích hợp vào game.
 
-Kiểm tra sau dọn đạt **47 bài Python có model thật và 78 Unity Edit Mode**. Lượt đầy đủ **153 Play Mode** ngày 08/12 đã đạt trước bước dọn archive/cache; mã runtime tự thiết kế được đối chiếu không đổi. Nguồn đã chốt vẫn đủ 4 map, 52 clip/147 atlas/2.621 khung. Xem [kết quả và phạm vi xác minh](docs/release-evidence/current-2026-12-08.json).
+Ngày 10/12 đã dọn **884 tệp sinh tự động/trùng, 679.198.285 byte (~648 MiB)** và xác minh **1.681 tệp quan trọng không đổi checksum**. Sau dọn: **61/61 Python** và kiểm tra tài nguyên đạt; đủ bốn map, 52 clip/147 atlas/2.621 khung. Không chạy lại Unity hoặc build trong lượt dọn. Lượt build/runtime trước đó ngày 09/12 có 81 Edit Mode và 19 Play Mode liên quan đạt; không cộng các lượt riêng thành một lần chạy.
 
-APK và Windows đã được build lại ngày 08/12, đều không có lỗi build. APK đã kiểm tra chữ ký, ARM64/IL2CPP, checksum nguồn và 10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Các bản build cũ đã được thay. APK được tải riêng qua GitHub Releases; APK/EXE không đưa vào cây mã nguồn Git. Dữ liệu NPY và cấu hình riêng vẫn chỉ lưu trên máy theo `.gitignore`.
+Xem [trạng thái chức năng](docs/CURRENT-STATE.md), [build và kiểm thử 09/12](docs/release-evidence/project-update-2026-12-09.json), [dọn 10/12](docs/release-evidence/cleanup-2026-12-10.json) và [đối chiếu tiêu chí chấm điểm](docs/RUBRIC.md).
 
-Đợt dọn hiện tại gỡ **422 tệp lưu trữ trùng byte (~41,3 MiB)** cùng tệp kiểm thử tạm đã kết thúc; giữ nguyên nguồn game, model, notebook đã chạy, dữ liệu train và bản lưu lịch sử độc nhất. Các bản ảnh nguồn/import/viewer giữ riêng vì phục vụ những bước khác nhau.
+Các bản phân phối là **Development Build**, dùng Internet để nhận diện. Render Free có thể cần thời gian thức dậy. Bản APK hiện hành chưa có lượt kiểm thử Android/AR đầy đủ mới; bằng chứng cài Samsung A14 ngày 06/12 thuộc bản trước. AR cần thiết bị hỗ trợ ARCore. Xem [hướng dẫn HTTPS](docs/HTTPS-RENDER.md) và [AR](ar/README.md).
 
-Đợt dọn bổ sung cùng ngày gỡ thêm **33 tệp / 56.313.438 byte**: 30 ảnh kiểm thử trùng, một bytecode của mã train đã chuyển chỗ và hai tệp tạm cũ. Đã sửa sáu mục trong bảng tra ảnh lịch sử; giữ nguyên 1.303 tệp trong Git và 388 tệp được bảo vệ bổ sung, gồm dữ liệu train/model/build. Kiểm tra riêng sau lượt này đạt **27/27 bài backend** và kiểm tra tài nguyên; không chạy lại Unity hoặc build vì nguồn game không đổi. Không cộng lượt này vào các kết quả kiểm thử trước.
-
-Dữ liệu train gốc lưu cục bộ tại `dl/data`: ba tệp NPY, 366.118 ảnh. Git giữ [hướng dẫn tải dữ liệu](dl/data/README.md), notebook đã chạy, model và báo cáo.
+Dữ liệu train cục bộ ở `dl/data`: ba tệp NPY, 366.118 ảnh. Git giữ hướng dẫn tải, notebook đã chạy, model và báo cáo; không chứa NPY, khóa cloud, save cá nhân hoặc cache. APK/Windows tải ở Releases, không nằm trong cây mã nguồn Git.
 
 ## Tính năng hiện hành
 
@@ -45,9 +43,9 @@ Dữ liệu train gốc lưu cục bộ tại `dl/data`: ba tệp NPY, 366.118 �
 
 ## Chơi trên laptop Windows
 
-Bấm đúp `Choi-Game.lnk` ở gốc workspace để mở game và dịch vụ vẽ phép. File game nằm tại `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Xem [hướng dẫn Windows](docs/CHOI-TREN-WINDOWS.md).
+Bấm đúp `Choi-Game.lnk` ở gốc workspace để mở game. Bản Windows mới dùng Render HTTPS để vẽ phép và không tự khởi động backend local. File game nằm tại `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Xem [hướng dẫn Windows](docs/CHOI-TREN-WINDOWS.md).
 
-Shortcut và bộ Windows là tệp cục bộ, không có trong bản Download ZIP/clone GitHub. Máy mới cần mở project bằng Unity hoặc nhận nguyên thư mục build Windows; không chỉ chép riêng EXE.
+Shortcut và bộ Windows không nằm trong bản Download ZIP/clone mã nguồn GitHub. Máy mới có thể tải [bộ Windows ZIP](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/game-2026-12-10/VeBinhCoThach-Windows.zip), giải nén rồi chạy `VeBinhCoThach.exe`; giữ nguyên các thư mục/DLL đi kèm. Không cần cài Unity để chơi bản build.
 
 ## Mở project Unity
 
@@ -63,7 +61,7 @@ Các asset, scene, prefab và file .meta cần để chạy game đều được
 
 Từ ngày 09/12, cấu hình game dùng **backend HTTPS trên Render Free** tại `https://ve-binh-co-thach-api.onrender.com`; kết quả nhận diện được gửi tiếp lên Adafruit IO. Điện thoại dùng APK HTTPS mới chỉ cần Internet, không cần dây USB/máy tính. Model không chạy offline trong APK. Xem [hướng dẫn HTTPS và giới hạn gói Free](docs/HTTPS-RENDER.md).
 
-Phần lệnh bên dưới dành cho phát triển backend local: Python trực tiếp trong `.venv-ml`, hoặc Python/TensorFlow bên trong Docker. Chỉ dùng một cách trên cổng 18801; localhost không phải URL Render. **Adafruit IO đã kết nối ngày 01/12/2026** để lưu/đọc tiến trình và theo dõi kết quả nhận diện; Adafruit không chạy model hoặc thay thế máy chủ API.
+Phần lệnh bên dưới dành cho phát triển backend local: Python trực tiếp trong `.venv-ml`, hoặc Python/TensorFlow bên trong Docker. Chỉ dùng một cách trên cổng 18801; localhost không phải URL Render. **Adafruit IO đã kết nối ngày 01/12/2026** để theo dõi kết quả nhận diện (đồng bộ tiến trình đã bỏ theo quyết định mới); Adafruit không chạy model hoặc thay thế máy chủ API.
 
 Trên workspace gốc D:/CNM đã setup:
 
@@ -99,7 +97,7 @@ Trong workspace gốc, các script tools/Project-Environment.ps1 quản lý cach
 
 API health: http://127.0.0.1:18801/health; docs: http://127.0.0.1:18801/docs. Khi thiếu/sai model, /ready và /predict trả 503. Backend hiện hành có sẵn model tương thích nhỏ hơn 1 MB tại backend/models.
 
-Dockerfile/Compose dùng wheelhouse offline tại `dependencies/python/linux-cp310`, theo `backend/requirements-full-linux.lock.txt`. Thư mục dependency/cache không đưa lên Git. `tools/Setup-Workspace.ps1 -Online` và `tools/Fetch-Dependencies.ps1` hiện tải wheel **Windows**, chưa tự khôi phục wheel Linux; clone GitHub đơn thuần chưa đủ để build Docker offline. Cần chuẩn bị wheel Linux hoặc nhận bộ dependency offline đã kiểm tra trước khi gọi `tools/Start-Backend.ps1 -Docker`. Xem [phạm vi bộ gói offline](docs/DEPENDENCIES.md). Không suy ra container/cloud đã chạy chỉ từ Dockerfile.
+Dockerfile/Compose dùng wheelhouse tại `dependencies/python/linux-cp310`, theo `backend/requirements-full-linux.lock.txt`. `tools/Setup-Workspace.ps1 -Online` tự tải cả wheel Windows và Linux trước khi build Docker; dùng `-SkipDocker` nếu chỉ cần Python. Có thể tải riêng wheel Linux bằng `tools/Fetch-DockerDependencies.ps1`; bước này cần Docker Desktop đang chạy và Internet. Clone Git không kèm dependency/cache; máy offline cần nhận wheelhouse và image base trước. Xem [phạm vi bộ gói offline](docs/DEPENDENCIES.md).
 
 ## Model và dữ liệu
 
@@ -119,7 +117,7 @@ Tái tạo model runtime sau khi đổi môi trường:
 
 ## Đồng bộ Adafruit IO
 
-Luồng đồng bộ: Unity → backend Python (chạy trực tiếp hoặc trong Docker) → Adafruit IO HTTPS. Mỗi lần khởi chạy và mỗi 30 giây, Unity hợp nhất tiến trình theo hướng giữ số ải hoàn thành cao hơn. Local save vẫn hoạt động khi mất mạng. Backend giữ hàng đợi SQLite, dành tối thiểu 5 giây cho mỗi điểm dữ liệu, kể cả các điểm gửi chung thành nhóm, thử lại sau 60 giây khi lỗi; các kết quả nhận diện liên tiếp được gộp giữ bản mới nhất, không phải nhật ký đầy đủ mọi phép.
+Luồng nhận diện: Unity → backend Python/Render → Adafruit IO HTTPS. Đã bỏ đồng bộ/hiển thị vượt ải trên Adafruit; tiến trình, tướng và cổ vật tiếp tục lưu riêng trên từng thiết bị bằng `LocalCampaignStore`. Backend giữ outbox nhận diện, gộp kết quả mới nhất và dành tối thiểu 5 giây/điểm dữ liệu; không phải nhật ký đầy đủ mọi phép.
 
 Trên workspace D:/CNM, nhập khóa tại chỗ bằng PowerShell, không đưa khóa vào Unity hoặc Git:
 
@@ -129,13 +127,13 @@ powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -Docker
 D:/CNM/.venv/Scripts/python.exe D:/CNM/tools/check_adafruit.py
 ```
 
-Nếu dùng Python trực tiếp, thay lệnh khởi động bằng `powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -WithModel`; lệnh này nạp `.env.adafruit` rồi chạy API trong cửa sổ hiện tại. Dừng đúng dịch vụ cũ trước khi đổi cách chạy hoặc nạp lại cấu hình, tránh trùng cổng. `Start-Gesture-Demo.ps1` tự mở backend nhận diện khi cần nhưng không tự đọc `.env.adafruit` cho tiến trình mới; không suy ra Adafruit đã kết nối chỉ vì vẽ phép hoạt động. Kiểm tra riêng `/cloud/status` và dữ liệu thật trên dashboard. Máy mới cần nhập khóa cục bộ; GitHub không cung cấp khóa hoặc token cài đặt của máy cũ.
+Nếu dùng Python trực tiếp, thay lệnh khởi động bằng `powershell -ExecutionPolicy Bypass -File D:/CNM/tools/Start-Backend.ps1 -WithModel`; lệnh này nạp `.env.adafruit` rồi chạy API trong cửa sổ hiện tại. Dừng đúng dịch vụ cũ trước khi đổi cách chạy hoặc nạp lại cấu hình, tránh trùng cổng. `Start-Gesture-Demo.ps1` tự mở backend nhận diện khi cần nhưng không tự đọc `.env.adafruit` cho tiến trình mới; không suy ra Adafruit đã kết nối chỉ vì vẽ phép hoạt động. Kiểm tra riêng `/cloud/status` và dữ liệu thật trên dashboard. Máy mới cần nhập khóa cục bộ; GitHub không cung cấp khóa riêng của máy cũ.
 
-`D:/CNM/.env.adafruit` chứa cấu hình riêng và được Git bỏ qua; `.env.adafruit.example` chỉ có mẫu trống. `/cloud/status` phân biệt chưa cấu hình, lỗi kết nối, lần đồng bộ thành công và số mục còn chờ. Một feed riêng cho mỗi mã cài đặt (`vbc-progress-…`), một feed chung `vbc-recognition`; tất cả private. Chỉ gửi tiến trình, nhãn/confidence/modelVersion và request ID; không gửi ảnh nét vẽ, AIO Key hoặc token cài đặt lên feeds.
+`D:/CNM/.env.adafruit` chứa username/key riêng và được Git bỏ qua. `/cloud/status` trả trạng thái nhận diện và `progressSyncEnabled: false`; API `/progress` cũ trả 410, không gửi hoặc khôi phục vượt ải. Khóa không nằm trong Unity/APK. Snapshot nhận diện gồm nhãn/confidence/modelVersion/request ID/thời gian, không có PNG hoặc tiến trình.
 
-Dashboard riêng của game: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach (đăng nhập tài khoản sở hữu). Từ ngày 07/12/2026, dashboard có biểu đồ/gauge confidence, kết quả nhận diện dễ đọc và tiến trình bốn ải; dùng thêm bốn feed hiển thị, còn snapshot JSON gốc được giữ nguyên. Xem [cấu hình dashboard](docs/API.md#dashboard-phân-tích-adafruit--08122026) và [bằng chứng cập nhật](docs/release-evidence/adafruit-dashboard.json). Có thể dựng lại dashboard cho profile Unity hiện tại bằng `tools/setup_adafruit_dashboard.py`. Muốn khôi phục cùng profile trên máy/cài đặt khác cần giữ file token cùng bản lưu; hiện chưa có màn đăng nhập tài khoản người chơi.
+Dashboard private: https://io.adafruit.com/pdkhoa03/dashboards/ve-binh-co-thach. Dùng bốn feed nhận diện: JSON gốc, confidence, ngưỡng 55% và nội dung dễ đọc. Đã bỏ ô tiến trình và việc theo dõi profile cố định. Feed tiến trình cũ chỉ được giữ làm lịch sử, không còn được cập nhật bởi ứng dụng hiện hành. `tools/setup_adafruit_dashboard.py` không tạo lại tính năng này. Xem [API hiện hành](docs/API.md).
 
-Gói miễn phí có 10 feed, 30 điểm dữ liệu/phút và lưu lịch sử 30 ngày; cần tính số máy/profile và giữ bản lưu cục bộ. Khi cloud mất snapshot, backend gửi lại từ SQLite trong lần đọc tiến trình tiếp theo. Xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits).
+Adafruit Free có 10 feed, 30 điểm/phút và lịch sử 30 ngày; xem [giới hạn chính thức](https://adafruit.github.io/Adafruit_IO_Documentation/http.html#plan-limits). Các thiết bị giữ save riêng, không có đăng nhập hoặc đồng bộ tiến trình giữa máy.
 
 **Phạm vi đã thử:** HTTPS Render đã Live ngày 09/12; đã gửi ba ký hiệu tới model thật, đối chiếu đúng request ID trên Adafruit và tung phép trong Unity trên cả bốn map. Đây chưa phải kiểm thử APK không dây trên điện thoại; người dùng chọn cài sau. Docker local vẫn bind `127.0.0.1:18801` và không tự trở thành endpoint cloud. APK cũ đã cài/khởi động trên Samsung A14 ngày 06/12. Xem [hướng dẫn/bằng chứng HTTPS mới](docs/HTTPS-RENDER.md) và [bằng chứng Adafruit trước đó](docs/release-evidence/adafruit-io.json).
 
@@ -146,7 +144,7 @@ Chỉ có một đường dẫn APK hiện hành: `Unity/VeBinhCoThach/Builds/An
 - Khi Editor mở: gọi `VeBinhCoThach.Editor.SelectedRuntimeUpdate.BuildCurrentAndroid` qua Unity MCP.
 - Khi Editor đóng: chạy `tools/Unity.ps1 -Task BuildAndroid`. Lệnh này gọi cùng phương thức build, không tái tạo scene/prefab.
 - Báo cáo build chuẩn: `evidence/Setup/android-build-result.json`. Sau build chạy `.venv/Scripts/python.exe tools/record_build_evidence.py`; công cụ xác minh checksum APK, checksum nguồn hiện tại, ARM64/IL2CPP và đủ 10 scene. Nguồn thay đổi sau build thì phải build lại. Fingerprint dùng thứ tự tên tệp thống nhất giữa C#/Python, chỉ chuẩn hóa dữ liệu ARCore/preload tự sinh trong bộ nhớ; nội dung marker và preload thủ công vẫn được bảo vệ.
-- APK Development HTTPS hiện được phân phối qua [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-09-https) để cài thử. Có link tải không đồng nghĩa đã có bản production hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật. SHA-256: `503c224627690db1f64ad624a2e3ce8bfa94bf91b140462e43084d91cd3bff86`.
+- APK Development HTTPS hiện được phân phối qua [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/game-2026-12-10) để cài thử. Có link tải không đồng nghĩa đã có bản production hoặc bằng chứng AR tracking/nhận diện nét vẽ trên thiết bị thật. SHA-256: `8f67430a8d784565a24c35593c8227140fd16ca7fd28544e309d520a4a6b183f`.
 - `tools/Unity.ps1 -Task Verify` kiểm tra danh sách scene mà không chạy các bước cấu hình/gán lại sprite của foundation. `Generate` và các menu setup cũ là thao tác tái tạo, không dùng để kiểm tra thông thường.
 
 ## Kiểm thử và phạm vi xác minh

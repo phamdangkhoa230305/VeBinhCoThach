@@ -13,7 +13,7 @@ Ngày lập: 23/10/2026; cập nhật phạm vi: 07/12/2026. Nguồn yêu cầu:
 | R1 | Unity 2D and 3D implementation | 20 | Game Unity hoàn chỉnh: bốn map, chiến đấu, UI, tiến trình, animation | Project, APK, video gameplay, cấu trúc scene/prefab/script; xác nhận cách áp dụng phần 3D |
 | R2 | AR implementation and deep learning model | 20 tổng cho cả hai | AR cổ vật và mô hình học sâu nhận dạng ký hiệu tích hợp vào phép | Video AR thật; dataset, mã huấn luyện, model, kết quả đánh giá và video dự đoán kích hoạt phép |
 | R3 | Mobile deployment | 20 | APK cài và chạy trên Android thật | APK có phiên bản, thiết bị/OS, log build, video thao tác cảm ứng và kết quả kiểm thử |
-| R4 | IO cloud integration | 20 | Luồng vào/ra giữa game và cloud: nhận dạng ký hiệu, lưu/đọc tiến trình | Endpoint, request/response thật từ điện thoại, log cùng request ID và dữ liệu được khôi phục |
+| R4 | IO cloud integration | 20 | Luồng vào/ra giữa game và cloud: nhận dạng ký hiệu, ghi/đọc kết quả nhận diện | Endpoint, request/response thật từ điện thoại, log cùng request ID và dữ liệu được khôi phục |
 | R5 | Docker use | 20 | Backend/model chạy trong container, có dữ liệu bền vững | Dockerfile, Compose, phiên bản dependency, hướng dẫn chạy, log build/start/health và request tới container |
 
 Base score là tối đa 100. Ảnh yêu cầu hồ sơ kèm **planning, testing, evidence of integration, documentation, demonstration**. Nếu thiếu phần supporting work thì bị trừ **20 điểm một lần**, kể cả thiếu nhiều mục; đây không phải thêm một hạng mục 20 điểm để cộng vào 100.
@@ -102,9 +102,9 @@ flowchart LR
     A --> M[CNN đã huấn luyện]
     M -->|Nhãn + độ tin cậy| A
     A -->|Kết quả dự đoán| U
-    U -->|Lưu / tải tiến trình| A
+    U -->|Lưu / tải vượt ải| L[Save riêng trên thiết bị]
     A --> D[(SQLite local / tạm trên Render Free)]
-    A -->|HTTPS ghi/đọc tiến trình và nhận diện| IO[Adafruit IO: feeds và dashboard]
+    A -->|HTTPS ghi/đọc kết quả nhận diện| IO[Adafruit IO: feeds và dashboard]
     C[Camera + thẻ ảnh] --> R[AR cổ vật trong Unity]
     R --> U
 ```
@@ -112,9 +112,9 @@ flowchart LR
 - Unity: scene Bootstrap/MainMenu/LevelSelect/Battle/RelicAR hoặc cấu trúc tương đương, dữ liệu map/quân/quái/wave/phép tách khỏi xử lý.
 - Đối tượng runtime giữ máu/hồi chiêu/trạng thái riêng; không sửa dữ liệu dùng chung để lưu trạng thái trận.
 - Pool địch, đạn, VFX; kiểm soát số hiệu ứng và dung lượng texture. Tối ưu dựa trên đo thiết bị.
-- Local save là bản hoạt động khi offline; cloud có lưu/đọc thật, xử lý phiên bản và tránh cấp phần thưởng trùng.
+- Tiến trình/tướng/cổ vật chỉ lưu cục bộ trên từng thiết bị; Adafruit chỉ lưu và hiển thị nhận diện. Tính năng cloud campaign đã bỏ ngày 09/12 theo quyết định người dùng.
 - Backend hiện hành: FastAPI, CNN TensorFlow/Keras, SQLite với volume bền vững cho một instance. Không yêu cầu tài khoản/mạng xã hội hay nhiều dịch vụ phức tạp để chứng minh cloud.
-- Mã người chơi/token cài đặt tách biệt dữ liệu giữa các profile; không đặt credential quản trị cloud trong Unity. Request có giới hạn kích thước, kiểm tra đầu vào và timeout.
+- Không đặt credential quản trị cloud trong Unity. Request nhận diện có UUID, giới hạn kích thước, kiểm tra đầu vào và timeout.
 - Một container API nạp model một lần khi khởi động. Compose quản lý cấu hình/volume; cung cấp ví dụ môi trường không chứa bí mật.
 
 ### Hợp đồng API dự kiến
@@ -123,8 +123,7 @@ flowchart LR
 |---|---|---|
 | GET /health | Không | Trạng thái dịch vụ và model version |
 | POST /predict | Ảnh nét vẽ, request ID | Nhãn, confidence, model version, request ID; từ chối ảnh lỗi |
-| GET /progress | Token/profile hiện tại | Ải, quân, cổ vật đã mở và phiên bản save |
-| PUT /progress | Tiến trình, phiên bản, thông tin lượt hoàn thành | Save được xác nhận; không cấp thưởng lại khi gửi trùng |
+| GET/PUT /progress | Endpoint cũ đã nghỉ | 410; không đồng bộ/khôi phục vượt ải |
 
 Cloud Adafruit IO đã được ghi/đọc thật qua backend trên Windows. Từ 09/12, game dùng API HTTPS Render Free, đã xác minh model và ghi nhận diện lên Adafruit. ADB reverse cổng 18801 chỉ dành cho bản development dùng localhost. Luồng APK không dây và AR cần bằng chứng thiết bị riêng; không tự tạo dịch vụ tính phí.
 
@@ -153,8 +152,8 @@ Mỗi ngày gồm: kiểm tra bản hôm trước, triển khai, chạy thử tr
 | 6 | Dựng ba map còn lại, dữ liệu wave và mở khóa | Tích hợp trang chủ/chọn ải, luồng thắng/thua/chơi lại; APK checkpoint | Chuyển được qua bốn map, các tuyến/cổng và bệ đúng; tiến trình mở quân đúng |
 | 7 | Cổ vật, nhận thưởng, lưu/tải local, gallery, settings/help | Đối chiếu dữ liệu Quick Draw đã chốt và phạm vi đánh giá Android; hoàn thiện HUD, menu, popup, âm nhạc và phần thưởng | Chơi/tắt/mở khôi phục đúng; bốn cổ vật hiển thị; UI không còn liên kết giả |
 | 8 | Đối chiếu dataset, notebook đã chạy và model đã chốt | Kiểm tra nhãn/hash/tiền xử lý, báo cáo test, nhầm lớp và latency; không retrain khi chưa có yêu cầu | Model gốc/runtime và báo cáo khớp; dữ liệu ba lớp được mô tả đúng giới hạn |
-| 9 | Backend nhận dạng + progress; Dockerfile/Compose | Test API, lỗi ảnh/timeout, volume, nạp model; chạy từ môi trường sạch | Container chạy và trả dự đoán; khởi động lại không mất tiến trình; log/build hướng dẫn đầy đủ |
-| 10 | Nối Adafruit IO, Unity với API nhận dạng và save | HTTPS tới Adafruit, USB/ADB reverse tới API local, request ID và mạng yếu; kiểm thử APK end-to-end | Vẽ trên điện thoại → backend/model → phép; theo dõi trên Adafruit; lưu/tải cloud được chứng minh bằng log hai đầu |
+| 9 | Backend nhận dạng; Dockerfile/Compose | Test API, lỗi ảnh/timeout, volume, nạp model; chạy từ môi trường sạch | Container chạy và trả dự đoán; tiến trình trên máy vẫn được giữ khi restart backend; log/build hướng dẫn đầy đủ |
+| 10 | Nối Adafruit IO, Unity với API nhận dạng | HTTPS tới Adafruit, USB/ADB reverse tới API local, request ID và mạng yếu; kiểm thử APK end-to-end | Vẽ trên điện thoại → backend/model → phép; theo dõi trên Adafruit; snapshot nhận diện được đối chiếu bằng request ID |
 | 11 | Hoàn thiện AR cả bốn cổ vật dựa trên thử nghiệm ngày 1 | Mất tracking, quyền camera, đổi cổ vật, quay về game; polish các chuyển màn | AR chạy trên điện thoại thật, giữ phạm vi trưng bày; video bằng chứng |
 | 12 | Chơi thử chiến dịch và kiểm tra tích hợp | Cân wave/chỉ số, quái khắc chế, memory/FPS; sửa animation/VFX/UI/âm chưa đạt | Có lượt hoàn thành bốn ải bằng luật thật; báo cáo test, lỗi và số đo thiết bị |
 | 13 | Sửa lỗi ưu tiên cao và hồi quy; khóa phiên bản | Chốt APK/source/model/container cùng phiên bản; hoàn thiện tài liệu, bảng đối chiếu rubric | Release candidate cài sạch, save/load và tích hợp đúng; bộ hồ sơ nộp đầy đủ bản nháp cuối |
@@ -175,7 +174,7 @@ AR, mobile và dataset được thử sớm dù phần hoàn thiện nằm ở c
 | T07 | Ba phép toàn map, hồi chiêu/kết giới | Đúng tập mục tiêu đang sống và đúng thời điểm, không dùng khi chưa sẵn sàng, vòm đứng yên | Video và test cooldown |
 | T08 | Pause/tiếp tục | Quái, đạn, wave, status/cooldown cùng dừng; UI còn dùng | Play Mode/Android |
 | T09 | Thắng/thua/chơi lại và mở khóa | Kết quả đúng, không thưởng trùng, reset trận sạch | Chơi toàn luồng |
-| T10 | Save local/cloud và xung đột/lặp request | Đọc lại đúng profile, không mất/nhân phần thưởng | Log và khởi động lại |
+| T10 | Save cục bộ và tách riêng tiến trình từng máy | Đọc lại đúng save trên máy, không mất/nhân phần thưởng | Log và khởi động lại |
 | T11 | Nét vẽ mới, nét sai/ảnh rỗng | Báo đúng chỉ số và ghi lỗi nhận nhầm; không tuyên bố từ chối mọi nét lạ | Test set và report |
 | T12 | API chậm/mất mạng/kết quả về muộn | Không treo trận, không cast sau pause/kết thúc; thông báo rõ | Log hai đầu và video |
 | T13 | Container chạy mới/restart | Nạp đúng model, health tốt, dữ liệu volume còn | Log build/run/restart |

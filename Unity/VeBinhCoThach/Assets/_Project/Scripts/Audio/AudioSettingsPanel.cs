@@ -155,7 +155,7 @@ namespace VeBinhCoThach.Audio
         private void Change(Action<AudioSettingsData> change){var s=_audio.Settings;change(s);_audio.ApplySettings(s);}
         public void Open()
         {
-            if(_open)return;_open=true;_battle=UnityEngine.Object.FindFirstObjectByType<BattleSession>();
+            if(_open)return;_open=true;_battle=UnityEngine.Object.FindAnyObjectByType<BattleSession>();
             if(_battle!=null&&_battle.IsSkillPresentation)_battle=null;
             _pausedByPanel=_battle!=null&&!_battle.Paused&&(_battle.Phase==BattlePhase.Preparation||_battle.Phase==BattlePhase.Fighting);
             bool inBattle=_battle!=null;float height=inBattle?808:640;

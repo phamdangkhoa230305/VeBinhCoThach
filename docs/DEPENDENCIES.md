@@ -15,7 +15,7 @@ cd D:/CNM
 
 Nếu thiếu gói, dùng `./tools/Fetch-Dependencies.ps1 -PythonOnly` để tải vào wheelhouse Windows. Không cài thư viện global. Linux wheelhouse được Docker build đọc bằng `--no-index`.
 
-`Setup-Workspace.ps1 -Online` gọi cùng bước tải wheel Windows; hiện chưa có bước tự tải wheel Linux cho Docker. Không dùng thành công của bước Windows để kết luận Docker đã đủ dependency. Hướng dẫn chạy Python trực tiếp trên máy mới nằm trong [README](../README.md#chạy-nhận-diện-nét-vẽ).
+`Setup-Workspace.ps1 -Online` tải wheel Windows và, nếu không có `-SkipDocker`, gọi `Fetch-DockerDependencies.ps1` để tải đủ wheel Linux theo lock trong container `python:3.10-slim`/linux-amd64. Cần Docker Desktop đang chạy và Internet. `-SkipDocker` chỉ chuẩn bị môi trường Python trên Windows. Venv được kiểm tra Python 3.10 x64; không sửa Python/PATH toàn máy.
 
 ## Khôi phục Docker
 
@@ -38,4 +38,4 @@ Unity dùng manifest/lock, PackageCache của project và cache `.cache/upm`. Ar
 
 Model đã train hiện được version tại `dl/approved` và `backend/models`; ba tệp dữ liệu gốc được lưu cục bộ tại `dl/data`. Cài package chỉ khôi phục môi trường, không tự huấn luyện model hoặc chứng minh chất lượng nhận diện. Không đưa credential cloud/token vào source. Không tự tạo dịch vụ công khai hoặc tính phí khi setup.
 
-Archive Docker offline là snapshot tại lúc đóng gói, không bảo đảm đã chứa mã backend/dashboard mới nhất. Sau khi đổi source cần build lại image bằng `tools/Start-Backend.ps1 -Docker`; không dùng tag `latest` để suy ra source đã cập nhật. `Fetch-Dependencies.ps1` hiện khôi phục wheel Windows; clone chỉ có Git chưa có wheelhouse Linux thì cần chuẩn bị các wheel theo `backend/requirements-full-linux.lock.txt` trước khi build Docker offline.
+Archive Docker offline là snapshot tại lúc đóng gói, không bảo đảm đã chứa mã backend/dashboard mới nhất. Sau khi đổi source cần build lại image bằng `tools/Start-Backend.ps1 -Docker`; không dùng tag `latest` để suy ra source đã cập nhật. Có thể chạy riêng `tools/Fetch-DockerDependencies.ps1` khi có Internet để chuẩn bị `dependencies/python/linux-cp310` trước khi build offline. Clone Git không chứa wheelhouse hoặc image Python base; máy offline cần nhận cả hai.

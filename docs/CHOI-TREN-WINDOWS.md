@@ -1,19 +1,15 @@
 # Chơi trên laptop Windows
 
-Bấm đúp `Choi-Game.lnk` ở gốc D:/CNM. Nút này kiểm tra/mở dịch vụ nhận diện cục bộ rồi chạy bản EXE, không cần mở Unity. Game tự chọn kích thước cửa sổ vừa màn hình; dùng chuột để chọn ải, đặt tướng và vẽ phép.
+Bấm đúp `Choi-Game.lnk` ở gốc D:/CNM hoặc mở `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Bản mới dùng Internet tới Render HTTPS để nhận diện vẽ phép, không cần mở Unity, Docker hoặc backend trên laptop. Render Free có thể mất khoảng một phút khởi động; game có bước chờ máy chủ.
 
-File game: `Unity/VeBinhCoThach/Builds/Windows/VeBinhCoThach.exe`. Khi di chuyển bản game phải giữ toàn bộ thư mục Windows, gồm VeBinhCoThach_Data, UnityPlayer.dll và các thư mục đi kèm. Không chỉ chép riêng EXE.
+Khi chuyển game sang máy khác, gửi nguyên thư mục `Windows`, gồm EXE, `VeBinhCoThach_Data`, `UnityPlayer.dll`, các thư mục runtime và `build-info.json`; không tách riêng EXE. Bộ build và shortcut không nằm trong bản clone/Download ZIP mã nguồn GitHub. Có thể tải [Windows ZIP tại Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/game-2026-12-10/VeBinhCoThach-Windows.zip), giải nén nguyên bộ rồi chạy EXE; bản phát hành bỏ riêng dữ liệu debug `BackUpThisFolder`, giữ đủ runtime/DLL.
 
-`Choi-Game.lnk` và thư mục build Windows không có trong Download ZIP/clone GitHub. Trên máy mới, nhận nguyên bộ build từ tác giả hoặc mở project Unity để build; setup backend theo mục [Chạy nhận diện nét vẽ](../README.md#chạy-nhận-diện-nét-vẽ). Không chép venv từ máy cũ: tạo môi trường Python 3.10 64-bit trên máy mới.
+Launcher đọc endpoint từ `build-info.json` do bước build tạo. Bản HTTPS không tự mở backend local. Nếu nhận bộ development cũ không có receipt này, launcher vẫn hỗ trợ cách cũ: khởi động nhận diện localhost bằng môi trường Python của dự án. Receipt mô tả bản build, không đổi endpoint đã đóng gói trong game.
 
-Nhận diện vẫn dùng backend/model trên máy tính. Khi dịch vụ chưa chạy, shortcut sẽ thử khởi động bằng môi trường dự án; không cần mở Docker nếu dịch vụ Python này đã hoạt động. Adafruit dùng cấu hình riêng hiện có, không đóng gói khóa vào game. Shortcut phụ thuộc workspace D:/CNM; bản EXE có thể mở riêng để chơi gameplay khi chưa có backend.
+Nhận diện chạy trên Render và gửi kết quả lên Adafruit. Khóa cloud chỉ nằm trên máy chủ, không đóng gói vào game. Tiến trình, tướng và cổ vật lưu riêng trên từng máy; đã bỏ đồng bộ vượt ải lên Adafruit.
 
-ARCore để quét thẻ cổ vật dùng bản Android trên điện thoại hỗ trợ. Windows không được coi là bản ARCore có camera tracking thật.
+Log của shortcut ở `.cache/game-windows/`. Windows giữ bố trí cửa sổ đã chốt. ARCore quét thẻ cổ vật cần bản Android và điện thoại hỗ trợ ARCore; Windows không phải bản tracking ARCore thật.
 
-Log chạy game/launcher: `.cache/game-windows/`. Đây là bản Windows Development để kết nối HTTP loopback tới model hiện hành; không phải máy chủ nhận diện công khai.
+## Kiểm chứng
 
-## Bản build ngày 08/12/2026
-
-Bản hiện hành có Chơi lại/Thoát trận kèm xác nhận, các mũi tên trở về căn giữa, AR đã bỏ vòng/bệ trang trí và animation di chuyển mới. Windows đã chạy thử khởi động 20 giây và đối chiếu 363 tệp; đây không phải kiểm thử toàn bộ gameplay trên EXE. APK cũng đã build lại; chỉ giữ gói `Builds/Android/VeBinhCoThach-current.apk` và thư mục `Builds/Windows` trong project. Các bản cài không nằm trong Git; xem [bằng chứng hiện hành](release-evidence/current-2026-12-08.json).
-
-APK Android được phân phối riêng tại [GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/android-2026-12-08). Đây là cùng tệp đã build, không phải một lần build/kiểm thử thiết bị mới. Lượt dọn 33 tệp kiểm thử/cache bổ sung không thay đổi APK hoặc bộ Windows.
+Xem [bằng chứng build mới](release-evidence/project-update-2026-12-09.json). Kiểm tra khởi động Windows không thay thế một lượt chơi đầy đủ trên EXE. Bản cũ 08/12 và lần kiểm thử 363 tệp/20 giây được giữ trong báo cáo lịch sử [08/12](release-evidence/current-2026-12-08.json).

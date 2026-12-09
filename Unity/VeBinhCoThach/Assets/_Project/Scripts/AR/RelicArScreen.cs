@@ -81,7 +81,6 @@ namespace VeBinhCoThach.AR
                 var callbacks=new UnityEngine.Android.PermissionCallbacks();
                 callbacks.PermissionGranted+=_=>answered=true;
                 callbacks.PermissionDenied+=_=>answered=true;
-                callbacks.PermissionDeniedAndDontAskAgain+=_=>answered=true;
                 UnityEngine.Android.Permission.RequestUserPermission(UnityEngine.Android.Permission.Camera,callbacks);
                 float until=Time.realtimeSinceStartup+30;
                 while(!answered && Time.realtimeSinceStartup<until)yield return null;

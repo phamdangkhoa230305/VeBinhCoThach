@@ -1,0 +1,20 @@
+{
+  "dateLocal": "2026-12-10",
+  "status": "pass",
+  "filesRemoved": 884,
+  "bytesRemoved": 679198285,
+  "protectedFilesVerified": 1681,
+  "assets": "pass: 4 maps, 52 clips, 147 atlases, 2621 frames",
+  "pythonTests": {
+    "passed": 61,
+    "failed": 0,
+    "warnings": 1,
+    "durationSeconds": 8.62
+  },
+  "sourceReview": "No byte-identical source code groups, duplicate Unity GUIDs or orphan .meta found in scanned source",
+  "unityTestsRerun": false,
+  "gameSourceChanged": false,
+  "modelDataAndCurrentBuildsChanged": false,
+  "preserved": "Referenced original/import/viewer copies, unique historical evidence, offline dependencies, active Unity Editor files, credentials and local save data",
+  "temporaryTestWorkspaceRemoved": true
+}

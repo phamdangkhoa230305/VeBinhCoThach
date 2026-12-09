@@ -1,4 +1,4 @@
-# Các quyết định đang áp dụng — 07/12/2026
+# Các quyết định đang áp dụng — 10/12/2026
 
 | Phần | Bản đã chốt |
 | --- | --- |
@@ -10,7 +10,7 @@
 | Model | CNN ba lớp, ngưỡng 0,55, không có lớp invalid; giữ model lần train 2, chưa train lại |
 | Tự thi triển | Nhấc tay/ngừng vẽ 0,65 giây → nhận diện; đủ điều kiện thì cast và đóng bảng; lỗi giữ bảng để vẽ lại |
 | Phạm vi phép | Thiên Thạch/Bão Gió tác động quái đang sống trên toàn map; Kết Giới neo tại thành |
-| Cloud | Adafruit IO; backend giữ khóa riêng, đồng bộ private feeds và dashboard native |
+| Cloud | Adafruit IO; backend giữ khóa riêng, chỉ gửi nhận diện vào private feeds/dashboard; tiến trình chỉ lưu cục bộ |
 | Inference | Render Free HTTPS tại `https://ve-binh-co-thach-api.onrender.com`; model Python/TensorFlow ở server, Adafruit lưu dữ liệu; localhost 18801 vẫn dùng cho phát triển riêng |
 | AR | Trưng bày sprite/animation cổ vật trên một thẻ lâu đài chung rộng 20 cm; chỉ chọn cổ vật đã sở hữu |
 | UI | Font Lora và fallback ký hiệu, logo riêng; các popup/nút theo thiết kế đã duyệt |
@@ -21,4 +21,4 @@ Adafruit đã được xác minh ghi/đọc thật trên Unity Windows ngày 01/
 
 Thiết bị đã cài/khởi chạy APK: Samsung SM-A146P (A14 5G), ngày 06/12. Điều đó không thay thế kiểm thử gameplay, cloud hoặc AR tracking đầy đủ trên điện thoại.
 
-Còn cần xác nhận yêu cầu rubric “Unity 2D and 3D”, hạn nộp và đo chất lượng trên thiết bị. Không tự thêm gameplay 3D, tài khoản người chơi, trang bị cổ vật hoặc dịch vụ tính phí. Xem [backlog hiện hành](BACKLOG.md) và [phạm vi xác minh](CURRENT-STATE.md).
+Tác giả xác nhận ngày 10/12 rằng chỉ cần Unity 2D; bản xem trước cổ vật 3D đã bỏ qua và không tích hợp. Còn cần hoàn thiện minh chứng AR/Android, video demo và đo chất lượng trên thiết bị. Không tự thêm gameplay 3D, tài khoản người chơi, trang bị cổ vật hoặc dịch vụ tính phí. Xem [backlog hiện hành](BACKLOG.md) và [phạm vi xác minh](CURRENT-STATE.md).

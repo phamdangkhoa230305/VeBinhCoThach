@@ -116,7 +116,7 @@ def install(cloud, seed=False):
             'name': names[feed], 'description': 'Vệ Binh Cổ Thạch · Dữ liệu hiển thị từ snapshot thật',
             'unit_symbol': '%' if feed in (CONFIDENCE_FEED, THRESHOLD_FEED) else None}})
     cloud._request('PUT', prefix, json={'dashboard': {
-        'name': 'Vệ Binh Cổ Thạch', 'description': 'Trung tâm phân tích · Nhận diện phép và tiến trình chiến dịch',
+        'name': 'Vệ Binh Cổ Thạch', 'description': 'Trung tâm phân tích · Nhận diện phép',
         'color_mode': 'light', 'block_borders': True, 'allow_overlap': False, 'show_header': False}})
     blocks = []
     for spec in block_specs():
@@ -175,7 +175,7 @@ def main():
     cloud = AdafruitCloud(config['ADAFRUIT_IO_USERNAME'], config['ADAFRUIT_IO_KEY'])
     try:
         report = install(cloud, seed=args.seed_history)
-        evidence = ROOT / 'evidence/AdafruitDashboard-2026-12-07'
+        evidence = ROOT / 'evidence/AdafruitDashboard-2026-12-09-recognition-only'
         evidence.mkdir(parents=True, exist_ok=True)
         (evidence / 'dashboard.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
         print(json.dumps(report, ensure_ascii=True))

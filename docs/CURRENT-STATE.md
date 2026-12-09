@@ -1,4 +1,4 @@
-# Bản đã chốt hiện hành — 09/12/2026
+# Bản đã chốt hiện hành — 10/12/2026
 
 Đây là mục lục trạng thái hiện tại của repository. Tên revision nguồn animation và các báo cáo có ngày cũ được giữ đúng nguồn gốc; chúng không phải chỉ dẫn quay về bản giao diện/gameplay cũ.
 
@@ -17,6 +17,7 @@
 | Tác dụng phép | Thiên Thạch/Bão Gió toàn map; gió hất tung/chậm; Kết Giới tại thành | `SelectedPlayerSpells.cs` |
 | Animation | `consolidated-26-10-6.4`: 52 clip nguồn/147 atlas/2.621 khung, cộng VFX runtime đã chốt | [Animation hiện hành](ANIMATION-HIEN-HANH.md), manifest import |
 | Deep Learning | CNN ba lớp, ngưỡng 0,55; notebook lần 2 có output; model gốc và runtime giữ nguyên trọng số | [dl](../dl/README.md), [notebook](../dl/notebook/README.md), [data](../dl/data/README.md) |
+| Tiến trình | Chỉ lưu trên từng thiết bị; đã bỏ cloud campaign và bộ chọn thiết bị | `CampaignProgress.cs`, [API](API.md) |
 | Cloud/Docker | Render Free HTTPS nhận diện thật, ghi nhận diện lên Adafruit; Docker local 18801 vẫn dùng riêng cho phát triển | [HTTPS Render](HTTPS-RENDER.md), [API](API.md) |
 | Cổ vật/AR | Bốn món theo tiến trình, gallery mới; AR chọn món đã sở hữu, Quét ở dưới, đã bỏ vòng/bệ trang trí, thẻ lâu đài 20 cm | [AR](../ar/README.md), `Scripts/AR/` |
 
@@ -42,11 +43,11 @@ Các tên tệp/ID nội bộ như `cannon`, alias enum và mốc `26-10` có th
 
 ## Phạm vi đã xác minh và phần còn lại
 
-- Kết quả hiện hành: 47 kiểm thử Python có model thật, 78 Edit Mode sau dọn; lượt đầy đủ 153 Play Mode ngày 08/12 trước dọn archive/cache. Xem [TEST-PLAN](TEST-PLAN.md) và [báo cáo 08/12](release-evidence/current-2026-12-08.json).
+- Rà soát ngày 09/12: 60 Python, 81 Edit Mode và toàn bộ 152 Play Mode đạt. Sau sửa API âm thanh/quyền camera và setup: 61 Python, 81 Edit Mode và 19 Play Mode liên quan đạt; không cộng hai lượt thành một bộ. Xem [bản cập nhật và build](release-evidence/project-update-2026-12-09.json).
 - Cài/khởi chạy APK trên Samsung SM-A146P và bản Windows đã có bằng chứng. Chưa coi đó là kiểm thử Android/AR/cloud toàn luồng hoặc đo hiệu năng hoàn chỉnh.
 - Model đạt 98,0667% accuracy trên 4.500 ảnh Quick Draw ba lớp; không phải kết quả mọi nét lạ. Chưa thêm lớp invalid theo quyết định người dùng.
-- Ảnh xác nhận cuối của dashboard sau sửa, AR tracking thật, hiệu năng Android và cảnh báo shader Windows vẫn cần theo dõi trong [BACKLOG](BACKLOG.md).
-- Cây mã nguồn Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential được bỏ qua theo [quy tắc thư mục](FOLDER-SCOPE.md). APK HTTPS 09/12 có [link tải GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/android-2026-12-09-https/VeBinhCoThach.apk), khoảng 167 MB, không cần đăng nhập; Windows vẫn là bộ build 08/12 dùng localhost.
+- Dashboard ngày 09/12 đã đối chiếu trực tiếp: sáu ô nhận diện, không còn ô vượt ải; biểu đồ/ngưỡng 55% được giữ. AR tracking thật, hiệu năng Android và cảnh báo shader Windows vẫn cần theo dõi trong [BACKLOG](BACKLOG.md).
+- Cây mã nguồn Git chứa mã, asset runtime, notebook đã chạy, model và báo cáo đã chọn. APK/EXE, data NPY, outputs, archive, môi trường/cache và credential được bỏ qua theo [quy tắc thư mục](FOLDER-SCOPE.md). APK build 09/12, phát hành 10/12 có [link tải GitHub Releases](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/download/game-2026-12-10/VeBinhCoThach.apk), khoảng 167 MB, không cần đăng nhập; Windows hiện đã build lại dùng Render HTTPS; bộ 08/12 là lịch sử. Xem [bản cập nhật mới](release-evidence/project-update-2026-12-09.json).
 - APK và Windows đã build lại ngày 08/12, đều 0 lỗi build. APK đã xác minh chữ ký/checksum/ARM64/IL2CPP/10 scene; Windows đã đối chiếu 363 tệp và chạy thử khởi động 20 giây. Fingerprint APK vẫn khớp sau dọn cache AR. Chưa cài lại APK hoặc kiểm thử AR thật trong lượt này.
 
 Các báo cáo có ngày trước được giữ trong lịch sử Git và `release-evidence`; không dùng chúng để suy ra bản cài hiện tại. Mã nguồn, model, tài nguyên và ảnh giao diện hiện hành phải được đối chiếu cùng commit trên nhánh `main`.
@@ -57,4 +58,8 @@ Ngày 09/12 đã build APK HTTPS mới: 0 lỗi, 15 cảnh báo; xác minh chữ
 
 APK trong release `android-2026-12-08` có checksum giống bản build đã kiểm tra; không có build mới khi tạo link tải. Lượt dọn bổ sung gỡ 33 tệp / 56.313.438 byte, chỉ gồm ảnh kiểm thử trùng, bytecode mồ côi và tệp tạm. 1.303 tệp Git cùng 388 tệp bảo vệ bổ sung không đổi; 27 kiểm thử backend và kiểm tra tài nguyên đạt. Không chạy lại Unity trong lượt này. Xem [publication-2026-12-08.json](release-evidence/publication-2026-12-08.json).
 
-Hướng dẫn máy mới trong README phân biệt Python trực tiếp và Docker, kiểm tra Python 3.10 64-bit, kết nối điện thoại qua ADB reverse và nhập khóa Adafruit tại máy. `Setup-Workspace.ps1 -Online` hiện chưa tải wheel Linux cho Docker; việc hoàn thiện setup Docker từ clone sạch chưa được triển khai chỉ từ prompt trao đổi trong chat.
+Hướng dẫn máy mới phân biệt Python trực tiếp, Docker local và Render HTTPS. `Setup-Workspace.ps1 -Online` hiện kiểm tra Python 3.10 x64 và tải wheel Linux bằng `Fetch-DockerDependencies.ps1` trước khi build Docker; `-SkipDocker` bỏ bước Docker. Đã thử tải theo lock, build Docker không cache và ba ký hiệu qua model thật trên máy hiện tại; chưa có lượt setup đầy đủ trên một máy Windows mới hoàn toàn. ADB reverse chỉ dành cho bản development dùng loopback.
+
+## Đối chiếu ngày 10/12/2026
+
+Bản phân phối mới nhất: [Android và Windows](https://github.com/phamdangkhoa230305/VeBinhCoThach/releases/tag/game-2026-12-10); các release 08/12 và HTTPS đầu 09/12 là lịch sử. Source game/model không đổi trong lượt dọn; 61 Python và kiểm tra tài nguyên đạt, 1.681 tệp quan trọng giữ nguyên checksum. Xem [báo cáo dọn](release-evidence/cleanup-2026-12-10.json). Theo xác nhận của tác giả, phạm vi Unity chỉ cần 2D; phần còn thiếu chủ yếu là AR tracking thiết bị thật, kiểm thử APK mới đầy đủ và video demo. Xem [rubric](RUBRIC.md).

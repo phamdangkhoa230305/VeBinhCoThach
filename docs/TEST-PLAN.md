@@ -1,4 +1,4 @@
-# Kiểm thử bản hiện hành — 08/12/2026
+# Kiểm thử bản hiện hành — 10/12/2026
 
 Chạy từ gốc repository. Trên workspace D:/CNM, nạp `tools/Project-Environment.ps1` trước công cụ Python để dùng cache cục bộ.
 
@@ -40,3 +40,12 @@ Kiểm tra đồng bộ GitHub ngày 07/12: **39 bài Python và 78 Unity Edit M
 AR phải có video camera thật, mất/nhận lại thẻ và quyền camera; test pose trong Editor không chứng minh tracking. Android cần ghi model máy/OS, hash APK, FPS/bộ nhớ và luồng vẽ tới phép/cloud. Kết quả Quick Draw ba lớp không chứng minh khả năng từ chối mọi nét lạ.
 
 Mỗi lỗi ghi build, bước tái hiện, mong đợi/thực tế, mức độ và lần kiểm tra lại. Log đầy đủ nằm trong `evidence/` cục bộ; bản tóm tắt đã chọn nằm ở `docs/release-evidence/` trên Git.
+# Kiểm tra thay đổi 09/12/2026: bỏ cloud tiến trình
+
+60/60 kiểm thử Python, 81/81 Unity Edit Mode và 20/20 Play Mode liên quan đạt. Ba bài cloud merge cũ và kiểm thử API lưu tiến trình được thay bằng kiểm tra API nghỉ hoạt động (410), bỏ hàng đợi cloud tiến trình cũ và dashboard không còn nối feed vượt ải. Không sửa mã lưu tiến trình cục bộ hoặc trọng số model.
+
+Đã gửi tam giác/zíc zắc/tròn tới model thật trên Render, đối chiếu nhãn và đọc lại kết quả riêng tư trên Adafruit. Dashboard giữ sáu ô nhận diện, đường ngưỡng 55%; sáu feed tiến trình lịch sử giữ nguyên giá trị/thời gian. APK ARM64/IL2CPP build 0 lỗi, xác minh fingerprint/CRC/chữ ký v2/10 scene; chưa cài thử APK này trên điện thoại. Xem [bằng chứng](release-evidence/recognition-only-2026-12-09.json). Các lượt kiểm tra khác trong tài liệu là lịch sử, không phải kết quả chạy lại sau thay đổi này.
+
+## Sau dọn ngày 10/12/2026
+
+61/61 Python (`backend/tests` và `tools/tests`) đạt, 0 lỗi/1 cảnh báo deprecation hiện có; thời gian 8,62 giây. Kiểm tra tài nguyên đạt bốn map, 52 clip, 147 atlas và 2.621 khung. 1.681 tệp source/model/data/build được so checksum trước/sau, không đổi. Không chạy lại Unity hoặc build vì chỉ xóa tệp sinh tự động và ảnh minh chứng trùng. Xem [bằng chứng dọn](release-evidence/cleanup-2026-12-10.json).
