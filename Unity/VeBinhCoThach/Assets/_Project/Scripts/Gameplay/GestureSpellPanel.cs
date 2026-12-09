@@ -37,7 +37,7 @@ namespace VeBinhCoThach.Gameplay
             _modelVersion=catalog==null?"":catalog.GestureModelVersion;
             _threshold=catalog==null?0:catalog.GestureConfidenceThreshold;
             if(catalog!=null)
-                try{_recognizer=new HttpGestureRecognizer(catalog.ApiBaseUrl,catalog.DevelopmentEndpoint);}
+                try{_recognizer=new HttpGestureRecognizer(catalog.ApiBaseUrl,catalog.DevelopmentEndpoint,SetRecognitionStatus);}
                 catch(ArgumentException){Debug.LogWarning("Gesture recognition endpoint is not configured for this build.");}
             var root=BattleDockUi.Rect(stage,"Gesture spell overlay",new Rect(0,0,1600,900));_overlay=root.gameObject;
             var canvas=root.gameObject.AddComponent<Canvas>();canvas.overrideSorting=true;canvas.sortingLayerName="Effects";canvas.sortingOrder=10000;
@@ -64,6 +64,8 @@ namespace VeBinhCoThach.Gameplay
         // Explicit seam for transport tests; production always uses the real HTTP recognizer.
         public void UseRecognizer(IGestureRecognizer recognizer)
         {CancelRequest();_recognizer?.Dispose();_recognizer=recognizer;}
+        private void SetRecognitionStatus(string message)
+        {if(IsOpen&&_pending&&_status!=null)_status.text=message;}
         public void Open()
         {
             if(IsOpen||!_battle.CanManage)return;

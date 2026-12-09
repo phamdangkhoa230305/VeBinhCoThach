@@ -94,7 +94,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7e86a81f6cec1a5489043b7d7cfebc25, type: 2}
   - {fileID: 11400000, guid: fa511a438a5a2224386ea2bd08a6dd7e, type: 2}
   - {fileID: 11400000, guid: 4137dac3b54cbb8459d21c07544a43b3, type: 2}
-  _apiBaseUrl: http://127.0.0.1:18801
-  _developmentEndpoint: 1
+  _apiBaseUrl: https://ve-binh-co-thach-api.onrender.com
+  _developmentEndpoint: 0
   _gestureModelVersion: gesture-quickdraw-zigzag-3class-v1
   _gestureConfidenceThreshold: 0.55

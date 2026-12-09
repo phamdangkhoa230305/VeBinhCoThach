@@ -30,6 +30,12 @@ namespace VeBinhCoThach.Tests
         [Test] public void MissingOrChangedThresholdFailsClosed()
         {_response.confidenceThreshold=0;AssertError();_response.confidenceThreshold=.2f;AssertError();}
         [Test] public void MissingResponseFailsClosed(){_response=null;AssertError();}
+        [TestCase(null)][TestCase("")][TestCase("<html>Service is starting</html>")]
+        [TestCase("{\"status\":\"starting\"}")][TestCase("{\"modelReady\":true}")]
+        public void HostedLoadingPageNeverCountsAsModelReadiness(string response)
+        {Assert.That(HttpGestureRecognizer.ReadinessConfirmed(response),Is.False);}
+        [Test] public void HostedReadinessRequiresExplicitReadyResponse()
+        {Assert.That(HttpGestureRecognizer.ReadinessConfirmed("{\"status\":\"ready\"}"),Is.True);}
         [Test] public void EndpointDoesNotAllowCredentialsOrPublicPlainHttp()
         {
             Assert.Throws<ArgumentException>(()=>new HttpGestureRecognizer("http://example.com",true));

@@ -34,23 +34,38 @@ namespace VeBinhCoThach.Integration
     }
     public sealed class HttpGestureRecognizer : IGestureRecognizer
     {
+        [Serializable] private sealed class ReadyResponse { public string status; }
         private readonly string _baseUrl;
+        private readonly bool _hosted;
+        private readonly Action<string> _progress;
         private UnityWebRequest _request;
-        public HttpGestureRecognizer(string baseUrl,bool developmentEndpoint)
+        private int _generation;
+        private float _readyUntil;
+        public HttpGestureRecognizer(string baseUrl,bool developmentEndpoint,Action<string> progress=null)
         {
             if(!Uri.TryCreate(baseUrl,UriKind.Absolute,out var uri) || !string.IsNullOrEmpty(uri.UserInfo) ||
                 !string.IsNullOrEmpty(uri.Query) || !string.IsNullOrEmpty(uri.Fragment) ||
                 (uri.Scheme!="https" && !(uri.Scheme=="http" && uri.IsLoopback && developmentEndpoint && (Application.isEditor || Debug.isDebugBuild))))
                 throw new ArgumentException("Use HTTPS, or loopback HTTP in a development build.");
             _baseUrl=baseUrl.TrimEnd('/');
+            _hosted=uri.Scheme=="https";_progress=progress;
         }
         public IEnumerator Recognize(byte[] png,string requestId,Action<PredictionResponse> success,Action<string> error)
         {
             Cancel();
             if(png==null || png.Length==0 || !Guid.TryParse(requestId,out _)){error(GesturePredictionPolicy.ServiceMessage);yield break;}
+            int generation=_generation;
+            if(_hosted&&Time.realtimeSinceStartup>=_readyUntil)
+            {
+                bool ready=false;string reason=null;
+                yield return WaitForHostedService(generation,()=>ready=true,message=>reason=message);
+                if(generation!=_generation)yield break;
+                if(!ready){error(reason??"Dịch vụ đang khởi động. Vui lòng vẽ lại sau ít phút.");yield break;}
+            }
+            _progress?.Invoke("Đang nhận diện nét vẽ…");
             var sections=new List<IMultipartFormSection>{new MultipartFormFileSection("image",png,"gesture.png","image/png")};
             var request=UnityWebRequest.Post(_baseUrl+"/predict?request_id="+UnityWebRequest.EscapeURL(requestId),sections);
-            _request=request;request.timeout=12;
+            _request=request;request.timeout=_hosted?30:12;
             try
             {
                 yield return request.SendWebRequest();
@@ -64,7 +79,37 @@ namespace VeBinhCoThach.Integration
             }
             finally{if(_request==request)_request=null;request.Dispose();}
         }
-        public void Cancel(){var current=_request;_request=null;if(current!=null){current.Abort();current.Dispose();}}
+        private IEnumerator WaitForHostedService(int generation,Action ready,Action<string> error)
+        {
+            float deadline=Time.realtimeSinceStartup+120;
+            _progress?.Invoke("Đang kết nối máy chủ… Lần đầu có thể cần khoảng một phút.");
+            while(generation==_generation&&Time.realtimeSinceStartup<deadline)
+            {
+                long status=0;bool accepted=false;
+                var request=UnityWebRequest.Get(_baseUrl+"/ready");_request=request;
+                request.timeout=Mathf.Clamp(Mathf.CeilToInt(deadline-Time.realtimeSinceStartup),1,15);
+                try
+                {
+                    yield return request.SendWebRequest();
+                    if(generation!=_generation||_request!=request)yield break;
+                    status=request.responseCode;
+                    accepted=request.result==UnityWebRequest.Result.Success&&ReadinessConfirmed(request.downloadHandler.text);
+                }
+                finally{if(_request==request)_request=null;request.Dispose();}
+                if(accepted){_readyUntil=Time.realtimeSinceStartup+20;ready();yield break;}
+                if(status>=400&&status<500&&status!=408&&status!=429)
+                {error("Chưa kết nối được máy chủ nhận diện. Vui lòng vẽ lại.");yield break;}
+                _progress?.Invoke("Máy chủ nhận diện đang khởi động… Bạn có thể đóng bảng để chơi tiếp.");
+                yield return new WaitForSecondsRealtime(2);
+            }
+        }
+        public static bool ReadinessConfirmed(string json)
+        {
+            if(string.IsNullOrEmpty(json))return false;
+            try{return JsonUtility.FromJson<ReadyResponse>(json)?.status=="ready";}
+            catch(ArgumentException){return false;}
+        }
+        public void Cancel(){++_generation;var current=_request;_request=null;if(current!=null){current.Abort();current.Dispose();}}
         public void Dispose()=>Cancel();
     }
 }
